@@ -100,6 +100,7 @@ ap-southeast-1.dlw-arm.fivetran.com
 ap-southeast-1.dlw.fivetran.com
 ap-southeast-1.setup-tests.fivetran.com
 ap-southeast-1.transformations.fivetran.com
+ap-southeast-11.aws.proxy.prod.fivetran.com
 ap-southeast-2.aws.polaris.fivetran.com
 ap-southeast-2.aws.proxy.prod.fivetran.com
 ap-southeast-2.dlw-arm.fivetran.com
@@ -286,6 +287,7 @@ argocde.int.ndole.singletenantazure.getdbt.com
 argocde.int.wandrews.singletenantazure.getdbt.com
 argocdg.int.cloud.costco.getdbt.com
 argocdg.int.gcp.dev.dbt.com
+argocdg.int.prod.geico.privatelink.getdbt.com
 argocdi.int.cloud.aztech.getdbt.com
 argocdi.int.cloud.southworks.getdbt.com
 argocdi.int.us2.staging.dbt.com
@@ -305,6 +307,7 @@ argocdu.int.infra1632.singletenantazure.getdbt.com
 argocdu.int.kurttest.singletenantazure.getdbt.com
 argocdu.int.sectestdr.singletenantazure.getdbt.com
 argocdu.int.westtest.singletenantazure.getdbt.com
+argocdy.int.cloud.asb.getdbt.com
 argocdy.int.cloud.tmobile.privatelink.getdbt.com
 argocdy.int.securitytest.singletenantazure.getdbt.com
 arl-events.fivetran.com
@@ -326,6 +329,7 @@ asia-northeast3.gcp.proxy.prod.fivetran.com
 asia-south1.gcp.polaris.fivetran.com
 asia-south1.gcp.proxy.prod.fivetran.com
 asia-south1.proxy.fivetran.com
+asia-south1.salame.fivetran.com
 asia-south1.setup-tests.fivetran.com
 asia-south1.transformations.fivetran.com
 asia-southeast1.gcp.polaris.fivetran.com
@@ -360,6 +364,7 @@ australia-southeast1.transformations.fivetran.com
 australiaeast.azure.polaris.fivetran.com
 australiaeast.azure.proxy.prod.fivetran.com
 australiaeast.dlw-v2.fivetran.com
+australiaeast.dlw.fivetran.com
 australiaeast.proxy-internal.fivetran.com
 australiaeast.proxy.fivetran.com
 australiaeast.salame.fivetran.com
@@ -431,14 +436,18 @@ aws-n-virginia.setup-tests.fivetran.com
 aws-n-virginia.staging.transformations.fivetran.com
 aws-n-virginia.transformations.fivetran.com
 aws-n-virginiaa.staging.transformations.fivetran.com
+aws-n-virginiae.transformations.fivetran.com
 aws-ohio.setup-tests.fivetran.com
 aws-ohio.transformations.fivetran.com
+aws-ohiog.setup-tests.fivetran.com
 aws-ohioy.transformations.fivetran.com
 aws-oregon.setup-tests.fivetran.com
 aws-oregon.transformations.fivetran.com
 aws-oregonk.setup-tests.fivetran.com
+aws.ap-northeast-1.dlw-arm.fivetran.com
 aws.ap-northeast-1.dlw.fivetran.com
 aws.ap-northeast-1.proxy-internal.fivetran.com
+aws.ap-northeast-1.proxy.fivetran.com
 aws.ap-northeast-1.setup-tests.fivetran.com
 aws.ap-northeast-1.transformations.fivetran.com
 aws.ap-northeast-2.transformations.fivetran.com
@@ -526,6 +535,7 @@ aws.us-west-2.dlw-arm.fivetran.com
 aws.us-west-2.dlw.fivetran.com
 aws.us-west-2.proxy-internal.fivetran.com
 aws.us-west-2.proxy.fivetran.com
+aws.us-west-2.salame.fivetran.com
 aws.us-west-2.setup-tests.fivetran.com
 aws.us-west-2.transformations.fivetran.com
 aws5.eu-central-1.transformations.fivetran.com
@@ -599,6 +609,7 @@ azure.eastus2.proxy.fivetran.com
 azure.eastus2.salame.fivetran.com
 azure.eastus2.setup-tests.fivetran.com
 azure.eastus2.transformations.fivetran.com
+azure.germanywestcentral.dlw-v2.fivetran.com
 azure.germanywestcentral.dlw.fivetran.com
 azure.germanywestcentral.proxy-internal.fivetran.com
 azure.germanywestcentral.proxy.fivetran.com
@@ -648,6 +659,7 @@ azure.westus3.proxy-internal.fivetran.com
 azure.westus3.proxy.fivetran.com
 azure.westus3.setup-tests.fivetran.com
 azure.westus3.transformations.fivetran.com
+azure3.westus3.setup-tests.fivetran.com
 azure5.centralus.transformations.fivetran.com
 azure7.germanywestcentral.transformations.fivetran.com
 azure7.switzerlandnorth.setup-tests.fivetran.com
@@ -658,6 +670,7 @@ azuree.westus3.transformations.fivetran.com
 azurei.canadacentral.setup-tests.fivetran.com
 azurei.westeurope.transformations.fivetran.com
 azurek.westeurope.salame.fivetran.com
+azureq.australiaeast.setup-tests.fivetran.com
 azureq.centralindia.transformations.fivetran.com
 azurew.southeastasia.transformations.fivetran.com
 azurew.switzerlandnorth.transformations.fivetran.com
@@ -768,6 +781,7 @@ betaa.gcp.asia-south1.setup-tests.fivetran.com
 betac.aws.ap-northeast-1.setup-tests.fivetran.com
 betac.aws.us-east-1.setup-tests.fivetran.com
 betac.azure.centralindia.setup-tests.fivetran.com
+betae.apac.setup-tests.fivetran.com
 betae.aws-frankfurt.setup-tests.fivetran.com
 betag.azure.eastus.setup-tests.fivetran.com
 betag.azure.uaenorth.setup-tests.fivetran.com
@@ -783,11 +797,13 @@ betam.azure.germanywestcentral.setup-tests.fivetran.com
 betam.azure.westeurope.setup-tests.fivetran.com
 betam.gcp.europe-west2.setup-tests.fivetran.com
 betao.aws-ohio.setup-tests.fivetran.com
+betao.azure.canadacentral.setup-tests.fivetran.com
 betas.aws.eu-west-1.setup-tests.fivetran.com
 betau.aws.us-west-2.setup-tests.fivetran.com
 betaw.aws.ap-southeast-1.setup-tests.fivetran.com
 betaw.aws.ca-central-1.setup-tests.fivetran.com
 betaw.gcp.europe-west3.setup-tests.fivetran.com
+betay.azure-eastus2.setup-tests.fivetran.com
 bhp.getdbt.com
 biahealthnz.dbt.com
 biahealthnz.getdbt.com
@@ -904,7 +920,9 @@ centralus.azure.proxy.prod.fivetran.com
 centralus.azure.proxy.staging.fivetran.com
 centralus.dlw-v2.fivetran.com
 centralus.dlw.fivetran.com
+centralus.proxy-internal.fivetran.com
 centralus.proxy.fivetran.com
+centralus.setup-tests.fivetran.com
 centralus.transformations.fivetran.com
 cfna5.staging.aws.us-east-1.proxy.fivetran.com
 cg7cl.staging.aws.us-east-2.proxy.fivetran.com
@@ -1344,6 +1362,7 @@ develop.collector.getdbt.com
 developers.fivetran.com
 developg.collector.getdbt.com
 devk.cambiahealth.getdbt.com
+devo.cloud.getdbt.com
 dhzpw.prod.azure.eastus2.proxy.fivetran.com
 discourse.getdbt.com
 discourseu.getdbt.com
@@ -1555,6 +1574,7 @@ gcp.asia-south1.proxy.fivetran.com
 gcp.asia-south1.salame.fivetran.com
 gcp.asia-south1.setup-tests.fivetran.com
 gcp.asia-south1.transformations.fivetran.com
+gcp.asia-southeast1.proxy.fivetran.com
 gcp.asia-southeast1.setup-tests.fivetran.com
 gcp.asia-southeast1.transformations.fivetran.com
 gcp.asia-southeast2.proxy-internal.fivetran.com
@@ -1622,13 +1642,16 @@ gcpi.asia-northeast1.setup-tests.fivetran.com
 gcpi.asia-southeast1.transformations.fivetran.com
 gcpk.asia-northeast1.transformations.fivetran.com
 gcpk.us-east4.setup-tests.fivetran.com
+gcpu.asia-southeast2.transformations.fivetran.com
 geico.getdbt.com
+geico.privatelink.getdbt.com
 germanywestcentral.azure.polaris.fivetran.com
 germanywestcentral.azure.proxy.prod.fivetran.com
 germanywestcentral.dlw-v2.fivetran.com
 germanywestcentral.dlw.fivetran.com
 germanywestcentral.proxy-internal.fivetran.com
 germanywestcentral.setup-tests.fivetran.com
+germanywestcentral.transformations.fivetran.com
 get-sb.fivetran.com
 get.fivetran.com
 getcert.cdn.getdbt.com
@@ -1663,6 +1686,7 @@ grow.getdbt.com
 growyr.getdbt.com
 gsl-account-mapping.global.dbt.com
 gsl-account-mapping.global.staging.dbt.com
+gsl-dev-terkelv.dev.dbt.com
 gsl-router.global.staging.dbt.com
 gsl.dev.dbt.com
 guj.getdbt.com
@@ -1984,6 +2008,7 @@ int.wandrews.singletenantazure.getdbt.com
 int.westtest.singletenant.getdbt.com
 int.westtest.singletenantazure.getdbt.com
 inta.cloud.virginmedia.getdbt.com
+inte.prod.infra-ops.getdbt.com
 integraconnect.dbt.com
 integraconnect.getdbt.com
 internal.fivetran.com
@@ -2511,6 +2536,7 @@ metadata.fil.dbt.com
 metadata.firstcitizensbank.dbt.com
 metadata.ftb.dbt.com
 metadata.getdbt.com
+metadata.gsl-dev-terkelv.dev.dbt.com
 metadata.healthfirst.dbt.com
 metadata.icare.dbt.com
 metadata.ing.dbt.com
@@ -3012,6 +3038,7 @@ prod7.azure.southeastasia.dlw-v2.fivetran.com
 prod9.gcp.asia-northeast1.transformations.fivetran.com
 prod9.gcp.asia-southeast1.transformations.fivetran.com
 prod9.gcp.northamerica-northeast1.proxy.fivetran.com
+proda.aws.ap-northeast-1.proxy-internal.fivetran.com
 proda.gcp.asia-southeast2.proxy-internal.fivetran.com
 proda.gcp.northamerica-northeast1.salame.fivetran.com
 prodc.azure.centralindia.dlw-v2.fivetran.com
@@ -3485,6 +3512,7 @@ semantic-layer.fil.dbt.com
 semantic-layer.firstcitizensbank.dbt.com
 semantic-layer.ftb.dbt.com
 semantic-layer.getdbt.com
+semantic-layer.gsl-dev-terkelv.dev.dbt.com
 semantic-layer.healthfirst.dbt.com
 semantic-layer.icare.dbt.com
 semantic-layer.ing.dbt.com
@@ -3745,6 +3773,7 @@ status.getdbt.com
 store.auth.cloud.getdbt.com
 store.getdbt.com
 storebrand.getdbt.com
+storebrandw.getdbt.com
 storybook.fivetran.com
 str.staging.dbt.com
 studio.coalesce.getdbt.com
@@ -3814,6 +3843,7 @@ transformation-partners-staging.fivetran.com
 transformation-partners.fivetran.com
 transformation-partners.qe.fivetran.com
 transformation-partners.staging.fivetran.com
+transformation-runner.fivetran.com
 transformations.fivetran.com
 transformations.qe.fivetran.com
 transformations.staging.fivetran.com
@@ -3978,6 +4008,7 @@ us-west1.salame.fivetran.com
 us-west1.setup-tests.fivetran.com
 us-west1.sync-metrics-service.fivetran.com
 us-west1.transformations.fivetran.com
+us-west5.setup-tests.fivetran.com
 us.lacework.getdbt.com
 us.setup-tests.fivetran.com
 us.staging.cloud.getdbt.com
@@ -4212,6 +4243,7 @@ www.ap-southeast-1.aws.polaris.fivetran.com
 www.ap-southeast-1.aws.proxy.prod.fivetran.com
 www.ap-southeast-2.aws.polaris.fivetran.com
 www.ap-southeast-2.aws.proxy.prod.fivetran.com
+www.api-staging.fivetran.com
 www.api.fivetran.com
 www.app-int.c1.us.staging.dbt.com
 www.app-int.c1.us1.dbt.com
@@ -4294,6 +4326,7 @@ www.beta.aws-oregon.setup-tests.fivetran.com
 www.beta.aws.eu-central-1.setup-tests.fivetran.com
 www.beta.aws.eu-west-1.setup-tests.fivetran.com
 www.beta.azure-eastus2.setup-tests.fivetran.com
+www.beta.azure.eastus2.setup-tests.fivetran.com
 www.beta.azure.uksouth.setup-tests.fivetran.com
 www.beta.azure.westeurope.setup-tests.fivetran.com
 www.beta.gcp.asia-south1.setup-tests.fivetran.com
@@ -4303,6 +4336,7 @@ www.bhp.getdbt.com
 www.bid484o.8698602t.dbtlabs.com
 www.blockfi.getdbt.com
 www.blog.fivetran.com
+www.blog.getdbt.com
 www.brighte.getdbt.com
 www.bunnings.dbt.com
 www.c1.au2.dbt.com
@@ -4395,6 +4429,7 @@ www.events.getdbt.com
 www.fil.getdbt.com
 www.fivetran.com
 www.gcp.asia-south1.salame.fivetran.com
+www.gcp.asia-south1.setup-tests.fivetran.com
 www.gcp.asia-south1.transformations.fivetran.com
 www.gcp.us-central1.proxy.qe.fivetran.com
 www.gcp.us.webhooks.fivetran.com
@@ -4587,6 +4622,7 @@ www.trustly.getdbt.com
 www.uaenorth.azure.polaris.fivetran.com
 www.uaenorth.azure.proxy.prod.fivetran.com
 www.ucsc.getdbt.com
+www.ufl.fivetran.com
 www.uksouth.azure.polaris.fivetran.com
 www.uksouth.azure.proxy.prod.fivetran.com
 www.us-central1.gcp.polaris.fivetran.com
