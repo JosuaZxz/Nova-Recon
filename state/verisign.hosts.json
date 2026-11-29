@@ -8,7 +8,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-11-28 17:59:08 UTC"
+  "last_checked": "2026-11-29 23:42:55 UTC"
  },
  "sugapi.verisign-grs.com": {
   "url": "https://sugapi.verisign-grs.com/",
@@ -18,7 +18,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-11-28 17:59:08 UTC"
+  "last_checked": "2026-11-29 23:42:55 UTC"
  },
  "dev.namestudioforsocial.com": {
   "url": "http://dev.namestudioforsocial.com/",
@@ -28,7 +28,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-11-28 17:59:08 UTC"
+  "last_checked": "2026-11-29 23:42:55 UTC"
  },
  "corp.namestudioforsocial.com": {
   "url": "http://corp.namestudioforsocial.com/",
@@ -38,7 +38,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-11-28 17:59:08 UTC"
+  "last_checked": "2026-11-29 23:42:55 UTC"
  },
  "developer.verisign.com": {
   "url": "https://developer.verisign.com/devhub/",
@@ -48,7 +48,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-11-28 17:59:08 UTC"
+  "last_checked": "2026-11-29 23:42:55 UTC"
  },
  "vpn.namestudioforsocial.com": {
   "url": "http://vpn.namestudioforsocial.com/",
@@ -58,7 +58,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-11-28 17:59:08 UTC"
+  "last_checked": "2026-11-29 23:42:55 UTC"
  },
  "www.api.namestudio.com": {
   "url": "http://www.api.namestudio.com/",
@@ -68,7 +68,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-11-28 17:59:08 UTC"
+  "last_checked": "2026-11-29 23:42:55 UTC"
  },
  "le-test.namestudioforsocial.com": {
   "url": "http://le-test.namestudioforsocial.com/",
@@ -78,7 +78,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-11-28 17:59:08 UTC"
+  "last_checked": "2026-11-29 23:42:55 UTC"
  },
  "auth-whois.verisign-grs.com": {
   "url": "https://auth-whois.verisign-grs.com/webwhois-ui/index.jsp",
@@ -93,7 +93,7 @@
   ],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-11-28 17:59:08 UTC"
+  "last_checked": "2026-11-29 23:42:55 UTC"
  },
  "mem-uat.verisign.com": {
   "url": "https://mem-uat.verisign.com/",
@@ -103,7 +103,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-11-28 17:59:08 UTC"
+  "last_checked": "2026-11-29 23:42:55 UTC"
  },
  "unavapis.login.verisign.com": {
   "url": "https://unavapis.login.verisign.com/ua/",
@@ -113,7 +113,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-11-28 17:59:08 UTC"
+  "last_checked": "2026-11-29 23:42:55 UTC"
  },
  "api.namestudio.com": {
   "url": "https://api.namestudio.com/",
@@ -123,7 +123,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-11-28 17:59:08 UTC"
+  "last_checked": "2026-11-29 23:42:55 UTC"
  },
  "ote-accounts-otp.verisign.com": {
   "url": "https://ote-accounts-otp.verisign.com/vac/",
@@ -133,7 +133,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-11-28 17:59:08 UTC"
+  "last_checked": "2026-11-29 23:42:55 UTC"
  },
  "accounts-otp.verisign.com": {
   "url": "https://accounts-otp.verisign.com/vac/",
@@ -143,6 +143,36 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-11-28 17:59:08 UTC"
+  "last_checked": "2026-11-29 23:42:55 UTC"
+ },
+ "login.verisign.com": {
+  "url": "https://login.verisign.com/",
+  "http_status": 404,
+  "title": "404 Not Found",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-11-29 23:42:55 UTC"
+ },
+ "ote-sugapi.verisign-grs.com": {
+  "url": "https://ote-sugapi.verisign-grs.com/",
+  "http_status": 302,
+  "title": "302 Found",
+  "redirect": "https://namestudioapi.com",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-11-29 23:42:55 UTC"
+ },
+ "test.namestudioforsocial.com": {
+  "url": "http://test.namestudioforsocial.com/",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-11-29 23:42:55 UTC"
  }
 }
