@@ -8,7 +8,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-11-28 13:09:01 UTC"
+  "last_checked": "2026-11-29 22:05:20 UTC"
  },
  "kbtest.newegg.com": {
   "url": "https://kbtest.newegg.com/",
@@ -18,7 +18,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-11-28 13:09:01 UTC"
+  "last_checked": "2026-11-29 22:05:20 UTC"
  },
  "e11wwwtestp.newegg.ca": {
   "url": "https://e11wwwtestp.newegg.ca/",
@@ -28,27 +28,27 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-11-28 13:09:01 UTC"
+  "last_checked": "2026-11-29 22:05:20 UTC"
  },
  "e11wwwtest.newegg.ca": {
   "url": "https://e11wwwtest.newegg.ca/",
-  "http_status": 403,
-  "title": "Access Denied",
+  "http_status": 400,
+  "title": "Forbidden: 403 Error",
   "redirect": "",
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-11-28 13:09:01 UTC"
+  "last_checked": "2026-11-29 22:05:20 UTC"
  },
  "e11stgtest-secure.newegg.ca": {
   "url": "https://e11stgtest-secure.newegg.ca/",
-  "http_status": 403,
-  "title": "Access Denied",
+  "http_status": 400,
+  "title": "Forbidden: 403 Error",
   "redirect": "",
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-11-28 13:09:01 UTC"
+  "last_checked": "2026-11-29 22:05:20 UTC"
  },
  "pmtcardstestp.newegg.com": {
   "url": "https://pmtcardstestp.newegg.com/",
@@ -58,7 +58,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-11-28 13:09:01 UTC"
+  "last_checked": "2026-11-29 22:05:20 UTC"
  },
  "e11sellerportaltest.newegg.com": {
   "url": "https://e11sellerportaltest.newegg.com/",
@@ -68,17 +68,17 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-11-28 13:09:01 UTC"
+  "last_checked": "2026-11-29 22:05:20 UTC"
  },
  "sellerportal.newegg.com": {
-  "url": "https://sellerportal.newegg.com/",
-  "http_status": 400,
-  "title": "Forbidden: 403 Error",
-  "redirect": "",
+  "url": "https://sellerportal.newegg.com/v3",
+  "http_status": 302,
+  "title": "302 Found",
+  "redirect": "https://partner.newegg.com/euf/sellerportal/sign-in?returnUrl=https%3A%2F%2Fsellerportal.newegg.com%2Fv3",
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-11-28 13:09:01 UTC"
+  "last_checked": "2026-11-29 22:05:20 UTC"
  },
  "metrics-staging.newegg.com": {
   "url": "https://metrics-staging.newegg.com/",
@@ -88,7 +88,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-11-28 13:09:01 UTC"
+  "last_checked": "2026-11-29 22:05:20 UTC"
  },
  "corporate.newegg.com": {
   "url": "https://corporate.newegg.com/",
@@ -98,27 +98,39 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-11-28 13:09:01 UTC"
+  "last_checked": "2026-11-29 22:05:20 UTC"
  },
  "developer.newegg.com": {
   "url": "https://developer.newegg.com/",
+  "http_status": 200,
+  "title": "Newegg Developer Portal",
+  "redirect": "",
+  "scripts": [
+   "https://developer.newegg.com/_next/static/chunks/05-c3ty_6dwfk.js",
+   "https://developer.newegg.com/_next/static/chunks/0cz1d0mv5g_q7.js",
+   "https://developer.newegg.com/_next/static/chunks/0iec5q4ack_04.js",
+   "https://developer.newegg.com/_next/static/chunks/0wt6y6zfi-qfm.js",
+   "https://developer.newegg.com/_next/static/chunks/14mrh2-p_w84d.js",
+   "https://developer.newegg.com/_next/static/chunks/27jktro2p5rq9.js",
+   "https://developer.newegg.com/_next/static/chunks/2lkz1b6e0lnf2.js",
+   "https://developer.newegg.com/_next/static/chunks/3255zxn9suxzd.js",
+   "https://developer.newegg.com/_next/static/chunks/3jvkbm-wxvaor.js",
+   "https://developer.newegg.com/_next/static/chunks/3ld1y5que45zc.js",
+   "https://developer.newegg.com/_next/static/chunks/turbopack-08fq9p9zp58ie.js"
+  ],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-11-29 22:05:20 UTC"
+ },
+ "e11stgtest-image.newegg.com": {
+  "url": "https://e11stgtest-image.newegg.com/",
   "http_status": 400,
   "title": "Forbidden: 403 Error",
   "redirect": "",
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-11-28 13:09:01 UTC"
- },
- "e11stgtest-image.newegg.com": {
-  "url": "https://e11stgtest-image.newegg.com/",
-  "http_status": 403,
-  "title": "Access Denied",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-11-28 13:09:01 UTC"
+  "last_checked": "2026-11-29 22:05:20 UTC"
  },
  "e11stgtest.newegg.ca": {
   "url": "https://e11stgtest.newegg.ca/",
@@ -128,17 +140,17 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-11-28 13:09:01 UTC"
+  "last_checked": "2026-11-29 22:05:20 UTC"
  },
  "e11stgtest.newegg.com": {
   "url": "https://e11stgtest.newegg.com/",
-  "http_status": 403,
-  "title": "Access Denied",
+  "http_status": 400,
+  "title": "Forbidden: 403 Error",
   "redirect": "",
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-11-28 13:09:01 UTC"
+  "last_checked": "2026-11-29 22:05:20 UTC"
  },
  "partner.newegg.com": {
   "url": "https://partner.newegg.com/",
@@ -152,9 +164,9 @@
    "https://partner.newegg.com/resources/js/vue.js",
    "https://partner.newegg.com/resources/neplatform.js?neweggStyle=true&noTheme=true"
   ],
-  "catchall": false,
+  "catchall": true,
   "interesting": true,
-  "last_checked": "2026-11-28 13:09:01 UTC"
+  "last_checked": "2026-11-29 22:05:20 UTC"
  },
  "e11wwwtest.newegg.com": {
   "url": "https://e11wwwtest.newegg.com/",
@@ -164,7 +176,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-11-28 13:09:01 UTC"
+  "last_checked": "2026-11-29 22:05:20 UTC"
  },
  "metrics1-staging.newegg.com": {
   "url": "https://metrics1-staging.newegg.com/",
@@ -174,17 +186,17 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-11-28 13:09:01 UTC"
+  "last_checked": "2026-11-29 22:05:20 UTC"
  },
  "e11ssltestp.newegg.com": {
   "url": "https://e11ssltestp.newegg.com/",
-  "http_status": 403,
-  "title": "Access Denied",
+  "http_status": 400,
+  "title": "Forbidden: 403 Error",
   "redirect": "",
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-11-28 13:09:01 UTC"
+  "last_checked": "2026-11-29 22:05:20 UTC"
  },
  "stagingapis.newegg.com": {
   "url": "https://stagingapis.newegg.com/",
@@ -194,27 +206,27 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-11-28 13:09:01 UTC"
+  "last_checked": "2026-11-29 22:05:20 UTC"
  },
  "e11sellerimagestest.newegg.com": {
   "url": "https://e11sellerimagestest.newegg.com/",
-  "http_status": 200,
-  "title": "",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-11-28 13:09:01 UTC"
- },
- "api.newegg.com": {
-  "url": "https://api.newegg.com/",
   "http_status": 400,
   "title": "Forbidden: 403 Error",
   "redirect": "",
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-11-28 13:09:01 UTC"
+  "last_checked": "2026-11-29 22:05:20 UTC"
+ },
+ "api.newegg.com": {
+  "url": "https://api.newegg.com/",
+  "http_status": 200,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-11-29 22:05:20 UTC"
  },
  "e11stgtest-secure.newegg.com": {
   "url": "https://e11stgtest-secure.newegg.com/",
@@ -224,7 +236,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-11-28 13:09:01 UTC"
+  "last_checked": "2026-11-29 22:05:20 UTC"
  },
  "e11stgtest-m.newegg.ca": {
   "url": "https://e11stgtest-m.newegg.ca/",
@@ -234,17 +246,17 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-11-28 13:09:01 UTC"
+  "last_checked": "2026-11-29 22:05:20 UTC"
  },
  "pmtcardstest.newegg.com": {
   "url": "https://pmtcardstest.newegg.com/",
-  "http_status": 403,
-  "title": "Access Denied",
+  "http_status": 400,
+  "title": "Forbidden: 403 Error",
   "redirect": "",
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-11-28 13:09:01 UTC"
+  "last_checked": "2026-11-29 22:05:20 UTC"
  },
  "e11stgtest-secure-m.newegg.ca": {
   "url": "https://e11stgtest-secure-m.newegg.ca/",
@@ -254,7 +266,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-11-28 13:09:01 UTC"
+  "last_checked": "2026-11-29 22:05:20 UTC"
  },
  "e11ssltest.newegg.com": {
   "url": "https://e11ssltest.newegg.com/",
@@ -264,7 +276,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-11-28 13:09:01 UTC"
+  "last_checked": "2026-11-29 22:05:20 UTC"
  },
  "helptest.newegg.com": {
   "url": "https://helptest.newegg.com/",
@@ -274,7 +286,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-11-28 13:09:01 UTC"
+  "last_checked": "2026-11-29 22:05:20 UTC"
  },
  "chattest.newegg.com": {
   "url": "https://chattest.newegg.com/",
@@ -284,16 +296,78 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-11-28 13:09:01 UTC"
+  "last_checked": "2026-11-29 22:05:20 UTC"
  },
  "vendorportal.newegg.com": {
   "url": "https://vendorportal.newegg.com/",
+  "http_status": 200,
+  "title": "Newegg Vendor Portal",
+  "redirect": "",
+  "scripts": [
+   "https://partner.newegg.com/resources/neplatform.js?appId=vendorportal&noTheme=true&hideHeader=true",
+   "https://promotions.newegg.com/newegg/survey/newegg-feedback.min.js",
+   "https://vendorportal.newegg.com/assets/config.js?v=1795700533416",
+   "https://vendorportal.newegg.com/assets/newkit.all.js?v=1795700533416",
+   "https://vendorportal.newegg.com/assets/signature_pad.min.js",
+   "https://vendorportal.newegg.com/assets/vendor.all.js",
+   "https://vendorportal.newegg.com/ckeditor/ckeditor.js",
+   "https://vendorportal.newegg.com/modules/system/app.js?v=1795700533416",
+   "https://vendorportal.newegg.com/modules/vendorportal-nvf/app.js",
+   "https://vendorportal.newegg.com/modules/vendorportal-vf/app.js",
+   "https://vendorportal.newegg.com/modules/vendorportal/app.js"
+  ],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-11-29 22:05:20 UTC"
+ },
+ "apis.newegg.com": {
+  "url": "https://apis.newegg.com/",
+  "http_status": 200,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-11-29 22:05:20 UTC"
+ },
+ "e11stgtest-m.newegg.com": {
+  "url": "https://e11stgtest-m.newegg.com/",
   "http_status": 400,
   "title": "Forbidden: 403 Error",
   "redirect": "",
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-11-28 13:09:01 UTC"
+  "last_checked": "2026-11-29 22:05:20 UTC"
+ },
+ "e11ssltest.newegg.ca": {
+  "url": "https://e11ssltest.newegg.ca/",
+  "http_status": 400,
+  "title": "Forbidden: 403 Error",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-11-29 22:05:20 UTC"
+ },
+ "e11ssltestm.newegg.ca": {
+  "url": "https://e11ssltestm.newegg.ca/",
+  "http_status": 400,
+  "title": "Forbidden: 403 Error",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-11-29 22:05:20 UTC"
+ },
+ "sandboxapis.newegg.com": {
+  "url": "https://sandboxapis.newegg.com/",
+  "http_status": 400,
+  "title": "Forbidden: 403 Error",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-11-29 22:05:20 UTC"
  }
 }
