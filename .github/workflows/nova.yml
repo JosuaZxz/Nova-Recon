@@ -46,7 +46,6 @@ jobs:
       NOVA_TAKEOVER_CAP: "2000"
       # Aktifkan bila menguji program Intigriti yang mewajibkan header peneliti:
       # NOVA_EXTRA_HEADERS: '{"X-Intigriti-Username":"${{ secrets.INTIGRITI_USERNAME }}"}'
-      GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
       NVIDIA_API_KEY: ${{ secrets.NVIDIA_API_KEY }}
       TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
       TELEGRAM_GENERAL_ID: ${{ secrets.TELEGRAM_GENERAL_ID }}
@@ -85,40 +84,26 @@ jobs:
           fi
           subfinder -version || true
 
-      - name: Pilih program (rotasi otomatis / _focus.txt / manual)
+      - name: Pilih program (rotasi hybrid / _focus.txt / manual)
         id: pick
         run: |
           if [ -f targets/_focus.txt ]; then
-            FOCUS=$(tr -d '\r' < targets/_focus.txt | grep -v '^[[:space:]]*#' | sed 's/[[:space:]]//g' | grep -v '^$' || true)
+            N=$(tr -d '\r' < targets/_focus.txt | grep -v '^[[:space:]]*#' | sed '/^[[:space:]]*$/d' | wc -l)
           else
-            FOCUS=""
+            N=$(ls targets/*.txt | grep -v 'test_target' | grep -v '/_' | wc -l)
           fi
-          if [ -n "$FOCUS" ]; then
-            ALL="$FOCUS"
-          else
-            ALL=$(ls targets/*.txt | sed 's|targets/||; s|\.txt$||' | grep -v '^test_target$' | grep -v '^_' | sort)
-          fi
-          N=$(echo "$ALL" | wc -l)
           K="${{ github.event.inputs.rotate_count || '16' }}"
           K=$(( K + 0 )); [ "$K" -lt 1 ] && K=16
           if [ -n "${{ github.event.inputs.programs }}" ]; then
             PROGS="${{ github.event.inputs.programs }}"
-          elif [ "$N" -le "$K" ]; then
-            PROGS=$(echo "$ALL" | paste -sd, -)
           else
-            OFFSET=$(( ${{ github.run_number }} * K % N ))
-            PROGS=""
-            for i in $(seq 0 $((K-1))); do
-              IDX=$(( (OFFSET + i) % N + 1 ))
-              PROGS="$PROGS,$(sed -n "${IDX}p" <<< "$ALL")"
-            done
-            PROGS="${PROGS#,}"
+            PROGS=$(python3 scripts/nova.py pick-batch --count "$K" --run-number "${{ github.run_number }}")
           fi
           echo "programs=$PROGS" >> "$GITHUB_OUTPUT"
           {
-            echo "### NOVA v2.4 run #${{ github.run_number }}"
+            echo "### NOVA v2.8 run #${{ github.run_number }}"
             echo "- Program aktif di _focus.txt: **$N**"
-            echo "- Diproses pada batch ini (target $K): \`$PROGS\`"
+            echo "- Diproses pada batch ini (target $K, hybrid round-robin + backlog): \`$PROGS\`"
           } >> "$GITHUB_STEP_SUMMARY"
 
       - name: NOVA - monitor/probe/verify/diff per program (32m soft deadline)
@@ -137,9 +122,15 @@ jobs:
             [ -f "targets/$P.txt" ] || { echo "[skip] targets/$P.txt tidak ada"; continue; }
             echo "=============== NOVA: $P ==============="
             mkdir -p "data/$P"
-            tr -d '\r' < "targets/$P.txt" | grep -v '^[[:space:]]*[#!]' | sed 's/^\*\.//' | sed '/^[[:space:]]*$/d' > "data/$P/subfinder_roots.txt" || true
-            if [ -s "data/$P/subfinder_roots.txt" ]; then
-              timeout 90s subfinder -dL "data/$P/subfinder_roots.txt" -all -silent -max-time 1 -o "data/$P/subfinder.txt" 2>/dev/null || true
+            Q_CNT=0
+            [ -f "state/$P.queue.txt" ] && Q_CNT=$(wc -l < "state/$P.queue.txt" | tr -d ' ')
+            if [ "$Q_CNT" -lt 350 ]; then
+              tr -d '\r' < "targets/$P.txt" | grep -v '^[[:space:]]*[#!]' | sed 's/^\*\.//' | sed '/^[[:space:]]*$/d' > "data/$P/subfinder_roots.txt" || true
+              if [ -s "data/$P/subfinder_roots.txt" ]; then
+                timeout 90s subfinder -dL "data/$P/subfinder_roots.txt" -all -silent -max-time 1 -o "data/$P/subfinder.txt" 2>/dev/null || true
+              fi
+            else
+              echo "    [queue-fastpath] $P sudah punya $Q_CNT antrean siap -> lewati subfinder"
             fi
             timeout 120s python3 scripts/nova.py monitor --program "$P" --merge-file "data/$P/subfinder.txt" || echo "[!] monitor timeout/error pada $P"
             timeout 150s python3 scripts/nova.py probe --program "$P" || echo "[!] probe timeout/error pada $P"

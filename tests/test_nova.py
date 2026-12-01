@@ -426,7 +426,7 @@ class TestNovaV22(unittest.TestCase):
             with (
                 patch.object(nova, "STATE_DIR", sdir),
                 patch.object(nova, "FINDINGS_DIR", fdir),
-                patch.dict("os.environ", {"GROQ_API_KEY": "test-groq-key"}),
+                patch.dict("os.environ", {"NVIDIA_API_KEY": "test-nvidia-key"}),
                 patch("ai_brief.requests.post", return_value=mock_groq_resp),
             ):
                 saved = nova._persist_findings("demo", [fp_candidate, valid_candidate])
@@ -484,7 +484,7 @@ class TestNovaV22(unittest.TestCase):
                 patch.object(nova, "FINDINGS_DIR", fdir),
                 patch.object(nova, "REQ_DELAY", 0.0),
                 patch("nova.requests.request", side_effect=fake_requests_req),
-                patch.dict("os.environ", {"GROQ_API_KEY": ""}),
+                patch.dict("os.environ", {"NVIDIA_API_KEY": ""}),
             ):
                 nova.cmd_verify(
                     argparse.Namespace(program="demo", probe_file=None, new_file=None, rebuild=False)
@@ -540,7 +540,7 @@ class TestNovaV22(unittest.TestCase):
                 patch.object(nova, "DATA_DIR", ddir),
                 patch.object(nova, "FINDINGS_DIR", fdir),
                 patch.object(nova, "http_get", side_effect=fake_http),
-                patch.dict("os.environ", {"GROQ_API_KEY": ""}),
+                patch.dict("os.environ", {"NVIDIA_API_KEY": ""}),
             ):
                 nova.cmd_verify(
                     argparse.Namespace(program="demo", probe_file=None, new_file=None, rebuild=False)
@@ -720,7 +720,7 @@ class TestNovaV22(unittest.TestCase):
             self.assertIsNotNone(hit)
             self.assertEqual(hit["type"], "cors")
 
-    def test_ai_gatekeeper_falls_back_to_nvidia_when_groq_fails(self):
+    def test_ai_gatekeeper_fails_over_across_nvidia_models(self):
         candidate = {
             "program": "etoro-mbb-og",
             "type": "takeover",
@@ -732,57 +732,53 @@ class TestNovaV22(unittest.TestCase):
             "request_evidence": "dig candle-src.etoro.com CNAME +short",
             "response_evidence": "Cloudflare DoH: NXDOMAIN\nGoogle DoH: NXDOMAIN",
         }
-        seen_urls = []
+        seen_models = []
 
         def fake_post(url, **kwargs):
-            seen_urls.append(url)
+            model = kwargs["json"]["model"]
+            seen_models.append(model)
+            self.assertEqual(url, ai_brief.NVIDIA_API_URL)
+            self.assertEqual(kwargs["json"]["response_format"], {"type": "json_object"})
             resp = MagicMock()
-            if url == ai_brief.GROQ_API_URL:
+            if model == ai_brief.VALIDATOR_NVIDIA_MODELS[0]:
                 resp.status_code = 429
                 return resp
-            if url == ai_brief.NVIDIA_API_URL:
-                resp.status_code = 200
-                resp.json.return_value = {
-                    "choices": [
-                        {
-                            "message": {
-                                "content": json.dumps(
-                                    {
-                                        "verdict": "VALID",
-                                        "confidence_score": 91,
-                                        "rejection_reason": "",
-                                        "title": "Subdomain Takeover via Dangling Azure Traffic Manager on candle-src.etoro.com",
-                                        "severity": "high",
-                                        "summary": "Verified dangling CNAME to prod-candle.trafficmanager.net.",
-                                        "technical_analysis": "Dual-DoH resolvers return NXDOMAIN.",
-                                        "steps_to_reproduce": ["1. Query CNAME record"],
-                                        "impact": "Subdomain takeover risk under etoro.com.",
-                                        "remediation": "Remove dangling CNAME record.",
-                                    }
-                                )
-                            }
+            resp.status_code = 200
+            resp.json.return_value = {
+                "choices": [
+                    {
+                        "message": {
+                            "content": json.dumps(
+                                {
+                                    "verdict": "VALID",
+                                    "confidence_score": 96,
+                                    "rejection_reason": "",
+                                    "title": "Subdomain Takeover via Dangling Azure Traffic Manager on candle-src.etoro.com",
+                                    "severity": "high",
+                                    "summary": "Verified dangling CNAME to prod-candle.trafficmanager.net.",
+                                    "technical_analysis": "Dual-DoH resolvers return NXDOMAIN.",
+                                    "steps_to_reproduce": ["1. Query CNAME record"],
+                                    "impact": "Subdomain takeover risk under etoro.com.",
+                                    "remediation": "Remove dangling CNAME record.",
+                                }
+                            )
                         }
-                    ]
-                }
-                return resp
-            resp.status_code = 500
+                    }
+                ]
+            }
             return resp
 
         with (
-            patch.dict(
-                "os.environ",
-                {"GROQ_API_KEY": "broken-groq-key", "NVIDIA_API_KEY": "test-nvidia-key"},
-            ),
+            patch.dict("os.environ", {"NVIDIA_API_KEY": "test-nvidia-key"}),
             patch("ai_brief.requests.post", side_effect=fake_post),
         ):
             draft = ai_brief.validate_and_draft_report(candidate)
             self.assertIsNotNone(draft)
-            self.assertEqual(draft["confidence_score"], 91)
+            self.assertEqual(draft["confidence_score"], 96)
             self.assertEqual(
-                draft["title"],
-                "Subdomain Takeover via Dangling Azure Traffic Manager on candle-src.etoro.com",
+                seen_models,
+                [ai_brief.VALIDATOR_NVIDIA_MODELS[0], ai_brief.VALIDATOR_NVIDIA_MODELS[1]],
             )
-            self.assertEqual(seen_urls, [ai_brief.GROQ_API_URL, ai_brief.NVIDIA_API_URL])
 
     def test_parameterized_routes_and_full_in_scope_urls_are_verified(self):
         policy = scope_guard.ProgramPolicy(program="demo", includes=["*.demo.org"])
@@ -1021,6 +1017,89 @@ class TestNovaV22(unittest.TestCase):
             ),
             [],
         )
+
+    def test_template_base_and_optional_segment_normalization(self):
+        self.assertEqual(
+            ai_brief._sanitize_endpoint("${apiUrl}/v2/internal/tenants/${id}"),
+            "/v2/internal/tenants/${id}",
+        )
+        normalized = js_intel.normalize_parameterized_routes(
+            ["${apiUrl}/api/account/v2/user/api_keys{/:id}"]
+        )
+        self.assertIn("/api/account/v2/user/api_keys", normalized)
+        self.assertIn("/api/account/v2/user/api_keys/1", normalized)
+
+    def test_retroactive_js_route_sweep_during_verify(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            tdir, sdir, ddir, fdir = root / "targets", root / "state", root / "data", root / "findings"
+            tdir.mkdir()
+            sdir.mkdir()
+            (ddir / "demo").mkdir(parents=True)
+            fdir.mkdir()
+            (tdir / "demo.txt").write_text("*.demo.org\n", encoding="utf-8")
+            (ddir / "demo" / "probe.jsonl").write_text("", encoding="utf-8")
+            (ddir / "demo" / "new.txt").write_text("", encoding="utf-8")
+            (sdir / "demo.js.json").write_text(
+                json.dumps(
+                    {
+                        "https://api.demo.org/main.js": {
+                            "last_url": "https://api.demo.org/main.js",
+                            "sha256": "abc",
+                            "routes": ["/api/v2/user/api_keys{/:id}"],
+                            "graphql_ops": [],
+                        }
+                    }
+                ),
+                encoding="utf-8",
+            )
+
+            def fake_http(url, **kwargs):
+                r = MagicMock()
+                if url == "https://api.demo.org/api/v2/user/api_keys":
+                    r.status_code = 200
+                    r.headers = {"Content-Type": "application/json"}
+                    r._nova_body = b'{"users":[{"email":"ops@demo.org","api_key":"live_secret_881"}]}'
+                    return r, None
+                r.status_code = 404
+                r.headers = {"Content-Type": "application/json"}
+                r._nova_body = b'{"error":"not found"}'
+                return r, None
+
+            with (
+                patch.object(nova, "TARGETS_DIR", tdir),
+                patch.object(nova, "STATE_DIR", sdir),
+                patch.object(nova, "DATA_DIR", ddir),
+                patch.object(nova, "FINDINGS_DIR", fdir),
+                patch.object(nova, "http_get", side_effect=fake_http),
+                patch.dict("os.environ", {"NVIDIA_API_KEY": ""}),
+            ):
+                nova.cmd_verify(
+                    argparse.Namespace(program="demo", probe_file=None, new_file=None, rebuild=False)
+                )
+                saved_js = json.loads((sdir / "demo.js.json").read_text(encoding="utf-8"))
+                self.assertTrue(saved_js["https://api.demo.org/main.js"].get("v28_swept"))
+                reports = list((fdir / nova.today_str() / "demo").glob("REPORT-demo-unauth-api-*.md"))
+                self.assertEqual(len(reports), 1)
+
+    def test_hybrid_pick_batch_combines_round_robin_and_backlog(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            tdir, sdir = root / "targets", root / "state"
+            tdir.mkdir()
+            sdir.mkdir()
+            progs = [f"prog{i:02d}" for i in range(20)]
+            for p in progs:
+                (tdir / f"{p}.txt").write_text(f"*.{p}.test\n", encoding="utf-8")
+            (tdir / "_focus.txt").write_text("\n".join(progs) + "\n", encoding="utf-8")
+            # Give prog18 and prog19 huge queues
+            (sdir / "prog18.queue.txt").write_text("\n".join(f"h{i}.prog18.test" for i in range(50)), encoding="utf-8")
+            (sdir / "prog19.queue.txt").write_text("\n".join(f"h{i}.prog19.test" for i in range(40)), encoding="utf-8")
+
+            batch = nova.pick_batch_programs(count=6, run_number=1, targets_dir=tdir, state_dir=sdir)
+            self.assertEqual(len(batch), 6)
+            self.assertEqual(len(set(batch)), 6)
+            self.assertTrue("prog18" in batch or "prog19" in batch)
 
 
 if __name__ == "__main__":

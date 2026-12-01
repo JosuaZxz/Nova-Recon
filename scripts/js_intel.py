@@ -525,6 +525,8 @@ def diff_js_bundle(
 
 
 _PARAM_VAR_RE = re.compile(r"(?:\$\{[^}]+\}|\{[^}]+\}|:[a-zA-Z0-9_]+)")
+_LEADING_BASE_VAR_RE = re.compile(r"^(?:\$\{[^}]+\}|\{[a-zA-Z0-9_.]+\})(?=/)")
+_OPTIONAL_SEG_RE = re.compile(r"\{/:[a-zA-Z0-9_]+\}")
 _FULL_URL_RE = re.compile(r"""https?://([a-z0-9.\-_]{3,120})(/[a-zA-Z0-9_\-./:?=&]{4,100})?""", re.IGNORECASE)
 _SNIPPET_MARKERS = (
     "fetch(",
@@ -546,23 +548,32 @@ _SNIPPET_MARKERS = (
 
 
 def normalize_parameterized_routes(routes: list[str]) -> list[str]:
-    """Convert parameterized paths/URLs into safe, concrete GET verification candidates."""
+    """Convert parameterized and optional-segment JS paths/URLs into concrete GET candidates."""
     out: list[str] = []
     seen: set[str] = set()
+
+    def _add(cand: str) -> None:
+        if cand and cand not in seen and " " not in cand and "'" not in cand and '"' not in cand:
+            seen.add(cand)
+            out.append(cand)
+
     for raw in routes:
-        r = str(raw or "").strip()
+        r = _LEADING_BASE_VAR_RE.sub("", str(raw or "").strip())
         if not r or not (r.startswith("/") or r.startswith(("http://", "https://"))):
             continue
-        if _PARAM_VAR_RE.search(r):
-            for sample in ("1", "me"):
-                cand = _PARAM_VAR_RE.sub(sample, r)
-                if cand not in seen and " " not in cand and "'" not in cand and '"' not in cand:
-                    seen.add(cand)
-                    out.append(cand)
-        else:
-            if r not in seen and " " not in r and "'" not in r and '"' not in r:
-                seen.add(r)
-                out.append(r)
+        variants = (
+            [_OPTIONAL_SEG_RE.sub("", r), _OPTIONAL_SEG_RE.sub("/1", r)]
+            if _OPTIONAL_SEG_RE.search(r)
+            else [r]
+        )
+        for v in variants:
+            if not v:
+                continue
+            if _PARAM_VAR_RE.search(v):
+                for sample in ("1", "me"):
+                    _add(_PARAM_VAR_RE.sub(sample, v))
+            else:
+                _add(v)
     return out
 
 

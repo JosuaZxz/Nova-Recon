@@ -1614,7 +1614,7 @@ def check_openapi_routes(base_url: str, policy: ProgramPolicy) -> list[dict]:
     return []
 
 
-MAX_AI_JS_HUNTS = 4
+MAX_AI_JS_HUNTS = 8
 
 
 def _build_ai_secret_finding(js_url: str, js_body: str, sec_name: str, val: str) -> dict | None:
@@ -1864,6 +1864,7 @@ def cmd_verify(args) -> None:
                 js_targets.append((s_url, h_interesting))
 
     js_discovered_subs: set[str] = set()
+    js_state_dirty = False
     if js_targets and time.monotonic() <= verify_deadline:
         findings.extend(
             _fetch_and_analyze_js(
@@ -1876,6 +1877,32 @@ def cmd_verify(args) -> None:
                 deadline=verify_deadline,
             )
         )
+        js_state_dirty = True
+
+    # Retroactive v2.8 sweep: test up to 6 stored JS route inventories that now benefit from normalized params/AI inspect.
+    if js_state and time.monotonic() <= verify_deadline:
+        unswept = [
+            (k, entry)
+            for k, entry in js_state.items()
+            if isinstance(entry, dict)
+            and not entry.get("v28_swept")
+            and entry.get("last_url")
+            and entry.get("routes")
+        ]
+        unswept.sort(
+            key=lambda kv: (
+                0 if any((":" in r or "{" in r or any(kw in r.lower() for kw in HIGH_SIGNAL_ROUTE_KW)) for r in kv[1].get("routes", [])) else 1,
+                -len(kv[1].get("routes", [])),
+            )
+        )
+        for _, entry in unswept[:6]:
+            if time.monotonic() > verify_deadline:
+                break
+            entry["v28_swept"] = True
+            js_state_dirty = True
+            findings.extend(verify_extracted_routes(entry["last_url"], entry.get("routes", [])[:12], policy))
+
+    if js_state_dirty:
         save_js_state(STATE_DIR, program, js_state)
 
     takeover_pool: set[str] = set()
@@ -2177,7 +2204,7 @@ VAULT_FILENAME = "_findings_vault.enc"
 
 def _get_vault_key() -> str:
     """Resolve encryption key from environment or gitignored .env.local."""
-    for env_name in ("NVIDIA_API_KEY", "GROQ_API_KEY", "TELEGRAM_TOKEN"):
+    for env_name in ("NVIDIA_API_KEY", "TELEGRAM_TOKEN"):
         val = os.environ.get(env_name, "").strip()
         if val:
             return val
@@ -2187,7 +2214,7 @@ def _get_vault_key() -> str:
             line = line.strip()
             if "=" in line and not line.startswith("#"):
                 k, v = line.split("=", 1)
-                if k.strip() in ("NVIDIA_API_KEY", "GROQ_API_KEY", "TELEGRAM_TOKEN") and v.strip():
+                if k.strip() in ("NVIDIA_API_KEY", "TELEGRAM_TOKEN") and v.strip():
                     return v.strip()
     return ""
 
@@ -2327,11 +2354,10 @@ def cmd_brief(args) -> None:
     tok_state = "SET" if TG_TOKEN else "MISSING"
     gen_state = "SET" if TG_GENERAL else "MISSING"
     dat_state = "SET" if TG_DATA else "MISSING"
-    groq_state = "SET" if os.environ.get("GROQ_API_KEY", "").strip() else "MISSING"
     nv_state = "SET" if os.environ.get("NVIDIA_API_KEY", "").strip() else "MISSING"
     print(
         f"[*] Config status: TELEGRAM_TOKEN={tok_state} | GENERAL_ID={gen_state} | "
-        f"DATA_ID={dat_state} | AI_KEYS=GROQ:{groq_state},NVIDIA:{nv_state}"
+        f"DATA_ID={dat_state} | NVIDIA_API_KEY={nv_state}"
     )
 
     if not findings and args.send_telegram and not args.force:
@@ -2387,7 +2413,7 @@ def cmd_brief(args) -> None:
             with open(step_summary, "a", encoding="utf-8") as sf:
                 sf.write(
                     f"\n### Status Validasi & Telegram\n"
-                    f"- Secrets: `TELEGRAM_TOKEN={tok_state}`, `GENERAL_ID={gen_state}`, `DATA_ID={dat_state}`, `GROQ={groq_state}`, `NVIDIA={nv_state}`\n"
+                    f"- Secrets: `TELEGRAM_TOKEN={tok_state}`, `GENERAL_ID={gen_state}`, `DATA_ID={dat_state}`, `NVIDIA_API_KEY={nv_state}`\n"
                     f"- Laporan Valid (Lolos AI Gate): **{len(findings)}**\n"
                     f"- Terkirim ke Telegram: pesan=`{msg_ok}`, dokumen laporan=`{docs_sent}`\n"
                 )
@@ -2412,6 +2438,73 @@ def cmd_scope(args) -> None:
 
 
 # -------------------------------------------------------------------- run
+
+def pick_batch_programs(
+    count: int = 16,
+    run_number: int = 1,
+    targets_dir: Path | None = None,
+    state_dir: Path | None = None,
+) -> list[str]:
+    """Select a hybrid batch mixing round-robin coverage with top queued backlog programs."""
+    tdir = targets_dir or TARGETS_DIR
+    sdir = state_dir or STATE_DIR
+    focus = load_focus_programs(tdir)
+    all_progs = focus if focus else sorted(
+        p.stem for p in tdir.glob("*.txt") if p.stem != "test_target" and not p.stem.startswith("_")
+    )
+    if not all_progs or len(all_progs) <= count:
+        return all_progs
+
+    n = len(all_progs)
+    backlog_slots = max(2, count * 3 // 8)
+    rr_slots = max(1, count - backlog_slots)
+
+    selected: list[str] = []
+    seen: set[str] = set()
+    offset = (run_number * rr_slots) % n
+    for i in range(rr_slots):
+        p = all_progs[(offset + i) % n]
+        if p not in seen:
+            selected.append(p)
+            seen.add(p)
+
+    queued_scores: list[tuple[int, str]] = []
+    for p in all_progs:
+        if p in seen:
+            continue
+        qfile = sdir / f"{p}.queue.txt"
+        if qfile.exists():
+            qlen = sum(1 for ln in qfile.read_text(encoding="utf-8", errors="ignore").splitlines() if ln.strip())
+            if qlen > 0:
+                queued_scores.append((qlen, p))
+    queued_scores.sort(key=lambda kv: (-kv[0], kv[1]))
+
+    if queued_scores:
+        pool_sz = min(len(queued_scores), backlog_slots * 2)
+        top_pool = [p for _, p in queued_scores[:pool_sz]]
+        q_off = run_number % pool_sz
+        for i in range(min(backlog_slots, pool_sz)):
+            cand = top_pool[(q_off + i) % pool_sz]
+            if cand not in seen:
+                selected.append(cand)
+                seen.add(cand)
+
+    idx = (offset + rr_slots) % n
+    while len(selected) < count and len(selected) < n:
+        cand = all_progs[idx]
+        if cand not in seen:
+            selected.append(cand)
+            seen.add(cand)
+        idx = (idx + 1) % n
+
+    return selected
+
+
+def cmd_pick_batch(args) -> None:
+    """Print comma-separated hybrid program batch for workflow rotation."""
+    batch = pick_batch_programs(count=args.count, run_number=args.run_number)
+    print(",".join(batch))
+
 
 def cmd_run(args) -> None:
     """Run full monitor -> probe -> verify -> diff -> brief pipeline."""
@@ -2497,6 +2590,11 @@ def main() -> None:
 
     s = sub.add_parser("pull-findings", help="dekripsi state/_findings_vault.enc ke folder findings/")
     s.set_defaults(func=cmd_pull_findings)
+
+    s = sub.add_parser("pick-batch", help="pilih batch program hybrid round-robin + antrean backlog")
+    s.add_argument("--count", type=int, default=16)
+    s.add_argument("--run-number", type=int, default=1)
+    s.set_defaults(func=cmd_pick_batch)
 
     s = sub.add_parser("run", help="pipeline lengkap utk target pilihan / semua")
     s.add_argument("--programs", default=None, help="koma-separated; default _focus.txt atau semua")

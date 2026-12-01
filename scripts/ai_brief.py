@@ -10,10 +10,14 @@ import requests
 from js_intel import is_public_client_key
 
 
-GROQ_API_URL = "https://api.groq.com/openai/v1/chat/completions"
-DEFAULT_MODEL = "llama-3.3-70b-versatile"
 NVIDIA_API_URL = "https://integrate.api.nvidia.com/v1/chat/completions"
-DEFAULT_NVIDIA_MODELS = (
+VALIDATOR_NVIDIA_MODELS = (
+    "nvidia/nemotron-3-ultra-550b-a55b",
+    "nvidia/nemotron-3.5-super-vl-120b-a12b",
+    "nvidia/nemotron-3.5-lightning-30b-a3b",
+)
+HUNTER_NVIDIA_MODELS = (
+    "nvidia/nemotron-3.5-super-vl-120b-a12b",
     "nvidia/nemotron-3-ultra-550b-a55b",
     "nvidia/nemotron-3.5-lightning-30b-a3b",
 )
@@ -241,24 +245,36 @@ def _query_llm_providers(
     fast: bool = False,
     required_key: str | None = "verdict",
 ) -> dict | None:
-    """Query Groq first, then fail over automatically to NVIDIA NIM models."""
+    """Query NVIDIA NIM models (120B Super for fast hunting, 550B Ultra for validation)."""
     req_timeout = 20 if fast else 35
-    groq_key = os.environ.get("GROQ_API_KEY", "").strip()
-    if groq_key:
-        groq_model = os.environ.get("NOVA_AI_MODEL", DEFAULT_MODEL).strip() or DEFAULT_MODEL
+    nvidia_key = os.environ.get("NVIDIA_API_KEY", "").strip()
+    if not nvidia_key:
+        return None
+
+    override_model = os.environ.get("NOVA_NVIDIA_MODEL", "").strip()
+    base_models = HUNTER_NVIDIA_MODELS if fast else VALIDATOR_NVIDIA_MODELS
+    candidates: list[str] = []
+    if override_model:
+        candidates.append(override_model)
+    for m in base_models:
+        if m not in candidates:
+            candidates.append(m)
+
+    for nv_model in candidates:
         try:
             resp = requests.post(
-                GROQ_API_URL,
+                NVIDIA_API_URL,
                 headers={
-                    "Authorization": f"Bearer {groq_key}",
+                    "Authorization": f"Bearer {nvidia_key}",
                     "Content-Type": "application/json",
                 },
                 json={
-                    "model": groq_model,
+                    "model": nv_model,
                     "messages": [{"role": "user", "content": prompt}],
                     "temperature": 0.1,
-                    "max_tokens": min(max_tokens, 1100) if fast else max_tokens,
+                    "max_tokens": max_tokens,
                     "response_format": {"type": "json_object"},
+                    "chat_template_kwargs": {"enable_thinking": False},
                 },
                 timeout=req_timeout,
             )
@@ -267,64 +283,23 @@ def _query_llm_providers(
                 if parsed is not None:
                     return parsed
         except Exception:
-            pass
-
-    nvidia_key = os.environ.get("NVIDIA_API_KEY", "").strip()
-    if nvidia_key:
-        override_model = os.environ.get("NOVA_NVIDIA_MODEL", "").strip()
-        base_models = (
-            ("nvidia/nemotron-3.5-lightning-30b-a3b", "nvidia/nemotron-3-ultra-550b-a55b")
-            if fast
-            else DEFAULT_NVIDIA_MODELS
-        )
-        candidates = []
-        if override_model:
-            candidates.append(override_model)
-        for m in base_models:
-            if m not in candidates:
-                candidates.append(m)
-
-        for nv_model in candidates:
-            try:
-                resp = requests.post(
-                    NVIDIA_API_URL,
-                    headers={
-                        "Authorization": f"Bearer {nvidia_key}",
-                        "Content-Type": "application/json",
-                    },
-                    json={
-                        "model": nv_model,
-                        "messages": [{"role": "user", "content": prompt}],
-                        "temperature": 0.1,
-                        "max_tokens": max_tokens,
-                        "chat_template_kwargs": {"enable_thinking": False},
-                    },
-                    timeout=req_timeout,
-                )
-                if resp.status_code == 200:
-                    parsed = _parse_llm_response(resp.json(), required_key=required_key)
-                    if parsed is not None:
-                        return parsed
-            except Exception:
-                continue
+            continue
 
     return None
 
 
 _UNSAFE_ACTION_KW = ("delete", "remove", "reset", "logout", "drop", "destroy", "revoke")
+_LEADING_HOST_VAR_RE = re.compile(r"^(?:\$\{[^}]+\}|\{[a-zA-Z0-9_.]+\})(?=/)")
 
 
 def _has_ai_credentials() -> bool:
-    return bool(
-        os.environ.get("GROQ_API_KEY", "").strip()
-        or os.environ.get("NVIDIA_API_KEY", "").strip()
-    )
+    return bool(os.environ.get("NVIDIA_API_KEY", "").strip())
 
 
 def _sanitize_endpoint(ep: str) -> str | None:
     if not isinstance(ep, str):
         return None
-    s = ep.strip()
+    s = _LEADING_HOST_VAR_RE.sub("", ep.strip())
     if not s or len(s) > 160 or any(c in s for c in (" ", "'", '"', "<", ">", "\n", "\r")):
         return None
     if not (s.startswith("/") or s.startswith(("http://", "https://"))):
@@ -478,9 +453,7 @@ def validate_and_draft_report(finding: dict) -> dict | None:
         finding["_rejection_reason"] = reason
         return None
 
-    groq_key = os.environ.get("GROQ_API_KEY", "").strip()
-    nvidia_key = os.environ.get("NVIDIA_API_KEY", "").strip()
-    if not groq_key and not nvidia_key:
+    if not _has_ai_credentials():
         if _eligible_for_fallback(finding):
             return _fallback_draft(finding)
         finding["_rejection_reason"] = "Fallback rejected non-direct or medium-confidence finding"
