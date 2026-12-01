@@ -7,6 +7,8 @@ import os
 import re
 import requests
 
+from js_intel import is_public_client_key
+
 
 GROQ_API_URL = "https://api.groq.com/openai/v1/chat/completions"
 DEFAULT_MODEL = "llama-3.3-70b-versatile"
@@ -65,8 +67,37 @@ def deterministic_fp_check(finding: dict) -> tuple[bool, str]:
 
     res_ev = (finding.get("response_evidence") or "").lower()
     ev_txt = (finding.get("evidence") or "").lower()
+    url_l = (finding.get("url") or "").lower()
     if any(marker in res_ev or marker in ev_txt for marker in WAF_OR_LOGIN_NOISE):
         return True, "WAF block or challenge page detected in response evidence"
+
+    if ftype == "js-secret":
+        if is_public_client_key(finding.get("evidence", ""), "", finding.get("response_evidence", "")) or any(
+            m in res_ev or m in ev_txt
+            for m in (
+                "phc_",
+                "rg4js(",
+                "raygunapikey",
+                "dreamdatawritekey",
+                "amplitudeapikey",
+                "amplitudeexperimentkey",
+                "pk_live_",
+                "pk_test_",
+            )
+        ):
+            return True, "Public client-side analytics/telemetry key"
+
+    if ftype == "unauth-api":
+        if any(p in url_l for p in ("/authmethods", "/auth-methods", "/auth/providers", "/login-config")):
+            return True, "Pre-login authentication provider discovery endpoint (intentional public UI config)"
+        compact_res = re.sub(r"\s+", "", res_ev)
+        if '"password":{"enabled":' in compact_res or ('"password":{"' in compact_res and '"oidc":{' in compact_res):
+            return True, "Pre-login auth method boolean config, not credential exposure"
+
+    if ftype == "cloud-exposure":
+        compact_res = re.sub(r"\s+", "", res_ev)
+        if compact_res.endswith('{"remote_config":true}') or '"remote_config":true' in compact_res and len(compact_res.split("\n\n", 1)[-1]) < 45:
+            return True, "Public client-side remote_config boolean flag in Firebase"
 
     if ftype == "exposure":
         body_part = res_ev.split("\n\n", 1)[-1].lstrip() if "\n\n" in res_ev else res_ev.lstrip()
@@ -323,7 +354,7 @@ def ai_hunt_js_bundle(
         "Analyze the JavaScript code snippets below and extract ONLY concrete, non-destructive targets:\n"
         "1. 'endpoints': up to 10 read-only GET API routes or full URLs reconstructed from variables/concatenation/template literals (replace path parameters like :id or {id} with 1 or me; never include destructive delete/reset/logout actions).\n"
         "2. 'subdomains': up to 10 in-scope subdomains referenced anywhere in the snippets.\n"
-        "3. 'secrets': up to 3 genuine leaked backend/service credentials or high-privilege tokens (skip public publishable keys, test keys, or placeholders) as {\"name\": \"...\", \"value\": \"...\"}.\n\n"
+        "3. 'secrets': up to 3 genuine leaked backend/service credentials or high-privilege tokens (STRICTLY EXCLUDE client-side telemetry/analytics keys such as PostHog phc_, Raygun rg4js, Dreamdata writeKey, Amplitude apiKey/experimentKey, Segment, Mixpanel, GTM, Sentry DSN, Datadog RUM, or public placeholders) as {\"name\": \"...\", \"value\": \"...\"}.\n\n"
         "Return ONLY raw JSON: {\"endpoints\": [...], \"subdomains\": [...], \"secrets\": [...]}\n\n"
         f"SNIPPETS:\n{snippet_text[:3500]}"
     )
@@ -359,7 +390,7 @@ def ai_hunt_js_bundle(
             continue
         name = str(item.get("name") or "AI-detected secret").strip()[:60]
         val = str(item.get("value") or "").strip()
-        if len(val) >= 16:
+        if len(val) >= 16 and not is_public_client_key(name, val):
             secrets.append({"name": name, "value": val})
         if len(secrets) >= 3:
             break
@@ -475,7 +506,8 @@ def validate_and_draft_report(finding: dict) -> dict | None:
         "STRICT VALIDATION RULES:\n"
         "1. REJECT AS FALSE_POSITIVE if:\n"
         "   - The response is a generic HTML page, SPA catch-all, login redirect, or 403/401 WAF block.\n"
-        "   - A secret/key is a public client-side placeholder, dummy/example key, or third-party UI library artifact.\n"
+        "   - A secret/key is a public client-side placeholder, dummy/example key, or intentional frontend telemetry/analytics key (PostHog phc_, Raygun rg4js, Dreamdata writeKey, Amplitude apiKey/experimentKey, Segment, Mixpanel, Sentry DSN, GTM, third-party UI library artifact).\n"
+        "   - An unauth-api endpoint is merely pre-login UI discovery (such as /authmethods returning enabled providers like password: {enabled: true} or OIDC icons) or public config.\n"
         "   - A subdomain takeover points to a non-claimable CDN/ELB or apex domain without a claimable resource name.\n"
         "   - The finding has no plausible security impact or verifiable evidence.\n"
         "2. MARK AS VALID if the evidence shows genuine leaked secrets/configs, a multi-resolver claimable dangling CNAME, "

@@ -19,9 +19,9 @@ VENDOR_JS_RE = re.compile(
     re.IGNORECASE,
 )
 
-# Normalize content-hashed filenames such as main.a1b2c3d4.js or app-1234abcd.js.
+# Normalize content-hashed filenames such as main.a1b2c3d4.js or app-main.b3800100.hashedasset.js.
 HASH_CHUNK_RE = re.compile(
-    r"([.\-_])[a-f0-9]{6,32}(?=(?:\.min)?\.m?js$)",
+    r"([.\-_])[a-f0-9]{6,32}(?=(?:\.hashedasset|\.chunk|\.bundle|\.min)?\.m?js$)",
     re.IGNORECASE,
 )
 
@@ -284,6 +284,48 @@ def extract_js_intel(js_text: str, js_url: str) -> dict:
     }
 
 
+PUBLIC_CLIENT_KEY_PREFIXES = ("phc_", "pk_live_", "pk_test_", "gtm-", "ua-")
+PUBLIC_CLIENT_SDK_MARKERS = (
+    "posthog",
+    "raygun",
+    "rg4js",
+    "dreamdata",
+    "amplitude",
+    "mixpanel",
+    "segment",
+    "bugsnag",
+    "datadog",
+    "intercom",
+    "hotjar",
+    "clarity",
+    "launchdarkly",
+    "pendo",
+    "fullstory",
+    "logrocket",
+    "rudderstack",
+    "braze",
+    "heap",
+    "recaptcha",
+    "hcaptcha",
+    "turnstile",
+    "algolia",
+)
+BACKEND_SECRET_PREFIXES = ("phx_", "phs_", "sk_live_", "rk_live_", "private_key", "service_account")
+
+
+def is_public_client_key(name: str, value: str, context: str = "") -> bool:
+    """Return True if a key/token is an intentional public frontend analytics/telemetry key."""
+    val_l = (value or "").strip().lower()
+    combined = f"{name or ''} {value or ''} {context or ''}".lower()
+    if any(b in combined for b in BACKEND_SECRET_PREFIXES):
+        return False
+    if val_l and any(val_l.startswith(pfx) for pfx in PUBLIC_CLIENT_KEY_PREFIXES):
+        return True
+    if any(pfx in combined for pfx in ("phc_", "pk_live_", "pk_test_")):
+        return True
+    return any(marker in combined for marker in PUBLIC_CLIENT_SDK_MARKERS)
+
+
 def _has_real_entropy(token: str) -> bool:
     """Reject low-entropy or repeated dummy strings."""
     core = re.sub(
@@ -317,6 +359,8 @@ def scan_js_secrets(js_text: str, js_url: str) -> list[dict]:
         if any(hint in ctx for hint in FP_CONTEXT_HINTS):
             continue
         token = m.group(1) if m.groups() else m.group(0)
+        if is_public_client_key(name, token, raw_ctx):
+            continue
         if name != "Google Service Account" and not _has_real_entropy(token):
             continue
         redacted_token = redact(token, 5)

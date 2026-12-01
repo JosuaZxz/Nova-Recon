@@ -60,6 +60,7 @@ from js_intel import (  # noqa: E402
     extract_high_signal_snippets,
     extract_in_scope_hosts_and_urls,
     extract_js_intel,
+    is_public_client_key,
     is_vendor_js,
     load_js_state,
     normalize_parameterized_routes,
@@ -548,6 +549,8 @@ def _finding_dedupe_key(f: dict) -> str:
     if ftype == "js-diff":
         delta = ",".join(f.get("added_routes", [])[:5] + f.get("added_ops", [])[:5])
         return sha(f"{ftype}|{f.get('canonical_key', url)}|{delta}")
+    if ftype == "js-secret":
+        return sha(f"{ftype}|{canonical_js_key(url)}|{f.get('evidence', '')}")
     if ftype == "host-change":
         return sha(f"{ftype}|{url}|{f.get('transition', '')}")
     return sha(f"{ftype}|{url}")
@@ -630,35 +633,46 @@ def cmd_monitor(args) -> None:
 
     known = load_state(program)
     old_queue = {h for h in load_queue(program) if policy.in_scope(h)}
+    hosts_state = load_hosts_state(program)
     discovered: set[str] = set()
+    today = today_str()
 
-    budget = int(os.environ.get("NOVA_MONITOR_BUDGET", "240"))
-    start = time.monotonic()
-    tasks = [(root, src) for root in roots for src in PASSIVE_SOURCES]
-    holders = []
-    skipped = 0
+    run_passive = bool(PASSIVE_SOURCES) and len(old_queue) < MAX_NEW_PROBE and hosts_state.get("_last_passive_date") != today
+    if run_passive:
+        budget = int(os.environ.get("NOVA_MONITOR_BUDGET", "240"))
+        start = time.monotonic()
+        tasks = [(root, src) for root in roots for src in PASSIVE_SOURCES]
+        holders = []
+        skipped = 0
 
-    print(
-        f"[*] {program}: passive discovery {len(roots)} root x {len(PASSIVE_SOURCES)} sumber (budget {budget}s)..."
-    )
-    with concurrent.futures.ThreadPoolExecutor(max_workers=6) as ex:
-        futs = {}
-        for root, src in tasks:
-            if time.monotonic() - start > budget:
-                skipped = len(tasks) - len(futs)
-                break
-            holder: set[str] = set()
-            holders.append((root, src.__name__, holder))
-            futs[ex.submit(src, root, holder)] = None
-        for fut in concurrent.futures.as_completed(futs):
-            fut.result()
+        print(
+            f"[*] {program}: passive discovery {len(roots)} root x {len(PASSIVE_SOURCES)} sumber (budget {budget}s)..."
+        )
+        with concurrent.futures.ThreadPoolExecutor(max_workers=6) as ex:
+            futs = {}
+            for root, src in tasks:
+                if time.monotonic() - start > budget:
+                    skipped = len(tasks) - len(futs)
+                    break
+                holder: set[str] = set()
+                holders.append((root, src.__name__, holder))
+                futs[ex.submit(src, root, holder)] = None
+            for fut in concurrent.futures.as_completed(futs):
+                fut.result()
 
-    if skipped:
-        print(f"    [!] budget habis: {skipped} kombinasi root-sumber dilewati")
+        if skipped:
+            print(f"    [!] budget habis: {skipped} kombinasi root-sumber dilewati")
 
-    for _, _, holder in holders:
-        good = {n for n in holder if policy.in_scope(n)}
-        discovered |= good
+        for _, _, holder in holders:
+            good = {n for n in holder if policy.in_scope(n)}
+            discovered |= good
+
+        hosts_state["_last_passive_date"] = today
+        save_hosts_state(program, hosts_state)
+    else:
+        print(
+            f"[*] {program}: passive cache aktif ({len(old_queue)} antrean siap, {len(known)} known) -> lanjut kuras batch."
+        )
 
     if args.merge_file and Path(args.merge_file).exists():
         for line in Path(args.merge_file).read_text(encoding="utf-8", errors="ignore").splitlines():
@@ -672,7 +686,6 @@ def cmd_monitor(args) -> None:
     save_state(program, all_known)
 
     # Backlog Seeder: bangunkan subdomain lama di subs.txt yang belum pernah diprobe v2.2
-    hosts_state = load_hosts_state(program)
     if not old_queue and not hosts_state.get("_seeded") and all_known:
         probed_hosts = {k for k in hosts_state if not k.startswith("_")}
         unprobed = {h for h in all_known if policy.in_scope(h) and h not in probed_hosts}
@@ -1226,6 +1239,55 @@ API_SENSITIVE_MARKERS = (
 )
 
 
+PUBLIC_PRELOGIN_PATHS = (
+    "/public/",
+    "/country-list",
+    "/config/web",
+    "/login",
+    "/signin",
+    "/authmethods",
+    "/auth-methods",
+    "/auth/providers",
+    "/remote_config",
+    "/feature-flags",
+)
+SENSITIVE_JSON_FIELD_NAMES = {
+    "email", "phone", "phone_number", "ssn", "iban", "credit_card",
+    "password", "secret", "api_key", "apikey", "api_secret", "client_secret",
+    "private_key", "access_token", "session_id", "jwt", "db_host",
+    "internal_ip", "balance", "credentials", "token", "users",
+}
+
+
+def _has_real_sensitive_json_data(body: str) -> bool:
+    """Confirm JSON holds concrete sensitive values rather than boolean pre-login UI flags."""
+    try:
+        parsed = json.loads(body)
+    except Exception:
+        return True
+
+    def _walk(node) -> bool:
+        if isinstance(node, dict):
+            for k, v in node.items():
+                kl = str(k).lower()
+                if kl in SENSITIVE_JSON_FIELD_NAMES:
+                    if isinstance(v, str) and len(v.strip()) >= 5 and v.strip().lower() not in ("true", "false", "null", "none", "enabled"):
+                        return True
+                    if isinstance(v, (int, float)) and not isinstance(v, bool) and kl in ("balance", "ssn", "phone", "phone_number"):
+                        return True
+                    if isinstance(v, list) and any(isinstance(item, dict) for item in v):
+                        return True
+                if _walk(v):
+                    return True
+        elif isinstance(node, list):
+            for item in node[:20]:
+                if _walk(item):
+                    return True
+        return False
+
+    return _walk(parsed)
+
+
 def verify_extracted_routes(
     js_url: str,
     routes: list[str],
@@ -1243,7 +1305,7 @@ def verify_extracted_routes(
     concrete = [
         r
         for r in normalized
-        if not any(pub in r.lower() for pub in ("/public/", "/country-list", "/config/web", "/login", "/signin"))
+        if not any(pub in r.lower() for pub in PUBLIC_PRELOGIN_PATHS)
     ]
     findings = []
     ai_checks_done = 0
@@ -1279,7 +1341,10 @@ def verify_extracted_routes(
                 continue
 
         ev_note = f"Unauthenticated 200 OK JSON on route {target_path} (from {parsed_js.path or '/'})"
-        if not any(sens in body_l for sens in API_SENSITIVE_MARKERS):
+        if any(sens in body_l for sens in API_SENSITIVE_MARKERS):
+            if not _has_real_sensitive_json_data(body):
+                continue
+        else:
             if allow_ai_inspect and ai_checks_done < 2 and any(kw in target_url.lower() for kw in HIGH_SIGNAL_ROUTE_KW):
                 ai_checks_done += 1
                 is_sens, ai_summary = ai_classify_json_response(target_url, body[:800])
@@ -1434,7 +1499,18 @@ def verify_cloud_assets(
             fb_host = urlparse(fb_url).netloc
             body_l = body.lower()
             has_sensitive = any(marker in body_l for marker in SENSITIVE_CLOUD_KEYS)
-            is_static_feed = any(m in fb_host.lower() for m in ("static", "public", "pricingfeed", "marketing"))
+            is_static_feed = any(
+                m in fb_host.lower()
+                for m in ("static", "public", "pricingfeed", "marketing", "app-config", "remote-config")
+            )
+            try:
+                fb_obj = json.loads(body)
+                if isinstance(fb_obj, dict) and fb_obj:
+                    benign_flags = {"remote_config", "flags", "feature_flags", "config", "public", "version", "eu", "row", "n8n"}
+                    if set(str(k).lower() for k in fb_obj) <= benign_flags and not has_sensitive:
+                        continue
+            except Exception:
+                pass
             if is_static_feed and not has_sensitive:
                 continue
             if not _is_first_party_cloud(fb_host, brand_tokens, has_sensitive):
@@ -1547,7 +1623,7 @@ def _build_ai_secret_finding(js_url: str, js_body: str, sec_name: str, val: str)
         return None
     idx = js_body.find(val)
     raw_ctx = js_body[max(0, idx - 100) : idx + len(val) + 100]
-    if any(hint in raw_ctx.lower() for hint in FP_CONTEXT_HINTS):
+    if is_public_client_key(sec_name, val, raw_ctx) or any(hint in raw_ctx.lower() for hint in FP_CONTEXT_HINTS):
         return None
     parsed = urlparse(js_url)
     redacted = redact(val, 5)
@@ -2145,6 +2221,19 @@ def encrypt_findings_vault(secret: str | None = None) -> int:
     ]
     candidates.sort(key=lambda p: p.stat().st_mtime, reverse=True)
     bundle: dict[str, str] = {}
+    if (STATE_DIR / VAULT_FILENAME).exists():
+        try:
+            vault_raw = base64.b64decode((STATE_DIR / VAULT_FILENAME).read_text(encoding="ascii").strip())
+            if len(vault_raw) >= 67 and vault_raw[:3] == VAULT_HEADER:
+                s0, n0, t0, c0 = vault_raw[3:19], vault_raw[19:35], vault_raw[35:67], vault_raw[67:]
+                dk0 = hashlib.pbkdf2_hmac("sha256", key_str.encode("utf-8"), s0, 50_000, dklen=64)
+                if hmac.compare_digest(t0, hmac.new(dk0[32:], s0 + n0 + c0, hashlib.sha256).digest()):
+                    existing = json.loads(zlib.decompress(_xor_keystream(c0, dk0[:32], n0)).decode("utf-8"))
+                    if isinstance(existing, dict):
+                        bundle.update(existing)
+        except Exception:
+            pass
+
     for p in candidates[:40]:
         rel = p.relative_to(FINDINGS_DIR).as_posix()
         try:
@@ -2153,6 +2242,18 @@ def encrypt_findings_vault(secret: str | None = None) -> int:
             continue
     if not bundle:
         return 0
+
+    if len(bundle) > 50:
+        ordered_keys = sorted(
+            bundle.keys(),
+            key=lambda k: (0 if "/REPORT-" in k or k.startswith("REPORT-") else 1, k),
+            reverse=False,
+        )
+        # Keep the newest reports first alongside latest supporting files up to 50 entries.
+        report_keys = sorted([k for k in bundle if "REPORT-" in k], reverse=True)
+        other_keys = sorted([k for k in bundle if "REPORT-" not in k], reverse=True)
+        keep_keys = (report_keys + other_keys)[:50]
+        bundle = {k: bundle[k] for k in keep_keys}
 
     compressed = zlib.compress(json.dumps(bundle, ensure_ascii=False).encode("utf-8"), level=6)
     salt = os.urandom(16)

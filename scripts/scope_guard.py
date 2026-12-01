@@ -38,7 +38,7 @@ class ProgramPolicy:
         for rule in self.includes:
             if rule.startswith("*."):
                 base = rule[2:]
-                if host == base or host.endswith("." + base):
+                if host.endswith("." + base):
                     return True
             elif host == rule or host.endswith("." + rule):
                 return True

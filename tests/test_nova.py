@@ -953,6 +953,75 @@ class TestNovaV22(unittest.TestCase):
                     "# Confidential Takeover Report\nSecret PoC details",
                 )
 
+                # Rolling preservation: subsequent run with only a new BRIEFING keeps prior REPORT files
+                (rep_dir / "REPORT-demo-takeover-abc.md").unlink()
+                (rep_dir / "takeover-abc.json").unlink()
+                (fdir / "BRIEFING-2026-12-01.md").write_text("0 findings today", encoding="utf-8")
+                count2 = nova.encrypt_findings_vault(secret="unit-test-vault-key")
+                self.assertEqual(count2, 3)
+                restored2 = nova.decrypt_findings_vault(
+                    secret="unit-test-vault-key", out_dir=root / "restored2"
+                )
+                self.assertIn("2026-11-28/demo/REPORT-demo-takeover-abc.md", restored2)
+                self.assertIn("BRIEFING-2026-12-01.md", restored2)
+
+    def test_strict_wildcard_scope_excludes_bare_parent(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            tdir = Path(tmp)
+            (tdir / "gearset.txt").write_text("*.staging.gearset.com\n", encoding="utf-8")
+            policy = scope_guard.load_program_policy("gearset", tdir)
+            self.assertFalse(policy.in_scope("staging.gearset.com"))
+            self.assertTrue(policy.in_scope("api.staging.gearset.com"))
+
+    def test_public_telemetry_keys_and_authmethods_are_filtered(self):
+        self.assertTrue(js_intel.is_public_client_key("POSTHOG_API_KEY", "phc_I1234567890abcdef5ONSm"))
+        self.assertFalse(js_intel.is_public_client_key("POSTHOG_PERSONAL_KEY", "phx_RealBackendSecret123456"))
+        self.assertTrue(js_intel.is_public_client_key("DreamdataWriteKey", "40027abcdef12345678d3f81"))
+        self.assertIsNone(
+            nova._build_ai_secret_finding(
+                "https://staging.gearset.com/raygun-init.js",
+                "rg4js('apiKey', 'KOCa1234567890abcdef12nTA==');",
+                "raygunApiKey",
+                "KOCa1234567890abcdef12nTA==",
+            )
+        )
+
+        # AI Gatekeeper rejects pre-login authmethods and Firebase remote_config flag
+        self.assertTrue(
+            ai_brief.deterministic_fp_check(
+                {
+                    "type": "unauth-api",
+                    "url": "https://www.ai.exodus.com/api/v2/users/authmethods",
+                    "response_evidence": 'HTTP/1.1 200\n\n{"password":{"enabled":true},"oidc":{"enabled":true}}',
+                }
+            )[0]
+        )
+        self.assertTrue(
+            ai_brief.deterministic_fp_check(
+                {
+                    "type": "cloud-exposure",
+                    "url": "https://app-config-prod.firebaseio.com/.json?shallow=true",
+                    "response_evidence": 'HTTP/1.1 200\n\n{"remote_config":true}',
+                }
+            )[0]
+        )
+
+        # Canonical JS secret deduplication across version query strings and hashedasset filenames
+        f1 = {"type": "js-secret", "url": "https://app.demo.org/main.b3800100.hashedasset.js?v=1", "evidence": "k"}
+        f2 = {"type": "js-secret", "url": "https://app.demo.org/main.b932d331.hashedasset.js?v=2", "evidence": "k"}
+        self.assertEqual(nova._finding_dedupe_key(f1), nova._finding_dedupe_key(f2))
+
+        # verify_extracted_routes skips /api/v2/users/authmethods even if body contains "password"
+        policy = scope_guard.ProgramPolicy(program="exodus", includes=["*.exodus.com"])
+        self.assertEqual(
+            nova.verify_extracted_routes(
+                "https://www.ai.exodus.com/app.js",
+                ["/api/v2/users/authmethods"],
+                policy,
+            ),
+            [],
+        )
+
 
 if __name__ == "__main__":
     unittest.main()

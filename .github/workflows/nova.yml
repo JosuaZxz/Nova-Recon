@@ -19,7 +19,7 @@ on:
       rotate_count:
         description: "Jumlah program per run saat rotasi otomatis"
         required: false
-        default: "12"
+        default: "16"
 
 permissions:
   contents: write
@@ -38,7 +38,7 @@ jobs:
       NOVA_MAX_CONC: "24"
       NOVA_REQ_DELAY: "0.06"
       NOVA_PER_HOST_CAP: "45"
-      NOVA_MAX_NEW_PROBE: "250"
+      NOVA_MAX_NEW_PROBE: "350"
       NOVA_MAX_JS: "150"
       NOVA_DIFF_BUDGET: "60"
       NOVA_MONITOR_BUDGET: "90"
@@ -99,8 +99,8 @@ jobs:
             ALL=$(ls targets/*.txt | sed 's|targets/||; s|\.txt$||' | grep -v '^test_target$' | grep -v '^_' | sort)
           fi
           N=$(echo "$ALL" | wc -l)
-          K="${{ github.event.inputs.rotate_count || '12' }}"
-          K=$(( K + 0 )); [ "$K" -lt 1 ] && K=12
+          K="${{ github.event.inputs.rotate_count || '16' }}"
+          K=$(( K + 0 )); [ "$K" -lt 1 ] && K=16
           if [ -n "${{ github.event.inputs.programs }}" ]; then
             PROGS="${{ github.event.inputs.programs }}"
           elif [ "$N" -le "$K" ]; then
