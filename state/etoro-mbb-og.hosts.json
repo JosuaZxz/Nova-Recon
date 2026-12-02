@@ -1,5 +1,49 @@
 {
  "_seeded": true,
+ "_last_passive_date": "2026-12-02",
+ "agent.public-api.etoro.com": {
+  "url": "https://agent.public-api.etoro.com/",
+  "http_status": 200,
+  "title": "eToro MCP",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-02 23:36:18 UTC"
+ },
+ "oauth.wallet.etoro.com": {
+  "url": "https://oauth.wallet.etoro.com/",
+  "http_status": 200,
+  "title": "OpenBanking",
+  "redirect": "",
+  "scripts": [
+   "https://oauth.wallet.etoro.com/main.b0e8b9760f8d5ee7e4a3.js",
+   "https://oauth.wallet.etoro.com/runtime.7b63b9fd40098a2e8207.js"
+  ],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-02 23:36:18 UTC"
+ },
+ "mcp-readonly.public-api.etoro.com": {
+  "url": "https://mcp-readonly.public-api.etoro.com/",
+  "http_status": 200,
+  "title": "eToro Public API MCP (read-only)",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-02 23:36:18 UTC"
+ },
+ "stg-go.etoro.com": {
+  "url": "https://stg-go.etoro.com/",
+  "http_status": 200,
+  "title": "eToro",
+  "redirect": "",
+  "scripts": [],
+  "catchall": true,
+  "interesting": true,
+  "last_checked": "2026-12-02 23:36:18 UTC"
+ },
  "view.connect.dev.etoro.com": {
   "url": "https://view.connect.dev.etoro.com/",
   "http_status": 200,
@@ -111,49 +155,6 @@
   "catchall": false,
   "interesting": true,
   "last_checked": "2026-11-29 22:04:03 UTC"
- },
- "agent.public-api.etoro.com": {
-  "url": "https://agent.public-api.etoro.com/",
-  "http_status": 200,
-  "title": "eToro MCP",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-11-28 13:07:25 UTC"
- },
- "oauth.wallet.etoro.com": {
-  "url": "https://oauth.wallet.etoro.com/",
-  "http_status": 200,
-  "title": "OpenBanking",
-  "redirect": "",
-  "scripts": [
-   "https://oauth.wallet.etoro.com/main.b0e8b9760f8d5ee7e4a3.js",
-   "https://oauth.wallet.etoro.com/runtime.7b63b9fd40098a2e8207.js"
-  ],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-11-28 13:07:25 UTC"
- },
- "mcp-readonly.public-api.etoro.com": {
-  "url": "https://mcp-readonly.public-api.etoro.com/",
-  "http_status": 200,
-  "title": "eToro Public API MCP (read-only)",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-11-28 13:07:25 UTC"
- },
- "stg-go.etoro.com": {
-  "url": "https://stg-go.etoro.com/",
-  "http_status": 200,
-  "title": "eToro",
-  "redirect": "",
-  "scripts": [],
-  "catchall": true,
-  "interesting": true,
-  "last_checked": "2026-11-28 13:07:25 UTC"
  },
  "www-stg.etoro.com": {
   "url": "https://www-stg.etoro.com/",
@@ -1875,6 +1876,856 @@
   "interesting": true,
   "last_checked": "2026-11-26 03:09:09 UTC"
  },
+ "assets-stg-006.etoro.com": {
+  "url": "https://assets-stg-006.etoro.com/",
+  "http_status": 301,
+  "title": "",
+  "redirect": "https://www.etoro.com/",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-11-27 22:20:19 UTC"
+ },
+ "arrow-testi.etoro.com": {
+  "url": "https://arrow-testi.etoro.com/",
+  "http_status": 301,
+  "title": "",
+  "redirect": "https://www.etoro.com/",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-11-27 22:20:19 UTC"
+ },
+ "nft-test2.etoro.com": {
+  "url": "https://nft-test2.etoro.com/",
+  "http_status": 301,
+  "title": "",
+  "redirect": "https://www.etoro.com/",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-11-27 22:20:19 UTC"
+ },
+ "oauthob.etoro.com": {
+  "url": "https://oauthob.etoro.com/",
+  "http_status": 301,
+  "title": "",
+  "redirect": "https://www.etoro.com/",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-11-27 22:20:19 UTC"
+ },
+ "www.www-stg.etoro.com": {
+  "url": "http://www.www-stg.etoro.com/",
+  "http_status": 301,
+  "title": "",
+  "redirect": "https://www.etoro.com/",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-11-27 22:20:19 UTC"
+ },
+ "comwww.boursorama.comiqoption.comwww.moneycontrol.comwww.alipay.cominvestingolymptrade.compit.blockchain.comwww.advfn.comwww.ig.comnew.nasdaq.cometherscan.iowww.rakuten-sec.co.jpjfinfo.comwww.etoro.com": {
+  "url": "http://comwww.boursorama.comiqoption.comwww.moneycontrol.comwww.alipay.cominvestingolymptrade.compit.blockchain.comwww.advfn.comwww.ig.comnew.nasdaq.cometherscan.iowww.rakuten-sec.co.jpjfinfo.comwww.etoro.com/",
+  "http_status": 301,
+  "title": "",
+  "redirect": "https://www.etoro.com/",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-11-27 22:20:19 UTC"
+ },
+ "int-nft-api-controller.dev.etoro.com": {
+  "url": "https://int-nft-api-controller.dev.etoro.com/",
+  "http_status": 403,
+  "title": "Attention Required! | Cloudflare",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-02 23:36:18 UTC"
+ },
+ "mail.test.front.preprod.etoro.com": {
+  "url": "https://mail.test.front.preprod.etoro.com/",
+  "http_status": 403,
+  "title": "Attention Required! | Cloudflare",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-02 23:36:18 UTC"
+ },
+ "testenv-5019-2.front.int.dev.etoro.com": {
+  "url": "http://testenv-5019-2.front.int.dev.etoro.com/",
+  "http_status": 403,
+  "title": "Attention Required! | Cloudflare",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-02 23:36:18 UTC"
+ },
+ "assets.stg.etoro.com": {
+  "url": "https://assets.stg.etoro.com/",
+  "http_status": 403,
+  "title": "Attention Required! | Cloudflare",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-02 23:36:18 UTC"
+ },
+ "creditcardview.stg.etoro.com": {
+  "url": "https://creditcardview.stg.etoro.com/",
+  "http_status": 403,
+  "title": "Attention Required! | Cloudflare",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-02 23:36:18 UTC"
+ },
+ "stg-fiatproviderwebhookm.stg.etoro.com": {
+  "url": "https://stg-fiatproviderwebhookm.stg.etoro.com/",
+  "http_status": 403,
+  "title": "Attention Required! | Cloudflare",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-02 23:36:18 UTC"
+ },
+ "www.assets.preprod.etoro.com": {
+  "url": "https://www.assets.preprod.etoro.com/",
+  "http_status": 403,
+  "title": "Attention Required! | Cloudflare",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-02 23:36:18 UTC"
+ },
+ "walletm.dev.etoro.com": {
+  "url": "https://walletm.dev.etoro.com/",
+  "http_status": 403,
+  "title": "Attention Required! | Cloudflare",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-02 23:36:18 UTC"
+ },
+ "bo.stg.etoro.com": {
+  "url": "https://bo.stg.etoro.com/",
+  "http_status": 403,
+  "title": "Attention Required! | Cloudflare",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-02 23:36:18 UTC"
+ },
+ "stg-bitgowebhook.stg.etoro.com": {
+  "url": "https://stg-bitgowebhook.stg.etoro.com/",
+  "http_status": 403,
+  "title": "Attention Required! | Cloudflare",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-02 23:36:18 UTC"
+ },
+ "test.front.stg.etoro.com": {
+  "url": "https://test.front.stg.etoro.com/",
+  "http_status": 403,
+  "title": "Attention Required! | Cloudflare",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-02 23:36:18 UTC"
+ },
+ "testenv-5019-2.front.int.etoro.com.dev.etoro.com": {
+  "url": "https://testenv-5019-2.front.int.etoro.com.dev.etoro.com/",
+  "http_status": 403,
+  "title": "Attention Required! | Cloudflare",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-02 23:36:18 UTC"
+ },
+ "staging-003.etoro.com": {
+  "url": "https://staging-003.etoro.com/",
+  "http_status": 403,
+  "title": "Attention Required! | Cloudflare",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-02 23:36:18 UTC"
+ },
+ "staging-007.etoro.com": {
+  "url": "https://staging-007.etoro.com/",
+  "http_status": 403,
+  "title": "Attention Required! | Cloudflare",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-02 23:36:18 UTC"
+ },
+ "apigw.dev.etoro.com": {
+  "url": "https://apigw.dev.etoro.com/",
+  "http_status": 403,
+  "title": "Attention Required! | Cloudflare",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-02 23:36:18 UTC"
+ },
+ "preprod-assets.etoro.com": {
+  "url": "https://preprod-assets.etoro.com/",
+  "http_status": 403,
+  "title": "Attention Required! | Cloudflare",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-02 23:36:18 UTC"
+ },
+ "paymentshub-jpm-digital.dev.etoro.com": {
+  "url": "https://paymentshub-jpm-digital.dev.etoro.com/",
+  "http_status": 403,
+  "title": "Attention Required! | Cloudflare",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-02 23:36:18 UTC"
+ },
+ "apigw-bff.dev.etoro.com": {
+  "url": "https://apigw-bff.dev.etoro.com/",
+  "http_status": 403,
+  "title": "Attention Required! | Cloudflare",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-02 23:36:18 UTC"
+ },
+ "front.preprod.etoro.com": {
+  "url": "http://front.preprod.etoro.com/",
+  "http_status": 403,
+  "title": "Attention Required! | Cloudflare",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-02 23:36:18 UTC"
+ },
+ "www.test.front.int.etoro.com": {
+  "url": "https://www.test.front.int.etoro.com/",
+  "http_status": 403,
+  "title": "Attention Required! | Cloudflare",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-02 23:36:18 UTC"
+ },
+ "boc.stg.etoro.com": {
+  "url": "https://boc.stg.etoro.com/",
+  "http_status": 403,
+  "title": "Attention Required! | Cloudflare",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-02 23:36:18 UTC"
+ },
+ "stg-bitgowebhookk.dev.etoro.com": {
+  "url": "https://stg-bitgowebhookk.dev.etoro.com/",
+  "http_status": 403,
+  "title": "Attention Required! | Cloudflare",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-02 23:36:18 UTC"
+ },
+ "www.paymentshub-jpm-callback.dev.etoro.com": {
+  "url": "http://www.paymentshub-jpm-callback.dev.etoro.com/",
+  "http_status": 403,
+  "title": "Attention Required! | Cloudflare",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-02 23:36:18 UTC"
+ },
+ "stg-bitgowebhook.dev.etoro.com": {
+  "url": "https://stg-bitgowebhook.dev.etoro.com/",
+  "http_status": 403,
+  "title": "Attention Required! | Cloudflare",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-02 23:36:18 UTC"
+ },
+ "assets-stg-007.dev.etoro.com": {
+  "url": "https://assets-stg-007.dev.etoro.com/",
+  "http_status": 403,
+  "title": "Attention Required! | Cloudflare",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-02 23:36:18 UTC"
+ },
+ "wallet-staging.stg.etoro.com": {
+  "url": "https://wallet-staging.stg.etoro.com/",
+  "http_status": 403,
+  "title": "Attention Required! | Cloudflare",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-02 23:36:18 UTC"
+ },
+ "mail.stg.etoro.com": {
+  "url": "https://mail.stg.etoro.com/",
+  "http_status": 403,
+  "title": "Attention Required! | Cloudflare",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-02 23:36:18 UTC"
+ },
+ "stg-fiatproviderwebhook.dev.etoro.com": {
+  "url": "https://stg-fiatproviderwebhook.dev.etoro.com/",
+  "http_status": 403,
+  "title": "Attention Required! | Cloudflare",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-02 23:36:18 UTC"
+ },
+ "int-bitgowebhook.stg.etoro.com": {
+  "url": "https://int-bitgowebhook.stg.etoro.com/",
+  "http_status": 403,
+  "title": "Attention Required! | Cloudflare",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-02 23:36:18 UTC"
+ },
+ "front.stg.etoro.com": {
+  "url": "https://front.stg.etoro.com/",
+  "http_status": 403,
+  "title": "Attention Required! | Cloudflare",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-02 23:36:18 UTC"
+ },
+ "stg-etoro-front.stg.etoro.com": {
+  "url": "https://stg-etoro-front.stg.etoro.com/",
+  "http_status": 403,
+  "title": "Attention Required! | Cloudflare",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-02 23:36:18 UTC"
+ },
+ "mcp.public-api.stg.etoro.com": {
+  "url": "https://mcp.public-api.stg.etoro.com/",
+  "http_status": 403,
+  "title": "Attention Required! | Cloudflare",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-02 23:36:18 UTC"
+ },
+ "preprod.etoro.com": {
+  "url": "https://preprod.etoro.com/",
+  "http_status": 403,
+  "title": "Attention Required! | Cloudflare",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-02 23:36:18 UTC"
+ },
+ "www.front.preprod.etoro.com": {
+  "url": "https://www.front.preprod.etoro.com/",
+  "http_status": 403,
+  "title": "Attention Required! | Cloudflare",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-02 23:36:18 UTC"
+ },
+ "test.front.int.etoro.com": {
+  "url": "https://test.front.int.etoro.com/",
+  "http_status": 403,
+  "title": "Attention Required! | Cloudflare",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-02 23:36:18 UTC"
+ },
+ "stg-money-front-publicc.stg.etoro.com": {
+  "url": "https://stg-money-front-publicc.stg.etoro.com/",
+  "http_status": 403,
+  "title": "Attention Required! | Cloudflare",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-02 23:36:18 UTC"
+ },
+ "wildcard.assets.stg.etoro.com": {
+  "url": "https://wildcard.assets.stg.etoro.com/",
+  "http_status": 403,
+  "title": "Attention Required! | Cloudflare",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-02 23:36:18 UTC"
+ },
+ "watchlistapi.etoro.com": {
+  "url": "https://watchlistapi.etoro.com/",
+  "http_status": 403,
+  "title": "Attention Required! | Cloudflare",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-02 23:36:18 UTC"
+ },
+ "stg-walletoauth.dev.etoro.com": {
+  "url": "https://stg-walletoauth.dev.etoro.com/",
+  "http_status": 403,
+  "title": "Attention Required! | Cloudflare",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-02 23:36:18 UTC"
+ },
+ "int-bitgowebhook.dev.etoro.com": {
+  "url": "https://int-bitgowebhook.dev.etoro.com/",
+  "http_status": 403,
+  "title": "Attention Required! | Cloudflare",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-02 23:36:18 UTC"
+ },
+ "mcp-readonly.public-api.stg.etoro.com": {
+  "url": "https://mcp-readonly.public-api.stg.etoro.com/",
+  "http_status": 403,
+  "title": "Attention Required! | Cloudflare",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-02 23:36:18 UTC"
+ },
+ "wildcard.dev.etoro.com": {
+  "url": "https://wildcard.dev.etoro.com/",
+  "http_status": 403,
+  "title": "Attention Required! | Cloudflare",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-02 23:36:18 UTC"
+ },
+ "image.connect.dev.etoro.com": {
+  "url": "https://image.connect.dev.etoro.com/",
+  "http_status": 403,
+  "title": "Access Denied",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-02 23:36:18 UTC"
+ },
+ "wildcard.front.stg.etoro.com": {
+  "url": "https://wildcard.front.stg.etoro.com/",
+  "http_status": 403,
+  "title": "Attention Required! | Cloudflare",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-02 23:36:18 UTC"
+ },
+ "public-api.stg.etoro.com": {
+  "url": "https://public-api.stg.etoro.com/",
+  "http_status": 403,
+  "title": "Attention Required! | Cloudflare",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-02 23:36:18 UTC"
+ },
+ "agent.public-api.stg.etoro.com": {
+  "url": "https://agent.public-api.stg.etoro.com/",
+  "http_status": 403,
+  "title": "Attention Required! | Cloudflare",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-02 23:36:18 UTC"
+ },
+ "www.stg.etoro.com": {
+  "url": "https://www.stg.etoro.com/",
+  "http_status": 403,
+  "title": "Attention Required! | Cloudflare",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-02 23:36:18 UTC"
+ },
+ "stg-walletoauthe.dev.etoro.com": {
+  "url": "https://stg-walletoauthe.dev.etoro.com/",
+  "http_status": 403,
+  "title": "Attention Required! | Cloudflare",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-02 23:36:18 UTC"
+ },
+ "mail.test.front.stg.etoro.com": {
+  "url": "https://mail.test.front.stg.etoro.com/",
+  "http_status": 403,
+  "title": "Attention Required! | Cloudflare",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-02 23:36:18 UTC"
+ },
+ "stgaff-portal3.dev.etoro.com": {
+  "url": "https://stgaff-portal3.dev.etoro.com/",
+  "http_status": 403,
+  "title": "Attention Required! | Cloudflare",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-02 23:36:18 UTC"
+ },
+ "www.assets-prod-007.dev.etoro.com": {
+  "url": "http://www.assets-prod-007.dev.etoro.com/",
+  "http_status": 403,
+  "title": "Attention Required! | Cloudflare",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-02 23:36:18 UTC"
+ },
+ "www.test.front.stg.etoro.com": {
+  "url": "https://www.test.front.stg.etoro.com/",
+  "http_status": 403,
+  "title": "Attention Required! | Cloudflare",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-02 23:36:18 UTC"
+ },
+ "www.front.stg.etoro.com": {
+  "url": "https://www.front.stg.etoro.com/",
+  "http_status": 403,
+  "title": "Attention Required! | Cloudflare",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-02 23:36:18 UTC"
+ },
+ "staging-005.etoro.com": {
+  "url": "https://staging-005.etoro.com/",
+  "http_status": 403,
+  "title": "Attention Required! | Cloudflare",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-02 23:36:18 UTC"
+ },
+ "mail.front.preprod.etoro.com": {
+  "url": "https://mail.front.preprod.etoro.com/",
+  "http_status": 403,
+  "title": "Attention Required! | Cloudflare",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-02 23:36:18 UTC"
+ },
+ "wildcard.stg.etoro.com": {
+  "url": "https://wildcard.stg.etoro.com/",
+  "http_status": 403,
+  "title": "Attention Required! | Cloudflare",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-02 23:36:18 UTC"
+ },
+ "apigw3.int.etoro.com": {
+  "url": "https://apigw3.int.etoro.com/",
+  "http_status": 403,
+  "title": "Attention Required! | Cloudflare",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-11-28 13:07:25 UTC"
+ },
+ "wallet.stg.etoro.com": {
+  "url": "https://wallet.stg.etoro.com/",
+  "http_status": 403,
+  "title": "Attention Required! | Cloudflare",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-11-28 13:07:25 UTC"
+ },
+ "apigw-bff.int.etoro.com": {
+  "url": "https://apigw-bff.int.etoro.com/",
+  "http_status": 403,
+  "title": "Attention Required! | Cloudflare",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-11-28 13:07:25 UTC"
+ },
+ "staging-004.etoro.com": {
+  "url": "https://staging-004.etoro.com/",
+  "http_status": 403,
+  "title": "Attention Required! | Cloudflare",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-11-28 13:07:25 UTC"
+ },
+ "testenv-5019-2.assets.int.etoro.com": {
+  "url": "https://testenv-5019-2.assets.int.etoro.com/",
+  "http_status": 403,
+  "title": "Attention Required! | Cloudflare",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-11-28 13:07:25 UTC"
+ },
+ "segmentation.ai.stg.etoro.com": {
+  "url": "https://segmentation.ai.stg.etoro.com/",
+  "http_status": 403,
+  "title": "Attention Required! | Cloudflare",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-11-28 13:07:25 UTC"
+ },
+ "public-api.int.etoro.com": {
+  "url": "https://public-api.int.etoro.com/",
+  "http_status": 403,
+  "title": "Attention Required! | Cloudflare",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-11-28 13:07:25 UTC"
+ },
+ "stgaff-portalo.stg.etoro.com": {
+  "url": "https://stgaff-portalo.stg.etoro.com/",
+  "http_status": 403,
+  "title": "Attention Required! | Cloudflare",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-11-28 13:07:25 UTC"
+ },
+ "int.etoro.com.dev.etoro.com": {
+  "url": "http://int.etoro.com.dev.etoro.com/",
+  "http_status": 403,
+  "title": "Attention Required! | Cloudflare",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-11-28 13:07:25 UTC"
+ },
+ "assets.preprod.etoro.com": {
+  "url": "http://assets.preprod.etoro.com/",
+  "http_status": 403,
+  "title": "Attention Required! | Cloudflare",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-11-28 13:07:25 UTC"
+ },
+ "assets-prod-0051.dev.etoro.com": {
+  "url": "https://assets-prod-0051.dev.etoro.com/",
+  "http_status": 403,
+  "title": "Attention Required! | Cloudflare",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-11-28 13:07:25 UTC"
+ },
+ "assumenda-magnam-vd-005.dev.etoro.com": {
+  "url": "https://assumenda-magnam-vd-005.dev.etoro.com/",
+  "http_status": 403,
+  "title": "Attention Required! | Cloudflare",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-11-28 13:07:25 UTC"
+ },
+ "mail.assets.stg.etoro.com": {
+  "url": "https://mail.assets.stg.etoro.com/",
+  "http_status": 403,
+  "title": "Attention Required! | Cloudflare",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-11-28 13:07:25 UTC"
+ },
+ "wildcard.test.front.stg.etoro.com": {
+  "url": "https://wildcard.test.front.stg.etoro.com/",
+  "http_status": 403,
+  "title": "Attention Required! | Cloudflare",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-11-28 13:07:25 UTC"
+ },
+ "maintenance-console.etoro.com": {
+  "url": "https://maintenance-console.etoro.com/",
+  "http_status": 403,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-11-28 13:07:25 UTC"
+ },
+ "stg-fiatproviderwebhook.stg.etoro.com": {
+  "url": "https://stg-fiatproviderwebhook.stg.etoro.com/",
+  "http_status": 403,
+  "title": "Attention Required! | Cloudflare",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-11-28 13:07:25 UTC"
+ },
+ "stg-money-front-public7.dev.etoro.com": {
+  "url": "https://stg-money-front-public7.dev.etoro.com/",
+  "http_status": 403,
+  "title": "Attention Required! | Cloudflare",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-11-28 13:07:25 UTC"
+ },
+ "maintenance-console.dev.etoro.com": {
+  "url": "https://maintenance-console.dev.etoro.com/",
+  "http_status": 403,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-11-28 13:07:25 UTC"
+ },
+ "wildcard.front.preprod.etoro.com": {
+  "url": "https://wildcard.front.preprod.etoro.com/",
+  "http_status": 403,
+  "title": "Attention Required! | Cloudflare",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-11-28 13:07:25 UTC"
+ },
+ "www.test.front.preprod.etoro.com": {
+  "url": "https://www.test.front.preprod.etoro.com/",
+  "http_status": 403,
+  "title": "Attention Required! | Cloudflare",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-11-28 13:07:25 UTC"
+ },
+ "apigwi.dev.etoro.com": {
+  "url": "https://apigwi.dev.etoro.com/",
+  "http_status": 403,
+  "title": "Attention Required! | Cloudflare",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-11-28 13:07:25 UTC"
+ },
+ "assets-cdn-int-003i.dev.etoro.com": {
+  "url": "https://assets-cdn-int-003i.dev.etoro.com/",
+  "http_status": 403,
+  "title": "Attention Required! | Cloudflare",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-11-28 13:07:25 UTC"
+ },
+ "assets-cdn-stg-0067.dev.etoro.com": {
+  "url": "https://assets-cdn-stg-0067.dev.etoro.com/",
+  "http_status": 403,
+  "title": "Attention Required! | Cloudflare",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-11-28 13:07:25 UTC"
+ },
  "intaff-portal.dev.etoro.com": {
   "url": "https://intaff-portal.dev.etoro.com/",
   "http_status": 403,
@@ -2035,26 +2886,6 @@
   "interesting": true,
   "last_checked": "2026-11-29 22:04:03 UTC"
  },
- "assets-stg-006.etoro.com": {
-  "url": "https://assets-stg-006.etoro.com/",
-  "http_status": 301,
-  "title": "",
-  "redirect": "https://www.etoro.com/",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-11-27 22:20:19 UTC"
- },
- "arrow-testi.etoro.com": {
-  "url": "https://arrow-testi.etoro.com/",
-  "http_status": 301,
-  "title": "",
-  "redirect": "https://www.etoro.com/",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-11-27 22:20:19 UTC"
- },
  "stg-bitgowebhookc.stg.etoro.com": {
   "url": "https://stg-bitgowebhookc.stg.etoro.com/",
   "http_status": 403,
@@ -2075,16 +2906,6 @@
   "interesting": true,
   "last_checked": "2026-11-29 22:04:03 UTC"
  },
- "nft-test2.etoro.com": {
-  "url": "https://nft-test2.etoro.com/",
-  "http_status": 301,
-  "title": "",
-  "redirect": "https://www.etoro.com/",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-11-27 22:20:19 UTC"
- },
  "test-hap.stg.etoro.com": {
   "url": "https://test-hap.stg.etoro.com/",
   "http_status": 403,
@@ -2094,36 +2915,6 @@
   "catchall": false,
   "interesting": true,
   "last_checked": "2026-11-29 22:04:03 UTC"
- },
- "oauthob.etoro.com": {
-  "url": "https://oauthob.etoro.com/",
-  "http_status": 301,
-  "title": "",
-  "redirect": "https://www.etoro.com/",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-11-27 22:20:19 UTC"
- },
- "www.www-stg.etoro.com": {
-  "url": "http://www.www-stg.etoro.com/",
-  "http_status": 301,
-  "title": "",
-  "redirect": "https://www.etoro.com/",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-11-27 22:20:19 UTC"
- },
- "comwww.boursorama.comiqoption.comwww.moneycontrol.comwww.alipay.cominvestingolymptrade.compit.blockchain.comwww.advfn.comwww.ig.comnew.nasdaq.cometherscan.iowww.rakuten-sec.co.jpjfinfo.comwww.etoro.com": {
-  "url": "http://comwww.boursorama.comiqoption.comwww.moneycontrol.comwww.alipay.cominvestingolymptrade.compit.blockchain.comwww.advfn.comwww.ig.comnew.nasdaq.cometherscan.iowww.rakuten-sec.co.jpjfinfo.comwww.etoro.com/",
-  "http_status": 301,
-  "title": "",
-  "redirect": "https://www.etoro.com/",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-11-27 22:20:19 UTC"
  },
  "mail.front.stg.etoro.com": {
   "url": "https://mail.front.stg.etoro.com/",
@@ -2445,795 +3236,85 @@
   "interesting": true,
   "last_checked": "2026-11-29 22:04:03 UTC"
  },
- "int-nft-api-controller.dev.etoro.com": {
-  "url": "https://int-nft-api-controller.dev.etoro.com/",
-  "http_status": 403,
-  "title": "Attention Required! | Cloudflare",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-11-27 22:21:13 UTC"
- },
- "mail.test.front.preprod.etoro.com": {
-  "url": "https://mail.test.front.preprod.etoro.com/",
-  "http_status": 403,
-  "title": "Attention Required! | Cloudflare",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-11-27 22:21:13 UTC"
- },
- "testenv-5019-2.front.int.dev.etoro.com": {
-  "url": "http://testenv-5019-2.front.int.dev.etoro.com/",
-  "http_status": 403,
-  "title": "Attention Required! | Cloudflare",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-11-27 22:21:13 UTC"
- },
- "assets.stg.etoro.com": {
-  "url": "https://assets.stg.etoro.com/",
-  "http_status": 403,
-  "title": "Attention Required! | Cloudflare",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-11-27 22:21:13 UTC"
- },
- "creditcardview.stg.etoro.com": {
-  "url": "https://creditcardview.stg.etoro.com/",
-  "http_status": 403,
-  "title": "Attention Required! | Cloudflare",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-11-27 22:21:13 UTC"
- },
- "stg-fiatproviderwebhookm.stg.etoro.com": {
-  "url": "https://stg-fiatproviderwebhookm.stg.etoro.com/",
-  "http_status": 403,
-  "title": "Attention Required! | Cloudflare",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-11-27 22:21:13 UTC"
- },
- "www.assets.preprod.etoro.com": {
-  "url": "https://www.assets.preprod.etoro.com/",
-  "http_status": 403,
-  "title": "Attention Required! | Cloudflare",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-11-27 22:21:13 UTC"
- },
- "walletm.dev.etoro.com": {
-  "url": "https://walletm.dev.etoro.com/",
-  "http_status": 403,
-  "title": "Attention Required! | Cloudflare",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-11-27 22:21:13 UTC"
- },
- "bo.stg.etoro.com": {
-  "url": "https://bo.stg.etoro.com/",
-  "http_status": 403,
-  "title": "Attention Required! | Cloudflare",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-11-27 22:21:13 UTC"
- },
- "stg-bitgowebhook.stg.etoro.com": {
-  "url": "https://stg-bitgowebhook.stg.etoro.com/",
-  "http_status": 403,
-  "title": "Attention Required! | Cloudflare",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-11-27 22:21:13 UTC"
- },
- "test.front.stg.etoro.com": {
-  "url": "https://test.front.stg.etoro.com/",
-  "http_status": 403,
-  "title": "Attention Required! | Cloudflare",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-11-27 22:21:13 UTC"
- },
- "testenv-5019-2.front.int.etoro.com.dev.etoro.com": {
-  "url": "https://testenv-5019-2.front.int.etoro.com.dev.etoro.com/",
-  "http_status": 403,
-  "title": "Attention Required! | Cloudflare",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-11-27 22:21:13 UTC"
- },
- "staging-003.etoro.com": {
-  "url": "https://staging-003.etoro.com/",
-  "http_status": 403,
-  "title": "Attention Required! | Cloudflare",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-11-27 22:21:13 UTC"
- },
- "staging-007.etoro.com": {
-  "url": "https://staging-007.etoro.com/",
-  "http_status": 403,
-  "title": "Attention Required! | Cloudflare",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-11-27 22:21:13 UTC"
- },
- "apigw.dev.etoro.com": {
-  "url": "https://apigw.dev.etoro.com/",
-  "http_status": 403,
-  "title": "Attention Required! | Cloudflare",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-11-27 22:21:13 UTC"
- },
- "preprod-assets.etoro.com": {
-  "url": "https://preprod-assets.etoro.com/",
-  "http_status": 403,
-  "title": "Attention Required! | Cloudflare",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-11-27 22:21:13 UTC"
- },
- "paymentshub-jpm-digital.dev.etoro.com": {
-  "url": "https://paymentshub-jpm-digital.dev.etoro.com/",
-  "http_status": 403,
-  "title": "Attention Required! | Cloudflare",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-11-27 22:21:13 UTC"
- },
- "apigw-bff.dev.etoro.com": {
-  "url": "https://apigw-bff.dev.etoro.com/",
-  "http_status": 403,
-  "title": "Attention Required! | Cloudflare",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-11-27 22:21:13 UTC"
- },
- "front.preprod.etoro.com": {
-  "url": "http://front.preprod.etoro.com/",
-  "http_status": 403,
-  "title": "Attention Required! | Cloudflare",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-11-27 22:21:13 UTC"
- },
- "www.test.front.int.etoro.com": {
-  "url": "https://www.test.front.int.etoro.com/",
-  "http_status": 403,
-  "title": "Attention Required! | Cloudflare",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-11-27 22:21:13 UTC"
- },
- "boc.stg.etoro.com": {
-  "url": "https://boc.stg.etoro.com/",
-  "http_status": 403,
-  "title": "Attention Required! | Cloudflare",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-11-27 22:21:13 UTC"
- },
- "stg-bitgowebhookk.dev.etoro.com": {
-  "url": "https://stg-bitgowebhookk.dev.etoro.com/",
-  "http_status": 403,
-  "title": "Attention Required! | Cloudflare",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-11-27 22:21:13 UTC"
- },
- "www.paymentshub-jpm-callback.dev.etoro.com": {
-  "url": "http://www.paymentshub-jpm-callback.dev.etoro.com/",
-  "http_status": 403,
-  "title": "Attention Required! | Cloudflare",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-11-27 22:21:13 UTC"
- },
- "stg-bitgowebhook.dev.etoro.com": {
-  "url": "https://stg-bitgowebhook.dev.etoro.com/",
-  "http_status": 403,
-  "title": "Attention Required! | Cloudflare",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-11-28 13:07:25 UTC"
- },
- "assets-stg-007.dev.etoro.com": {
-  "url": "https://assets-stg-007.dev.etoro.com/",
-  "http_status": 403,
-  "title": "Attention Required! | Cloudflare",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-11-28 13:07:25 UTC"
- },
- "wallet-staging.stg.etoro.com": {
-  "url": "https://wallet-staging.stg.etoro.com/",
-  "http_status": 403,
-  "title": "Attention Required! | Cloudflare",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-11-28 13:07:25 UTC"
- },
- "mail.stg.etoro.com": {
-  "url": "https://mail.stg.etoro.com/",
-  "http_status": 403,
-  "title": "Attention Required! | Cloudflare",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-11-28 13:07:25 UTC"
- },
- "stg-fiatproviderwebhook.dev.etoro.com": {
-  "url": "https://stg-fiatproviderwebhook.dev.etoro.com/",
-  "http_status": 403,
-  "title": "Attention Required! | Cloudflare",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-11-28 13:07:25 UTC"
- },
- "int-bitgowebhook.stg.etoro.com": {
-  "url": "https://int-bitgowebhook.stg.etoro.com/",
-  "http_status": 403,
-  "title": "Attention Required! | Cloudflare",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-11-28 13:07:25 UTC"
- },
- "front.stg.etoro.com": {
-  "url": "https://front.stg.etoro.com/",
-  "http_status": 403,
-  "title": "Attention Required! | Cloudflare",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-11-28 13:07:25 UTC"
- },
- "stg-etoro-front.stg.etoro.com": {
-  "url": "https://stg-etoro-front.stg.etoro.com/",
-  "http_status": 403,
-  "title": "Attention Required! | Cloudflare",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-11-28 13:07:25 UTC"
- },
- "mcp.public-api.stg.etoro.com": {
-  "url": "https://mcp.public-api.stg.etoro.com/",
-  "http_status": 403,
-  "title": "Attention Required! | Cloudflare",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-11-28 13:07:25 UTC"
- },
- "preprod.etoro.com": {
-  "url": "https://preprod.etoro.com/",
-  "http_status": 403,
-  "title": "Attention Required! | Cloudflare",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-11-28 13:07:25 UTC"
- },
- "www.front.preprod.etoro.com": {
-  "url": "https://www.front.preprod.etoro.com/",
-  "http_status": 403,
-  "title": "Attention Required! | Cloudflare",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-11-28 13:07:25 UTC"
- },
- "test.front.int.etoro.com": {
-  "url": "https://test.front.int.etoro.com/",
-  "http_status": 403,
-  "title": "Attention Required! | Cloudflare",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-11-28 13:07:25 UTC"
- },
- "stg-money-front-publicc.stg.etoro.com": {
-  "url": "https://stg-money-front-publicc.stg.etoro.com/",
-  "http_status": 403,
-  "title": "Attention Required! | Cloudflare",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-11-28 13:07:25 UTC"
- },
- "wildcard.assets.stg.etoro.com": {
-  "url": "https://wildcard.assets.stg.etoro.com/",
-  "http_status": 403,
-  "title": "Attention Required! | Cloudflare",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-11-28 13:07:25 UTC"
- },
- "watchlistapi.etoro.com": {
-  "url": "https://watchlistapi.etoro.com/",
-  "http_status": 403,
-  "title": "Attention Required! | Cloudflare",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-11-28 13:07:25 UTC"
- },
- "stg-walletoauth.dev.etoro.com": {
-  "url": "https://stg-walletoauth.dev.etoro.com/",
-  "http_status": 403,
-  "title": "Attention Required! | Cloudflare",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-11-28 13:07:25 UTC"
- },
- "int-bitgowebhook.dev.etoro.com": {
-  "url": "https://int-bitgowebhook.dev.etoro.com/",
-  "http_status": 403,
-  "title": "Attention Required! | Cloudflare",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-11-28 13:07:25 UTC"
- },
- "mcp-readonly.public-api.stg.etoro.com": {
-  "url": "https://mcp-readonly.public-api.stg.etoro.com/",
-  "http_status": 403,
-  "title": "Attention Required! | Cloudflare",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-11-28 13:07:25 UTC"
- },
- "wildcard.dev.etoro.com": {
-  "url": "https://wildcard.dev.etoro.com/",
-  "http_status": 403,
-  "title": "Attention Required! | Cloudflare",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-11-28 13:07:25 UTC"
- },
- "image.connect.dev.etoro.com": {
-  "url": "https://image.connect.dev.etoro.com/",
-  "http_status": 403,
-  "title": "Access Denied",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-11-28 13:07:25 UTC"
- },
- "wildcard.front.stg.etoro.com": {
-  "url": "https://wildcard.front.stg.etoro.com/",
-  "http_status": 403,
-  "title": "Attention Required! | Cloudflare",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-11-28 13:07:25 UTC"
- },
- "public-api.stg.etoro.com": {
-  "url": "https://public-api.stg.etoro.com/",
-  "http_status": 403,
-  "title": "Attention Required! | Cloudflare",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-11-28 13:07:25 UTC"
- },
- "agent.public-api.stg.etoro.com": {
-  "url": "https://agent.public-api.stg.etoro.com/",
-  "http_status": 403,
-  "title": "Attention Required! | Cloudflare",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-11-28 13:07:25 UTC"
- },
- "www.stg.etoro.com": {
-  "url": "https://www.stg.etoro.com/",
-  "http_status": 403,
-  "title": "Attention Required! | Cloudflare",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-11-28 13:07:25 UTC"
- },
- "stg-walletoauthe.dev.etoro.com": {
-  "url": "https://stg-walletoauthe.dev.etoro.com/",
-  "http_status": 403,
-  "title": "Attention Required! | Cloudflare",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-11-28 13:07:25 UTC"
- },
- "mail.test.front.stg.etoro.com": {
-  "url": "https://mail.test.front.stg.etoro.com/",
-  "http_status": 403,
-  "title": "Attention Required! | Cloudflare",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-11-28 13:07:25 UTC"
- },
- "stgaff-portal3.dev.etoro.com": {
-  "url": "https://stgaff-portal3.dev.etoro.com/",
-  "http_status": 403,
-  "title": "Attention Required! | Cloudflare",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-11-28 13:07:25 UTC"
- },
- "www.assets-prod-007.dev.etoro.com": {
-  "url": "http://www.assets-prod-007.dev.etoro.com/",
-  "http_status": 403,
-  "title": "Attention Required! | Cloudflare",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-11-28 13:07:25 UTC"
- },
- "www.test.front.stg.etoro.com": {
-  "url": "https://www.test.front.stg.etoro.com/",
-  "http_status": 403,
-  "title": "Attention Required! | Cloudflare",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-11-28 13:07:25 UTC"
- },
- "www.front.stg.etoro.com": {
-  "url": "https://www.front.stg.etoro.com/",
-  "http_status": 403,
-  "title": "Attention Required! | Cloudflare",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-11-28 13:07:25 UTC"
- },
- "staging-005.etoro.com": {
-  "url": "https://staging-005.etoro.com/",
-  "http_status": 403,
-  "title": "Attention Required! | Cloudflare",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-11-28 13:07:25 UTC"
- },
- "mail.front.preprod.etoro.com": {
-  "url": "https://mail.front.preprod.etoro.com/",
-  "http_status": 403,
-  "title": "Attention Required! | Cloudflare",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-11-28 13:07:25 UTC"
- },
- "wildcard.stg.etoro.com": {
-  "url": "https://wildcard.stg.etoro.com/",
-  "http_status": 403,
-  "title": "Attention Required! | Cloudflare",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-11-28 13:07:25 UTC"
- },
- "apigw3.int.etoro.com": {
-  "url": "https://apigw3.int.etoro.com/",
-  "http_status": 403,
-  "title": "Attention Required! | Cloudflare",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-11-28 13:07:25 UTC"
- },
- "wallet.stg.etoro.com": {
-  "url": "https://wallet.stg.etoro.com/",
-  "http_status": 403,
-  "title": "Attention Required! | Cloudflare",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-11-28 13:07:25 UTC"
- },
- "apigw-bff.int.etoro.com": {
-  "url": "https://apigw-bff.int.etoro.com/",
-  "http_status": 403,
-  "title": "Attention Required! | Cloudflare",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-11-28 13:07:25 UTC"
- },
- "staging-004.etoro.com": {
-  "url": "https://staging-004.etoro.com/",
-  "http_status": 403,
-  "title": "Attention Required! | Cloudflare",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-11-28 13:07:25 UTC"
- },
- "testenv-5019-2.assets.int.etoro.com": {
-  "url": "https://testenv-5019-2.assets.int.etoro.com/",
-  "http_status": 403,
-  "title": "Attention Required! | Cloudflare",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-11-28 13:07:25 UTC"
- },
- "segmentation.ai.stg.etoro.com": {
-  "url": "https://segmentation.ai.stg.etoro.com/",
-  "http_status": 403,
-  "title": "Attention Required! | Cloudflare",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-11-28 13:07:25 UTC"
- },
- "public-api.int.etoro.com": {
-  "url": "https://public-api.int.etoro.com/",
-  "http_status": 403,
-  "title": "Attention Required! | Cloudflare",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-11-28 13:07:25 UTC"
- },
- "stgaff-portalo.stg.etoro.com": {
-  "url": "https://stgaff-portalo.stg.etoro.com/",
-  "http_status": 403,
-  "title": "Attention Required! | Cloudflare",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-11-28 13:07:25 UTC"
- },
- "int.etoro.com.dev.etoro.com": {
-  "url": "http://int.etoro.com.dev.etoro.com/",
-  "http_status": 403,
-  "title": "Attention Required! | Cloudflare",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-11-28 13:07:25 UTC"
- },
- "assets.preprod.etoro.com": {
-  "url": "http://assets.preprod.etoro.com/",
-  "http_status": 403,
-  "title": "Attention Required! | Cloudflare",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-11-28 13:07:25 UTC"
- },
- "assets-prod-0051.dev.etoro.com": {
-  "url": "https://assets-prod-0051.dev.etoro.com/",
-  "http_status": 403,
-  "title": "Attention Required! | Cloudflare",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-11-28 13:07:25 UTC"
- },
- "assumenda-magnam-vd-005.dev.etoro.com": {
-  "url": "https://assumenda-magnam-vd-005.dev.etoro.com/",
-  "http_status": 403,
-  "title": "Attention Required! | Cloudflare",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-11-28 13:07:25 UTC"
- },
- "mail.assets.stg.etoro.com": {
-  "url": "https://mail.assets.stg.etoro.com/",
-  "http_status": 403,
-  "title": "Attention Required! | Cloudflare",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-11-28 13:07:25 UTC"
- },
- "wildcard.test.front.stg.etoro.com": {
-  "url": "https://wildcard.test.front.stg.etoro.com/",
-  "http_status": 403,
-  "title": "Attention Required! | Cloudflare",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-11-28 13:07:25 UTC"
- },
- "maintenance-console.etoro.com": {
-  "url": "https://maintenance-console.etoro.com/",
-  "http_status": 403,
+ "271200.genapicloud.comcandle.etoro.com": {
+  "url": "http://271200.genapicloud.comcandle.etoro.com/",
+  "http_status": 301,
   "title": "",
-  "redirect": "",
+  "redirect": "https://www.etoro.com/",
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-11-28 13:07:25 UTC"
+  "last_checked": "2026-12-02 23:35:50 UTC"
  },
- "stg-fiatproviderwebhook.stg.etoro.com": {
-  "url": "https://stg-fiatproviderwebhook.stg.etoro.com/",
-  "http_status": 403,
-  "title": "Attention Required! | Cloudflare",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-11-28 13:07:25 UTC"
- },
- "stg-money-front-public7.dev.etoro.com": {
-  "url": "https://stg-money-front-public7.dev.etoro.com/",
-  "http_status": 403,
-  "title": "Attention Required! | Cloudflare",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-11-28 13:07:25 UTC"
- },
- "maintenance-console.dev.etoro.com": {
-  "url": "https://maintenance-console.dev.etoro.com/",
-  "http_status": 403,
+ "2712007.genapicloud.comcandle.etoro.com": {
+  "url": "http://2712007.genapicloud.comcandle.etoro.com/",
+  "http_status": 301,
   "title": "",
-  "redirect": "",
+  "redirect": "https://www.etoro.com/",
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-11-28 13:07:25 UTC"
+  "last_checked": "2026-12-02 23:35:50 UTC"
  },
- "wildcard.front.preprod.etoro.com": {
-  "url": "https://wildcard.front.preprod.etoro.com/",
-  "http_status": 403,
-  "title": "Attention Required! | Cloudflare",
-  "redirect": "",
+ "2715961.genapicloud.comcandle.etoro.com": {
+  "url": "http://2715961.genapicloud.comcandle.etoro.com/",
+  "http_status": 301,
+  "title": "",
+  "redirect": "https://www.etoro.com/",
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-11-28 13:07:25 UTC"
+  "last_checked": "2026-12-02 23:35:50 UTC"
  },
- "www.test.front.preprod.etoro.com": {
-  "url": "https://www.test.front.preprod.etoro.com/",
-  "http_status": 403,
-  "title": "Attention Required! | Cloudflare",
-  "redirect": "",
+ "271596.genapicloud.comcandle.etoro.com": {
+  "url": "http://271596.genapicloud.comcandle.etoro.com/",
+  "http_status": 301,
+  "title": "",
+  "redirect": "https://www.etoro.com/",
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-11-28 13:07:25 UTC"
+  "last_checked": "2026-12-02 23:35:50 UTC"
  },
- "apigwi.dev.etoro.com": {
-  "url": "https://apigwi.dev.etoro.com/",
-  "http_status": 403,
-  "title": "Attention Required! | Cloudflare",
-  "redirect": "",
+ "271666.genapicloud.comcandle.etoro.com": {
+  "url": "http://271666.genapicloud.comcandle.etoro.com/",
+  "http_status": 301,
+  "title": "",
+  "redirect": "https://www.etoro.com/",
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-11-28 13:07:25 UTC"
+  "last_checked": "2026-12-02 23:35:50 UTC"
  },
- "assets-cdn-int-003i.dev.etoro.com": {
-  "url": "https://assets-cdn-int-003i.dev.etoro.com/",
-  "http_status": 403,
-  "title": "Attention Required! | Cloudflare",
-  "redirect": "",
+ "271696.genapicloud.comcandle.etoro.com": {
+  "url": "http://271696.genapicloud.comcandle.etoro.com/",
+  "http_status": 301,
+  "title": "",
+  "redirect": "https://www.etoro.com/",
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-11-28 13:07:25 UTC"
+  "last_checked": "2026-12-02 23:35:50 UTC"
  },
- "assets-cdn-stg-0067.dev.etoro.com": {
-  "url": "https://assets-cdn-stg-0067.dev.etoro.com/",
-  "http_status": 403,
-  "title": "Attention Required! | Cloudflare",
-  "redirect": "",
+ "271878.genapicloud.comcandle.etoro.com": {
+  "url": "http://271878.genapicloud.comcandle.etoro.com/",
+  "http_status": 301,
+  "title": "",
+  "redirect": "https://www.etoro.com/",
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-11-28 13:07:25 UTC"
+  "last_checked": "2026-12-02 23:35:50 UTC"
+ },
+ "2719705.genapicloud.comcandle.etoro.com": {
+  "url": "http://2719705.genapicloud.comcandle.etoro.com/",
+  "http_status": 301,
+  "title": "",
+  "redirect": "https://www.etoro.com/",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-02 23:35:50 UTC"
  },
  "start.etoro.com": {
   "url": "https://start.etoro.com/",
@@ -3502,6 +3583,26 @@
   "catchall": false,
   "interesting": false,
   "last_checked": "2026-11-29 22:03:27 UTC"
+ },
+ "push-n-hap-ls-lb.cloud.etoro.com": {
+  "url": "https://push-n-hap-ls-lb.cloud.etoro.com/",
+  "http_status": 200,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-02 23:35:50 UTC"
+ },
+ "billing-pci.etoro.com": {
+  "url": "https://billing-pci.etoro.com/Error",
+  "http_status": 200,
+  "title": "",
+  "redirect": "https://billing-pci.etoro.com/Error",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-02 23:35:50 UTC"
  },
  "w.etoro.com": {
   "url": "https://w.etoro.com/",
@@ -11998,106 +12099,6 @@
  },
  "nx.etoro.com": {
   "url": "https://nx.etoro.com/",
-  "http_status": 301,
-  "title": "",
-  "redirect": "https://www.etoro.com/",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2026-11-29 22:03:27 UTC"
- },
- "xn--07a9kbs.etoro.com": {
-  "url": "https://xn--07a9kbs.etoro.com/",
-  "http_status": 301,
-  "title": "",
-  "redirect": "https://www.etoro.com/",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2026-11-29 22:03:27 UTC"
- },
- "xn--n2a62ca.etoro.com": {
-  "url": "https://xn--n2a62ca.etoro.com/",
-  "http_status": 301,
-  "title": "",
-  "redirect": "https://www.etoro.com/",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2026-11-29 22:03:27 UTC"
- },
- "fastc.hsbcin.etoro.com": {
-  "url": "http://fastc.hsbcin.etoro.com/",
-  "http_status": 301,
-  "title": "",
-  "redirect": "https://www.etoro.com/",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2026-11-29 22:03:27 UTC"
- },
- "www7.buyingpeers.comcandle.etoro.com": {
-  "url": "http://www7.buyingpeers.comcandle.etoro.com/",
-  "http_status": 301,
-  "title": "",
-  "redirect": "https://www.etoro.com/",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2026-11-29 22:03:27 UTC"
- },
- "argocd-we.prod.etoro.com": {
-  "url": "https://argocd-we.prod.etoro.com/",
-  "http_status": 403,
-  "title": "Attention Required! | Cloudflare",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2026-11-29 22:03:27 UTC"
- },
- "www.avira-free-antivirus.etoro.com": {
-  "url": "http://www.avira-free-antivirus.etoro.com/",
-  "http_status": 301,
-  "title": "",
-  "redirect": "https://www.etoro.com/",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2026-11-29 22:03:27 UTC"
- },
- "ls-real.etoro.com": {
-  "url": "https://ls-real.etoro.com/",
-  "http_status": 530,
-  "title": "Origin DNS error | ls-real.etoro.com | Cloudflare",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2026-11-29 22:03:27 UTC"
- },
- "eug.criteo.comcandle.etoro.com": {
-  "url": "http://eug.criteo.comcandle.etoro.com/",
-  "http_status": 301,
-  "title": "",
-  "redirect": "https://www.etoro.com/",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2026-11-29 22:03:27 UTC"
- },
- "wwq.etoro.com": {
-  "url": "https://wwq.etoro.com/",
-  "http_status": 301,
-  "title": "",
-  "redirect": "https://www.etoro.com/",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2026-11-29 22:03:27 UTC"
- },
- "et2.etoro.com": {
-  "url": "https://et2.etoro.com/",
   "http_status": 301,
   "title": "",
   "redirect": "https://www.etoro.com/",
