@@ -25,7 +25,7 @@
   "sha256": "69054f954947d63c6397",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-11-29 03:05:49 UTC"
+  "updated": "2026-12-04 16:59:46 UTC"
  },
  "https://apidev.optus.com.au/js/runtime.HASH.js": {
   "last_url": "https://apidev.optus.com.au/js/runtime.609a86d97b9901c3.js",
@@ -60,35 +60,35 @@
   "sha256": "f3f1ef82ac67693b6255",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-11-28 03:39:20 UTC"
+  "updated": "2026-12-04 16:59:41 UTC"
  },
  "https://cfs2auth.optus.com.au/logon/LogonPoint/receiver/js/external/hammer.min.js": {
   "last_url": "https://cfs2auth.optus.com.au/logon/LogonPoint/receiver/js/external/hammer.min.js",
   "sha256": "a362dd8024a2d785c915",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-11-28 03:39:20 UTC"
+  "updated": "2026-12-04 16:59:42 UTC"
  },
  "https://cfs2auth.optus.com.au/logon/LogonPoint/receiver/js/external/velocity.min.js": {
   "last_url": "https://cfs2auth.optus.com.au/logon/LogonPoint/receiver/js/external/velocity.min.js",
   "sha256": "9bbbee2c65b74a02eede",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-11-28 03:39:21 UTC"
+  "updated": "2026-12-04 16:59:43 UTC"
  },
  "https://cfs2auth.optus.com.au/logon/LogonPoint/receiver/js/external/slick.min.js": {
   "last_url": "https://cfs2auth.optus.com.au/logon/LogonPoint/receiver/js/external/slick.min.js",
   "sha256": "d7d2cca4989b1f4201d1",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-11-28 03:39:22 UTC"
+  "updated": "2026-12-04 16:59:43 UTC"
  },
  "https://cfs2auth.optus.com.au/logon/LogonPoint/receiver/js/external/elliptic.min.js": {
   "last_url": "https://cfs2auth.optus.com.au/logon/LogonPoint/receiver/js/external/elliptic.min.js",
   "sha256": "8f30cb2628c011d34408",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-11-28 03:39:23 UTC"
+  "updated": "2026-12-04 16:59:45 UTC"
  },
  "https://adfsauth.optus.com.au/logon/LogonPoint/init.js": {
   "last_url": "https://adfsauth.optus.com.au/logon/LogonPoint/init.js",
@@ -140,6 +140,91 @@
    "/api/select-card"
   ],
   "graphql_ops": [],
-  "updated": "2026-11-30 15:29:55 UTC"
+  "updated": "2026-11-30 15:29:55 UTC",
+  "v28_swept": true
+ },
+ "https://trade-in.optus.com.au/address-finder-widget-v3.js": {
+  "last_url": "https://trade-in.optus.com.au/address-finder-widget-v3.js",
+  "sha256": "93f75463526c0e034697",
+  "routes": [
+   "/api/au/address/autocomplete",
+   "/api/au/address/metadata",
+   "/api/au/location/autocomplete",
+   "/api/au/location/metadata",
+   "/api/errors/",
+   "/api/nz/address/autocomplete",
+   "/api/nz/address/metadata",
+   "/api/nz/address/reverse_geocode",
+   "/api/nz/location/autocomplete",
+   "/api/nz/location/metadata",
+   "/api/nz/points_of_interest/autocomplete",
+   "/api/nz/points_of_interest/metadata"
+  ],
+  "graphql_ops": [],
+  "updated": "2026-12-04 16:59:23 UTC",
+  "v28_swept": true
+ },
+ "https://trade-in.optus.com.au/_nuxt/9f9c35e.js": {
+  "last_url": "https://trade-in.optus.com.au/_nuxt/9f9c35e.js",
+  "sha256": "330388a392ebcb90627b",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-04 16:59:25 UTC"
+ },
+ "https://trade-in.optus.com.au/_nuxt/eb53f16.js": {
+  "last_url": "https://trade-in.optus.com.au/_nuxt/eb53f16.js",
+  "sha256": "559153ea12689c407a5d",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-04 16:59:25 UTC"
+ },
+ "https://trade-in.optus.com.au/_nuxt/6860e53.js": {
+  "last_url": "https://trade-in.optus.com.au/_nuxt/6860e53.js",
+  "sha256": "91ed1c61876090995e78",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-04 16:59:26 UTC"
+ },
+ "https://trade-in.optus.com.au/_nuxt/80019f3.js": {
+  "last_url": "https://trade-in.optus.com.au/_nuxt/80019f3.js",
+  "sha256": "ba8b3ddaf1ca176ff31d",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-04 16:59:28 UTC"
+ },
+ "https://trade-in.optus.com.au/_nuxt/fa4aa9c.js": {
+  "last_url": "https://trade-in.optus.com.au/_nuxt/fa4aa9c.js",
+  "sha256": "3d0651164bc303334c55",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-04 16:59:28 UTC"
+ },
+ "https://trade-in.optus.com.au/_nuxt/27775be.js": {
+  "last_url": "https://trade-in.optus.com.au/_nuxt/27775be.js",
+  "sha256": "8c9ed5d2168c21695b5c",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-04 16:59:29 UTC"
+ },
+ "https://trade-in.optus.com.au/_nuxt/fe258a3.js": {
+  "last_url": "https://trade-in.optus.com.au/_nuxt/fe258a3.js",
+  "sha256": "0436a3d64d5a4bbe3bce",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-04 16:59:29 UTC"
+ },
+ "https://trade-in.optus.com.au/_nuxt/5d7b4a6.js": {
+  "last_url": "https://trade-in.optus.com.au/_nuxt/5d7b4a6.js",
+  "sha256": "a583b4857a96876757d5",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-04 16:59:29 UTC"
+ },
+ "https://trade-in.optus.com.au/_nuxt/aa4c4b8.js": {
+  "last_url": "https://trade-in.optus.com.au/_nuxt/aa4c4b8.js",
+  "sha256": "67f8b7e89912afc44ed4",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-04 16:59:29 UTC"
  }
 }
