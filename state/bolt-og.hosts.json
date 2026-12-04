@@ -138,7 +138,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-11-29 23:48:45 UTC"
+  "last_checked": "2026-12-04 02:35:08 UTC"
  },
  "rental-search.prelive.bolt.eu": {
   "url": "https://rental-search.prelive.bolt.eu/",
@@ -178,7 +178,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-11-29 23:48:45 UTC"
+  "last_checked": "2026-12-04 02:35:08 UTC"
  },
  "m.prelive.taxify.eu": {
   "url": "https://m.prelive.taxify.eu/",
@@ -278,27 +278,27 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-11-24 23:26:04 UTC"
+  "last_checked": "2026-12-04 02:35:08 UTC"
  },
  "azerbaijan-company.prelive.bolt.eu": {
   "url": "https://azerbaijan-company.prelive.bolt.eu/",
-  "http_status": 430,
+  "http_status": 404,
   "title": "",
   "redirect": "",
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-11-24 23:26:04 UTC"
+  "last_checked": "2026-12-04 02:35:08 UTC"
  },
  "delivery-reporting.prelive.bolt.eu": {
   "url": "https://delivery-reporting.prelive.bolt.eu/",
-  "http_status": 430,
+  "http_status": 404,
   "title": "",
   "redirect": "",
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-11-24 23:26:04 UTC"
+  "last_checked": "2026-12-04 02:35:08 UTC"
  },
  "payment.prelive.taxify.eu": {
   "url": "https://payment.prelive.taxify.eu/",
@@ -308,27 +308,38 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-11-24 23:26:04 UTC"
+  "last_checked": "2026-12-04 02:35:08 UTC"
  },
  "registry.prelive.bolt.eu": {
   "url": "https://registry.prelive.bolt.eu/",
-  "http_status": 430,
-  "title": "",
+  "http_status": 200,
+  "title": "JFrog",
   "redirect": "",
-  "scripts": [],
+  "scripts": [
+   "https://registry.prelive.bolt.eu/ui/externals/jfrog-ui-essentials/dist/jfrog-ui-essentials.umd.min.js",
+   "https://registry.prelive.bolt.eu/ui/externals/single-spa/lib/umd/single-spa.min.js",
+   "https://registry.prelive.bolt.eu/ui/externals/systemjs/dist/extras/amd.min.js",
+   "https://registry.prelive.bolt.eu/ui/externals/systemjs/dist/extras/named-exports.min.js",
+   "https://registry.prelive.bolt.eu/ui/externals/systemjs/dist/system.min.js",
+   "https://registry.prelive.bolt.eu/ui/externals/vue-router/dist/vue-router.min.js",
+   "https://registry.prelive.bolt.eu/ui/externals/vue/dist/vue.min.js",
+   "https://registry.prelive.bolt.eu/ui/js/app.c3442198.js",
+   "https://registry.prelive.bolt.eu/ui/js/chunk-vendors.39383f38.js",
+   "https://registry.prelive.bolt.eu/ui/js/preloader.b7736ed7.js"
+  ],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-11-24 23:26:04 UTC"
+  "last_checked": "2026-12-04 02:35:08 UTC"
  },
  "admin-panel-csp.applog.prelive.bolt.eu": {
   "url": "https://admin-panel-csp.applog.prelive.bolt.eu/",
-  "http_status": 430,
+  "http_status": 404,
   "title": "",
   "redirect": "",
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-11-24 23:26:04 UTC"
+  "last_checked": "2026-12-04 02:35:08 UTC"
  },
  "signup.prelive.bolt.eu": {
   "url": "https://signup.prelive.bolt.eu/",
@@ -343,17 +354,17 @@
   ],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-11-29 23:48:45 UTC"
+  "last_checked": "2026-12-04 02:35:08 UTC"
  },
  "price-review.prelive.bolt.eu": {
   "url": "https://price-review.prelive.bolt.eu/",
-  "http_status": 430,
+  "http_status": 404,
   "title": "",
   "redirect": "",
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-11-24 23:26:04 UTC"
+  "last_checked": "2026-12-04 02:35:08 UTC"
  },
  "rental-user.prelive.taxify.eu": {
   "url": "https://rental-user.prelive.taxify.eu/",
@@ -363,7 +374,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-11-24 23:26:04 UTC"
+  "last_checked": "2026-12-04 02:35:08 UTC"
  },
  "cms.bolt.eu": {
   "url": "https://cms.bolt.eu/",
@@ -373,7 +384,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-11-24 23:26:04 UTC"
+  "last_checked": "2026-12-04 02:35:08 UTC"
  },
  "button.prelive.bolt.eu": {
   "url": "https://button.prelive.bolt.eu/",
@@ -383,17 +394,17 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-11-24 23:26:04 UTC"
+  "last_checked": "2026-12-04 02:35:08 UTC"
  },
  "southafrica-company.prelive.bolt.eu": {
   "url": "https://southafrica-company.prelive.bolt.eu/",
-  "http_status": 430,
+  "http_status": 404,
   "title": "",
   "redirect": "",
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-11-24 23:26:04 UTC"
+  "last_checked": "2026-12-04 02:35:08 UTC"
  },
  "stories.prelive.bolt.eu": {
   "url": "https://stories.prelive.bolt.eu/",
@@ -431,22 +442,22 @@
   "title": "Sign in | Bolt Fleet Portal",
   "redirect": "",
   "scripts": [
-   "https://fleets.prelive.bolt.eu/static/assets/Badge-LwxkewQq.js",
-   "https://fleets.prelive.bolt.eu/static/assets/FileInfo-01Y0CtvZ.js",
-   "https://fleets.prelive.bolt.eu/static/assets/apiProvider-UiLQ0fEz.js",
-   "https://fleets.prelive.bolt.eu/static/assets/index-fqTHwlDS.js",
-   "https://fleets.prelive.bolt.eu/static/assets/pwa-6L7U63Km.js",
+   "https://fleets.prelive.bolt.eu/static/assets/Badge-BdLLmb-F.js",
+   "https://fleets.prelive.bolt.eu/static/assets/FileInfo-DA33clA0.js",
+   "https://fleets.prelive.bolt.eu/static/assets/apiProvider-CkBeEhom.js",
+   "https://fleets.prelive.bolt.eu/static/assets/index-CdQg9vX-.js",
+   "https://fleets.prelive.bolt.eu/static/assets/pwa-BS6EI_DS.js",
    "https://fleets.prelive.bolt.eu/static/assets/rolldown-runtime-S-ySWqyJ.js",
-   "https://fleets.prelive.bolt.eu/static/assets/useDiscoveryTooltip-EL4uLZC4.js",
+   "https://fleets.prelive.bolt.eu/static/assets/useDiscoveryTooltip-DLV8xLD_.js",
    "https://fleets.prelive.bolt.eu/static/assets/useIsStandalone-BDDl1l9q.js",
-   "https://fleets.prelive.bolt.eu/static/assets/usePwaInstallActions-tuqiT_O0.js",
+   "https://fleets.prelive.bolt.eu/static/assets/usePwaInstallActions-B6QQ5SBX.js",
    "https://fleets.prelive.bolt.eu/static/assets/vendor-kalep-C3qu9xyt.js",
    "https://fleets.prelive.bolt.eu/static/assets/vendor-maps-BThSdcaj.js",
    "https://fleets.prelive.bolt.eu/static/assets/vendor-react-Yd7CJNNA.js"
   ],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-11-29 23:48:45 UTC"
+  "last_checked": "2026-12-04 02:35:08 UTC"
  },
  "incident-reporting.bolt.eu": {
   "url": "https://incident-reporting.bolt.eu/",
@@ -508,7 +519,7 @@
   ],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-11-29 23:48:45 UTC"
+  "last_checked": "2026-12-04 02:35:08 UTC"
  },
  "fleet-registration.prelive.taxify.eu": {
   "url": "https://fleet-registration.prelive.taxify.eu/",
@@ -590,7 +601,7 @@
   ],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-11-29 23:48:45 UTC"
+  "last_checked": "2026-12-04 02:35:08 UTC"
  },
  "invoicing-report.prelive.taxify.eu": {
   "url": "https://invoicing-report.prelive.taxify.eu/",
@@ -612,7 +623,7 @@
   ],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-11-29 23:48:45 UTC"
+  "last_checked": "2026-12-04 02:35:08 UTC"
  },
  "wms-bolt-eu.applog.prelive.bolt.eu": {
   "url": "https://wms-bolt-eu.applog.prelive.bolt.eu/",
@@ -630,11 +641,11 @@
   "title": "Office Attendance Tool | Bolt",
   "redirect": "",
   "scripts": [
-   "https://my.prelive.bolt.eu/versions/198.0.0/assets/index-C0nWPUrs.js"
+   "https://my.prelive.bolt.eu/versions/218.0.0/assets/index-DYqj3Lka.js"
   ],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-11-29 23:48:45 UTC"
+  "last_checked": "2026-12-04 02:35:08 UTC"
  },
  "partners.food.bolt.eu": {
   "url": "https://partners.food.bolt.eu/",
@@ -662,15 +673,15 @@
   "title": "Bolt | Bolt for Business",
   "redirect": "",
   "scripts": [
-   "https://business.prelive.bolt.eu/current/assets/chunk.524.0e5d2818abbc6c57e557.js",
+   "https://business.prelive.bolt.eu/current/assets/chunk.524.262992d66a1c61d01767.js",
+   "https://business.prelive.bolt.eu/current/assets/chunk.596.ce998e76040b30cdef58.js",
    "https://business.prelive.bolt.eu/current/assets/chunk.669.b33d4f85a77700ab72f7.js",
-   "https://business.prelive.bolt.eu/current/assets/chunk.831.2a8908fd47ad203f03e9.js",
-   "https://business.prelive.bolt.eu/current/assets/taxify-business-portal-61711695a465a7bf551a40e961d04f88.js",
+   "https://business.prelive.bolt.eu/current/assets/taxify-business-portal-c1fa0a26bc165fad069b0bf13230d246.js",
    "https://business.prelive.bolt.eu/current/assets/vendor-27928280c18de374783a1388fee5856e.js"
   ],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-11-29 23:48:45 UTC"
+  "last_checked": "2026-12-04 02:35:08 UTC"
  },
  "smart-pickups.prelive.taxify.eu": {
   "url": "https://smart-pickups.prelive.taxify.eu/",
@@ -700,7 +711,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-11-29 23:48:45 UTC"
+  "last_checked": "2026-12-04 02:35:08 UTC"
  },
  "driver-broker.prelive.bolt.eu": {
   "url": "https://driver-broker.prelive.bolt.eu/",
@@ -740,7 +751,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-11-29 23:48:45 UTC"
+  "last_checked": "2026-12-04 02:35:08 UTC"
  },
  "price-review.prelive.taxify.eu": {
   "url": "https://price-review.prelive.taxify.eu/",
@@ -832,7 +843,7 @@
   ],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-11-29 23:48:45 UTC"
+  "last_checked": "2026-12-04 02:35:08 UTC"
  },
  "ukraine-company.prelive.taxify.eu": {
   "url": "https://ukraine-company.prelive.taxify.eu/",
@@ -880,11 +891,11 @@
   "title": "Bolt AI Marketplace",
   "redirect": "",
   "scripts": [
-   "https://aimarketplace.prelive.bolt.eu/versions/108.0.0/assets/index-DHxPbVgX.js"
+   "https://aimarketplace.prelive.bolt.eu/versions/110.0.0/assets/index-Bg1lvJKv.js"
   ],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-11-29 23:48:45 UTC"
+  "last_checked": "2026-12-04 02:35:08 UTC"
  },
  "supportwebform.prelive.bolt.eu": {
   "url": "https://supportwebform.prelive.bolt.eu/",
@@ -892,11 +903,11 @@
   "title": "Support",
   "redirect": "",
   "scripts": [
-   "https://supportwebform.prelive.bolt.eu/assets/index-CIDsH2cZ.js"
+   "https://supportwebform.prelive.bolt.eu/assets/index-BxT4EoMo.js"
   ],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-11-29 23:48:45 UTC"
+  "last_checked": "2026-12-04 02:35:08 UTC"
  },
  "kazakhstan-company.prelive.bolt.eu": {
   "url": "https://kazakhstan-company.prelive.bolt.eu/",
@@ -1066,7 +1077,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-11-29 23:48:45 UTC"
+  "last_checked": "2026-12-04 02:35:08 UTC"
  },
  "dummy.prelive.taxify.eu": {
   "url": "https://dummy.prelive.taxify.eu/",
@@ -1116,7 +1127,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-11-29 23:48:45 UTC"
+  "last_checked": "2026-12-04 02:35:08 UTC"
  },
  "rental-admin.bolt.eu": {
   "url": "https://rental-admin.bolt.eu/",
@@ -1184,12 +1195,12 @@
   "title": "",
   "redirect": "",
   "scripts": [
-   "https://payments.bolt.eu/versions/4.209.0/assets/index-BAj0nU7D.js",
+   "https://payments.bolt.eu/versions/4.210.0/assets/index-Co16W3ai.js",
    "https://static.bolt.eu/applog/2.2.1/applog.js"
   ],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-11-29 23:48:45 UTC"
+  "last_checked": "2026-12-04 02:35:08 UTC"
  },
  "customer-support.prelive.bolt.eu": {
   "url": "https://customer-support.prelive.bolt.eu/",
@@ -1221,7 +1232,7 @@
   ],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-11-29 23:48:45 UTC"
+  "last_checked": "2026-12-04 02:35:08 UTC"
  },
  "africa-company.prelive.bolt.eu": {
   "url": "https://africa-company.prelive.bolt.eu/",
@@ -1264,7 +1275,7 @@
   ],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-11-29 23:48:45 UTC"
+  "last_checked": "2026-12-04 02:35:08 UTC"
  },
  "southafrica-company.prelive.taxify.eu": {
   "url": "https://southafrica-company.prelive.taxify.eu/",
@@ -1402,12 +1413,12 @@
   "title": "Bolt Balance",
   "redirect": "",
   "scripts": [
-   "https://balance.prelive.bolt.eu/versions/1.166.0/assets/index-B59G7_K-.js",
+   "https://balance.prelive.bolt.eu/versions/1.167.0/assets/index-DcMaEES2.js",
    "https://static.bolt.eu/applog/v1/applog.js"
   ],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-11-29 23:48:45 UTC"
+  "last_checked": "2026-12-04 02:35:08 UTC"
  },
  "assets.cms.bolt.eu": {
   "url": "https://assets.cms.bolt.eu/",
@@ -1417,7 +1428,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-11-29 23:48:45 UTC"
+  "last_checked": "2026-12-04 02:35:08 UTC"
  },
  "fleet-owner-portal-broker.prelive.bolt.eu": {
   "url": "https://fleet-owner-portal-broker.prelive.bolt.eu/",
@@ -1459,7 +1470,7 @@
   ],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-11-29 23:48:45 UTC"
+  "last_checked": "2026-12-04 02:35:08 UTC"
  },
  "route-sharing.prelive.bolt.eu": {
   "url": "https://route-sharing.prelive.bolt.eu/",
@@ -1481,7 +1492,7 @@
   ],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-11-29 23:48:45 UTC"
+  "last_checked": "2026-12-04 02:35:08 UTC"
  },
  "prelive.little-think-tank.bolt.eu": {
   "url": "https://prelive.little-think-tank.bolt.eu/",
@@ -1496,7 +1507,7 @@
   ],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-11-29 23:48:45 UTC"
+  "last_checked": "2026-12-04 02:35:08 UTC"
  },
  "tracking.prelive.bolt.eu": {
   "url": "https://tracking.prelive.bolt.eu/",
@@ -1526,7 +1537,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-11-29 23:48:45 UTC"
+  "last_checked": "2026-12-04 02:35:08 UTC"
  },
  "node.prelive.bolt.eu": {
   "url": "https://node.prelive.bolt.eu/",
@@ -1586,7 +1597,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-11-29 23:48:45 UTC"
+  "last_checked": "2026-12-04 02:35:08 UTC"
  },
  "kazakhstan-company.prelive.taxify.eu": {
   "url": "https://kazakhstan-company.prelive.taxify.eu/",
@@ -1629,7 +1640,7 @@
   ],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-11-29 23:48:45 UTC"
+  "last_checked": "2026-12-04 02:35:08 UTC"
  },
  "campaign.prelive.taxify.eu": {
   "url": "https://campaign.prelive.taxify.eu/",
@@ -1729,7 +1740,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-11-29 23:48:45 UTC"
+  "last_checked": "2026-12-04 02:35:08 UTC"
  },
  "support.prelive.bolt.eu": {
   "url": "https://support.prelive.bolt.eu/",
@@ -1757,12 +1768,12 @@
   "title": "",
   "redirect": "",
   "scripts": [
-   "https://payments.prelive.bolt.eu/versions/4.209.0/assets/index-DNsSTS2O.js",
+   "https://payments.prelive.bolt.eu/versions/4.210.0/assets/index-DyaAw_2X.js",
    "https://static.bolt.eu/applog/2.2.1/applog.js"
   ],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-11-29 23:48:45 UTC"
+  "last_checked": "2026-12-04 02:35:08 UTC"
  },
  "driver.prelive.bolt.eu": {
   "url": "https://driver.prelive.bolt.eu/",
@@ -1779,7 +1790,7 @@
   ],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-11-29 23:48:45 UTC"
+  "last_checked": "2026-12-04 02:35:08 UTC"
  },
  "wms-testing.prelive.bolt.eu": {
   "url": "https://wms-testing.prelive.bolt.eu/",
@@ -1809,7 +1820,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-11-29 23:48:45 UTC"
+  "last_checked": "2026-12-04 02:35:08 UTC"
  },
  "m-prelive-bolt-eu.applog.prelive.bolt.eu": {
   "url": "https://m-prelive-bolt-eu.applog.prelive.bolt.eu/",
@@ -1899,7 +1910,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-11-29 23:48:45 UTC"
+  "last_checked": "2026-12-04 02:35:08 UTC"
  },
  "ghana-admin.prelive.bolt.eu": {
   "url": "https://ghana-admin.prelive.bolt.eu/",
@@ -1967,11 +1978,11 @@
   "title": "React App - IAM",
   "redirect": "",
   "scripts": [
-   "https://prelive.iam.bolt.eu/versions/33.0.0/static/js/index-DpHk9ZJK.js"
+   "https://prelive.iam.bolt.eu/versions/34.0.0/static/js/index-UsmvBNwT.js"
   ],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-11-29 23:48:45 UTC"
+  "last_checked": "2026-12-04 02:35:08 UTC"
  },
  "incident-reporting.prelive.bolt.eu": {
   "url": "https://incident-reporting.prelive.bolt.eu/",
@@ -1999,13 +2010,13 @@
   "title": "Bolt | Bolt for Business",
   "redirect": "",
   "scripts": [
-   "https://work-profile.prelive.bolt.eu/current/assets/chunk.792ad32341407477b836.js",
    "https://work-profile.prelive.bolt.eu/current/assets/chunk.859bd803076d862730e0.js",
+   "https://work-profile.prelive.bolt.eu/current/assets/chunk.b5205c3c0dd992be920a.js",
    "https://work-profile.prelive.bolt.eu/current/assets/vendor.45d3eccf287015aa8f2f08d88358d31e.js"
   ],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-11-29 23:48:45 UTC"
+  "last_checked": "2026-12-04 02:35:08 UTC"
  },
  "targeting.prelive.taxify.eu": {
   "url": "https://targeting.prelive.taxify.eu/",
@@ -2053,12 +2064,12 @@
   "title": "Bolt Travel Checkout",
   "redirect": "",
   "scripts": [
-   "https://travel-checkout.prelive.bolt.eu/versions/2.0.0/assets/index-vbaknARx.js",
-   "https://travel-checkout.prelive.bolt.eu/versions/2.0.0/assets/rolldown-runtime-WkwZ5CU-.js"
+   "https://travel-checkout.prelive.bolt.eu/versions/3.0.0/assets/index-D3T6gJmh.js",
+   "https://travel-checkout.prelive.bolt.eu/versions/3.0.0/assets/rolldown-runtime-WkwZ5CU-.js"
   ],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-11-29 23:48:45 UTC"
+  "last_checked": "2026-12-04 02:35:08 UTC"
  },
  "help.prelive.bolt.eu": {
   "url": "https://help.prelive.bolt.eu/",
@@ -2066,12 +2077,12 @@
   "title": "Support",
   "redirect": "",
   "scripts": [
-   "https://help.prelive.bolt.eu/versions/1.148.0/static/js/6115.76ae529e.js",
-   "https://help.prelive.bolt.eu/versions/1.148.0/static/js/main.ebfc6f0b.js"
+   "https://help.prelive.bolt.eu/versions/1.157.0/static/js/6115.2326b3a5.js",
+   "https://help.prelive.bolt.eu/versions/1.157.0/static/js/main.0db2ef46.js"
   ],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-11-29 23:48:45 UTC"
+  "last_checked": "2026-12-04 02:35:08 UTC"
  },
  "courier-app.applog.prelive.bolt.eu": {
   "url": "https://courier-app.applog.prelive.bolt.eu/",
@@ -2134,7 +2145,7 @@
   ],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-11-29 23:48:45 UTC"
+  "last_checked": "2026-12-04 02:35:08 UTC"
  },
  "eater-broker.prelive.bolt.eu": {
   "url": "https://eater-broker.prelive.bolt.eu/",
@@ -2152,14 +2163,14 @@
   "title": "",
   "redirect": "",
   "scripts": [
-   "https://foodpartner.bolt.eu/app/11.1733.0/app.js",
-   "https://foodpartner.bolt.eu/app/11.1733.0/lattice.js",
-   "https://foodpartner.bolt.eu/app/11.1733.0/vendor-bolt.js",
-   "https://foodpartner.bolt.eu/app/11.1733.0/vendor.js"
+   "https://foodpartner.bolt.eu/app/11.1774.0/app.js",
+   "https://foodpartner.bolt.eu/app/11.1774.0/lattice.js",
+   "https://foodpartner.bolt.eu/app/11.1774.0/vendor-bolt.js",
+   "https://foodpartner.bolt.eu/app/11.1774.0/vendor.js"
   ],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-11-29 23:48:45 UTC"
+  "last_checked": "2026-12-04 02:35:08 UTC"
  },
  "fleet-auth.prelive.bolt.eu": {
   "url": "https://fleet-auth.prelive.bolt.eu/",
@@ -2210,7 +2221,7 @@
   ],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-11-29 23:48:45 UTC"
+  "last_checked": "2026-12-04 02:35:08 UTC"
  },
  "m-prelive-bolt-eu.applog.bolt.eu": {
   "url": "https://m-prelive-bolt-eu.applog.bolt.eu/",
@@ -2228,11 +2239,11 @@
   "title": "Bolt developer portal",
   "redirect": "",
   "scripts": [
-   "https://developer.bolt.eu/versions/120.0.0/static/js/main.fd5b78f4.js"
+   "https://developer.bolt.eu/versions/122.0.0/static/js/main.fbea1005.js"
   ],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-11-29 23:48:45 UTC"
+  "last_checked": "2026-12-04 02:35:08 UTC"
  },
  "admin-panel-bolt-eu.applog.prelive.bolt.eu": {
   "url": "https://admin-panel-bolt-eu.applog.prelive.bolt.eu/",
@@ -2412,7 +2423,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-11-29 23:48:45 UTC"
+  "last_checked": "2026-12-04 02:35:08 UTC"
  },
  "user.prelive.taxify.eu": {
   "url": "https://user.prelive.taxify.eu/",
@@ -2432,7 +2443,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-11-29 23:48:45 UTC"
+  "last_checked": "2026-12-04 02:35:08 UTC"
  },
  "westasia-company.prelive.taxify.eu": {
   "url": "https://westasia-company.prelive.taxify.eu/",
@@ -2480,15 +2491,15 @@
   "title": "undefined",
   "redirect": "",
   "scripts": [
-   "https://ridebooker.prelive.bolt.eu/current/assets/chunk.199.c9474692fe28f9d33015.js",
-   "https://ridebooker.prelive.bolt.eu/current/assets/chunk.3524.23a281c6c8c9a13b948a.js",
+   "https://ridebooker.prelive.bolt.eu/current/assets/chunk.1645.904975ee3fbdc9ed7588.js",
+   "https://ridebooker.prelive.bolt.eu/current/assets/chunk.3524.f683c89ee9064d98aafb.js",
    "https://ridebooker.prelive.bolt.eu/current/assets/chunk.3669.dba9388a2df7e9345328.js",
-   "https://ridebooker.prelive.bolt.eu/current/assets/reseller-app-c799acef298c1b1c978b2ba3296adee5.js",
+   "https://ridebooker.prelive.bolt.eu/current/assets/reseller-app-1aaa1dd8961314bf9662ee32dae6aa3b.js",
    "https://ridebooker.prelive.bolt.eu/current/assets/vendor-e3ccfc8d547388b0d88e640170b598ed.js"
   ],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-11-29 23:48:45 UTC"
+  "last_checked": "2026-12-04 02:35:08 UTC"
  },
  "australia-admin.taxify.eu": {
   "url": "https://australia-admin.taxify.eu/",
@@ -2636,11 +2647,11 @@
   "title": "Card",
   "redirect": "",
   "scripts": [
-   "https://card.prelive.bolt.eu/versions/71.0.0/assets/index-Bx-NvRxZ.js"
+   "https://card.prelive.bolt.eu/versions/72.0.0-rc.codex_temp_transaction_item_examples/assets/index-kS7sT-wh.js"
   ],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-11-29 23:48:45 UTC"
+  "last_checked": "2026-12-04 02:35:08 UTC"
  },
  "loyalty.prelive.bolt.eu": {
   "url": "https://loyalty.prelive.bolt.eu/",
@@ -2652,7 +2663,7 @@
   ],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-11-29 23:48:45 UTC"
+  "last_checked": "2026-12-04 02:35:08 UTC"
  },
  "delivery-eater-broker.prelive.bolt.eu": {
   "url": "https://delivery-eater-broker.prelive.bolt.eu/",
@@ -2752,7 +2763,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-11-29 23:48:45 UTC"
+  "last_checked": "2026-12-04 02:35:08 UTC"
  },
  "driver.applog.prelive.bolt.eu": {
   "url": "https://driver.applog.prelive.bolt.eu/",
@@ -2940,11 +2951,11 @@
   "title": "Support",
   "redirect": "",
   "scripts": [
-   "https://supportwidget.prelive.bolt.eu/assets/index-DQqdqrLS.js"
+   "https://supportwidget.prelive.bolt.eu/assets/index-qDV4_KTn.js"
   ],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-11-29 23:48:45 UTC"
+  "last_checked": "2026-12-04 02:35:08 UTC"
  },
  "westeu-rental.bolt.eu": {
   "url": "https://westeu-rental.bolt.eu/",
@@ -3026,7 +3037,7 @@
   ],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-11-29 23:48:45 UTC"
+  "last_checked": "2026-12-04 02:35:08 UTC"
  },
  "balance-bolt-eu.applog.bolt.eu": {
   "url": "https://balance-bolt-eu.applog.bolt.eu/",
@@ -3147,39 +3158,39 @@
   "title": "Explore Bolt services | The all-in-one mobility app | Bolt",
   "redirect": "https://sandbox.bolt.eu/en/",
   "scripts": [
-   "https://assets.homepage.prelive.bolt.eu/WEB-12122-uk-pension-pdf-8366/_next/static/chunks/16237-31f5fb60f83c78c7.js",
-   "https://assets.homepage.prelive.bolt.eu/WEB-12122-uk-pension-pdf-8366/_next/static/chunks/17315-31cfd6e4b9658223.js",
-   "https://assets.homepage.prelive.bolt.eu/WEB-12122-uk-pension-pdf-8366/_next/static/chunks/18764-8e77606a08110e50.js",
-   "https://assets.homepage.prelive.bolt.eu/WEB-12122-uk-pension-pdf-8366/_next/static/chunks/23410-fc24be66f1eae9b8.js",
-   "https://assets.homepage.prelive.bolt.eu/WEB-12122-uk-pension-pdf-8366/_next/static/chunks/33418-45f3cfd67edafaf5.js",
-   "https://assets.homepage.prelive.bolt.eu/WEB-12122-uk-pension-pdf-8366/_next/static/chunks/38409-12faba60239bb736.js",
-   "https://assets.homepage.prelive.bolt.eu/WEB-12122-uk-pension-pdf-8366/_next/static/chunks/40cc5bbc-b53177f91e04d9eb.js",
-   "https://assets.homepage.prelive.bolt.eu/WEB-12122-uk-pension-pdf-8366/_next/static/chunks/45104-8d1d90c1f00ccc43.js",
-   "https://assets.homepage.prelive.bolt.eu/WEB-12122-uk-pension-pdf-8366/_next/static/chunks/45757-0dba055794ba525a.js",
-   "https://assets.homepage.prelive.bolt.eu/WEB-12122-uk-pension-pdf-8366/_next/static/chunks/51157-00b78888578d6ff2.js",
-   "https://assets.homepage.prelive.bolt.eu/WEB-12122-uk-pension-pdf-8366/_next/static/chunks/51351-8f551b8f54ee5451.js",
-   "https://assets.homepage.prelive.bolt.eu/WEB-12122-uk-pension-pdf-8366/_next/static/chunks/51678-3f6c1316e33cae24.js",
-   "https://assets.homepage.prelive.bolt.eu/WEB-12122-uk-pension-pdf-8366/_next/static/chunks/63419-92e2896fae56c98e.js",
-   "https://assets.homepage.prelive.bolt.eu/WEB-12122-uk-pension-pdf-8366/_next/static/chunks/67806-88d2eacbd6329e33.js",
-   "https://assets.homepage.prelive.bolt.eu/WEB-12122-uk-pension-pdf-8366/_next/static/chunks/7058-332a95bfb817fa57.js",
-   "https://assets.homepage.prelive.bolt.eu/WEB-12122-uk-pension-pdf-8366/_next/static/chunks/87929-1db8cf6507993acb.js",
-   "https://assets.homepage.prelive.bolt.eu/WEB-12122-uk-pension-pdf-8366/_next/static/chunks/88359-308e25267a5c89d2.js",
-   "https://assets.homepage.prelive.bolt.eu/WEB-12122-uk-pension-pdf-8366/_next/static/chunks/89886-789712be218d946f.js",
-   "https://assets.homepage.prelive.bolt.eu/WEB-12122-uk-pension-pdf-8366/_next/static/chunks/9560-303aefa5bf6f5288.js",
-   "https://assets.homepage.prelive.bolt.eu/WEB-12122-uk-pension-pdf-8366/_next/static/chunks/96949-c1d34b0f51e8a981.js",
-   "https://assets.homepage.prelive.bolt.eu/WEB-12122-uk-pension-pdf-8366/_next/static/chunks/98872-5cdd07cbc2175775.js",
-   "https://assets.homepage.prelive.bolt.eu/WEB-12122-uk-pension-pdf-8366/_next/static/chunks/app/%5Blang%5D/(default)/layout-49bac76248f8802e.js",
-   "https://assets.homepage.prelive.bolt.eu/WEB-12122-uk-pension-pdf-8366/_next/static/chunks/app/%5Blang%5D/(default)/page-7c9b48b0683ed54d.js",
-   "https://assets.homepage.prelive.bolt.eu/WEB-12122-uk-pension-pdf-8366/_next/static/chunks/app/%5Blang%5D/(plain)/layout-99c89cdacded6937.js",
-   "https://assets.homepage.prelive.bolt.eu/WEB-12122-uk-pension-pdf-8366/_next/static/chunks/app/error-6b88a5e8ade0dfab.js",
-   "https://assets.homepage.prelive.bolt.eu/WEB-12122-uk-pension-pdf-8366/_next/static/chunks/app/global-error-6557d48fb5967264.js",
-   "https://assets.homepage.prelive.bolt.eu/WEB-12122-uk-pension-pdf-8366/_next/static/chunks/cbfddaed-887be84b6f2ae682.js",
-   "https://assets.homepage.prelive.bolt.eu/WEB-12122-uk-pension-pdf-8366/_next/static/chunks/main-app-2c3d9ba6164579f9.js",
-   "https://assets.homepage.prelive.bolt.eu/WEB-12122-uk-pension-pdf-8366/_next/static/chunks/webpack-591706f9940361a6.js"
+   "https://assets.homepage.prelive.bolt.eu/feature-WEB-12111-cms-api-client-1-46-8458/_next/static/chunks/17315-31cfd6e4b9658223.js",
+   "https://assets.homepage.prelive.bolt.eu/feature-WEB-12111-cms-api-client-1-46-8458/_next/static/chunks/18764-8e77606a08110e50.js",
+   "https://assets.homepage.prelive.bolt.eu/feature-WEB-12111-cms-api-client-1-46-8458/_next/static/chunks/23410-a7820c6dec9285b9.js",
+   "https://assets.homepage.prelive.bolt.eu/feature-WEB-12111-cms-api-client-1-46-8458/_next/static/chunks/33418-45f3cfd67edafaf5.js",
+   "https://assets.homepage.prelive.bolt.eu/feature-WEB-12111-cms-api-client-1-46-8458/_next/static/chunks/38409-12faba60239bb736.js",
+   "https://assets.homepage.prelive.bolt.eu/feature-WEB-12111-cms-api-client-1-46-8458/_next/static/chunks/40cc5bbc-b53177f91e04d9eb.js",
+   "https://assets.homepage.prelive.bolt.eu/feature-WEB-12111-cms-api-client-1-46-8458/_next/static/chunks/45104-87c3c6b67cd7f809.js",
+   "https://assets.homepage.prelive.bolt.eu/feature-WEB-12111-cms-api-client-1-46-8458/_next/static/chunks/45757-0dba055794ba525a.js",
+   "https://assets.homepage.prelive.bolt.eu/feature-WEB-12111-cms-api-client-1-46-8458/_next/static/chunks/51157-00b78888578d6ff2.js",
+   "https://assets.homepage.prelive.bolt.eu/feature-WEB-12111-cms-api-client-1-46-8458/_next/static/chunks/51351-f6f238b1c1ae3f73.js",
+   "https://assets.homepage.prelive.bolt.eu/feature-WEB-12111-cms-api-client-1-46-8458/_next/static/chunks/51678-e13e725604efd889.js",
+   "https://assets.homepage.prelive.bolt.eu/feature-WEB-12111-cms-api-client-1-46-8458/_next/static/chunks/63419-92e2896fae56c98e.js",
+   "https://assets.homepage.prelive.bolt.eu/feature-WEB-12111-cms-api-client-1-46-8458/_next/static/chunks/67806-88d2eacbd6329e33.js",
+   "https://assets.homepage.prelive.bolt.eu/feature-WEB-12111-cms-api-client-1-46-8458/_next/static/chunks/7058-332a95bfb817fa57.js",
+   "https://assets.homepage.prelive.bolt.eu/feature-WEB-12111-cms-api-client-1-46-8458/_next/static/chunks/87929-1db8cf6507993acb.js",
+   "https://assets.homepage.prelive.bolt.eu/feature-WEB-12111-cms-api-client-1-46-8458/_next/static/chunks/88359-308e25267a5c89d2.js",
+   "https://assets.homepage.prelive.bolt.eu/feature-WEB-12111-cms-api-client-1-46-8458/_next/static/chunks/89886-f509421687247bae.js",
+   "https://assets.homepage.prelive.bolt.eu/feature-WEB-12111-cms-api-client-1-46-8458/_next/static/chunks/93645-993745f08a681e51.js",
+   "https://assets.homepage.prelive.bolt.eu/feature-WEB-12111-cms-api-client-1-46-8458/_next/static/chunks/9560-303aefa5bf6f5288.js",
+   "https://assets.homepage.prelive.bolt.eu/feature-WEB-12111-cms-api-client-1-46-8458/_next/static/chunks/96949-c1d34b0f51e8a981.js",
+   "https://assets.homepage.prelive.bolt.eu/feature-WEB-12111-cms-api-client-1-46-8458/_next/static/chunks/98872-5cdd07cbc2175775.js",
+   "https://assets.homepage.prelive.bolt.eu/feature-WEB-12111-cms-api-client-1-46-8458/_next/static/chunks/app/%5Blang%5D/(default)/layout-8c1847240cd32447.js",
+   "https://assets.homepage.prelive.bolt.eu/feature-WEB-12111-cms-api-client-1-46-8458/_next/static/chunks/app/%5Blang%5D/(default)/page-983fe4e55fd8dd0a.js",
+   "https://assets.homepage.prelive.bolt.eu/feature-WEB-12111-cms-api-client-1-46-8458/_next/static/chunks/app/%5Blang%5D/(plain)/layout-878374d77feaadfb.js",
+   "https://assets.homepage.prelive.bolt.eu/feature-WEB-12111-cms-api-client-1-46-8458/_next/static/chunks/app/error-db18920024684427.js",
+   "https://assets.homepage.prelive.bolt.eu/feature-WEB-12111-cms-api-client-1-46-8458/_next/static/chunks/app/global-error-931fda3a2ced9afe.js",
+   "https://assets.homepage.prelive.bolt.eu/feature-WEB-12111-cms-api-client-1-46-8458/_next/static/chunks/cbfddaed-887be84b6f2ae682.js",
+   "https://assets.homepage.prelive.bolt.eu/feature-WEB-12111-cms-api-client-1-46-8458/_next/static/chunks/main-app-1c965324a3f6c282.js",
+   "https://assets.homepage.prelive.bolt.eu/feature-WEB-12111-cms-api-client-1-46-8458/_next/static/chunks/webpack-2f685435be710ca7.js"
   ],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-11-29 23:48:45 UTC"
+  "last_checked": "2026-12-04 02:35:08 UTC"
  },
  "badger.bolt.eu": {
   "url": "https://badger.bolt.eu/",
@@ -4401,5 +4412,1100 @@
   "catchall": true,
   "interesting": false,
   "last_checked": "2026-11-29 23:47:53 UTC"
+ },
+ "russia-company.taxify.eu": {
+  "url": "https://russia-company.taxify.eu/",
+  "http_status": 404,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-04 02:33:56 UTC"
+ },
+ "user-billing-profile.taxify.eu": {
+  "url": "https://user-billing-profile.taxify.eu/",
+  "http_status": 404,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-04 02:33:56 UTC"
+ },
+ "for.ws.bolt.eu": {
+  "url": "https://for.ws.bolt.eu/",
+  "http_status": 404,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-04 02:33:56 UTC"
+ },
+ "translation.bolt.eu": {
+  "url": "https://translation.bolt.eu/",
+  "http_status": 404,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-04 02:33:56 UTC"
+ },
+ "wildcard.ws.bolt.eu": {
+  "url": "https://wildcard.ws.bolt.eu/",
+  "http_status": 404,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-04 02:33:56 UTC"
+ },
+ "rental-uploader.taxify.eu": {
+  "url": "https://rental-uploader.taxify.eu/",
+  "http_status": 404,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-04 02:33:56 UTC"
+ },
+ "customer-support.taxify.eu": {
+  "url": "https://customer-support.taxify.eu/",
+  "http_status": 404,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-04 02:33:56 UTC"
+ },
+ "russia-company.bolt.eu": {
+  "url": "https://russia-company.bolt.eu/",
+  "http_status": 404,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-04 02:33:56 UTC"
+ },
+ "blog.bolt.eu": {
+  "url": "https://blog.bolt.eu/",
+  "http_status": 301,
+  "title": "",
+  "redirect": "https://bolt.eu/blog/",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-04 02:33:56 UTC"
+ },
+ "mds.bolt.eu": {
+  "url": "https://mds.bolt.eu/",
+  "http_status": 404,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-04 02:33:56 UTC"
+ },
+ "easteurope-rental.bolt.eu": {
+  "url": "https://easteurope-rental.bolt.eu/",
+  "http_status": 404,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-04 02:33:56 UTC"
+ },
+ "location-suggestions.bolt.eu": {
+  "url": "https://location-suggestions.bolt.eu/",
+  "http_status": 404,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-04 02:33:56 UTC"
+ },
+ "targeting.bolt.eu": {
+  "url": "https://targeting.bolt.eu/",
+  "http_status": 404,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-04 02:33:56 UTC"
+ },
+ "driverx-mqtt-broker.ws.bolt.eu": {
+  "url": "https://driverx-mqtt-broker.ws.bolt.eu/",
+  "http_status": 404,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-04 02:33:56 UTC"
+ },
+ "tracking.bolt.eu": {
+  "url": "https://tracking.bolt.eu/",
+  "http_status": 400,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-04 02:33:56 UTC"
+ },
+ "kenya-company.bolt.eu": {
+  "url": "https://kenya-company.bolt.eu/",
+  "http_status": 404,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-04 02:33:56 UTC"
+ },
+ "careers.bolt.eu": {
+  "url": "https://careers.bolt.eu/",
+  "http_status": 301,
+  "title": "",
+  "redirect": "https://bolt.eu/en/careers/",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-04 02:33:56 UTC"
+ },
+ "ridebooker-bolt-eu.applog.bolt.eu": {
+  "url": "https://ridebooker-bolt-eu.applog.bolt.eu/",
+  "http_status": 404,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-04 02:33:56 UTC"
+ },
+ "nigeria-company.bolt.eu": {
+  "url": "https://nigeria-company.bolt.eu/",
+  "http_status": 404,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-04 02:33:56 UTC"
+ },
+ "signup.bolt.eu": {
+  "url": "https://signup.bolt.eu/",
+  "http_status": 200,
+  "title": "Bolt Driver Signup",
+  "redirect": "",
+  "scripts": [
+   "https://signup.bolt.eu/driver/index.379fad7f.js",
+   "https://signup.bolt.eu/driver/index.f8b92def.js",
+   "https://signup.bolt.eu/driver/index.runtime.859068d3.js",
+   "https://signup.bolt.eu/driver/index.runtime.f6b725c3.js"
+  ],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-04 02:33:56 UTC"
+ },
+ "courier.bolt.eu": {
+  "url": "https://courier.bolt.eu/",
+  "http_status": 200,
+  "title": "Courier Portal",
+  "redirect": "",
+  "scripts": [
+   "https://courier.bolt.eu/versions/69.0.0/static/js/main.27094d99.js"
+  ],
+  "catchall": true,
+  "interesting": false,
+  "last_checked": "2026-12-04 02:33:56 UTC"
+ },
+ "registry.bolt.eu": {
+  "url": "https://registry.bolt.eu/",
+  "http_status": 200,
+  "title": "JFrog",
+  "redirect": "",
+  "scripts": [
+   "https://registry.bolt.eu/ui/externals/jfrog-ui-essentials/dist/jfrog-ui-essentials.umd.min.js",
+   "https://registry.bolt.eu/ui/externals/single-spa/lib/umd/single-spa.min.js",
+   "https://registry.bolt.eu/ui/externals/systemjs/dist/extras/amd.min.js",
+   "https://registry.bolt.eu/ui/externals/systemjs/dist/extras/named-exports.min.js",
+   "https://registry.bolt.eu/ui/externals/systemjs/dist/system.min.js",
+   "https://registry.bolt.eu/ui/externals/vue-router/dist/vue-router.min.js",
+   "https://registry.bolt.eu/ui/externals/vue/dist/vue.min.js",
+   "https://registry.bolt.eu/ui/js/app.c3442198.js",
+   "https://registry.bolt.eu/ui/js/chunk-vendors.39383f38.js",
+   "https://registry.bolt.eu/ui/js/preloader.b7736ed7.js"
+  ],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-04 02:33:56 UTC"
+ },
+ "work-profile.bolt.eu": {
+  "url": "https://work-profile.bolt.eu/",
+  "http_status": 200,
+  "title": "Bolt | Bolt for Business",
+  "redirect": "",
+  "scripts": [
+   "https://work-profile.bolt.eu/current/assets/chunk.0c92990d50fb29c8120b.js",
+   "https://work-profile.bolt.eu/current/assets/chunk.0d82f3a9acb0f9252718.js",
+   "https://work-profile.bolt.eu/current/assets/vendor.45d3eccf287015aa8f2f08d88358d31e.js"
+  ],
+  "catchall": true,
+  "interesting": false,
+  "last_checked": "2026-12-04 02:33:56 UTC"
+ },
+ "travel-checkout.bolt.eu": {
+  "url": "https://travel-checkout.bolt.eu/",
+  "http_status": 200,
+  "title": "Bolt Travel Checkout",
+  "redirect": "",
+  "scripts": [
+   "https://travel-checkout.bolt.eu/versions/3.0.0/assets/index-CzKOLg4T.js",
+   "https://travel-checkout.bolt.eu/versions/3.0.0/assets/rolldown-runtime-WkwZ5CU-.js"
+  ],
+  "catchall": true,
+  "interesting": false,
+  "last_checked": "2026-12-04 02:33:56 UTC"
+ },
+ "tracking.ib56154.uk.bolt.eu": {
+  "url": "https://tracking.ib56154.uk.bolt.eu/",
+  "http_status": 503,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-04 02:33:56 UTC"
+ },
+ "kazakhstan-company.bolt.eu": {
+  "url": "https://kazakhstan-company.bolt.eu/",
+  "http_status": 404,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-04 02:33:56 UTC"
+ },
+ "trip-package.bolt.eu": {
+  "url": "https://trip-package.bolt.eu/",
+  "http_status": 200,
+  "title": "",
+  "redirect": "",
+  "scripts": [
+   "https://trip-package.bolt.eu/versions/2.10.0/assets/-auth-CWG6aYkj.js",
+   "https://trip-package.bolt.eu/versions/2.10.0/assets/HttpErrorUtils-CSFtwC7X.js",
+   "https://trip-package.bolt.eu/versions/2.10.0/assets/Match-CHIP1RLe.js",
+   "https://trip-package.bolt.eu/versions/2.10.0/assets/QueryErrorResetBoundary-M5cPd2Nu.js",
+   "https://trip-package.bolt.eu/versions/2.10.0/assets/ResponsiveImage-D2-otcW-.js",
+   "https://trip-package.bolt.eu/versions/2.10.0/assets/RouteLoadingState-DoQUV3l6.js",
+   "https://trip-package.bolt.eu/versions/2.10.0/assets/RouteRetryableErrorState-BlgxGAsR.js",
+   "https://trip-package.bolt.eu/versions/2.10.0/assets/_authenticated-D4CCb2s1.js",
+   "https://trip-package.bolt.eu/versions/2.10.0/assets/atom-CvnMz8xc.js",
+   "https://trip-package.bolt.eu/versions/2.10.0/assets/available-routes-LF1x1mfw.js",
+   "https://trip-package.bolt.eu/versions/2.10.0/assets/buildMatchPatternFn-BMQn6BaI.js",
+   "https://trip-package.bolt.eu/versions/2.10.0/assets/committed-route-BfmoPBqB.js",
+   "https://trip-package.bolt.eu/versions/2.10.0/assets/compiler-runtime-rz4OYJUX.js",
+   "https://trip-package.bolt.eu/versions/2.10.0/assets/context-9v3vQ-4Q.js",
+   "https://trip-package.bolt.eu/versions/2.10.0/assets/dist-DBN2aAgP.js",
+   "https://trip-package.bolt.eu/versions/2.10.0/assets/env-BY2VFwi4.js",
+   "https://trip-package.bolt.eu/versions/2.10.0/assets/index-ChqW9m1E.js",
+   "https://trip-package.bolt.eu/versions/2.10.0/assets/match-ylFGrCxk.js",
+   "https://trip-package.bolt.eu/versions/2.10.0/assets/mixpanel-DCIfubr7.js",
+   "https://trip-package.bolt.eu/versions/2.10.0/assets/preload-helper-BS2pCQps.js",
+   "https://trip-package.bolt.eu/versions/2.10.0/assets/queries-BC3A74PA.js",
+   "https://trip-package.bolt.eu/versions/2.10.0/assets/queries-CCREiPdc.js",
+   "https://trip-package.bolt.eu/versions/2.10.0/assets/query-DSYYtlZo.js",
+   "https://trip-package.bolt.eu/versions/2.10.0/assets/queryOptions-bFqXYFrH.js",
+   "https://trip-package.bolt.eu/versions/2.10.0/assets/react-intl-DBWLqC3g.js",
+   "https://trip-package.bolt.eu/versions/2.10.0/assets/react-mL7vN4Ti.js",
+   "https://trip-package.bolt.eu/versions/2.10.0/assets/redirect-BUrwze8h.js",
+   "https://trip-package.bolt.eu/versions/2.10.0/assets/rolldown-runtime-CZ5-fR42.js",
+   "https://trip-package.bolt.eu/versions/2.10.0/assets/school-training--fDUZRuA.js",
+   "https://trip-package.bolt.eu/versions/2.10.0/assets/tokenStorage-DXnpm3ud.js"
+  ],
+  "catchall": true,
+  "interesting": false,
+  "last_checked": "2026-12-04 02:33:56 UTC"
+ },
+ "node.bolt.eu": {
+  "url": "https://node.bolt.eu/",
+  "http_status": 403,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-04 02:33:56 UTC"
+ },
+ "business-invoice.taxify.eu": {
+  "url": "https://business-invoice.taxify.eu/",
+  "http_status": 404,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-04 02:33:56 UTC"
+ },
+ "wms.bolt.eu": {
+  "url": "https://wms.bolt.eu/",
+  "http_status": 200,
+  "title": "Bolt Market Store Hub",
+  "redirect": "",
+  "scripts": [
+   "https://static.bolt.eu/applog/v1/applog.js",
+   "https://wms.bolt.eu/versions/4.93.0/static/AccessDeniedScreen-DFbwR81k.js",
+   "https://wms.bolt.eu/versions/4.93.0/static/TopBar-BgOFPaNF.js",
+   "https://wms.bolt.eu/versions/4.93.0/static/index-CQuuv794.js",
+   "https://wms.bolt.eu/versions/4.93.0/static/useIsSessionEnded-DQI35_gW.js",
+   "https://wms.bolt.eu/versions/4.93.0/static/useT-DeBN__3C.js"
+  ],
+  "catchall": true,
+  "interesting": false,
+  "last_checked": "2026-12-04 02:33:56 UTC"
+ },
+ "club.bolt.eu": {
+  "url": "https://club.bolt.eu/",
+  "http_status": 301,
+  "title": "",
+  "redirect": "http://bolt.eu/fr-fr/driver/club/",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-04 02:33:56 UTC"
+ },
+ "rental-search.taxify.eu": {
+  "url": "https://rental-search.taxify.eu/",
+  "http_status": 404,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-04 02:33:56 UTC"
+ },
+ "get.business.bolt.eu": {
+  "url": "https://get.business.bolt.eu/",
+  "http_status": 404,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-04 02:33:56 UTC"
+ },
+ "button.bolt.eu": {
+  "url": "https://button.bolt.eu/",
+  "http_status": 301,
+  "title": "",
+  "redirect": "https://ridebooker.bolt.eu/?source=buttonv1",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-04 02:33:56 UTC"
+ },
+ "ambassador.bolt.eu": {
+  "url": "https://ambassador.bolt.eu/",
+  "http_status": 301,
+  "title": "",
+  "redirect": "https://bolt.eu/en/blog/",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-04 02:33:56 UTC"
+ },
+ "global-rental.bolt.eu": {
+  "url": "https://global-rental.bolt.eu/",
+  "http_status": 404,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-04 02:33:56 UTC"
+ },
+ "domain.ws.bolt.eu": {
+  "url": "https://domain.ws.bolt.eu/",
+  "http_status": 404,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-04 02:33:56 UTC"
+ },
+ "firmware.bolt.eu": {
+  "url": "https://firmware.bolt.eu/",
+  "http_status": 404,
+  "title": "404 Not Found",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-04 02:33:56 UTC"
+ },
+ "geo.bolt.eu": {
+  "url": "https://geo.bolt.eu/",
+  "http_status": 404,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-04 02:33:56 UTC"
+ },
+ "rider-njsc-brokerk.ws.bolt.eu": {
+  "url": "https://rider-njsc-brokerk.ws.bolt.eu/",
+  "http_status": 404,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-04 02:33:56 UTC"
+ },
+ "fleet-documentss.ws.bolt.eu": {
+  "url": "https://fleet-documentss.ws.bolt.eu/",
+  "http_status": 404,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-04 02:33:56 UTC"
+ },
+ "invoice.bolt.eu": {
+  "url": "https://invoice.bolt.eu/",
+  "http_status": 404,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-04 02:33:56 UTC"
+ },
+ "ride.bolt.eu": {
+  "url": "https://ride.bolt.eu/",
+  "http_status": 200,
+  "title": "Bolt - View ride status",
+  "redirect": "",
+  "scripts": [
+   "https://ride.bolt.eu/index.06cb89ed.js"
+  ],
+  "catchall": true,
+  "interesting": false,
+  "last_checked": "2026-12-04 02:33:56 UTC"
+ },
+ "link.bolt.eu": {
+  "url": "http://link.bolt.eu/",
+  "http_status": 404,
+  "title": "404 Not Found",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-04 02:33:56 UTC"
+ },
+ "price-review.bolt.eu": {
+  "url": "https://price-review.bolt.eu/",
+  "http_status": 404,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-04 02:33:56 UTC"
+ },
+ "tallinn-company.taxify.eu": {
+  "url": "https://tallinn-company.taxify.eu/",
+  "http_status": 404,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-04 02:33:56 UTC"
+ },
+ "southafrica-company.bolt.eu": {
+  "url": "https://southafrica-company.bolt.eu/",
+  "http_status": 404,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-04 02:33:56 UTC"
+ },
+ "www.drivers.bolt.eu": {
+  "url": "https://www.drivers.bolt.eu/",
+  "http_status": 302,
+  "title": "",
+  "redirect": "https://partners.bolt.eu/",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-04 02:33:56 UTC"
+ },
+ "event.bolt.eu": {
+  "url": "https://event.bolt.eu/",
+  "http_status": 404,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-04 02:33:56 UTC"
+ },
+ "static.bolt.eu": {
+  "url": "https://static.bolt.eu/",
+  "http_status": 403,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-04 02:33:56 UTC"
+ },
+ "drivers.taxify.eu": {
+  "url": "https://drivers.taxify.eu/",
+  "http_status": 525,
+  "title": "taxify.eu | 525: SSL handshake failed",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-04 02:33:56 UTC"
+ },
+ "images.bolt.eu": {
+  "url": "https://images.bolt.eu/",
+  "http_status": 403,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-04 02:33:56 UTC"
+ },
+ "rental-user.bolt.eu": {
+  "url": "https://rental-user.bolt.eu/",
+  "http_status": 404,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-04 02:33:56 UTC"
+ },
+ "claim.bolt.eu": {
+  "url": "https://claim.bolt.eu/",
+  "http_status": 404,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-04 02:33:56 UTC"
+ },
+ "images.loyality.bolt.eu": {
+  "url": "https://images.loyality.bolt.eu/",
+  "http_status": 403,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-04 02:33:56 UTC"
+ },
+ "applog.bolt.eu": {
+  "url": "https://applog.bolt.eu/",
+  "http_status": 404,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-04 02:33:56 UTC"
+ },
+ "azerbaijan-company.bolt.eu": {
+  "url": "https://azerbaijan-company.bolt.eu/",
+  "http_status": 404,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-04 02:33:56 UTC"
+ },
+ "assets.cities-and-airports.bolt.eu": {
+  "url": "https://assets.cities-and-airports.bolt.eu/",
+  "http_status": 403,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-04 02:33:56 UTC"
+ },
+ "support.taxify.eu": {
+  "url": "https://support.taxify.eu/",
+  "http_status": 301,
+  "title": "",
+  "redirect": "https://bolt.eu/en/support/",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-04 02:33:56 UTC"
+ },
+ "translation.taxify.eu": {
+  "url": "https://translation.taxify.eu/",
+  "http_status": 404,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-04 02:33:56 UTC"
+ },
+ "global-rental.taxify.eu": {
+  "url": "https://global-rental.taxify.eu/",
+  "http_status": 404,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-04 02:33:56 UTC"
+ },
+ "aimarketplace.bolt.eu": {
+  "url": "https://aimarketplace.bolt.eu/",
+  "http_status": 200,
+  "title": "Bolt AI Marketplace",
+  "redirect": "",
+  "scripts": [
+   "https://aimarketplace.bolt.eu/versions/110.0.0/assets/index-B2-ea4mH.js"
+  ],
+  "catchall": true,
+  "interesting": false,
+  "last_checked": "2026-12-04 02:33:56 UTC"
+ },
+ "eater-broker.ws.bolt.eu": {
+  "url": "https://eater-broker.ws.bolt.eu/",
+  "http_status": 404,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-04 02:33:56 UTC"
+ },
+ "azerbaijan-company.taxify.eu": {
+  "url": "https://azerbaijan-company.taxify.eu/",
+  "http_status": 404,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-04 02:33:56 UTC"
+ },
+ "www.food.bolt.eu": {
+  "url": "https://food.bolt.eu/",
+  "http_status": 200,
+  "title": "Bolt Food: Food Delivery and Takeaway",
+  "redirect": "https://food.bolt.eu/",
+  "scripts": [
+   "https://food.bolt.eu/_expo/static/js/web/index-a29b6dd661adabdfbcdd9cd433545cea.js"
+  ],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-04 02:33:56 UTC"
+ },
+ "business.bolt.eu": {
+  "url": "https://business.bolt.eu/",
+  "http_status": 200,
+  "title": "Bolt | Bolt for Business",
+  "redirect": "",
+  "scripts": [
+   "https://business.bolt.eu/current/assets/chunk.524.9e267fd94df506f9400a.js",
+   "https://business.bolt.eu/current/assets/chunk.596.d5ea530320737c706fc2.js",
+   "https://business.bolt.eu/current/assets/chunk.669.b6956f63c459b44ac9e8.js",
+   "https://business.bolt.eu/current/assets/taxify-business-portal-65c4cd6f74be07a631b7593b28c88be9.js",
+   "https://business.bolt.eu/current/assets/vendor-8f327d38b486ad87f5bd8ed4f216a583.js"
+  ],
+  "catchall": true,
+  "interesting": false,
+  "last_checked": "2026-12-04 02:33:56 UTC"
+ },
+ "southafrica-company.taxify.eu": {
+  "url": "https://southafrica-company.taxify.eu/",
+  "http_status": 404,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-04 02:33:56 UTC"
+ },
+ "fleet-insurance.bolt.eu": {
+  "url": "https://fleet-insurance.bolt.eu/",
+  "http_status": 404,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-04 02:33:56 UTC"
+ },
+ "invite.bolt.eu": {
+  "url": "https://invite.bolt.eu/",
+  "http_status": 302,
+  "title": "",
+  "redirect": "https://bolt.eu/invite/?code=",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-04 02:33:56 UTC"
+ },
+ "westeu-rental.taxify.eu": {
+  "url": "https://westeu-rental.taxify.eu/",
+  "http_status": 404,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-04 02:33:56 UTC"
+ },
+ "zt.taxify.eu": {
+  "url": "https://zt.taxify.eu/",
+  "http_status": 200,
+  "title": "NetBird Dashboard",
+  "redirect": "",
+  "scripts": [
+   "https://zt.taxify.eu/_next/static/chunks/03ukb5aq4ki68.js",
+   "https://zt.taxify.eu/_next/static/chunks/0cz1d0mv5g_q7.js",
+   "https://zt.taxify.eu/_next/static/chunks/0ftp2dkqs3u41.js",
+   "https://zt.taxify.eu/_next/static/chunks/0uogv6y8c0nwk.js",
+   "https://zt.taxify.eu/_next/static/chunks/17fms_jsrb1ne.js",
+   "https://zt.taxify.eu/_next/static/chunks/1c7q7w_2omkqd.js",
+   "https://zt.taxify.eu/_next/static/chunks/1d4bzcwq6ebok.js",
+   "https://zt.taxify.eu/_next/static/chunks/1md3a7u7_opci.js",
+   "https://zt.taxify.eu/_next/static/chunks/216m17r3ikcmn.js",
+   "https://zt.taxify.eu/_next/static/chunks/240mi-kk3cjjh.js",
+   "https://zt.taxify.eu/_next/static/chunks/27kyrx966ovl0.js",
+   "https://zt.taxify.eu/_next/static/chunks/29-aj09alxyln.js",
+   "https://zt.taxify.eu/_next/static/chunks/2rn6a8lrjb77s.js",
+   "https://zt.taxify.eu/_next/static/chunks/2w_3d9y5cu5cu.js",
+   "https://zt.taxify.eu/_next/static/chunks/401jev8zl7dsq.js",
+   "https://zt.taxify.eu/_next/static/chunks/44jt0vgfx_bht.js",
+   "https://zt.taxify.eu/_next/static/chunks/turbopack-077hmtqrhcoji.js",
+   "https://zt.taxify.eu/assets/chunk.63a3fad2.js"
+  ],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-04 02:33:56 UTC"
+ },
+ "www.safety.bolt.eu": {
+  "url": "https://safety.bolt.eu/",
+  "http_status": 301,
+  "title": "",
+  "redirect": "https://bolt.eu/en-za/rider/safety/",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-04 02:33:56 UTC"
+ },
+ "rider-mqtt-broker.ws.bolt.eu": {
+  "url": "https://rider-mqtt-broker.ws.bolt.eu/",
+  "http_status": 404,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-04 02:33:56 UTC"
+ },
+ "geo.taxify.eu": {
+  "url": "https://geo.taxify.eu/",
+  "http_status": 404,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-04 02:33:56 UTC"
+ },
+ "enterpriseenrollment.ws.bolt.eu": {
+  "url": "https://enterpriseenrollment.ws.bolt.eu/",
+  "http_status": 404,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-04 02:33:56 UTC"
+ },
+ "atlass.ws.bolt.eu": {
+  "url": "https://atlass.ws.bolt.eu/",
+  "http_status": 404,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-04 02:33:56 UTC"
+ },
+ "links.bolt.eu": {
+  "url": "https://links.bolt.eu/",
+  "http_status": 404,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-04 02:33:56 UTC"
+ },
+ "rental-invoice.bolt.eu": {
+  "url": "https://rental-invoice.bolt.eu/",
+  "http_status": 404,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-04 02:33:56 UTC"
+ },
+ "food.bolt.eu": {
+  "url": "https://food.bolt.eu/",
+  "http_status": 200,
+  "title": "Bolt Food: Food Delivery and Takeaway",
+  "redirect": "",
+  "scripts": [
+   "https://food.bolt.eu/_expo/static/js/web/index-a29b6dd661adabdfbcdd9cd433545cea.js"
+  ],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-04 02:33:56 UTC"
+ },
+ "voice.bolt.eu": {
+  "url": "https://voice.bolt.eu/",
+  "http_status": 404,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-04 02:33:56 UTC"
+ },
+ "dcexcelsior.applog.bolt.eu": {
+  "url": "https://dcexcelsior.applog.bolt.eu/",
+  "http_status": 404,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-04 02:33:56 UTC"
+ },
+ "www.ambassador.bolt.eu": {
+  "url": "https://ambassador.bolt.eu/",
+  "http_status": 301,
+  "title": "",
+  "redirect": "https://bolt.eu/en/blog/",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-04 02:33:56 UTC"
+ },
+ "fleet-registration.bolt.eu": {
+  "url": "https://fleet-registration.bolt.eu/",
+  "http_status": 404,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-04 02:33:56 UTC"
+ },
+ "driver.bolt.eu": {
+  "url": "https://driver.bolt.eu/",
+  "http_status": 200,
+  "title": "Driver portal | Bolt",
+  "redirect": "",
+  "scripts": [
+   "https://driver.bolt.eu/versions/3.2487.0/assets/Cross-CfZ3UQpw.js",
+   "https://driver.bolt.eu/versions/3.2487.0/assets/apiError-Cy75xLMv.js",
+   "https://driver.bolt.eu/versions/3.2487.0/assets/apiProvider-bRWGu_AP.js",
+   "https://driver.bolt.eu/versions/3.2487.0/assets/index-7C0FSPwn.js",
+   "https://driver.bolt.eu/versions/3.2487.0/assets/routes-De1P1kaG.js",
+   "https://driver.bolt.eu/versions/3.2487.0/assets/useI18n-Dw2RMM4E.js"
+  ],
+  "catchall": true,
+  "interesting": false,
+  "last_checked": "2026-12-04 02:33:56 UTC"
+ },
+ "westeurope-company.bolt.eu": {
+  "url": "https://westeurope-company.bolt.eu/",
+  "http_status": 404,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-04 02:33:56 UTC"
+ },
+ "germany-rental.taxify.eu": {
+  "url": "https://germany-rental.taxify.eu/",
+  "http_status": 404,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-04 02:33:56 UTC"
+ },
+ "search.bolt.eu": {
+  "url": "https://search.bolt.eu/",
+  "http_status": 404,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-04 02:33:56 UTC"
+ },
+ "cities-for-people.bolt.eu": {
+  "url": "https://cities-for-people.bolt.eu/",
+  "http_status": 200,
+  "title": "Let's make cities for people, not cars | Bolt",
+  "redirect": "",
+  "scripts": [
+   "https://cities-for-people.bolt.eu/assets/entry-client-66641b54.js",
+   "https://cities-for-people.bolt.eu/assets/index-5b6b7e18.js",
+   "https://cities-for-people.bolt.eu/assets/index-5edd208d.js",
+   "https://cities-for-people.bolt.eu/assets/index-ceab1d10.js",
+   "https://cities-for-people.bolt.eu/assets/linear-interpolations-b497789c.js",
+   "https://cities-for-people.bolt.eu/assets/theme.css-a38bcf14.js",
+   "https://cities-for-people.bolt.eu/assets/videos-3b813ac4.js"
+  ],
+  "catchall": true,
+  "interesting": false,
+  "last_checked": "2026-12-04 02:33:56 UTC"
+ },
+ "location-suggestions.taxify.eu": {
+  "url": "https://location-suggestions.taxify.eu/",
+  "http_status": 404,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-04 02:33:56 UTC"
+ },
+ "micromobility-dl.bolt.eu": {
+  "url": "https://micromobility-dl.bolt.eu/",
+  "http_status": 301,
+  "title": "",
+  "redirect": "https://gethopp.onelink.me/17bw/rpiudlnj?deep_link_value=bolt-hopp%3A%2F%2Faction%2Fscooterscanned%3Fvehicle_uuid%3Dundefined",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-04 02:33:56 UTC"
+ },
+ "parking.bolt.eu": {
+  "url": "https://parking.bolt.eu/",
+  "http_status": 200,
+  "title": "Parking",
+  "redirect": "",
+  "scripts": [
+   "https://parking.bolt.eu/versions/29.0.0/static/js/main.f1276a21.js"
+  ],
+  "catchall": true,
+  "interesting": false,
+  "last_checked": "2026-12-04 02:33:56 UTC"
+ },
+ "oidc.bolt.eu": {
+  "url": "https://oidc.bolt.eu/",
+  "http_status": 404,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-04 02:33:56 UTC"
+ },
+ "www.jobs.bolt.eu": {
+  "url": "https://jobs.bolt.eu/",
+  "http_status": 301,
+  "title": "",
+  "redirect": "https://bolt.eu/en/careers/",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-04 02:33:56 UTC"
+ },
+ "scooters.taxify.eu": {
+  "url": "https://scooters.taxify.eu/",
+  "http_status": 301,
+  "title": "",
+  "redirect": "https://gethopp.sng.link/Ecszf/fs5k6/510i?deep_link_value=bolt-hopp%3A%2F%2Faction%2Fscooterscanned%3Fvehicle_uuid%3Dundefined",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-04 02:33:56 UTC"
+ },
+ "couriers.bolt.eu": {
+  "url": "https://couriers.bolt.eu/",
+  "http_status": 301,
+  "title": "",
+  "redirect": "https://bolt.eu/en/food/courier/",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-04 02:33:56 UTC"
+ },
+ "www.engineering.bolt.eu": {
+  "url": "https://engineering.bolt.eu/",
+  "http_status": 301,
+  "title": "",
+  "redirect": "https://bolt.eu/en/careers/teams/engineering/",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-04 02:33:56 UTC"
+ },
+ "verification.bolt.eu": {
+  "url": "https://verification.bolt.eu/",
+  "http_status": 404,
+  "title": "404 Not Found",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-04 02:33:56 UTC"
+ },
+ "loyalty.bolt.eu": {
+  "url": "https://loyalty.bolt.eu/",
+  "http_status": 200,
+  "title": "Bolt Loyalty",
+  "redirect": "",
+  "scripts": [
+   "https://loyalty.bolt.eu/versions/3.2470.0/assets/index-DwusIdnE.js"
+  ],
+  "catchall": true,
+  "interesting": false,
+  "last_checked": "2026-12-04 02:33:56 UTC"
  }
 }
