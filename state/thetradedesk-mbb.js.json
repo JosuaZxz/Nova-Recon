@@ -20,7 +20,7 @@
   "sha256": "043d6a4da53da36b4b50",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-11-30 03:48:28 UTC"
+  "updated": "2026-12-04 06:53:09 UTC"
  },
  "https://help.thetradedesk.com/gen/js/translations_en_US.HASH.js": {
   "last_url": "https://help.thetradedesk.com/gen/js/translations_en_US.63c8c88e.js",
@@ -48,14 +48,14 @@
   "sha256": "043d6a4da53da36b4b50",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-11-30 03:48:29 UTC"
+  "updated": "2026-12-04 06:53:10 UTC"
  },
  "https://pages.thetradedesk.com/js/forms2/js/forms2.min.js": {
   "last_url": "https://pages.thetradedesk.com/js/forms2/js/forms2.min.js",
   "sha256": "df3ac4f7dae275e266c4",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-11-30 03:48:20 UTC"
+  "updated": "2026-12-04 06:52:56 UTC"
  },
  "https://packages.thetradedesk.com/static/js/2.9838d77b.chunk.js": {
   "last_url": "https://packages.thetradedesk.com/static/js/2.9838d77b.chunk.js",
@@ -86,5 +86,122 @@
   "routes": [],
   "graphql_ops": [],
   "updated": "2026-11-30 03:48:19 UTC"
+ },
+ "https://sa-file-upload.thetradedesk.com/assets/index-DxehJHux.js": {
+  "last_url": "https://sa-file-upload.thetradedesk.com/assets/index-DxehJHux.js",
+  "sha256": "a3a86d4aec0269b03f40",
+  "routes": [],
+  "graphql_ops": [
+   "DownloadFile",
+   "GenerateSignedUrl",
+   "GetUserPathsAndFiles",
+   "UpdateFileLog"
+  ],
+  "updated": "2026-12-04 06:52:48 UTC"
+ },
+ "https://client-file-upload.gen.adsrvr.org/assets/index-yXrmtyKw.js": {
+  "last_url": "https://client-file-upload.gen.adsrvr.org/assets/index-yXrmtyKw.js",
+  "sha256": "f711f07d2236cf172d65",
+  "routes": [],
+  "graphql_ops": [
+   "AddFile",
+   "CheckBucketExistsInS3",
+   "CheckFileExistsInS3",
+   "CreateBucket",
+   "CreateUser",
+   "DeleteBucket",
+   "DeleteFile",
+   "DeleteUser",
+   "DownloadFile",
+   "GenerateSignedUrl",
+   "GetAdminStoreInfo",
+   "GetAllBuckets",
+   "GetAwsAccounts",
+   "GetAwsRegions",
+   "GetCsolUsers",
+   "GetFileLogs",
+   "GetFilesByBucket",
+   "GetUserAccessLevel",
+   "GetUserManagedBuckets",
+   "GetUserPathsAndFiles",
+   "RefreshAdminStore",
+   "UpdateBucket",
+   "UpdateFile",
+   "UpdateFileLog",
+   "UpdateUser"
+  ],
+  "updated": "2026-12-04 06:52:52 UTC"
+ },
+ "https://askai.thetradedesk.com/static/index-B2TTzuEj.js": {
+  "last_url": "https://askai.thetradedesk.com/static/index-B2TTzuEj.js",
+  "sha256": "9d878e5f847ff6dd476c",
+  "routes": [
+   "/api/corpweb",
+   "/api/v1/all_documents",
+   "/api/v1/all_search_history",
+   "/api/v1/available_sources",
+   "/api/v1/deactivate_document",
+   "/api/v1/document_sources",
+   "/api/v1/external_search_streaming",
+   "/api/v1/feedback_stats",
+   "/api/v1/lighthouse_query",
+   "/api/v1/queries_per_day",
+   "/api/v1/search2_stats",
+   "/api/v1/search_comparison_stats",
+   "/api/v1/search_feedback",
+   "/api/v1/system_prompts",
+   "/api/v1/system_prompts/default",
+   "/api/v1/userInfo",
+   "/api/v1/users_per_day",
+   "/api/v2/conversations",
+   "/api/v2/conversations/agent_types",
+   "/api/v2/conversations/cache_clear",
+   "/api/v2/conversations/cache_info",
+   "/api/v2/conversations/chat",
+   "/api/v2/conversations/chat_stream",
+   "/api/v2/conversations/sessions"
+  ],
+  "graphql_ops": [],
+  "updated": "2026-12-04 06:52:54 UTC",
+  "v28_swept": true
+ },
+ "https://events.thetradedesk.com/Events/JavaScriptLib/utility.js": {
+  "last_url": "https://events.thetradedesk.com/Events/JavaScriptLib/utility.js",
+  "sha256": "7e71a49cbd1df6b9a797",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-04 06:52:55 UTC"
+ },
+ "https://packages-qa.thetradedesk.com/static/js/2.HASH.chunk.js": {
+  "last_url": "https://packages-qa.thetradedesk.com/static/js/2.9838d77b.chunk.js",
+  "sha256": "4dd77525422a6d8361f4",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-04 06:53:08 UTC"
+ },
+ "https://packages-qa.thetradedesk.com/static/js/main.HASH.chunk.js": {
+  "last_url": "https://packages-qa.thetradedesk.com/static/js/main.f81c63d3.chunk.js",
+  "sha256": "f8c1a0f121f6c47b16ea",
+  "routes": [],
+  "graphql_ops": [
+   "CampaignAndFlights"
+  ],
+  "updated": "2026-12-04 06:53:09 UTC"
+ },
+ "https://packages.thetradedesk.com/static/js/2.HASH.chunk.js": {
+  "last_url": "https://packages.thetradedesk.com/static/js/2.9838d77b.chunk.js",
+  "sha256": "4dd77525422a6d8361f4",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-04 06:52:58 UTC"
+ },
+ "https://packages.thetradedesk.com/static/js/main.HASH.chunk.js": {
+  "last_url": "https://packages.thetradedesk.com/static/js/main.403f3841.chunk.js",
+  "sha256": "28adbee16d7daebb7acc",
+  "routes": [],
+  "graphql_ops": [
+   "CampaignAndFlights"
+  ],
+  "updated": "2026-12-04 06:52:59 UTC"
  }
 }
