@@ -8,7 +8,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-03 07:03:40 UTC"
+  "last_checked": "2026-12-05 00:34:10 UTC"
  },
  "kbtest.newegg.com": {
   "url": "https://kbtest.newegg.com/",
@@ -18,7 +18,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-03 07:03:40 UTC"
+  "last_checked": "2026-12-05 00:34:10 UTC"
  },
  "e11wwwtestp.newegg.ca": {
   "url": "https://e11wwwtestp.newegg.ca/",
@@ -28,7 +28,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-03 07:03:40 UTC"
+  "last_checked": "2026-12-05 00:34:10 UTC"
  },
  "e11wwwtest.newegg.ca": {
   "url": "https://e11wwwtest.newegg.ca/",
@@ -38,7 +38,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-03 07:03:40 UTC"
+  "last_checked": "2026-12-05 00:34:10 UTC"
  },
  "e11stgtest-secure.newegg.ca": {
   "url": "https://e11stgtest-secure.newegg.ca/",
@@ -48,7 +48,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-03 07:03:40 UTC"
+  "last_checked": "2026-12-05 00:34:10 UTC"
  },
  "pmtcardstestp.newegg.com": {
   "url": "https://pmtcardstestp.newegg.com/",
@@ -58,7 +58,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-03 07:03:40 UTC"
+  "last_checked": "2026-12-05 00:34:10 UTC"
  },
  "e11sellerportaltest.newegg.com": {
   "url": "https://e11sellerportaltest.newegg.com/",
@@ -68,17 +68,17 @@
   "scripts": [],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-03 07:03:40 UTC"
+  "last_checked": "2026-12-05 00:34:10 UTC"
  },
  "sellerportal.newegg.com": {
-  "url": "https://sellerportal.newegg.com/v3",
-  "http_status": 302,
-  "title": "302 Found",
-  "redirect": "https://partner.newegg.com/euf/sellerportal/sign-in?returnUrl=https%3A%2F%2Fsellerportal.newegg.com%2Fv3",
+  "url": "https://sellerportal.newegg.com/",
+  "http_status": 400,
+  "title": "Forbidden: 403 Error",
+  "redirect": "",
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-03 07:03:40 UTC"
+  "last_checked": "2026-12-05 00:34:10 UTC"
  },
  "metrics-staging.newegg.com": {
   "url": "https://metrics-staging.newegg.com/",
@@ -88,7 +88,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-03 07:03:40 UTC"
+  "last_checked": "2026-12-05 00:34:10 UTC"
  },
  "corporate.newegg.com": {
   "url": "https://corporate.newegg.com/",
@@ -98,7 +98,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-03 07:03:40 UTC"
+  "last_checked": "2026-12-05 00:34:10 UTC"
  },
  "developer.newegg.com": {
   "url": "https://developer.newegg.com/",
@@ -120,7 +120,7 @@
   ],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-03 07:03:40 UTC"
+  "last_checked": "2026-12-05 00:34:10 UTC"
  },
  "e11stgtest-image.newegg.com": {
   "url": "https://e11stgtest-image.newegg.com/",
@@ -130,7 +130,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-03 07:03:40 UTC"
+  "last_checked": "2026-12-05 00:34:10 UTC"
  },
  "e11stgtest.newegg.ca": {
   "url": "https://e11stgtest.newegg.ca/",
@@ -140,7 +140,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-03 07:03:40 UTC"
+  "last_checked": "2026-12-05 00:34:10 UTC"
  },
  "e11stgtest.newegg.com": {
   "url": "https://e11stgtest.newegg.com/",
@@ -150,23 +150,17 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-03 07:03:40 UTC"
+  "last_checked": "2026-12-05 00:34:10 UTC"
  },
  "partner.newegg.com": {
   "url": "https://partner.newegg.com/",
-  "http_status": 200,
-  "title": "Home - Newegg Partner Service",
+  "http_status": 400,
+  "title": "Forbidden: 403 Error",
   "redirect": "",
-  "scripts": [
-   "https://partner.newegg.com/resources/js/common.js?t=0.9.94",
-   "https://partner.newegg.com/resources/js/home-common.js?t=0.9.94",
-   "https://partner.newegg.com/resources/js/home.js?t=0.9.94",
-   "https://partner.newegg.com/resources/js/vue.js",
-   "https://partner.newegg.com/resources/neplatform.js?neweggStyle=true&noTheme=true"
-  ],
-  "catchall": true,
+  "scripts": [],
+  "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-03 07:03:40 UTC"
+  "last_checked": "2026-12-05 00:34:10 UTC"
  },
  "e11wwwtest.newegg.com": {
   "url": "https://e11wwwtest.newegg.com/",
@@ -176,7 +170,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-03 07:03:40 UTC"
+  "last_checked": "2026-12-05 00:34:10 UTC"
  },
  "metrics1-staging.newegg.com": {
   "url": "https://metrics1-staging.newegg.com/",
@@ -186,7 +180,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-03 07:03:40 UTC"
+  "last_checked": "2026-12-05 00:34:10 UTC"
  },
  "e11ssltestp.newegg.com": {
   "url": "https://e11ssltestp.newegg.com/",
@@ -196,7 +190,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-03 07:03:40 UTC"
+  "last_checked": "2026-12-05 00:34:10 UTC"
  },
  "stagingapis.newegg.com": {
   "url": "https://stagingapis.newegg.com/",
@@ -206,7 +200,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-03 07:03:40 UTC"
+  "last_checked": "2026-12-05 00:34:10 UTC"
  },
  "e11sellerimagestest.newegg.com": {
   "url": "https://e11sellerimagestest.newegg.com/",
@@ -216,7 +210,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-03 07:03:40 UTC"
+  "last_checked": "2026-12-05 00:34:10 UTC"
  },
  "api.newegg.com": {
   "url": "https://api.newegg.com/",
@@ -226,7 +220,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-03 07:03:40 UTC"
+  "last_checked": "2026-12-05 00:34:10 UTC"
  },
  "e11stgtest-secure.newegg.com": {
   "url": "https://e11stgtest-secure.newegg.com/",
@@ -236,7 +230,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-03 07:03:40 UTC"
+  "last_checked": "2026-12-05 00:34:10 UTC"
  },
  "e11stgtest-m.newegg.ca": {
   "url": "https://e11stgtest-m.newegg.ca/",
@@ -246,7 +240,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-03 07:03:40 UTC"
+  "last_checked": "2026-12-05 00:34:10 UTC"
  },
  "pmtcardstest.newegg.com": {
   "url": "https://pmtcardstest.newegg.com/",
@@ -256,7 +250,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-03 07:03:40 UTC"
+  "last_checked": "2026-12-05 00:34:10 UTC"
  },
  "e11stgtest-secure-m.newegg.ca": {
   "url": "https://e11stgtest-secure-m.newegg.ca/",
@@ -266,7 +260,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-03 07:03:40 UTC"
+  "last_checked": "2026-12-05 00:34:10 UTC"
  },
  "e11ssltest.newegg.com": {
   "url": "https://e11ssltest.newegg.com/",
@@ -276,7 +270,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-03 07:03:40 UTC"
+  "last_checked": "2026-12-05 00:34:10 UTC"
  },
  "helptest.newegg.com": {
   "url": "https://helptest.newegg.com/",
@@ -286,7 +280,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-03 07:03:40 UTC"
+  "last_checked": "2026-12-05 00:34:10 UTC"
  },
  "chattest.newegg.com": {
   "url": "https://chattest.newegg.com/",
@@ -296,29 +290,17 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-03 07:03:40 UTC"
+  "last_checked": "2026-12-05 00:34:10 UTC"
  },
  "vendorportal.newegg.com": {
   "url": "https://vendorportal.newegg.com/",
-  "http_status": 200,
-  "title": "Newegg Vendor Portal",
+  "http_status": 400,
+  "title": "Forbidden: 403 Error",
   "redirect": "",
-  "scripts": [
-   "https://partner.newegg.com/resources/neplatform.js?appId=vendorportal&noTheme=true&hideHeader=true",
-   "https://promotions.newegg.com/newegg/survey/newegg-feedback.min.js",
-   "https://vendorportal.newegg.com/assets/config.js?v=1796094753628",
-   "https://vendorportal.newegg.com/assets/newkit.all.js?v=1796094753628",
-   "https://vendorportal.newegg.com/assets/signature_pad.min.js",
-   "https://vendorportal.newegg.com/assets/vendor.all.js",
-   "https://vendorportal.newegg.com/ckeditor/ckeditor.js",
-   "https://vendorportal.newegg.com/modules/system/app.js?v=1796094753628",
-   "https://vendorportal.newegg.com/modules/vendorportal-nvf/app.js",
-   "https://vendorportal.newegg.com/modules/vendorportal-vf/app.js",
-   "https://vendorportal.newegg.com/modules/vendorportal/app.js"
-  ],
+  "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-03 07:03:40 UTC"
+  "last_checked": "2026-12-05 00:34:10 UTC"
  },
  "apis.newegg.com": {
   "url": "https://apis.newegg.com/",
@@ -328,7 +310,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-03 07:03:40 UTC"
+  "last_checked": "2026-12-05 00:34:10 UTC"
  },
  "e11stgtest-m.newegg.com": {
   "url": "https://e11stgtest-m.newegg.com/",
@@ -338,7 +320,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-03 07:03:40 UTC"
+  "last_checked": "2026-12-05 00:34:10 UTC"
  },
  "e11ssltest.newegg.ca": {
   "url": "https://e11ssltest.newegg.ca/",
@@ -348,7 +330,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-03 07:03:40 UTC"
+  "last_checked": "2026-12-05 00:34:10 UTC"
  },
  "e11ssltestm.newegg.ca": {
   "url": "https://e11ssltestm.newegg.ca/",
@@ -358,7 +340,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-03 07:03:40 UTC"
+  "last_checked": "2026-12-05 00:34:10 UTC"
  },
  "sandboxapis.newegg.com": {
   "url": "https://sandboxapis.newegg.com/",
@@ -368,7 +350,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-03 07:03:40 UTC"
+  "last_checked": "2026-12-05 00:34:10 UTC"
  },
  "e11stgtest-secure-m.newegg.com": {
   "url": "https://e11stgtest-secure-m.newegg.com/",
@@ -378,7 +360,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-03 07:03:40 UTC"
+  "last_checked": "2026-12-05 00:34:10 UTC"
  },
  "e11ssltestm.newegg.com": {
   "url": "https://e11ssltestm.newegg.com/",
@@ -388,17 +370,17 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-03 07:03:40 UTC"
+  "last_checked": "2026-12-05 00:34:10 UTC"
  },
  "ec-apis.newegg.com": {
   "url": "https://ec-apis.newegg.com/",
-  "http_status": 200,
-  "title": "",
+  "http_status": 400,
+  "title": "Forbidden: 403 Error",
   "redirect": "",
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-03 07:03:40 UTC"
+  "last_checked": "2026-12-05 00:34:10 UTC"
  },
  "e11ssltestp.newegg.ca": {
   "url": "https://e11ssltestp.newegg.ca/",
@@ -408,6 +390,36 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-03 07:03:40 UTC"
+  "last_checked": "2026-12-05 00:34:10 UTC"
+ },
+ "m.newegg.com": {
+  "url": "https://m.newegg.com/",
+  "http_status": 403,
+  "title": "Just a moment...",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-05 00:34:10 UTC"
+ },
+ "edi04.newegg.com": {
+  "url": "https://edi04.newegg.com/",
+  "http_status": 400,
+  "title": "Forbidden: 403 Error",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-05 00:34:10 UTC"
+ },
+ "kb.newegg.ca": {
+  "url": "https://kb.newegg.ca/",
+  "http_status": 403,
+  "title": "Just a moment...",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-05 00:34:10 UTC"
  }
 }
