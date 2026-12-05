@@ -4,7 +4,7 @@
   "sha256": "5df17e465f3784a5776b",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-02 05:44:35 UTC"
+  "updated": "2026-12-05 01:13:22 UTC"
  },
  "https://login-redirect.floqast.app/static/js/2.e14b5a44.chunk.js": {
   "last_url": "https://login-redirect.floqast.app/static/js/2.e14b5a44.chunk.js",
@@ -22,10 +22,10 @@
  },
  "https://admin.floqast.app/assets/index-ktZqSr1f.js": {
   "last_url": "https://admin.floqast.app/assets/index-ktZqSr1f.js",
-  "sha256": "435503313d07d0d1403f",
+  "sha256": "0e6710dead95ddcd33a4",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-02 05:44:39 UTC"
+  "updated": "2026-12-05 01:13:26 UTC"
  },
  "https://collaborate.floqast.app/static/js/runtime-main.HASH.js": {
   "last_url": "https://collaborate.floqast.app/static/js/runtime-main.8ca3630e.js",
@@ -57,17 +57,17 @@
  },
  "https://login-redirect.floqast.app/static/js/2.HASH.chunk.js": {
   "last_url": "https://login-redirect.floqast.app/static/js/2.e14b5a44.chunk.js",
-  "sha256": "030dad9ae584b246bcdc",
+  "sha256": "43a1f45e0d552d3c4125",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-02 05:44:36 UTC"
+  "updated": "2026-12-05 01:13:23 UTC"
  },
  "https://login-redirect.floqast.app/static/js/main.HASH.chunk.js": {
   "last_url": "https://login-redirect.floqast.app/static/js/main.e09ed85e.chunk.js",
   "sha256": "dd3ba38e325e56fff830",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-02 05:44:38 UTC"
+  "updated": "2026-12-05 01:13:25 UTC"
  },
  "https://collaborate.floqast.app/static/js/2.HASH.chunk.js": {
   "last_url": "https://collaborate.floqast.app/static/js/2.0378831a.chunk.js",
@@ -82,5 +82,81 @@
   "routes": [],
   "graphql_ops": [],
   "updated": "2026-12-02 05:44:30 UTC"
+ },
+ "https://services.eu.floqast.app/client-hub/static/js/runtime-main.HASH.js": {
+  "last_url": "https://services.eu.floqast.app/client-hub/static/js/runtime-main.f98cf860.js",
+  "sha256": "bbb149d858e1213c747c",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-05 01:12:56 UTC"
+ },
+ "https://services.eu.floqast.app/client-hub/static/js/2.HASH.chunk.js": {
+  "last_url": "https://services.eu.floqast.app/client-hub/static/js/2.ac15ac38.chunk.js",
+  "sha256": "295aba34c87debd9cb92",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-05 01:12:57 UTC"
+ },
+ "https://services.eu.floqast.app/client-hub/static/js/main.HASH.chunk.js": {
+  "last_url": "https://services.eu.floqast.app/client-hub/static/js/main.e2e552a1.chunk.js",
+  "sha256": "2423794cbfa8c0077498",
+  "routes": [
+   "/api/authentication/tlc/mfa/settings",
+   "/api/socket/authenticate",
+   "/api/third-party-config",
+   "/api/user/expired",
+   "/api/users/me",
+   "/api/users/me/initial-client-state",
+   "/api/users/me/jwt",
+   "/api/users/password",
+   "/api/users/signout",
+   "/auth/auth_service/v1/login-redirect",
+   "/auth/auth_service/v1/mfa/tlc/settings",
+   "/auth/auth_service/v1/third-party-config",
+   "/auth/auth_service/v1/users/change-password",
+   "/v1/alerts",
+   "/v1/socket/authenticate"
+  ],
+  "graphql_ops": [],
+  "updated": "2026-12-05 01:13:00 UTC",
+  "v28_swept": true
+ },
+ "https://services.au.floqast.app/client-hub/static/js/runtime-main.HASH.js": {
+  "last_url": "https://services.au.floqast.app/client-hub/static/js/runtime-main.f98cf860.js",
+  "sha256": "e7d317ff5e8a566e9592",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-05 01:13:05 UTC"
+ },
+ "https://services.au.floqast.app/client-hub/static/js/2.HASH.chunk.js": {
+  "last_url": "https://services.au.floqast.app/client-hub/static/js/2.ac15ac38.chunk.js",
+  "sha256": "ed5a14a4f7a2e280aad3",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-05 01:13:07 UTC"
+ },
+ "https://services.au.floqast.app/client-hub/static/js/main.HASH.chunk.js": {
+  "last_url": "https://services.au.floqast.app/client-hub/static/js/main.e2e552a1.chunk.js",
+  "sha256": "42b1e3b834208addd764",
+  "routes": [
+   "/api/authentication/tlc/mfa/settings",
+   "/api/socket/authenticate",
+   "/api/third-party-config",
+   "/api/user/expired",
+   "/api/users/me",
+   "/api/users/me/initial-client-state",
+   "/api/users/me/jwt",
+   "/api/users/password",
+   "/api/users/signout",
+   "/auth/auth_service/v1/login-redirect",
+   "/auth/auth_service/v1/mfa/tlc/settings",
+   "/auth/auth_service/v1/third-party-config",
+   "/auth/auth_service/v1/users/change-password",
+   "/v1/alerts",
+   "/v1/socket/authenticate"
+  ],
+  "graphql_ops": [],
+  "updated": "2026-12-05 01:13:12 UTC",
+  "v28_swept": true
  }
 }
