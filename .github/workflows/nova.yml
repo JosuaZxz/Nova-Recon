@@ -1,9 +1,9 @@
-name: NOVA v2.4 - High-Yield Recon, Multi-Layer Verification & Report Pipeline
+name: NOVA v2.10 - Automated Recon, Verification & Reporting Pipeline
 
 on:
   schedule:
-    - cron: '23 * * * *'
-    - cron: '53 */2 * * *'
+    - cron: '17 * * * *'
+    - cron: '47 */2 * * *'
   push:
     branches: [main]
     paths:
@@ -19,7 +19,7 @@ on:
       rotate_count:
         description: "Jumlah program per run saat rotasi otomatis"
         required: false
-        default: "16"
+        default: "32"
 
 permissions:
   contents: write
@@ -38,9 +38,10 @@ jobs:
       NOVA_MAX_CONC: "24"
       NOVA_REQ_DELAY: "0.06"
       NOVA_PER_HOST_CAP: "45"
-      NOVA_MAX_NEW_PROBE: "350"
+      NOVA_MAX_NEW_PROBE: "500"
       NOVA_MAX_JS: "150"
       NOVA_DIFF_BUDGET: "60"
+      NOVA_JS_SWEEP_CAP: "30"
       NOVA_MONITOR_BUDGET: "75"
       NOVA_PROBE_BUDGET: "110"
       NOVA_VERIFY_BUDGET: "175"
@@ -85,6 +86,10 @@ jobs:
           fi
           subfinder -version || true
 
+      - name: Sync daftar target harian (if stale > 20h)
+        continue-on-error: true
+        run: python3 scripts/nova.py sync-scopes --limit 120 --if-stale-hours 20
+
       - name: Pilih program (rotasi hybrid / _focus.txt / manual)
         id: pick
         run: |
@@ -93,8 +98,8 @@ jobs:
           else
             N=$(ls targets/*.txt | grep -v 'test_target' | grep -v '/_' | wc -l)
           fi
-          K="${{ github.event.inputs.rotate_count || '16' }}"
-          K=$(( K + 0 )); [ "$K" -lt 1 ] && K=16
+          K="${{ github.event.inputs.rotate_count || '32' }}"
+          K=$(( K + 0 )); [ "$K" -lt 1 ] && K=32
           if [ -n "${{ github.event.inputs.programs }}" ]; then
             PROGS="${{ github.event.inputs.programs }}"
           else
@@ -102,20 +107,20 @@ jobs:
           fi
           echo "programs=$PROGS" >> "$GITHUB_OUTPUT"
           {
-            echo "### NOVA v2.8 run #${{ github.run_number }}"
+            echo "### NOVA v2.10 run #${{ github.run_number }}"
             echo "- Program aktif di _focus.txt: **$N**"
             echo "- Diproses pada batch ini (target $K, hybrid round-robin + backlog): \`$PROGS\`"
           } >> "$GITHUB_STEP_SUMMARY"
 
-      - name: NOVA - monitor/probe/verify/diff per program (32m soft deadline)
+      - name: NOVA - monitor/probe/verify/diff per program (44m soft deadline)
         run: |
           START_TS=$(date +%s)
           IFS=',' read -ra PROGS <<< "${{ steps.pick.outputs.programs }}"
           DONE_CNT=0
           for P in "${PROGS[@]}"; do
             ELAPSED=$(( $(date +%s) - START_TS ))
-            if [ "$ELAPSED" -gt 1920 ]; then
-              echo "[time-guard] Sudah berjalan ${ELAPSED}s (>32m). Hentikan loop dengan aman agar brief & commit state selalu tuntas."
+            if [ "$ELAPSED" -gt 2640 ]; then
+              echo "[time-guard] Sudah berjalan ${ELAPSED}s (>44m). Hentikan loop dengan aman agar brief & commit state selalu tuntas."
               break
             fi
             P=$(echo "$P" | xargs)
@@ -125,7 +130,7 @@ jobs:
             mkdir -p "data/$P"
             Q_CNT=0
             [ -f "state/$P.queue.txt" ] && Q_CNT=$(wc -l < "state/$P.queue.txt" | tr -d ' ')
-            if [ "$Q_CNT" -lt 350 ]; then
+            if [ "$Q_CNT" -lt 500 ]; then
               tr -d '\r' < "targets/$P.txt" | grep -v '^[[:space:]]*[#!]' | sed 's/^\*\.//' | sed '/^[[:space:]]*$/d' > "data/$P/subfinder_roots.txt" || true
               if [ -s "data/$P/subfinder_roots.txt" ]; then
                 timeout 90s subfinder -dL "data/$P/subfinder_roots.txt" -all -silent -max-time 1 -o "data/$P/subfinder.txt" 2>/dev/null || true
@@ -146,13 +151,13 @@ jobs:
         if: always()
         run: python3 scripts/nova.py brief --send-telegram
 
-      - name: Commit memory aset (state/)
+      - name: Commit memory aset (state/ & targets/)
         if: always()
         run: |
           git config --local user.email "bot@nova-recon"
           git config --local user.name "Nova-Bot"
           mkdir -p state
-          git add state/
+          git add state/ targets/
           git commit -m "nova: sync asset state" || echo "No changes"
           for i in 1 2 3 4 5; do
             git pull origin main --rebase || (git rebase --abort || true)

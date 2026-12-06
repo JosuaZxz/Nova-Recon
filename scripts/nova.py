@@ -114,6 +114,7 @@ PER_HOST_CAP = int(os.environ.get("NOVA_PER_HOST_CAP", "45"))
 MAX_NEW_PROBE = int(os.environ.get("NOVA_MAX_NEW_PROBE", "250"))
 MAX_JS_FETCH = int(os.environ.get("NOVA_MAX_JS", "150"))
 DIFF_BUDGET = int(os.environ.get("NOVA_DIFF_BUDGET", "60"))
+JS_SWEEP_CAP = int(os.environ.get("NOVA_JS_SWEEP_CAP", "30"))
 PROBE_BUDGET = int(os.environ.get("NOVA_PROBE_BUDGET", "110"))
 VERIFY_BUDGET = int(os.environ.get("NOVA_VERIFY_BUDGET", "175"))
 MAX_TRACKED_HOSTS = int(os.environ.get("NOVA_MAX_TRACKED_HOSTS", "1200"))
@@ -1952,7 +1953,7 @@ def cmd_verify(args) -> None:
                 -len(kv[1].get("routes", [])),
             )
         )
-        for _, entry in unswept[:12]:
+        for _, entry in unswept[:JS_SWEEP_CAP]:
             if time.monotonic() > verify_deadline:
                 break
             entry["v28_swept"] = True
@@ -2513,17 +2514,38 @@ def pick_batch_programs(
         return all_progs
 
     n = len(all_progs)
+    has_existing_state = any(sdir.glob("*.subs.txt")) or any(sdir.glob("*.hosts.json"))
+    fresh_progs: list[str] = []
+    if has_existing_state:
+        fresh_progs = [
+            p
+            for p in all_progs
+            if not (sdir / f"{p}.subs.txt").exists()
+            and not (sdir / f"{p}.hosts.json").exists()
+            and not (sdir / f"{p}.queue.txt").exists()
+        ]
+
     backlog_slots = max(2, count * 3 // 8)
-    rr_slots = max(1, count - backlog_slots)
+    fresh_slots = min(len(fresh_progs), max(2, count // 4)) if fresh_progs else 0
+    rr_slots = max(1, count - backlog_slots - fresh_slots)
 
     selected: list[str] = []
     seen: set[str] = set()
-    offset = (run_number * rr_slots) % n
-    for i in range(rr_slots):
-        p = all_progs[(offset + i) % n]
+    for p in fresh_progs[:fresh_slots]:
         if p not in seen:
             selected.append(p)
             seen.add(p)
+
+    offset = (run_number * rr_slots) % n
+    added_rr = 0
+    for step in range(n):
+        if added_rr >= rr_slots:
+            break
+        p = all_progs[(offset + step) % n]
+        if p not in seen:
+            selected.append(p)
+            seen.add(p)
+            added_rr += 1
 
     queued_scores: list[tuple[int, str]] = []
     for p in all_progs:
@@ -2596,6 +2618,46 @@ def cmd_run(args) -> None:
 
 # -------------------------------------------------------------------- CLI
 
+def sync_scopes_if_needed(
+    targets_dir: Path,
+    state_dir: Path,
+    limit: int = 120,
+    include_intigriti: bool = False,
+    stale_hours: float = 0.0,
+) -> list[str]:
+    """Refresh paid wildcard targets when uncached or older than stale_hours."""
+    marker = state_dir / "_last_scope_sync.txt"
+    if stale_hours > 0 and marker.exists():
+        try:
+            last_ts = float(marker.read_text(encoding="utf-8", errors="ignore").strip() or "0")
+            if (time.time() - last_ts) < stale_hours * 3600:
+                print("[=] Scope sync masih segar, lewati.")
+                return load_focus_programs(targets_dir)
+        except ValueError:
+            pass
+
+    from scope_sync import sync_paid_scopes
+
+    old_focus = set(load_focus_programs(targets_dir))
+    focus_now = load_focus_programs(targets_dir)[:14]
+    synced = sync_paid_scopes(
+        targets_dir,
+        limit=limit,
+        include_intigriti=include_intigriti,
+        preserve_focus=focus_now,
+    )
+    if synced:
+        state_dir.mkdir(parents=True, exist_ok=True)
+        marker.write_text(str(int(time.time())), encoding="utf-8")
+        added = [p for p in synced if p not in old_focus]
+        preview = ", ".join(added[:8]) + (" ..." if len(added) > 8 else "")
+        print(
+            f"[+] Scope sync: {len(synced)} aktif | {len(added)} program baru"
+            + (f" ({preview})" if added else "")
+        )
+    return synced
+
+
 def main() -> None:
     ap = argparse.ArgumentParser(
         description="NOVA v2.2 - Intelligent Recon, AI Validation Gate & Report Generator"
@@ -2606,14 +2668,19 @@ def main() -> None:
     s.set_defaults(func=cmd_scope)
 
     def _cmd_sync(a) -> None:
-        from scope_sync import sync_paid_scopes
-        focus_now = load_focus_programs(TARGETS_DIR)[:14]
-        synced = sync_paid_scopes(TARGETS_DIR, limit=a.limit, include_intigriti=a.include_intigriti, preserve_focus=focus_now)
+        synced = sync_scopes_if_needed(
+            TARGETS_DIR,
+            STATE_DIR,
+            limit=a.limit,
+            include_intigriti=a.include_intigriti,
+            stale_hours=a.if_stale_hours,
+        )
         print(f"[=] Synced {len(synced)} paid wildcard scopes.")
 
     s = sub.add_parser("sync-scopes", help="tarik otomatis scope wildcard berbayar resmi ke targets/")
-    s.add_argument("--limit", type=int, default=90)
+    s.add_argument("--limit", type=int, default=120)
     s.add_argument("--include-intigriti", action="store_true")
+    s.add_argument("--if-stale-hours", type=float, default=0.0)
     s.set_defaults(func=_cmd_sync)
 
     s = sub.add_parser("monitor", help="discovery pasif + diff state + antrean probe")

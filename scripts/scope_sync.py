@@ -383,7 +383,7 @@ def _parse_intigriti(data: list[dict]) -> list[dict]:
 
 def sync_paid_scopes(
     targets_dir: Path,
-    limit: int = 90,
+    limit: int = 120,
     include_intigriti: bool = False,
     preserve_focus: list[str] | None = None,
 ) -> list[str]:
@@ -428,6 +428,17 @@ def sync_paid_scopes(
         if len(selected) >= limit:
             break
 
+    if not selected:
+        print("[!] No upstream entries matched; keeping existing _focus.txt")
+        focus_path = targets_dir / "_focus.txt"
+        if focus_path.exists():
+            return [
+                ln.strip()
+                for ln in focus_path.read_text(encoding="utf-8", errors="ignore").splitlines()
+                if ln.strip() and not ln.strip().startswith("#")
+            ]
+        return []
+
     written_slugs: list[str] = []
     for c in selected:
         slug = c["slug"]
@@ -450,7 +461,7 @@ def sync_paid_scopes(
             focus_list.append(slug)
 
     focus_lines = [
-        "# Active Paid Mid-Tier Wildcard Bug Bounty Focus List (NOVA v2.4)",
+        "# Active Paid Mid-Tier Wildcard Bug Bounty Focus List (NOVA v2.10)",
         "# Filtered strictly for offers_bounties=true, wildcard scopes, and official !exclude rules.",
         "",
         *focus_list[:limit],
@@ -461,7 +472,7 @@ def sync_paid_scopes(
 
 def main() -> None:
     ap = argparse.ArgumentParser(description="Sync paid wildcard bug bounty scopes into targets/")
-    ap.add_argument("--limit", type=int, default=90, help="Target count for _focus.txt (default: 90)")
+    ap.add_argument("--limit", type=int, default=120, help="Target count for _focus.txt (default: 120)")
     ap.add_argument("--include-intigriti", action="store_true", help="Include public Intigriti programs without TAC")
     args = ap.parse_args()
 

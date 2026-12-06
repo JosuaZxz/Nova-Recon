@@ -1186,6 +1186,46 @@ class TestNovaV22(unittest.TestCase):
                 reports = list((fdir / nova.today_str() / "demo").glob("REPORT-demo-js-secret-*.md"))
                 self.assertEqual(len(reports), 1)
 
+    def test_scope_sync_preserves_focus_when_feeds_fail(self):
+        import requests
+        import scope_sync
+
+        with tempfile.TemporaryDirectory() as tmp:
+            tdir = Path(tmp) / "targets"
+            tdir.mkdir()
+            focus_file = tdir / "_focus.txt"
+            original = "# Existing Focus\nalpha\nbeta\n"
+            focus_file.write_text(original, encoding="utf-8")
+
+            with patch.object(scope_sync.requests, "get", side_effect=requests.ConnectionError("offline")):
+                kept = scope_sync.sync_paid_scopes(tdir, limit=120)
+
+            self.assertEqual(kept, ["alpha", "beta"])
+            self.assertEqual(focus_file.read_text(encoding="utf-8"), original)
+
+    def test_pick_batch_prioritizes_unscanned_fresh_programs_with_existing_state(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            tdir, sdir = root / "targets", root / "state"
+            tdir.mkdir()
+            sdir.mkdir()
+            old_progs = [f"old{i:02d}" for i in range(12)]
+            fresh_progs = ["fresh_a", "fresh_b"]
+            all_progs = old_progs + fresh_progs
+            for p in all_progs:
+                (tdir / f"{p}.txt").write_text(f"*.{p}.test\n", encoding="utf-8")
+            (tdir / "_focus.txt").write_text("\n".join(all_progs) + "\n", encoding="utf-8")
+
+            for p in old_progs:
+                (sdir / f"{p}.subs.txt").write_text(f"www.{p}.test\n", encoding="utf-8")
+            (sdir / "old10.queue.txt").write_text("\n".join(f"h{i}.old10.test" for i in range(60)), encoding="utf-8")
+            (sdir / "old11.queue.txt").write_text("\n".join(f"h{i}.old11.test" for i in range(50)), encoding="utf-8")
+
+            batch = nova.pick_batch_programs(count=8, run_number=1, targets_dir=tdir, state_dir=sdir)
+            self.assertEqual(len(batch), 8)
+            self.assertEqual(batch[:2], ["fresh_a", "fresh_b"])
+            self.assertTrue("old10" in batch or "old11" in batch)
+
 
 if __name__ == "__main__":
     unittest.main()
