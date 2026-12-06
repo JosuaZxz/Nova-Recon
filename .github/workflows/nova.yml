@@ -1,4 +1,4 @@
-name: NOVA v2.10 - Automated Recon, Verification & Reporting Pipeline
+name: NOVA v3.0 - Parallel 4-Shard Recon, Verification & Reporting Pipeline
 
 on:
   schedule:
@@ -16,10 +16,10 @@ on:
         description: "Program terpisah koma (kosong = rotasi otomatis)"
         required: false
         default: ""
-      rotate_count:
-        description: "Jumlah program per run saat rotasi otomatis"
+      per_shard:
+        description: "Jumlah program per shard (4 shard total)"
         required: false
-        default: "32"
+        default: "30"
 
 permissions:
   contents: write
@@ -29,29 +29,14 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  nova:
+  prepare:
     runs-on: ubuntu-latest
-    timeout-minutes: 55
-    env:
-      PYTHONUNBUFFERED: "1"
-      FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: "true"
-      NOVA_MAX_CONC: "24"
-      NOVA_REQ_DELAY: "0.06"
-      NOVA_PER_HOST_CAP: "45"
-      NOVA_MAX_NEW_PROBE: "500"
-      NOVA_MAX_JS: "150"
-      NOVA_DIFF_BUDGET: "60"
-      NOVA_JS_SWEEP_CAP: "30"
-      NOVA_MONITOR_BUDGET: "75"
-      NOVA_PROBE_BUDGET: "110"
-      NOVA_VERIFY_BUDGET: "175"
-      NOVA_TAKEOVER_CAP: "2000"
-      # Aktifkan bila menguji program Intigriti yang mewajibkan header peneliti:
-      # NOVA_EXTRA_HEADERS: '{"X-Intigriti-Username":"${{ secrets.INTIGRITI_USERNAME }}"}'
-      NVIDIA_API_KEY: ${{ secrets.NVIDIA_API_KEY }}
-      TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
-      TELEGRAM_GENERAL_ID: ${{ secrets.TELEGRAM_GENERAL_ID }}
-      TELEGRAM_DATA_ID: ${{ secrets.TELEGRAM_DATA_ID }}
+    timeout-minutes: 15
+    outputs:
+      shard_0: ${{ steps.pick.outputs.shard_0 }}
+      shard_1: ${{ steps.pick.outputs.shard_1 }}
+      shard_2: ${{ steps.pick.outputs.shard_2 }}
+      shard_3: ${{ steps.pick.outputs.shard_3 }}
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -65,6 +50,83 @@ jobs:
 
       - name: Run unit tests
         run: python3 -m unittest discover -s tests -v
+
+      - name: Sync daftar target harian (if stale > 20h)
+        continue-on-error: true
+        run: python3 scripts/nova.py sync-scopes --limit 120 --if-stale-hours 20
+
+      - name: Pick 4 balanced shards
+        id: pick
+        env:
+          INPUT_PROGRAMS: ${{ github.event.inputs.programs }}
+          INPUT_PER_SHARD: ${{ github.event.inputs.per_shard }}
+        run: |
+          PER_SHARD="${INPUT_PER_SHARD:-30}"
+          PER_SHARD=$(( PER_SHARD + 0 )); [ "$PER_SHARD" -lt 1 ] && PER_SHARD=30
+          python3 scripts/nova.py pick-shards \
+            --shards 4 \
+            --per-shard "$PER_SHARD" \
+            --run-number "${{ github.run_number }}" \
+            --programs "$INPUT_PROGRAMS" \
+            --github-output "$GITHUB_OUTPUT"
+          {
+            echo "### NOVA v3.0 run #${{ github.run_number }} (4-Shard Matrix)"
+            echo "- Target per shard: **$PER_SHARD**"
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Upload prepared targets
+        uses: actions/upload-artifact@v4
+        with:
+          name: prep-targets
+          path: |
+            targets/
+            state/_last_scope_sync.txt
+          retention-days: 1
+          if-no-files-found: ignore
+
+  scan:
+    needs: prepare
+    if: always() && needs.prepare.result == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0, 1, 2, 3]
+    env:
+      PYTHONUNBUFFERED: "1"
+      FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: "true"
+      NOVA_MAX_CONC: "24"
+      NOVA_REQ_DELAY: "0.06"
+      NOVA_PER_HOST_CAP: "65"
+      NOVA_MAX_NEW_PROBE: "500"
+      NOVA_MAX_JS: "150"
+      NOVA_DIFF_BUDGET: "60"
+      NOVA_JS_SWEEP_CAP: "30"
+      NOVA_MONITOR_BUDGET: "75"
+      NOVA_PROBE_BUDGET: "110"
+      NOVA_VERIFY_BUDGET: "175"
+      NOVA_TAKEOVER_CAP: "2000"
+      # Aktifkan bila menguji program Intigriti yang mewajibkan header peneliti:
+      # NOVA_EXTRA_HEADERS: '{"X-Intigriti-Username":"${{ secrets.INTIGRITI_USERNAME }}"}'
+      NVIDIA_API_KEY: ${{ secrets.NVIDIA_API_KEY }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Download prepared targets
+        continue-on-error: true
+        uses: actions/download-artifact@v4
+        with:
+          name: prep-targets
+          path: .
+
+      - name: Setup Python
+        run: |
+          python3 -V
+          python3 -m pip install --quiet --disable-pip-version-check requests
 
       - name: Install subfinder (binary release, fallback go)
         timeout-minutes: 5
@@ -86,47 +148,25 @@ jobs:
           fi
           subfinder -version || true
 
-      - name: Sync daftar target harian (if stale > 20h)
-        continue-on-error: true
-        run: python3 scripts/nova.py sync-scopes --limit 120 --if-stale-hours 20
-
-      - name: Pilih program (rotasi hybrid / _focus.txt / manual)
-        id: pick
+      - name: NOVA Shard ${{ matrix.shard }} (42m soft deadline)
+        env:
+          SHARD_PROGS: ${{ needs.prepare.outputs[format('shard_{0}', matrix.shard)] }}
         run: |
-          if [ -f targets/_focus.txt ]; then
-            N=$(tr -d '\r' < targets/_focus.txt | grep -v '^[[:space:]]*#' | sed '/^[[:space:]]*$/d' | wc -l)
-          else
-            N=$(ls targets/*.txt | grep -v 'test_target' | grep -v '/_' | wc -l)
-          fi
-          K="${{ github.event.inputs.rotate_count || '32' }}"
-          K=$(( K + 0 )); [ "$K" -lt 1 ] && K=32
-          if [ -n "${{ github.event.inputs.programs }}" ]; then
-            PROGS="${{ github.event.inputs.programs }}"
-          else
-            PROGS=$(python3 scripts/nova.py pick-batch --count "$K" --run-number "${{ github.run_number }}")
-          fi
-          echo "programs=$PROGS" >> "$GITHUB_OUTPUT"
-          {
-            echo "### NOVA v2.10 run #${{ github.run_number }}"
-            echo "- Program aktif di _focus.txt: **$N**"
-            echo "- Diproses pada batch ini (target $K, hybrid round-robin + backlog): \`$PROGS\`"
-          } >> "$GITHUB_STEP_SUMMARY"
-
-      - name: NOVA - monitor/probe/verify/diff per program (44m soft deadline)
-        run: |
+          mkdir -p shard_out/state
           START_TS=$(date +%s)
-          IFS=',' read -ra PROGS <<< "${{ steps.pick.outputs.programs }}"
+          IFS=',' read -ra PROGS <<< "$SHARD_PROGS"
           DONE_CNT=0
+          shopt -s nullglob
           for P in "${PROGS[@]}"; do
             ELAPSED=$(( $(date +%s) - START_TS ))
-            if [ "$ELAPSED" -gt 2640 ]; then
-              echo "[time-guard] Sudah berjalan ${ELAPSED}s (>44m). Hentikan loop dengan aman agar brief & commit state selalu tuntas."
+            if [ "$ELAPSED" -gt 2520 ]; then
+              echo "[time-guard] Shard ${{ matrix.shard }} sudah berjalan ${ELAPSED}s (>42m). Hentikan loop dengan aman."
               break
             fi
             P=$(echo "$P" | xargs)
             [ -z "$P" ] && continue
             [ -f "targets/$P.txt" ] || { echo "[skip] targets/$P.txt tidak ada"; continue; }
-            echo "=============== NOVA: $P ==============="
+            echo "=============== NOVA [shard ${{ matrix.shard }}]: $P ==============="
             mkdir -p "data/$P"
             Q_CNT=0
             [ -f "state/$P.queue.txt" ] && Q_CNT=$(wc -l < "state/$P.queue.txt" | tr -d ' ')
@@ -142,17 +182,87 @@ jobs:
             timeout 150s python3 scripts/nova.py probe --program "$P" || echo "[!] probe timeout/error pada $P"
             timeout 240s python3 scripts/nova.py verify --program "$P" || echo "[!] verify timeout/error pada $P"
             timeout 120s python3 scripts/nova.py diff --program "$P" || echo "[!] diff timeout/error pada $P"
+            for sf in state/"$P".*; do
+              cp -f "$sf" shard_out/state/
+            done
             rm -rf "data/$P"
             DONE_CNT=$(( DONE_CNT + 1 ))
           done
-          echo "- Selesai diproses penuh: **$DONE_CNT** program" >> "$GITHUB_STEP_SUMMARY"
+          if [ -d findings ]; then
+            cp -r findings shard_out/findings
+          fi
+          echo "- Shard ${{ matrix.shard }} selesai diproses penuh: **$DONE_CNT** program" >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Upload shard output
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: shard-output-${{ matrix.shard }}
+          path: shard_out/
+          retention-days: 1
+          if-no-files-found: ignore
+
+  finalize:
+    needs: [prepare, scan]
+    if: always() && needs.prepare.result == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      PYTHONUNBUFFERED: "1"
+      FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: "true"
+      NVIDIA_API_KEY: ${{ secrets.NVIDIA_API_KEY }}
+      TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+      TELEGRAM_GENERAL_ID: ${{ secrets.TELEGRAM_GENERAL_ID }}
+      TELEGRAM_DATA_ID: ${{ secrets.TELEGRAM_DATA_ID }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Download prepared targets
+        continue-on-error: true
+        uses: actions/download-artifact@v4
+        with:
+          name: prep-targets
+          path: .
+
+      - name: Download shard outputs
+        continue-on-error: true
+        uses: actions/download-artifact@v4
+        with:
+          pattern: shard-output-*
+          path: _shard_artifacts
+          merge-multiple: false
+
+      - name: Setup Python
+        run: |
+          python3 -V
+          python3 -m pip install --quiet --disable-pip-version-check requests
+
+      - name: Merge shard state and findings
+        run: |
+          python3 - << 'PY'
+          import shutil
+          from pathlib import Path
+
+          root = Path(".")
+          art_root = Path("_shard_artifacts")
+          if art_root.exists():
+              for shard_dir in sorted(art_root.iterdir()):
+                  if not shard_dir.is_dir():
+                      continue
+                  for sub_name in ("state", "findings"):
+                      src_sub = shard_dir / sub_name
+                      if src_sub.exists():
+                          shutil.copytree(src_sub, root / sub_name, dirs_exist_ok=True)
+              shutil.rmtree(art_root, ignore_errors=True)
+          PY
 
       - name: Briefing + Telegram (hanya jika ada lead valid)
-        if: always()
         run: python3 scripts/nova.py brief --send-telegram
 
       - name: Commit memory aset (state/ & targets/)
-        if: always()
         run: |
           git config --local user.email "bot@nova-recon"
           git config --local user.name "Nova-Bot"

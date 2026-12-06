@@ -110,7 +110,7 @@ REQ_DELAY = float(os.environ.get("NOVA_REQ_DELAY", "0.12"))
 CONNECT_TIMEOUT = int(os.environ.get("NOVA_CONNECT_TIMEOUT", "4"))
 HTTP_TIMEOUT = int(os.environ.get("NOVA_TIMEOUT", "9"))
 socket.setdefaulttimeout(HTTP_TIMEOUT)
-PER_HOST_CAP = int(os.environ.get("NOVA_PER_HOST_CAP", "45"))
+PER_HOST_CAP = int(os.environ.get("NOVA_PER_HOST_CAP", "65"))
 MAX_NEW_PROBE = int(os.environ.get("NOVA_MAX_NEW_PROBE", "250"))
 MAX_JS_FETCH = int(os.environ.get("NOVA_MAX_JS", "150"))
 DIFF_BUDGET = int(os.environ.get("NOVA_DIFF_BUDGET", "60"))
@@ -963,6 +963,8 @@ EXPOSURE_CHECKS = [
     ("/.git/config", lambda b, h: ("[core]" in b or '[remote "origin"]' in b, "git config present")),
     ("/.git/HEAD", lambda b, h: (b.strip().startswith("ref: refs/"), "git HEAD: " + b.strip()[:40])),
     ("/actuator/env", lambda b, h: ("propertySources" in b, "Spring actuator env JSON")),
+    ("/actuator/configprops", lambda b, h: ("contexts" in b and "beans" in b, "Spring actuator configprops exposed")),
+    ("/actuator/mappings", lambda b, h: ("dispatcherServlets" in b, "Spring actuator mappings exposed")),
     (
         "/actuator/heapdump",
         lambda b, h: (
@@ -976,6 +978,23 @@ EXPOSURE_CHECKS = [
         "/server-status",
         lambda b, h: ("apache server status for" in b.lower() and "scoreboard" in b.lower(), "Apache server-status exposed"),
     ),
+    (
+        "/metrics",
+        lambda b, h: (
+            "# HELP " in b and any(k in b for k in ("process_cpu", "go_goroutines", "http_requests", "jvm_memory")),
+            "Prometheus metrics endpoint exposed",
+        ),
+    ),
+    ("/appsettings.json", lambda b, h: ("ConnectionStrings" in b or _env_secret(b)[0], "ASP.NET appsettings.json config exposed")),
+    (
+        "/docker-compose.yml",
+        lambda b, h: (
+            "services:" in b and any(k in b.lower() for k in ("password", "secret", "token", "api_key")),
+            "Docker Compose config with credentials exposed",
+        ),
+    ),
+    ("/.aws/credentials", lambda b, h: ("[default]" in b and "aws_access_key_id" in b.lower(), "AWS credentials file exposed")),
+    ("/telescope/requests", lambda b, h: ('"entries"' in b and '"batch_id"' in b, "Laravel Telescope requests exposed")),
 ]
 
 HIGH_CLAIMABLE_SUFFIXES = (
@@ -987,6 +1006,8 @@ HIGH_CLAIMABLE_SUFFIXES = (
     "zendesk.com", "helpjuice.com", "helpscout.net", "readme.io",
     "canny.io", "teamwork.com", "pantheon.io", "myshopify.com",
     "ghost.io", "webflow.io", "wordpress.com",
+    "fastly.net", "unbouncepages.com", "cargo.site", "statuspage.io",
+    "freshdesk.com", "kinsta.cloud",
 )
 SERVICE_APEXES = (
     "azurewebsites.net", "cloudapp.azure.com", "herokuapp.com", "github.io",
@@ -1006,6 +1027,9 @@ TAKEOVER_BODY_SIGS = [
     ("The thing you were looking for is no longer here", "high"),
     ("Project doesnt exist... yet!", "high"),
     ("404 error unknown site!", "high"),
+    ("this help center no longer exists", "high"),
+    ("help center closed", "high"),
+    ("there is no app configured at that hostname", "high"),
     ("Do you want to register", "medium"),
     ("Repository not found", "medium"),
     ("no longer available", "medium"),
@@ -1050,7 +1074,7 @@ def check_takeover(host: str, policy: ProgramPolicy) -> dict | None:
         return None
 
     r, _ = http_get(f"https://{host}/")
-    if r is not None and r.status_code == 404:
+    if r is not None and r.status_code in (400, 403, 404, 410, 500, 502):
         body = getattr(r, "_nova_body", b"")[:4000].decode("utf-8", "ignore")
         for sig, sev in TAKEOVER_BODY_SIGS:
             if sig.lower() in body.lower():
@@ -1060,7 +1084,7 @@ def check_takeover(host: str, policy: ProgramPolicy) -> dict | None:
                     "host": host,
                     "severity_hint": sev,
                     "confidence": "strong",
-                    "evidence": f"CNAME -> {cname}; HTTP 404 provider signature: '{sig}'",
+                    "evidence": f"CNAME -> {cname}; HTTP {r.status_code} provider signature: '{sig}'",
                     "request_evidence": f"GET / HTTP/1.1\nHost: {host}",
                     "response_evidence": _format_resp_evidence(r, body[:600]),
                     "next": "Verifikasi manual ketersediaan resource di provider & cek policy program.",
@@ -1102,18 +1126,60 @@ def check_cors(url: str) -> dict | None:
 
 
 GRAPHQL_PATHS = ("/graphql", "/api/graphql", "/api/v1/graphql")
+GRAPHQL_SENSITIVE_QUERIES = {
+    "users", "allusers", "accounts", "customers", "orders", "members",
+    "organizations", "tenants", "auditlogs", "apikeys", "tokens",
+    "settings", "secrets", "clients", "invoices", "payments", "employees",
+}
+GRAPHQL_SCALAR_PREFS = ("id", "email", "name", "username", "phone", "role", "token", "status")
+
+
+def _graphql_unwrap_type_name(type_obj: dict | None) -> str | None:
+    """Unwrap GraphQL type wrappers (LIST/NON_NULL) to the underlying type name."""
+    cur = type_obj
+    for _ in range(4):
+        if not isinstance(cur, dict):
+            return None
+        if cur.get("name"):
+            return cur["name"]
+        cur = cur.get("ofType")
+    return None
+
+
+def _graphql_pick_scalar_selection(return_type: dict | None, type_map: dict[str, dict]) -> str:
+    """Choose safe scalar subfields for a read-only GraphQL query."""
+    tname = _graphql_unwrap_type_name(return_type)
+    tinfo = type_map.get(tname or "")
+    fields = (tinfo or {}).get("fields") or []
+    if not fields:
+        return ""
+    scalars = []
+    for f in fields:
+        if not isinstance(f, dict) or not f.get("name"):
+            continue
+        ft = f.get("type") or {}
+        if ft.get("kind") in ("SCALAR", "ENUM", None):
+            scalars.append(f["name"])
+    chosen = [s for s in GRAPHQL_SCALAR_PREFS if s in scalars]
+    if not chosen:
+        chosen = scalars[:3]
+    if not chosen:
+        chosen = ["__typename"]
+    return "{ " + " ".join(chosen[:5]) + " }"
 
 
 def check_graphql(base_url: str, program: str = "") -> dict | None:
-    """Check GraphQL introspection and extract custom queries/mutations as evidence."""
+    """Check GraphQL introspection and verify zero-arg sensitive read-only queries for actual data leaks."""
     if program.lower() == "shopify":
         return None
     query_payload = json.dumps(
         {
             "query": (
-                "{ __schema { queryType { name } "
+                "{ __schema { "
+                "queryType { name fields { name args { name type { kind } } type { name kind ofType { name kind } } } } "
                 "mutationType { name fields { name } } "
-                "types { name kind } } }"
+                "types { name kind fields { name type { kind } } } "
+                "} }"
             )
         }
     )
@@ -1127,45 +1193,60 @@ def check_graphql(base_url: str, program: str = "") -> dict | None:
         )
         if r is None or r.status_code != 200:
             continue
-        body = getattr(r, "_nova_body", b"")[:25_000].decode("utf-8", "ignore")
+        body = getattr(r, "_nova_body", b"")[:40_000].decode("utf-8", "ignore")
         if "__schema" not in body:
             continue
-        mutations = []
-        custom_types = []
         try:
-            data = json.loads(body).get("data", {}).get("__schema", {})
-            m_fields = (data.get("mutationType") or {}).get("fields") or []
-            mutations = [f.get("name") for f in m_fields if f.get("name")][:20]
-            types = data.get("types") or []
-            custom_types = [
-                t.get("name")
-                for t in types
-                if t.get("name") and not str(t.get("name")).startswith("__")
-                and t.get("name") not in ("String", "Int", "Float", "Boolean", "ID")
-            ][:25]
+            schema = json.loads(body).get("data", {}).get("__schema", {})
         except Exception:
-            pass
-        if not mutations and len(custom_types) < 3:
             continue
+        q_fields = (schema.get("queryType") or {}).get("fields") or []
+        type_map = {t["name"]: t for t in (schema.get("types") or []) if isinstance(t, dict) and t.get("name")}
+
+        candidates = []
+        for qf in q_fields:
+            if not isinstance(qf, dict) or not qf.get("name"):
+                continue
+            args = qf.get("args") or []
+            if any((a.get("type") or {}).get("kind") == "NON_NULL" for a in args if isinstance(a, dict)):
+                continue
+            norm = re.sub(r"[^a-z0-9]", "", qf["name"].lower())
+            if norm in GRAPHQL_SENSITIVE_QUERIES:
+                candidates.append(qf)
+
         parsed = urlparse(url)
-        ev_summary = (
-            f"Introspection enabled | Mutations ({len(mutations)}): {', '.join(mutations[:8]) or 'none'} | "
-            f"Types: {', '.join(custom_types[:8])}"
-        )
-        return {
-            "type": "graphql",
-            "url": url,
-            "host": parsed.netloc.lower(),
-            "severity_hint": "medium",
-            "confidence": "strong" if mutations else "medium",
-            "evidence": ev_summary[:220],
-            "request_evidence": (
-                f"POST {parsed.path} HTTP/1.1\nHost: {parsed.netloc}\n"
-                f"Content-Type: application/json\n\n{query_payload}"
-            ),
-            "response_evidence": _format_resp_evidence(r, body[:800]),
-            "next": "Audit daftar mutation & tipe sensitif di atas untuk menguji otorisasi/IDOR sesuai scope.",
-        }
+        for qf in candidates[:3]:
+            sel = _graphql_pick_scalar_selection(qf.get("type"), type_map)
+            gql_read = f"{{ {qf['name']} {sel} }}" if sel else f"{{ {qf['name']} }}"
+            read_payload = json.dumps({"query": gql_read})
+            qr, _ = http_get(
+                url,
+                method="POST",
+                body=read_payload,
+                extra_headers={"Content-Type": "application/json"},
+                max_bytes=30_000,
+            )
+            if qr is None or qr.status_code != 200:
+                continue
+            qbody = getattr(qr, "_nova_body", b"").decode("utf-8", "ignore").strip()
+            qbody_l = qbody.lower()
+            if len(qbody) < 30 or '"errors"' in qbody_l or any(err in qbody_l for err in API_ERROR_MARKERS):
+                continue
+            if _has_real_sensitive_json_data(qbody):
+                return {
+                    "type": "unauth-api",
+                    "url": url,
+                    "host": parsed.netloc.lower(),
+                    "severity_hint": "high",
+                    "confidence": "strong",
+                    "evidence": f"Unauthenticated GraphQL query '{qf['name']}' returned sensitive data on {parsed.path}",
+                    "request_evidence": (
+                        f"POST {parsed.path} HTTP/1.1\nHost: {parsed.netloc}\n"
+                        f"Content-Type: application/json\n\n{read_payload}"
+                    ),
+                    "response_evidence": _format_resp_evidence(qr, _redact_body_secrets(qbody[:800])),
+                    "next": "Verifikasi ulang query GraphQL di atas tanpa cookie/auth token sebelum mengirim laporan.",
+                }
     return None
 
 
@@ -1617,7 +1698,83 @@ def verify_cloud_assets(
     return findings
 
 
-OPENAPI_SPEC_PATHS = ("/v3/api-docs", "/swagger.json", "/openapi.json")
+OPENAPI_SPEC_PATHS = (
+    "/v3/api-docs",
+    "/v2/api-docs",
+    "/swagger.json",
+    "/swagger/v1/swagger.json",
+    "/openapi.json",
+    "/api/swagger.json",
+    "/api-docs",
+)
+ROBOTS_SIGNAL_KW = (
+    "api", "admin", "internal", "config", "debug", "swagger", "graphql",
+    "metrics", "actuator", "export", "private", "backup", "secret", "users", "billing",
+)
+WAYBACK_KEEP_RE = re.compile(
+    r"(?:\.js(?:\?|$)|/api/|/v[1-9][0-9]?/|/graphql|/swagger|/openapi|/actuator|/\.env|appsettings\.json|docker-compose)",
+    re.IGNORECASE,
+)
+
+
+def extract_robots_paths(base_url: str, policy: ProgramPolicy) -> list[str]:
+    """Fetch robots.txt and return up to 6 high-signal Disallow paths."""
+    r, _ = http_get(base_url.rstrip("/") + "/robots.txt", max_bytes=12_000)
+    if r is None or r.status_code != 200:
+        return []
+    ct = r.headers.get("Content-Type", "").lower()
+    body = getattr(r, "_nova_body", b"").decode("utf-8", "ignore")
+    if "html" in ct or body.lstrip()[:1] == "<":
+        return []
+    found: list[str] = []
+    seen: set[str] = set()
+    for m in re.finditer(r"(?im)^\s*disallow\s*:\s*(/[^\s#?]*)", body):
+        path = m.group(1).rstrip("*").strip()
+        if len(path) < 3 or path in seen or not any(kw in path.lower() for kw in ROBOTS_SIGNAL_KW):
+            continue
+        if policy.in_scope(base_url.rstrip("/") + path):
+            seen.add(path)
+            found.append(path)
+            if len(found) >= 6:
+                break
+    return found
+
+
+def fetch_wayback_high_signal_urls(roots: list[str], policy: ProgramPolicy) -> tuple[list[str], list[str]]:
+    """Query Wayback CDX API for historical in-scope JS bundles and high-signal API/config URLs."""
+    js_urls: list[str] = []
+    api_urls: list[str] = []
+    seen_js: set[str] = set()
+    seen_api: set[str] = set()
+
+    for root in roots[:2]:
+        cdx_url = (
+            f"https://web.archive.org/cdx/search/cdx?url=*.{root}/*"
+            "&output=json&fl=original&collapse=urlkey&filter=statuscode:200&limit=300"
+        )
+        r, _ = http_get(cdx_url, extra_headers={"Accept": "application/json"}, max_bytes=120_000)
+        if r is None or r.status_code != 200:
+            continue
+        body = getattr(r, "_nova_body", b"").decode("utf-8", "ignore").strip()
+        if not body.startswith("["):
+            continue
+        try:
+            rows = json.loads(body)
+        except Exception:
+            continue
+        for row in rows[1:] if isinstance(rows, list) else []:
+            u = str(row[0]).strip() if isinstance(row, list) and row else ""
+            if not u or not WAYBACK_KEEP_RE.search(u) or not policy.in_scope(u):
+                continue
+            path_l = urlparse(u).path.lower()
+            if path_l.endswith(".js") or path_l.endswith(".mjs"):
+                if not is_vendor_js(u) and u not in seen_js and len(js_urls) < 20:
+                    seen_js.add(u)
+                    js_urls.append(u)
+            elif u not in seen_api and len(api_urls) < 15:
+                seen_api.add(u)
+                api_urls.append(u)
+    return js_urls, api_urls
 
 
 def check_openapi_routes(base_url: str, policy: ProgramPolicy) -> list[dict]:
@@ -1876,8 +2033,16 @@ def cmd_verify(args) -> None:
             f = check_graphql(base, program=program)
             if f:
                 local_findings.append(f)
-            if interesting:
+            has_api_doc_hint = any(
+                k in (url + " " + (res.get("title") or "") + " " + html_body[:800]).lower()
+                for k in ("swagger", "openapi", "api-docs", "rest api")
+            )
+            if interesting or has_api_doc_hint:
                 local_findings.extend(check_openapi_routes(base, policy))
+            if interesting and time.monotonic() <= host_stage_deadline:
+                r_paths = extract_robots_paths(base, policy)
+                if r_paths:
+                    local_findings.extend(verify_extracted_routes(base + "/", r_paths, policy))
         elif interesting and status in (401, 403, 404, 405) and not is_catchall and time.monotonic() <= host_stage_deadline:
             f = check_graphql(base, program=program)
             if f:
@@ -1920,6 +2085,16 @@ def cmd_verify(args) -> None:
         for s_url in h_info.get("scripts", []):
             if canonical_js_key(s_url) not in js_state:
                 js_targets.append((s_url, h_interesting))
+
+    today = today_str()
+    if hosts_snapshot.get("_last_wayback_date") != today and time.monotonic() <= verify_deadline - 15:
+        wb_js, wb_apis = fetch_wayback_high_signal_urls(_query_root_roots(policy), policy)
+        hosts_snapshot["_last_wayback_date"] = today
+        save_hosts_state(program, hosts_snapshot)
+        for ju in wb_js:
+            js_targets.append((ju, True))
+        if wb_apis and time.monotonic() <= verify_deadline:
+            findings.extend(verify_extracted_routes(wb_apis[0], wb_apis, policy))
 
     js_discovered_subs: set[str] = set()
     js_state_dirty = False
@@ -1987,6 +2162,12 @@ def cmd_verify(args) -> None:
             for line in batch_file.read_text(encoding="utf-8", errors="ignore").splitlines()
             if line.strip() and policy.in_scope(line.strip())
         }
+    known_all = sorted(load_state(program))
+    if known_all:
+        day_idx = datetime.now(timezone.utc).timetuple().tm_yday
+        rot_offset = (day_idx * 150) % len(known_all)
+        rot_slice = (known_all + known_all)[rot_offset : rot_offset + min(150, len(known_all))]
+        takeover_pool.update(h for h in rot_slice if policy.in_scope(h))
     cap = int(os.environ.get("NOVA_TAKEOVER_CAP", "2000"))
     sweep = prioritize_hosts(takeover_pool, policy=policy)[:cap] if takeover_pool else []
     print(f"[*] {program}: takeover check (dual-DoH claimable) pada {len(sweep)} host...")
@@ -2510,8 +2691,8 @@ def pick_batch_programs(
     all_progs = focus if focus else sorted(
         p.stem for p in tdir.glob("*.txt") if p.stem != "test_target" and not p.stem.startswith("_")
     )
-    if not all_progs or len(all_progs) <= count:
-        return all_progs
+    if not all_progs:
+        return []
 
     n = len(all_progs)
     has_existing_state = any(sdir.glob("*.subs.txt")) or any(sdir.glob("*.hosts.json"))
@@ -2524,6 +2705,17 @@ def pick_batch_programs(
             and not (sdir / f"{p}.hosts.json").exists()
             and not (sdir / f"{p}.queue.txt").exists()
         ]
+
+    if n <= count:
+        ordered = list(fresh_progs)
+        seen_full = set(ordered)
+        rot_off = (run_number * max(1, n // 4)) % n
+        for step in range(n):
+            p = all_progs[(rot_off + step) % n]
+            if p not in seen_full:
+                ordered.append(p)
+                seen_full.add(p)
+        return ordered
 
     backlog_slots = max(2, count * 3 // 8)
     fresh_slots = min(len(fresh_progs), max(2, count // 4)) if fresh_progs else 0
@@ -2583,6 +2775,47 @@ def cmd_pick_batch(args) -> None:
     """Print comma-separated hybrid program batch for workflow rotation."""
     batch = pick_batch_programs(count=args.count, run_number=args.run_number)
     print(",".join(batch))
+
+
+def pick_sharded_batches(
+    shards: int = 4,
+    per_shard: int = 30,
+    run_number: int = 1,
+    targets_dir: Path | None = None,
+    state_dir: Path | None = None,
+    explicit_programs: list[str] | None = None,
+) -> list[list[str]]:
+    """Split target programs round-robin across parallel CI shards with zero overlap."""
+    shards = max(1, shards)
+    if explicit_programs:
+        pool = [p.strip() for p in explicit_programs if p.strip()]
+    else:
+        pool = pick_batch_programs(
+            count=shards * max(1, per_shard),
+            run_number=run_number,
+            targets_dir=targets_dir,
+            state_dir=state_dir,
+        )
+    buckets: list[list[str]] = [[] for _ in range(shards)]
+    for idx, prog in enumerate(pool):
+        buckets[idx % shards].append(prog)
+    return buckets
+
+
+def cmd_pick_shards(args) -> None:
+    """Emit balanced shard lists as JSON and optional GitHub Actions output variables."""
+    explicit = [p.strip() for p in args.programs.split(",") if p.strip()] if args.programs else None
+    buckets = pick_sharded_batches(
+        shards=args.shards,
+        per_shard=args.per_shard,
+        run_number=args.run_number,
+        explicit_programs=explicit,
+    )
+    if args.github_output:
+        with open(args.github_output, "a", encoding="utf-8") as fh:
+            for idx, bucket in enumerate(buckets):
+                fh.write(f"shard_{idx}={','.join(bucket)}\n")
+    print(json.dumps(buckets))
 
 
 def cmd_run(args) -> None:
@@ -2719,6 +2952,14 @@ def main() -> None:
     s.add_argument("--count", type=int, default=16)
     s.add_argument("--run-number", type=int, default=1)
     s.set_defaults(func=cmd_pick_batch)
+
+    s = sub.add_parser("pick-shards", help="bagi batch program ke N shard paralel untuk matrix CI")
+    s.add_argument("--shards", type=int, default=4)
+    s.add_argument("--per-shard", type=int, default=30)
+    s.add_argument("--run-number", type=int, default=1)
+    s.add_argument("--programs", default="")
+    s.add_argument("--github-output", default="")
+    s.set_defaults(func=cmd_pick_shards)
 
     s = sub.add_parser("run", help="pipeline lengkap utk target pilihan / semua")
     s.add_argument("--programs", default=None, help="koma-separated; default _focus.txt atau semua")

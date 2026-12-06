@@ -1226,6 +1226,154 @@ class TestNovaV22(unittest.TestCase):
             self.assertEqual(batch[:2], ["fresh_a", "fresh_b"])
             self.assertTrue("old10" in batch or "old11" in batch)
 
+    def test_check_graphql_verifies_unauthenticated_query_leak_and_ignores_bare_introspection(self):
+        schema_payload = {
+            "data": {
+                "__schema": {
+                    "queryType": {
+                        "name": "Query",
+                        "fields": [
+                            {
+                                "name": "users",
+                                "args": [],
+                                "type": {"kind": "LIST", "ofType": {"kind": "OBJECT", "name": "User"}},
+                            }
+                        ],
+                    },
+                    "mutationType": {"name": "Mutation", "fields": [{"name": "updateUser"}]},
+                    "types": [
+                        {
+                            "name": "User",
+                            "kind": "OBJECT",
+                            "fields": [
+                                {"name": "id", "type": {"kind": "SCALAR"}},
+                                {"name": "email", "type": {"kind": "SCALAR"}},
+                            ],
+                        }
+                    ],
+                }
+            }
+        }
+
+        def fake_bare_only(url, method="GET", body=None, **kwargs):
+            r = MagicMock()
+            if "__schema" in (body or ""):
+                r.status_code = 200
+                r.headers = {"Content-Type": "application/json"}
+                r._nova_body = json.dumps(schema_payload).encode("utf-8")
+                return r, None
+            r.status_code = 200
+            r.headers = {"Content-Type": "application/json"}
+            r._nova_body = b'{"errors":[{"message":"Unauthorized"}]}'
+            return r, None
+
+        with patch.object(nova, "http_get", side_effect=fake_bare_only):
+            self.assertIsNone(nova.check_graphql("https://api.demo.org"))
+
+        def fake_data_leak(url, method="GET", body=None, **kwargs):
+            r = MagicMock()
+            if "__schema" in (body or ""):
+                r.status_code = 200
+                r.headers = {"Content-Type": "application/json"}
+                r._nova_body = json.dumps(schema_payload).encode("utf-8")
+                return r, None
+            if "users" in (body or ""):
+                r.status_code = 200
+                r.headers = {"Content-Type": "application/json"}
+                r._nova_body = b'{"data":{"users":[{"id":"1","email":"ops@demo.org"}]}}'
+                return r, None
+            r.status_code = 404
+            r.headers = {"Content-Type": "application/json"}
+            r._nova_body = b"{}"
+            return r, None
+
+        with patch.object(nova, "http_get", side_effect=fake_data_leak):
+            hit = nova.check_graphql("https://api.demo.org")
+            self.assertIsNotNone(hit)
+            self.assertEqual(hit["type"], "unauth-api")
+            self.assertIn("users", hit["evidence"])
+
+    def test_robots_txt_and_expanded_exposures_detect_config_leaks(self):
+        policy = scope_guard.ProgramPolicy(program="demo", includes=["*.demo.org"])
+
+        def fake_robots(url, **kwargs):
+            r = MagicMock()
+            if url == "https://api.demo.org/robots.txt":
+                r.status_code = 200
+                r.headers = {"Content-Type": "text/plain"}
+                r._nova_body = b"User-agent: *\nDisallow: /internal/metrics\nDisallow: /images/\nDisallow: /api/v1/export*\n"
+                return r, None
+            r.status_code = 404
+            r.headers = {"Content-Type": "text/plain"}
+            r._nova_body = b"not found"
+            return r, None
+
+        with patch.object(nova, "http_get", side_effect=fake_robots):
+            paths = nova.extract_robots_paths("https://api.demo.org", policy)
+            self.assertEqual(paths, ["/internal/metrics", "/api/v1/export"])
+
+        def fake_metrics(url, **kwargs):
+            r = MagicMock()
+            if url == "https://api.demo.org/metrics":
+                r.status_code = 200
+                r.headers = {"Content-Type": "text/plain"}
+                r._nova_body = b"# HELP go_goroutines Number of goroutines\n# TYPE go_goroutines gauge\ngo_goroutines 42\n"
+                return r, None
+            r.status_code = 404
+            r.headers = {"Content-Type": "text/plain"}
+            r._nova_body = b"404"
+            return r, None
+
+        with patch.object(nova, "http_get", side_effect=fake_metrics):
+            hits = nova.check_exposures("https://api.demo.org", False)
+            self.assertEqual(len(hits), 1)
+            self.assertEqual(hits[0]["url"], "https://api.demo.org/metrics")
+
+    def test_pick_sharded_batches_produces_disjoint_load_balanced_shards(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            tdir, sdir = root / "targets", root / "state"
+            tdir.mkdir()
+            sdir.mkdir()
+            progs = [f"p{i:03d}" for i in range(116)] + ["fresh1", "fresh2", "fresh3", "fresh4"]
+            for p in progs:
+                (tdir / f"{p}.txt").write_text(f"*.{p}.test\n", encoding="utf-8")
+            (tdir / "_focus.txt").write_text("\n".join(progs) + "\n", encoding="utf-8")
+            for p in progs[:116]:
+                (sdir / f"{p}.subs.txt").write_text(f"a.{p}.test\n", encoding="utf-8")
+
+            shards = nova.pick_sharded_batches(shards=4, per_shard=30, run_number=1, targets_dir=tdir, state_dir=sdir)
+            self.assertEqual(len(shards), 4)
+            flat = [p for s in shards for p in s]
+            self.assertEqual(len(flat), 120)
+            self.assertEqual(len(set(flat)), 120)
+            for idx, fresh_p in enumerate(("fresh1", "fresh2", "fresh3", "fresh4")):
+                self.assertIn(fresh_p, shards[idx])
+
+    def test_check_takeover_accepts_fastly_500_signature(self):
+        policy = scope_guard.ProgramPolicy(program="demo", includes=["*.demo.org"])
+
+        def fake_dns(host, resolver_url=""):
+            if host == "cdn.demo.org":
+                return ["dualstack.g.shared.global.fastly.net"], ["151.101.1.57"]
+            return [], ["151.101.1.57"]
+
+        def fake_http(url, **kwargs):
+            r = MagicMock()
+            r.status_code = 500
+            r.headers = {"Server": "Varnish"}
+            r._nova_body = b"Fastly error: unknown domain: cdn.demo.org"
+            return r, None
+
+        with (
+            patch.object(nova, "dns_lookup", side_effect=fake_dns),
+            patch.object(nova, "http_get", side_effect=fake_http),
+        ):
+            hit = nova.check_takeover("cdn.demo.org", policy)
+            self.assertIsNotNone(hit)
+            self.assertEqual(hit["type"], "takeover")
+            self.assertIn("HTTP 500", hit["evidence"])
+
 
 if __name__ == "__main__":
     unittest.main()
