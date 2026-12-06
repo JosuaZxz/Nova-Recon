@@ -1374,6 +1374,107 @@ class TestNovaV22(unittest.TestCase):
             self.assertEqual(hit["type"], "takeover")
             self.assertIn("HTTP 500", hit["evidence"])
 
+    def test_check_exposed_services_detects_elasticsearch_and_mlflow_with_canary(self):
+        root_es = nova.check_exposed_services(
+            "https://search.demo.org",
+            "search.demo.org",
+            "",
+            '{"cluster_name":"prod-es","version":{"lucene_version":"9.7.0"}}',
+            is_catchall=False,
+            interesting=True,
+        )
+        self.assertEqual(len(root_es), 1)
+        self.assertEqual(root_es[0]["type"], "service-exposure")
+        self.assertEqual(root_es[0]["severity_hint"], "critical")
+
+        def fake_mlflow(url, **kwargs):
+            r = MagicMock()
+            if url == "https://ml-internal.demo.org/api/2.0/mlflow/experiments/search":
+                r.status_code = 200
+                r.headers = {"Content-Type": "application/json"}
+                r._nova_body = b'{"experiments":[{"experiment_id":"1","name":"credit-model"}]}'
+                return r, None
+            r.status_code = 404
+            r.headers = {"Content-Type": "text/plain"}
+            r._nova_body = b"not found"
+            return r, None
+
+        with patch.object(nova, "http_get", side_effect=fake_mlflow):
+            hits = nova.check_exposed_services(
+                "https://ml-internal.demo.org",
+                "ml-internal.demo.org",
+                "MLflow",
+                "<html>MLflow</html>",
+                is_catchall=False,
+                interesting=True,
+            )
+            self.assertEqual(len(hits), 1)
+            self.assertEqual(hits[0]["type"], "service-exposure")
+            self.assertIn("MLflow", hits[0]["evidence"])
+
+    def test_check_ns_takeover_detects_dual_doh_servfail_with_claimable_ns(self):
+        policy = scope_guard.ProgramPolicy(program="demo", includes=["*.demo.org"])
+
+        def fake_doh_get(url, params=None, **kwargs):
+            resp = MagicMock()
+            name = (params or {}).get("name", "")
+            rtype = (params or {}).get("type", "A")
+            if name == "abandoned-zone.demo.org" and rtype == "A":
+                resp.json.return_value = {"Status": 2, "Answer": []}
+            elif name == "abandoned-zone.demo.org" and rtype == "NS":
+                resp.json.return_value = {
+                    "Status": 0,
+                    "Answer": [{"type": 2, "data": "ns-101.awsdns-12.com."}],
+                }
+            elif name == "demo.org" and rtype == "A":
+                resp.json.return_value = {"Status": 0, "Answer": [{"type": 1, "data": "93.184.216.34"}]}
+            else:
+                resp.json.return_value = {"Status": 3, "Answer": []}
+            return resp
+
+        with patch("nova.requests.get", side_effect=fake_doh_get):
+            hit = nova.check_takeover("abandoned-zone.demo.org", policy)
+            self.assertIsNotNone(hit)
+            self.assertEqual(hit["type"], "takeover")
+            self.assertIn("awsdns-12.com", hit["evidence"])
+
+    def test_extract_inline_state_mines_next_data_beyond_25kb_html(self):
+        gl_prefix = "gl" + "pat-"
+        tok = gl_prefix + "v9X4kM8nQ2rT6yB1cW5zL3pD"
+        padding = "<div>" + ("x" * 30_000) + "</div>"
+        html = (
+            f"<html><body>{padding}"
+            f'<script id="__NEXT_DATA__" type="application/json">'
+            f'{{"props":{{"api":"https://internal-api.demo.org/v1/export","token":"{tok}"}}}}'
+            f"</script></body></html>"
+        )
+        extracted = js_intel.extract_inline_state(html)
+        self.assertIn("internal-api.demo.org/v1/export", extracted)
+        sec_hits = js_intel.scan_js_secrets(extracted, "https://app.demo.org/")
+        self.assertEqual(len(sec_hits), 1)
+        self.assertEqual(sec_hits[0]["type"], "js-secret")
+
+    def test_pick_sharded_batches_scales_to_6_disjoint_shards(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            tdir, sdir = root / "targets", root / "state"
+            tdir.mkdir()
+            sdir.mkdir()
+            progs = [f"p{i:03d}" for i in range(204)] + [f"new{i}" for i in range(6)]
+            for p in progs:
+                (tdir / f"{p}.txt").write_text(f"*.{p}.test\n", encoding="utf-8")
+            (tdir / "_focus.txt").write_text("\n".join(progs) + "\n", encoding="utf-8")
+            for p in progs[:204]:
+                (sdir / f"{p}.subs.txt").write_text(f"a.{p}.test\n", encoding="utf-8")
+
+            shards = nova.pick_sharded_batches(shards=6, per_shard=35, run_number=1, targets_dir=tdir, state_dir=sdir)
+            self.assertEqual(len(shards), 6)
+            flat = [p for s in shards for p in s]
+            self.assertEqual(len(flat), 210)
+            self.assertEqual(len(set(flat)), 210)
+            for idx in range(6):
+                self.assertEqual(shards[idx][0], f"new{idx}")
+
 
 if __name__ == "__main__":
     unittest.main()

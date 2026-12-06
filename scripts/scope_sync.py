@@ -229,7 +229,7 @@ def _parse_hackerone(data: list[dict]) -> list[dict]:
                 if ex:
                     excludes.add(ex)
 
-        if 1 <= len(wildcards) <= 8:
+        if 1 <= len(wildcards) <= 25:
             eff = int(p.get("response_efficiency_percentage") or 80)
             programs.append(
                 {
@@ -275,7 +275,7 @@ def _parse_bugcrowd(data: list[dict]) -> list[dict]:
                 if ex:
                     excludes.add(ex)
 
-        if 1 <= len(wildcards) <= 8:
+        if 1 <= len(wildcards) <= 25:
             safe = 20 if str(p.get("safe_harbor") or "").lower() == "full" else 5
             pay_bonus = min(int(max_pay // 500), 25)
             programs.append(
@@ -321,7 +321,7 @@ def _parse_yeswehack(data: list[dict]) -> list[dict]:
             if ex:
                 excludes.add(ex)
 
-        if 1 <= len(wildcards) <= 8:
+        if 1 <= len(wildcards) <= 25:
             programs.append(
                 {
                     "slug": slug,
@@ -367,7 +367,7 @@ def _parse_intigriti(data: list[dict]) -> list[dict]:
             if ex:
                 excludes.add(ex)
 
-        if 1 <= len(wildcards) <= 8:
+        if 1 <= len(wildcards) <= 25:
             programs.append(
                 {
                     "slug": slug,
@@ -383,7 +383,7 @@ def _parse_intigriti(data: list[dict]) -> list[dict]:
 
 def sync_paid_scopes(
     targets_dir: Path,
-    limit: int = 120,
+    limit: int = 210,
     include_intigriti: bool = False,
     preserve_focus: list[str] | None = None,
 ) -> list[str]:
@@ -461,7 +461,7 @@ def sync_paid_scopes(
             focus_list.append(slug)
 
     focus_lines = [
-        "# Active Paid Mid-Tier Wildcard Bug Bounty Focus List (NOVA v2.10)",
+        "# Active Paid Mid-Tier Wildcard Bug Bounty Focus List (NOVA v3.1)",
         "# Filtered strictly for offers_bounties=true, wildcard scopes, and official !exclude rules.",
         "",
         *focus_list[:limit],
@@ -472,7 +472,7 @@ def sync_paid_scopes(
 
 def main() -> None:
     ap = argparse.ArgumentParser(description="Sync paid wildcard bug bounty scopes into targets/")
-    ap.add_argument("--limit", type=int, default=120, help="Target count for _focus.txt (default: 120)")
+    ap.add_argument("--limit", type=int, default=210, help="Target count for _focus.txt (default: 210)")
     ap.add_argument("--include-intigriti", action="store_true", help="Include public Intigriti programs without TAC")
     args = ap.parse_args()
 

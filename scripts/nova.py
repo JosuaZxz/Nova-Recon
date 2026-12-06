@@ -59,6 +59,7 @@ from js_intel import (  # noqa: E402
     extract_cloud_urls,
     extract_high_signal_snippets,
     extract_in_scope_hosts_and_urls,
+    extract_inline_state,
     extract_js_intel,
     is_public_client_key,
     is_vendor_js,
@@ -360,6 +361,41 @@ def dns_lookup(host: str, resolver_url: str = "https://1.1.1.1/dns-query") -> tu
     cname, _ = resolve_cname(host)
     ips = resolve_a(host)
     return ([cname] if cname else []), ips
+
+
+DOH_RTYPE_CODES = {"A": 1, "NS": 2, "CNAME": 5}
+CLAIMABLE_NS_SUFFIXES = (
+    "awsdns-",
+    "azure-dns.",
+    "digitalocean.com",
+    "nsone.net",
+    "dnsmadeeasy.com",
+    "linode.com",
+    "vultr.com",
+    "he.net",
+)
+
+
+def dns_lookup_record(
+    host: str, rtype: str = "A", resolver_url: str = "https://1.1.1.1/dns-query"
+) -> tuple[list[str], int]:
+    """Query DoH JSON for a specific RR type and return (answers, status_code)."""
+    rtype_u = rtype.upper()
+    code = DOH_RTYPE_CODES.get(rtype_u, 1)
+    try:
+        r = requests.get(
+            resolver_url,
+            params={"name": host, "type": rtype_u},
+            headers={"accept": "application/dns-json"},
+            timeout=8,
+        )
+        payload = r.json()
+        status = int(payload.get("Status", 0))
+        ans = payload.get("Answer") or []
+        vals = [a["data"].rstrip(".").lower() for a in ans if a.get("type") == code and a.get("data")]
+        return vals, status
+    except Exception:
+        return [], -1
 
 
 def resolve_a(host: str) -> list[str]:
@@ -799,11 +835,15 @@ def probe_host(host: str, policy: ProgramPolicy, deadline: float | None = None) 
             break
 
         if r is not None:
-            body = getattr(r, "_nova_body", b"")[:25_000].decode("utf-8", "ignore")
+            full_body = getattr(r, "_nova_body", b"")[:250_000].decode("utf-8", "ignore")
+            body = full_body[:25_000]
             result["url"] = curr_url
             result["http_status"] = r.status_code
             result["server"] = r.headers.get("Server", "")
             result["body"] = body
+            inline_state = extract_inline_state(full_body)
+            if inline_state:
+                result["inline_state"] = inline_state
             if redirect_target:
                 result["redirect"] = redirect_target
             ct = r.headers.get("Content-Type", "")
@@ -1036,6 +1076,45 @@ TAKEOVER_BODY_SIGS = [
 ]
 
 
+def check_ns_takeover(host: str, policy: ProgramPolicy) -> dict | None:
+    """Detect broken third-party NS delegations (dual-DoH SERVFAIL/REFUSED with claimable NS host)."""
+    if not policy.in_scope(host) or len(host.split(".")) < 3:
+        return None
+    a_cf, st_cf = dns_lookup_record(host, "A", DOH_ENDPOINTS[0][1])
+    if st_cf not in (2, 5) or a_cf:
+        return None
+    a_gg, st_gg = dns_lookup_record(host, "A", DOH_ENDPOINTS[1][1])
+    if st_gg not in (2, 5) or a_gg:
+        return None
+
+    ns_cf, _ = dns_lookup_record(host, "NS", DOH_ENDPOINTS[0][1])
+    ns_gg, _ = dns_lookup_record(host, "NS", DOH_ENDPOINTS[1][1])
+    ns_all = sorted(set(ns_cf) | set(ns_gg))
+    if not ns_all or not any(sfx in ns for ns in ns_all for sfx in CLAIMABLE_NS_SUFFIXES):
+        return None
+
+    parent = host.split(".", 1)[1]
+    _, p_st = dns_lookup_record(parent, "A", DOH_ENDPOINTS[0][1])
+    if p_st != 0:
+        return None
+
+    return {
+        "type": "takeover",
+        "url": f"https://{host}",
+        "host": host,
+        "severity_hint": "high",
+        "confidence": "strong",
+        "evidence": f"Dual-DoH SERVFAIL/REFUSED with delegated NS ({', '.join(ns_all[:4])})",
+        "request_evidence": f"$ dig {host} NS +short\n$ dig {host} A",
+        "response_evidence": (
+            f"Cloudflare DoH (1.1.1.1): A status={st_cf} | NS={', '.join(ns_cf[:4]) or '-'}\n"
+            f"Google DoH (8.8.8.8):     A status={st_gg} | NS={', '.join(ns_gg[:4]) or '-'}\n"
+            f"Parent ({parent}): status={p_st}"
+        ),
+        "next": "Verifikasi apakah hosted zone NS pada DNS provider masih belum diklaim dan masuk scope program.",
+    }
+
+
 def check_takeover(host: str, policy: ProgramPolicy) -> dict | None:
     """
     Verify claimable subdomain takeovers across dual independent DoH resolvers
@@ -1043,8 +1122,10 @@ def check_takeover(host: str, policy: ProgramPolicy) -> dict | None:
     """
     if not policy.in_scope(host):
         return None
-    cns_cf, _ = dns_lookup(host, DOH_ENDPOINTS[0][1])
+    cns_cf, ips_cf = dns_lookup(host, DOH_ENDPOINTS[0][1])
     if not cns_cf:
+        if ips_cf == ["servfail-guard"]:
+            return check_ns_takeover(host, policy)
         return None
     cname = cns_cf[-1]
     claimable = any(cname.endswith(sfx) or sfx in cname for sfx in HIGH_CLAIMABLE_SUFFIXES)
@@ -1310,6 +1391,99 @@ def check_exposures(base_url: str, catchall: bool) -> list[dict]:
         )
         break
     return findings
+
+
+SERVICE_PROBES = (
+    ("/_cat/indices?v", "Elasticsearch _cat/indices", ("elastic", "kibana", "es", "search"), lambda b: ("health" in b and "index" in b) or ("green" in b and "docs.count" in b)),
+    ("/v2/_catalog", "Docker Registry v2 Catalog", ("registry", "docker", "harbor", "acr", "ecr"), lambda b: b.lstrip().startswith("{") and '"repositories"' in b),
+    ("/api/v2.0/projects", "Harbor Container Registry", ("harbor", "registry", "docker"), lambda b: b.lstrip().startswith("[") and ('"project_id"' in b or '"owner_name"' in b)),
+    ("/api/json", "Jenkins CI API", ("jenkins", "hudson", "ci", "build"), lambda b: '"jobs"' in b and ('"nodeName"' in b or '"mode"' in b or '"assignedLabels"' in b)),
+    ("/api/v1/dags", "Apache Airflow API", ("airflow", "dag", "etl", "data"), lambda b: '"dags"' in b and '"dag_id"' in b),
+    ("/api/2.0/mlflow/experiments/search", "MLflow Tracking Server", ("mlflow", "ml", "model", "ai"), lambda b: '"experiments"' in b and '"experiment_id"' in b),
+    ("/api/contents", "Jupyter Notebook Server", ("jupyter", "notebook", "lab"), lambda b: '"content"' in b and '"type"' in b and '"writable"' in b),
+    ("/api/datasources", "Grafana Datasources API", ("grafana", "monitor", "metrics", "obs"), lambda b: b.lstrip().startswith("[") and '"type"' in b and ('"url"' in b or '"database"' in b)),
+    ("/api/v1/targets", "Prometheus Targets API", ("prometheus", "prom", "metrics", "monitor"), lambda b: '"activeTargets"' in b and '"scrapeUrl"' in b),
+    ("/v1/catalog/services", "HashiCorp Consul Catalog", ("consul", "service", "mesh", "infra"), lambda b: b.lstrip().startswith("{") and '"consul"' in b.lower()),
+    ("/api/v1/namespaces", "Kubernetes API Server", ("kube", "k8s", "cluster"), lambda b: '"NamespaceList"' in b and '"metadata"' in b),
+    ("/_all_dbs", "Apache CouchDB Databases", ("couch", "db"), lambda b: b.lstrip().startswith("[") and ('"_users"' in b or '"_replicator"' in b)),
+)
+_INFRA_HOST_MARKERS = ("ops", "admin", "internal", "monitor", "metrics", "infra", "ci", "data", "ml", "staging", "dev")
+_TOP_INFRA_PATHS = ("/_cat/indices?v", "/api/v1/targets", "/api/datasources", "/v2/_catalog")
+
+
+def check_exposed_services(
+    base_url: str,
+    host: str,
+    title: str,
+    html_body: str,
+    is_catchall: bool = False,
+    interesting: bool = False,
+) -> list[dict]:
+    """Run targeted non-destructive probes for exposed engineering/telemetry services with double-tap canary."""
+    if is_catchall:
+        return []
+    parsed_base = urlparse(base_url)
+    if '"cluster_name"' in html_body and '"lucene_version"' in html_body:
+        return [
+            {
+                "type": "service-exposure",
+                "url": base_url,
+                "host": parsed_base.netloc.lower(),
+                "severity_hint": "critical",
+                "confidence": "strong",
+                "evidence": "Elasticsearch cluster info JSON exposed without authentication on root",
+                "request_evidence": f"GET / HTTP/1.1\nHost: {parsed_base.netloc}",
+                "response_evidence": f"HTTP/1.1 200 OK\n\n{html_body[:600]}",
+                "next": "Verifikasi akses read-only ke cluster Elasticsearch lalu laporkan eksposur layanan internal.",
+            }
+        ]
+
+    context_l = f"{host} {title} {html_body[:1500]}".lower()
+    selected: list[tuple] = []
+    seen_paths: set[str] = set()
+    for probe in SERVICE_PROBES:
+        if any(h in context_l for h in probe[2]):
+            selected.append(probe)
+            seen_paths.add(probe[0])
+
+    if interesting and any(m in host.lower() for m in _INFRA_HOST_MARKERS):
+        for probe in SERVICE_PROBES:
+            if probe[0] in _TOP_INFRA_PATHS and probe[0] not in seen_paths:
+                selected.append(probe)
+                seen_paths.add(probe[0])
+
+    for path, svc_name, _, validator in selected[:5]:
+        target_url = base_url.rstrip("/") + path
+        r, _ = http_get(target_url, max_bytes=25_000)
+        if r is None or r.status_code != 200:
+            continue
+        ct = r.headers.get("Content-Type", "").lower()
+        body = getattr(r, "_nova_body", b"").decode("utf-8", "ignore")
+        if "html" in ct or body.lstrip()[:1] == "<" or not validator(body):
+            continue
+
+        parent = path.split("?", 1)[0].rsplit("/", 1)[0]
+        canary_path = f"{parent}/nova-svc-canary-{random.randint(10000, 99999)}"
+        rc, _ = http_get(base_url.rstrip("/") + canary_path, max_bytes=12_000)
+        if rc is not None and rc.status_code == 200:
+            c_body = getattr(rc, "_nova_body", b"").decode("utf-8", "ignore")
+            if validator(c_body) or abs(len(c_body) - len(body)) < 80:
+                continue
+
+        return [
+            {
+                "type": "service-exposure",
+                "url": target_url,
+                "host": parsed_base.netloc.lower(),
+                "severity_hint": "critical",
+                "confidence": "strong",
+                "evidence": f"{svc_name} exposed without authentication ({path})",
+                "request_evidence": f"GET {path} HTTP/1.1\nHost: {parsed_base.netloc}",
+                "response_evidence": _format_resp_evidence(r, _redact_body_secrets(body[:700])),
+                "next": "Verifikasi di browser/curl tanpa auth & konfirmasi dampak sebelum submit.",
+            }
+        ]
+    return []
 
 
 API_ERROR_MARKERS = (
@@ -2027,6 +2201,17 @@ def cmd_verify(args) -> None:
             if html_body:
                 local_findings.extend(scan_js_secrets(html_body, url))
                 local_findings.extend(verify_cloud_assets(url, html_body, program=program, policy=policy))
+            inline_state = res.get("inline_state") or ""
+            if inline_state:
+                local_findings.extend(scan_js_secrets(inline_state, url))
+                local_findings.extend(verify_cloud_assets(url, inline_state, program=program, policy=policy))
+                _, inline_urls = extract_in_scope_hosts_and_urls(inline_state, _query_root_roots(policy))
+                if inline_urls and time.monotonic() <= host_stage_deadline:
+                    local_findings.extend(verify_extracted_routes(url, inline_urls, policy))
+            if time.monotonic() <= host_stage_deadline:
+                local_findings.extend(
+                    check_exposed_services(base, host, res.get("title") or "", html_body, is_catchall, interesting)
+                )
             f = check_cors(base)
             if f:
                 local_findings.append(f)
@@ -2044,6 +2229,9 @@ def cmd_verify(args) -> None:
                 if r_paths:
                     local_findings.extend(verify_extracted_routes(base + "/", r_paths, policy))
         elif interesting and status in (401, 403, 404, 405) and not is_catchall and time.monotonic() <= host_stage_deadline:
+            local_findings.extend(
+                check_exposed_services(base, host, res.get("title") or "", res.get("body") or "", is_catchall, interesting)
+            )
             f = check_graphql(base, program=program)
             if f:
                 local_findings.append(f)
@@ -2778,8 +2966,8 @@ def cmd_pick_batch(args) -> None:
 
 
 def pick_sharded_batches(
-    shards: int = 4,
-    per_shard: int = 30,
+    shards: int = 6,
+    per_shard: int = 35,
     run_number: int = 1,
     targets_dir: Path | None = None,
     state_dir: Path | None = None,
@@ -2854,7 +3042,7 @@ def cmd_run(args) -> None:
 def sync_scopes_if_needed(
     targets_dir: Path,
     state_dir: Path,
-    limit: int = 120,
+    limit: int = 210,
     include_intigriti: bool = False,
     stale_hours: float = 0.0,
 ) -> list[str]:
@@ -2911,7 +3099,7 @@ def main() -> None:
         print(f"[=] Synced {len(synced)} paid wildcard scopes.")
 
     s = sub.add_parser("sync-scopes", help="tarik otomatis scope wildcard berbayar resmi ke targets/")
-    s.add_argument("--limit", type=int, default=120)
+    s.add_argument("--limit", type=int, default=210)
     s.add_argument("--include-intigriti", action="store_true")
     s.add_argument("--if-stale-hours", type=float, default=0.0)
     s.set_defaults(func=_cmd_sync)
@@ -2954,8 +3142,8 @@ def main() -> None:
     s.set_defaults(func=cmd_pick_batch)
 
     s = sub.add_parser("pick-shards", help="bagi batch program ke N shard paralel untuk matrix CI")
-    s.add_argument("--shards", type=int, default=4)
-    s.add_argument("--per-shard", type=int, default=30)
+    s.add_argument("--shards", type=int, default=6)
+    s.add_argument("--per-shard", type=int, default=35)
     s.add_argument("--run-number", type=int, default=1)
     s.add_argument("--programs", default="")
     s.add_argument("--github-output", default="")

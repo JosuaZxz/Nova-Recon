@@ -626,3 +626,26 @@ def extract_high_signal_snippets(js_text: str, max_chars: int = 3500) -> str:
             hits += 1
     combined = "\n---\n".join(windows)
     return combined[:max_chars]
+
+
+_INLINE_NEXT_RE = re.compile(
+    r"""<script[^>]+id=["']__NEXT_DATA__["'][^>]*>([\s\S]{10,40000}?)</script>""",
+    re.IGNORECASE,
+)
+_INLINE_WINDOW_RE = re.compile(
+    r"""window\.__(?:INITIAL_STATE|NUXT|ENV|CONFIG|APP_CONFIG)__\s*=\s*(\{[\s\S]{10,20000}?\})(?:;|\s*</script>)""",
+    re.IGNORECASE,
+)
+
+
+def extract_inline_state(html: str) -> str:
+    """Extract SSR JSON payloads (__NEXT_DATA__, window.__INITIAL_STATE__, etc.) from HTML."""
+    if not html:
+        return ""
+    chunks: list[str] = []
+    for rx in (_INLINE_NEXT_RE, _INLINE_WINDOW_RE):
+        for m in rx.finditer(html):
+            val = m.group(1).strip()
+            if val:
+                chunks.append(val)
+    return "\n".join(chunks)[:25_000]

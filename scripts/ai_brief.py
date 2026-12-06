@@ -38,6 +38,7 @@ WAF_OR_LOGIN_NOISE = (
 
 DIRECT_IMPACT_TYPES = (
     "exposure",
+    "service-exposure",
     "takeover",
     "js-secret",
     "cors",
@@ -121,6 +122,7 @@ def _fallback_draft(finding: dict) -> dict:
 
     titles = {
         "exposure": f"Sensitive Configuration / State Exposure on {url}",
+        "service-exposure": f"Unauthenticated Internal Service / Dashboard Exposed on {url}",
         "takeover": f"Subdomain Takeover via Dangling Claimable CNAME on {finding.get('host', url)}",
         "js-secret": f"Hardcoded Credential / Secret Exposed in JavaScript Bundle on {prog}",
         "cors": f"Misconfigured CORS Allowing Arbitrary Origin with Credentials on {url}",
@@ -135,6 +137,10 @@ def _fallback_draft(finding: dict) -> dict:
         "exposure": (
             "Unauthenticated access to configuration or runtime state files can expose "
             "environment secrets, internal endpoints, and service credentials."
+        ),
+        "service-exposure": (
+            "An internal engineering service, telemetry store, or container registry is accessible "
+            "without authentication, leaking internal infrastructure, metadata, or secrets."
         ),
         "takeover": (
             "An external actor can register the abandoned upstream cloud resource and "
@@ -175,6 +181,7 @@ def _fallback_draft(finding: dict) -> dict:
     }
     remediations = {
         "exposure": "Block public access to dotfiles, `.git`, `/actuator`, and debug endpoints at the reverse proxy / web server layer and rotate any exposed credentials.",
+        "service-exposure": "Restrict the management/telemetry service behind VPN or SSO/authentication immediately and verify no secrets or sensitive logs were leaked.",
         "takeover": "Remove the dangling CNAME record from DNS immediately or reclaim the upstream cloud resource name.",
         "js-secret": "Revoke and rotate the exposed credential immediately, remove it from frontend bundles, and route sensitive requests through a backend proxy.",
         "cors": "Replace dynamic Origin reflection with a strict allowlist of trusted origins when `Access-Control-Allow-Credentials: true` is enabled.",

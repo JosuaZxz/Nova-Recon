@@ -1,9 +1,10 @@
-name: NOVA v3.0 - Parallel 4-Shard Recon, Verification & Reporting Pipeline
+name: NOVA v3.1 - Parallel 6-Shard Recon, Service Audit & Reporting Pipeline
 
 on:
   schedule:
-    - cron: '17 * * * *'
-    - cron: '47 */2 * * *'
+    - cron: '11 * * * *'
+    - cron: '37 */2 * * *'
+    - cron: '51 */3 * * *'
   push:
     branches: [main]
     paths:
@@ -17,9 +18,9 @@ on:
         required: false
         default: ""
       per_shard:
-        description: "Jumlah program per shard (4 shard total)"
+        description: "Jumlah program per shard (6 shard total)"
         required: false
-        default: "30"
+        default: "35"
 
 permissions:
   contents: write
@@ -37,6 +38,8 @@ jobs:
       shard_1: ${{ steps.pick.outputs.shard_1 }}
       shard_2: ${{ steps.pick.outputs.shard_2 }}
       shard_3: ${{ steps.pick.outputs.shard_3 }}
+      shard_4: ${{ steps.pick.outputs.shard_4 }}
+      shard_5: ${{ steps.pick.outputs.shard_5 }}
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -53,24 +56,24 @@ jobs:
 
       - name: Sync daftar target harian (if stale > 20h)
         continue-on-error: true
-        run: python3 scripts/nova.py sync-scopes --limit 120 --if-stale-hours 20
+        run: python3 scripts/nova.py sync-scopes --limit 210 --if-stale-hours 20
 
-      - name: Pick 4 balanced shards
+      - name: Pick 6 balanced shards
         id: pick
         env:
           INPUT_PROGRAMS: ${{ github.event.inputs.programs }}
           INPUT_PER_SHARD: ${{ github.event.inputs.per_shard }}
         run: |
-          PER_SHARD="${INPUT_PER_SHARD:-30}"
-          PER_SHARD=$(( PER_SHARD + 0 )); [ "$PER_SHARD" -lt 1 ] && PER_SHARD=30
+          PER_SHARD="${INPUT_PER_SHARD:-35}"
+          PER_SHARD=$(( PER_SHARD + 0 )); [ "$PER_SHARD" -lt 1 ] && PER_SHARD=35
           python3 scripts/nova.py pick-shards \
-            --shards 4 \
+            --shards 6 \
             --per-shard "$PER_SHARD" \
             --run-number "${{ github.run_number }}" \
             --programs "$INPUT_PROGRAMS" \
             --github-output "$GITHUB_OUTPUT"
           {
-            echo "### NOVA v3.0 run #${{ github.run_number }} (4-Shard Matrix)"
+            echo "### NOVA v3.1 run #${{ github.run_number }} (6-Shard Matrix)"
             echo "- Target per shard: **$PER_SHARD**"
           } >> "$GITHUB_STEP_SUMMARY"
 
@@ -92,7 +95,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        shard: [0, 1, 2, 3]
+        shard: [0, 1, 2, 3, 4, 5]
     env:
       PYTHONUNBUFFERED: "1"
       FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: "true"
