@@ -107,13 +107,15 @@ except Exception:
 
 MAX_CONC = int(os.environ.get("NOVA_MAX_CONC", "12"))
 REQ_DELAY = float(os.environ.get("NOVA_REQ_DELAY", "0.12"))
+CONNECT_TIMEOUT = int(os.environ.get("NOVA_CONNECT_TIMEOUT", "4"))
 HTTP_TIMEOUT = int(os.environ.get("NOVA_TIMEOUT", "9"))
 socket.setdefaulttimeout(HTTP_TIMEOUT)
 PER_HOST_CAP = int(os.environ.get("NOVA_PER_HOST_CAP", "45"))
 MAX_NEW_PROBE = int(os.environ.get("NOVA_MAX_NEW_PROBE", "250"))
 MAX_JS_FETCH = int(os.environ.get("NOVA_MAX_JS", "150"))
 DIFF_BUDGET = int(os.environ.get("NOVA_DIFF_BUDGET", "60"))
-VERIFY_BUDGET = int(os.environ.get("NOVA_VERIFY_BUDGET", "160"))
+PROBE_BUDGET = int(os.environ.get("NOVA_PROBE_BUDGET", "110"))
+VERIFY_BUDGET = int(os.environ.get("NOVA_VERIFY_BUDGET", "175"))
 MAX_TRACKED_HOSTS = int(os.environ.get("NOVA_MAX_TRACKED_HOSTS", "1200"))
 SEED_CAP = int(os.environ.get("NOVA_SEED_CAP", "1000"))
 
@@ -234,22 +236,24 @@ def _format_resp_evidence(resp, body_excerpt: str, max_headers: int = 8) -> str:
 # ------------------------------------------------------------- rate limiter
 
 class RateLimiter:
-    """Global concurrency, inter-request delay, and per-host request cap."""
+    """Global concurrency, per-host inter-request delay, and per-host request cap."""
 
     def __init__(self):
         self.sem = threading.Semaphore(MAX_CONC)
         self.lock = threading.Lock()
-        self.last = 0.0
+        self.host_last: dict[str, float] = {}
         self.host_hits: dict[str, int] = {}
         self.hits_lock = threading.Lock()
 
     def acquire(self, host: str) -> None:
         self.sem.acquire()
         with self.lock:
-            wait = REQ_DELAY - (time.time() - self.last)
-            if wait > 0:
-                time.sleep(wait)
-            self.last = time.time()
+            now = time.monotonic()
+            ready_at = max(now, self.host_last.get(host, 0.0) + REQ_DELAY)
+            wait = ready_at - now
+            self.host_last[host] = ready_at
+        if wait > 0:
+            time.sleep(wait)
         with self.hits_lock:
             self.host_hits[host] = self.host_hits.get(host, 0) + 1
 
@@ -263,6 +267,8 @@ class RateLimiter:
     def reset_hosts(self) -> None:
         with self.hits_lock:
             self.host_hits.clear()
+        with self.lock:
+            self.host_last.clear()
 
 
 LIMITER = RateLimiter()
@@ -291,7 +297,7 @@ def http_get(
             method,
             url,
             headers=headers,
-            timeout=HTTP_TIMEOUT,
+            timeout=(CONNECT_TIMEOUT, HTTP_TIMEOUT),
             allow_redirects=allow_redirects,
             stream=True,
             data=body,
@@ -389,9 +395,9 @@ def resolve_cname(host: str) -> tuple[str | None, bool]:
 def src_crt_sh(domain: str, out: set[str]) -> bool:
     """Query crt.sh Certificate Transparency logs."""
     url = "https://crt.sh/?q=%25." + domain + "&output=json"
-    for attempt in range(4):
+    for attempt in range(2):
         try:
-            r = requests.get(url, timeout=45, headers={"User-Agent": UA})
+            r = requests.get(url, timeout=20, headers={"User-Agent": UA})
             if r.status_code == 200:
                 for entry in r.json():
                     for name in str(entry.get("name_value", "")).split("\n"):
@@ -399,9 +405,9 @@ def src_crt_sh(domain: str, out: set[str]) -> bool:
                         if name and " " not in name and "/" not in name:
                             out.add(name)
                 return True
-            time.sleep(2 + attempt * 3)
+            time.sleep(2)
         except Exception:
-            time.sleep(2 + attempt * 3)
+            time.sleep(2)
     return False
 
 
@@ -639,7 +645,7 @@ def cmd_monitor(args) -> None:
 
     run_passive = bool(PASSIVE_SOURCES) and len(old_queue) < MAX_NEW_PROBE and hosts_state.get("_last_passive_date") != today
     if run_passive:
-        budget = int(os.environ.get("NOVA_MONITOR_BUDGET", "240"))
+        budget = int(os.environ.get("NOVA_MONITOR_BUDGET", "75"))
         start = time.monotonic()
         tasks = [(root, src) for root in roots for src in PASSIVE_SOURCES]
         holders = []
@@ -648,8 +654,9 @@ def cmd_monitor(args) -> None:
         print(
             f"[*] {program}: passive discovery {len(roots)} root x {len(PASSIVE_SOURCES)} sumber (budget {budget}s)..."
         )
-        with concurrent.futures.ThreadPoolExecutor(max_workers=6) as ex:
-            futs = {}
+        ex = concurrent.futures.ThreadPoolExecutor(max_workers=6)
+        futs = {}
+        try:
             for root, src in tasks:
                 if time.monotonic() - start > budget:
                     skipped = len(tasks) - len(futs)
@@ -657,8 +664,17 @@ def cmd_monitor(args) -> None:
                 holder: set[str] = set()
                 holders.append((root, src.__name__, holder))
                 futs[ex.submit(src, root, holder)] = None
-            for fut in concurrent.futures.as_completed(futs):
-                fut.result()
+            rem_wait = max(5.0, budget - (time.monotonic() - start))
+            try:
+                for fut in concurrent.futures.as_completed(futs, timeout=rem_wait):
+                    try:
+                        fut.result()
+                    except Exception:
+                        pass
+            except concurrent.futures.TimeoutError:
+                skipped += sum(1 for f in futs if not f.done())
+        finally:
+            ex.shutdown(wait=False, cancel_futures=True)
 
         if skipped:
             print(f"    [!] budget habis: {skipped} kombinasi root-sumber dilewati")
@@ -725,11 +741,13 @@ def _same_logical_host(host_a: str, host_b: str) -> bool:
     return a == b
 
 
-def probe_host(host: str, policy: ProgramPolicy) -> dict | None:
+def probe_host(host: str, policy: ProgramPolicy, deadline: float | None = None) -> dict | None:
     """
     Probe single host safely with smart same-host redirect following (up to 3 hops)
     so 301/302/308 redirects reach the actual HTML and JS bundles.
     """
+    if deadline and time.monotonic() > deadline:
+        return None
     if not policy.in_scope(host):
         return None
     if any(host.endswith(s) or s in host for s in PRIVATE_HOSTNAMES):
@@ -755,6 +773,8 @@ def probe_host(host: str, policy: ProgramPolicy) -> dict | None:
     }
 
     for scheme in ("https", "http"):
+        if deadline and time.monotonic() > deadline:
+            break
         curr_url = f"{scheme}://{host}/"
         r = None
         err = None
@@ -857,25 +877,40 @@ def cmd_probe(args) -> None:
         (out_dir / "probe.jsonl").write_text("", encoding="utf-8")
         return
 
-    print(f"[*] {program}: probing {len(hosts)} host (max {MAX_CONC} thread)...")
+    print(f"[*] {program}: probing {len(hosts)} host (max {MAX_CONC} thread, budget {PROBE_BUDGET}s)...")
     LIMITER.reset_hosts()
+    probe_deadline = time.monotonic() + PROBE_BUDGET
     results = []
+    completed_hosts: set[str] = set()
     live = 0
-    with concurrent.futures.ThreadPoolExecutor(max_workers=MAX_CONC) as ex:
-        futures = {ex.submit(probe_host, h, policy): h for h in hosts}
+    ex = concurrent.futures.ThreadPoolExecutor(max_workers=MAX_CONC)
+    try:
+        futures = {ex.submit(probe_host, h, policy, probe_deadline): h for h in hosts}
         done = 0
-        for fut in concurrent.futures.as_completed(futures):
-            done += 1
-            try:
-                res = fut.result()
-            except Exception:
-                continue
-            if res:
-                results.append(res)
-                if res.get("http_status"):
-                    live += 1
-            if done % 50 == 0:
-                print(f"    ... {done}/{len(hosts)} (live: {live})")
+        try:
+            for fut in concurrent.futures.as_completed(
+                futures, timeout=max(2.0, probe_deadline - time.monotonic())
+            ):
+                h = futures[fut]
+                completed_hosts.add(h)
+                done += 1
+                try:
+                    res = fut.result()
+                except Exception:
+                    continue
+                if res:
+                    results.append(res)
+                    if res.get("http_status"):
+                        live += 1
+                if done % 50 == 0:
+                    print(f"    ... {done}/{len(hosts)} (live: {live})")
+        except concurrent.futures.TimeoutError:
+            unfinished = set(hosts) - completed_hosts
+            if unfinished:
+                save_queue(program, load_queue(program) | unfinished)
+                print(f"    [!] probe budget habis ({PROBE_BUDGET}s): {len(unfinished)} host dikembalikan ke antrean")
+    finally:
+        ex.shutdown(wait=False, cancel_futures=True)
 
     with open(out_dir / "probe.jsonl", "w", encoding="utf-8") as f:
         for res in results:
@@ -1779,36 +1814,57 @@ def cmd_verify(args) -> None:
 
     LIMITER.reset_hosts()
     verify_start = time.monotonic()
+    host_stage_deadline = verify_start + min(65.0, VERIFY_BUDGET * 0.4)
     verify_deadline = verify_start + VERIFY_BUDGET
     findings: list[dict] = []
     js_targets: list[tuple[str, bool]] = []
     ai_host_candidates: list[dict] = []
     host_urls: dict[str, str] = {}
 
-    def _verify_single_host(res: dict):
+    # Upfront collection guarantees Stage 2 (JS/Sourcemap/Cloud/AI Hunter) runs even if Stage 1 hits its time cap.
+    prioritized_probes: list[tuple[int, dict]] = []
+    for res in probe_results:
         host = res.get("host", "")
         url = res.get("url")
-        if not url or not policy.in_scope(host) or time.monotonic() > verify_deadline:
-            return [], [], None, None
+        if not url or not policy.in_scope(host):
+            continue
         status = res.get("http_status")
         interesting = is_interesting_host(host, policy)
         is_catchall = bool(res.get("catchall", False))
-        # Allow 404/405 on interesting subdomains because REST/GraphQL API servers rarely map GET /.
-        if status not in (200, 401, 403) and not (interesting and status in (404, 405)):
-            return [], [], None, None
         base = f"{urlparse(url).scheme}://{urlparse(url).netloc}"
-        ai_meta = None
-        if not is_catchall and (interesting or status == 200):
-            ai_meta = {
-                "host": host,
-                "http_status": status,
-                "title": res.get("title") or "",
-                "server": res.get("server") or "",
-                "body_head": (res.get("body") or "")[:240],
-            }
+        host_urls[host] = base
+        for js_url in res.get("scripts", []):
+            js_targets.append((js_url, interesting))
+        if status not in (200, 401, 403) and not (interesting and status in (404, 405)):
+            continue
+        if not is_catchall and (interesting or status == 200) and len(ai_host_candidates) < 4:
+            ai_host_candidates.append(
+                {
+                    "host": host,
+                    "http_status": status,
+                    "title": res.get("title") or "",
+                    "server": res.get("server") or "",
+                    "body_head": (res.get("body") or "")[:240],
+                }
+            )
+        rank = (0 if interesting else 2) + (0 if not is_catchall else 1)
+        prioritized_probes.append((rank, res))
+
+    prioritized_probes.sort(key=lambda kv: kv[0])
+    probe_results_capped = [res for _, res in prioritized_probes[:80]]
+
+    def _verify_single_host(res: dict):
+        host = res.get("host", "")
+        url = res.get("url")
+        if not url or not policy.in_scope(host) or time.monotonic() > host_stage_deadline:
+            return []
+        status = res.get("http_status")
+        interesting = is_interesting_host(host, policy)
+        is_catchall = bool(res.get("catchall", False))
+        base = f"{urlparse(url).scheme}://{urlparse(url).netloc}"
         local_findings: list[dict] = []
         local_findings.extend(check_exposures(base, is_catchall))
-        if status == 200 and not is_catchall and time.monotonic() <= verify_deadline:
+        if status == 200 and not is_catchall and time.monotonic() <= host_stage_deadline:
             html_body = res.get("body") or ""
             if html_body:
                 local_findings.extend(scan_js_secrets(html_body, url))
@@ -1821,27 +1877,28 @@ def cmd_verify(args) -> None:
                 local_findings.append(f)
             if interesting:
                 local_findings.extend(check_openapi_routes(base, policy))
-        elif interesting and status in (401, 403, 404, 405) and not is_catchall and time.monotonic() <= verify_deadline:
+        elif interesting and status in (401, 403, 404, 405) and not is_catchall and time.monotonic() <= host_stage_deadline:
             f = check_graphql(base, program=program)
             if f:
                 local_findings.append(f)
             local_findings.extend(check_openapi_routes(base, policy))
-        local_js = [(js_url, interesting) for js_url in res.get("scripts", [])]
-        return local_findings, local_js, ai_meta, (host, base)
+        return local_findings
 
-    with concurrent.futures.ThreadPoolExecutor(max_workers=max(1, min(MAX_CONC, 10))) as ex:
-        futs = [ex.submit(_verify_single_host, res) for res in probe_results]
-        for fut in concurrent.futures.as_completed(futs):
+    if probe_results_capped:
+        ex = concurrent.futures.ThreadPoolExecutor(max_workers=max(1, min(MAX_CONC, 10)))
+        try:
+            futs = [ex.submit(_verify_single_host, res) for res in probe_results_capped]
+            rem_host_wait = max(2.0, host_stage_deadline - time.monotonic())
             try:
-                loc_f, loc_js, ai_meta, host_pair = fut.result()
-            except Exception:
-                continue
-            findings.extend(loc_f)
-            js_targets.extend(loc_js)
-            if host_pair:
-                host_urls[host_pair[0]] = host_pair[1]
-            if ai_meta and len(ai_host_candidates) < 4:
-                ai_host_candidates.append(ai_meta)
+                for fut in concurrent.futures.as_completed(futs, timeout=rem_host_wait):
+                    try:
+                        findings.extend(fut.result())
+                    except Exception:
+                        continue
+            except concurrent.futures.TimeoutError:
+                pass
+        finally:
+            ex.shutdown(wait=False, cancel_futures=True)
 
     if ai_host_candidates and time.monotonic() <= verify_deadline:
         ai_paths_map = ai_suggest_host_paths(program, ai_host_candidates)
@@ -1879,7 +1936,7 @@ def cmd_verify(args) -> None:
         )
         js_state_dirty = True
 
-    # Retroactive v2.8 sweep: test up to 6 stored JS route inventories that now benefit from normalized params/AI inspect.
+    # Retroactive v2.8 sweep: test up to 12 stored JS route inventories per run.
     if js_state and time.monotonic() <= verify_deadline:
         unswept = [
             (k, entry)
@@ -1895,7 +1952,7 @@ def cmd_verify(args) -> None:
                 -len(kv[1].get("routes", [])),
             )
         )
-        for _, entry in unswept[:6]:
+        for _, entry in unswept[:12]:
             if time.monotonic() > verify_deadline:
                 break
             entry["v28_swept"] = True

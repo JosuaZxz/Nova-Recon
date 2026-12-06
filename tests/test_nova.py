@@ -1101,6 +1101,91 @@ class TestNovaV22(unittest.TestCase):
             self.assertEqual(len(set(batch)), 6)
             self.assertTrue("prog18" in batch or "prog19" in batch)
 
+    def test_per_host_rate_limiter_does_not_serialize_distinct_hosts(self):
+        import concurrent.futures
+        import time as pytime
+
+        limiter = nova.RateLimiter()
+        with patch.object(nova, "REQ_DELAY", 0.08):
+            def _hit(h: str) -> None:
+                limiter.acquire(h)
+                limiter.release()
+
+            t0 = pytime.monotonic()
+            with concurrent.futures.ThreadPoolExecutor(max_workers=10) as ex:
+                list(ex.map(_hit, [f"h{i}.demo.org" for i in range(10)]))
+            dt_distinct = pytime.monotonic() - t0
+            self.assertLess(dt_distinct, 0.25)
+
+            t1 = pytime.monotonic()
+            for _ in range(3):
+                _hit("same.demo.org")
+            dt_same = pytime.monotonic() - t1
+            self.assertGreaterEqual(dt_same, 0.14)
+
+    def test_verify_stage1_budget_cap_still_runs_js_analysis(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            tdir, sdir, ddir, fdir = root / "targets", root / "state", root / "data", root / "findings"
+            tdir.mkdir()
+            sdir.mkdir()
+            (ddir / "demo").mkdir(parents=True)
+            fdir.mkdir()
+            (tdir / "demo.txt").write_text("*.demo.org\n", encoding="utf-8")
+
+            probe_rec = {
+                "host": "api.demo.org",
+                "url": "https://api.demo.org/",
+                "http_status": 200,
+                "catchall": False,
+                "scripts": ["https://api.demo.org/assets/app.js"],
+                "body": "<html></html>",
+            }
+            (ddir / "demo" / "probe.jsonl").write_text(json.dumps(probe_rec) + "\n", encoding="utf-8")
+            (ddir / "demo" / "new.txt").write_text("", encoding="utf-8")
+
+            gl_prefix = "gl" + "pat-"
+            tok = gl_prefix + "z8L2nP9qR4vW7yB1cX5mN3kJ"
+
+            def fake_http(url, **kwargs):
+                r = MagicMock()
+                if url == "https://api.demo.org/assets/app.js":
+                    r.status_code = 200
+                    r.headers = {"Content-Type": "application/javascript"}
+                    r._nova_body = f'const k = "{tok}";'.encode("utf-8")
+                    return r, None
+                r.status_code = 404
+                r.headers = {"Content-Type": "text/plain"}
+                r._nova_body = b"404"
+                return r, None
+
+            # Simulate VERIFY_BUDGET=0.5s with Stage 1 capped to 0.001s? Even cleaner: verify normal budget >= 0.5 runs Stage 2 even if Stage 1 checks return empty because host_stage_deadline elapsed.
+            with (
+                patch.object(nova, "TARGETS_DIR", tdir),
+                patch.object(nova, "STATE_DIR", sdir),
+                patch.object(nova, "DATA_DIR", ddir),
+                patch.object(nova, "FINDINGS_DIR", fdir),
+                patch.object(nova, "http_get", side_effect=fake_http),
+                patch.object(nova, "VERIFY_BUDGET", 30),
+                patch.object(nova, "check_exposures", side_effect=lambda *a, **k: (_ for _ in ()).throw(AssertionError("Stage 1 should be skipped when deadline passed"))),
+                patch.dict("os.environ", {"NVIDIA_API_KEY": ""}),
+            ):
+                # Force monotonic so Stage 1 host check sees expired host_stage_deadline while Stage 2 still runs:
+                calls = {"n": 0}
+                real_mono = nova.time.monotonic
+
+                def fake_mono():
+                    calls["n"] += 1
+                    # First 2 calls set verify_start/deadlines at T=100; next 3 calls jump past host_stage_deadline (T=115 < verify_deadline=130)
+                    return 100.0 if calls["n"] <= 1 else 115.0
+
+                with patch.object(nova.time, "monotonic", side_effect=fake_mono):
+                    nova.cmd_verify(
+                        argparse.Namespace(program="demo", probe_file=None, new_file=None, rebuild=False)
+                    )
+                reports = list((fdir / nova.today_str() / "demo").glob("REPORT-demo-js-secret-*.md"))
+                self.assertEqual(len(reports), 1)
+
 
 if __name__ == "__main__":
     unittest.main()

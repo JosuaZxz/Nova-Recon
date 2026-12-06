@@ -2,8 +2,8 @@ name: NOVA v2.4 - High-Yield Recon, Multi-Layer Verification & Report Pipeline
 
 on:
   schedule:
-    - cron: '11 */2 * * *'
-    - cron: '41 1,5,9,13,17,21 * * *'
+    - cron: '23 * * * *'
+    - cron: '53 */2 * * *'
   push:
     branches: [main]
     paths:
@@ -41,8 +41,9 @@ jobs:
       NOVA_MAX_NEW_PROBE: "350"
       NOVA_MAX_JS: "150"
       NOVA_DIFF_BUDGET: "60"
-      NOVA_MONITOR_BUDGET: "90"
-      NOVA_VERIFY_BUDGET: "150"
+      NOVA_MONITOR_BUDGET: "75"
+      NOVA_PROBE_BUDGET: "110"
+      NOVA_VERIFY_BUDGET: "175"
       NOVA_TAKEOVER_CAP: "2000"
       # Aktifkan bila menguji program Intigriti yang mewajibkan header peneliti:
       # NOVA_EXTRA_HEADERS: '{"X-Intigriti-Username":"${{ secrets.INTIGRITI_USERNAME }}"}'
@@ -134,7 +135,7 @@ jobs:
             fi
             timeout 120s python3 scripts/nova.py monitor --program "$P" --merge-file "data/$P/subfinder.txt" || echo "[!] monitor timeout/error pada $P"
             timeout 150s python3 scripts/nova.py probe --program "$P" || echo "[!] probe timeout/error pada $P"
-            timeout 210s python3 scripts/nova.py verify --program "$P" || echo "[!] verify timeout/error pada $P"
+            timeout 240s python3 scripts/nova.py verify --program "$P" || echo "[!] verify timeout/error pada $P"
             timeout 120s python3 scripts/nova.py diff --program "$P" || echo "[!] diff timeout/error pada $P"
             rm -rf "data/$P"
             DONE_CNT=$(( DONE_CNT + 1 ))
