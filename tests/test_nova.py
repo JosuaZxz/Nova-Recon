@@ -1475,6 +1475,53 @@ class TestNovaV22(unittest.TestCase):
             for idx in range(6):
                 self.assertEqual(shards[idx][0], f"new{idx}")
 
+    def test_verify_audits_302_redirect_interesting_hosts_for_backend_service(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            tdir, sdir, ddir, fdir = root / "targets", root / "state", root / "data", root / "findings"
+            tdir.mkdir()
+            sdir.mkdir()
+            (ddir / "demo").mkdir(parents=True)
+            fdir.mkdir()
+            (tdir / "demo.txt").write_text("*.demo.org\n", encoding="utf-8")
+            probe_rec = {
+                "host": "grafana-internal.demo.org",
+                "url": "https://grafana-internal.demo.org/",
+                "http_status": 302,
+                "redirect": "https://sso.demo.org/login",
+                "catchall": False,
+                "scripts": [],
+                "body": "",
+            }
+            (ddir / "demo" / "probe.jsonl").write_text(json.dumps(probe_rec) + "\n", encoding="utf-8")
+            (ddir / "demo" / "new.txt").write_text("", encoding="utf-8")
+
+            def fake_http(url, **kwargs):
+                r = MagicMock()
+                if url == "https://grafana-internal.demo.org/api/datasources":
+                    r.status_code = 200
+                    r.headers = {"Content-Type": "application/json"}
+                    r._nova_body = b'[{"id":1,"name":"prod-pg","type":"postgres","url":"10.0.1.5:5432"}]'
+                    return r, None
+                r.status_code = 404
+                r.headers = {"Content-Type": "text/plain"}
+                r._nova_body = b"not found"
+                return r, None
+
+            with (
+                patch.object(nova, "TARGETS_DIR", tdir),
+                patch.object(nova, "STATE_DIR", sdir),
+                patch.object(nova, "DATA_DIR", ddir),
+                patch.object(nova, "FINDINGS_DIR", fdir),
+                patch.object(nova, "http_get", side_effect=fake_http),
+                patch.dict("os.environ", {"NVIDIA_API_KEY": ""}),
+            ):
+                nova.cmd_verify(
+                    argparse.Namespace(program="demo", probe_file=None, new_file=None, rebuild=False)
+                )
+                reports = list((fdir / nova.today_str() / "demo").glob("REPORT-demo-service-exposure-*.md"))
+                self.assertEqual(len(reports), 1)
+
 
 if __name__ == "__main__":
     unittest.main()

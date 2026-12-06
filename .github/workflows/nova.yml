@@ -1,4 +1,4 @@
-name: NOVA v3.1 - Parallel 6-Shard Recon, Service Audit & Reporting Pipeline
+name: NOVA v3.2 - Parallel 6-Shard Recon, Service Audit & Reporting Pipeline
 
 on:
   schedule:
@@ -73,7 +73,7 @@ jobs:
             --programs "$INPUT_PROGRAMS" \
             --github-output "$GITHUB_OUTPUT"
           {
-            echo "### NOVA v3.1 run #${{ github.run_number }} (6-Shard Matrix)"
+            echo "### NOVA v3.2 run #${{ github.run_number }} (6-Shard Matrix)"
             echo "- Target per shard: **$PER_SHARD**"
           } >> "$GITHUB_STEP_SUMMARY"
 
@@ -151,19 +151,19 @@ jobs:
           fi
           subfinder -version || true
 
-      - name: NOVA Shard ${{ matrix.shard }} (42m soft deadline)
+      - name: NOVA Shard ${{ matrix.shard }} (38m soft deadline)
         env:
           SHARD_PROGS: ${{ needs.prepare.outputs[format('shard_{0}', matrix.shard)] }}
         run: |
-          mkdir -p shard_out/state
+          mkdir -p shard_out/state shard_out/findings
           START_TS=$(date +%s)
           IFS=',' read -ra PROGS <<< "$SHARD_PROGS"
           DONE_CNT=0
           shopt -s nullglob
           for P in "${PROGS[@]}"; do
             ELAPSED=$(( $(date +%s) - START_TS ))
-            if [ "$ELAPSED" -gt 2520 ]; then
-              echo "[time-guard] Shard ${{ matrix.shard }} sudah berjalan ${ELAPSED}s (>42m). Hentikan loop dengan aman."
+            if [ "$ELAPSED" -gt 2280 ]; then
+              echo "[time-guard] Shard ${{ matrix.shard }} sudah berjalan ${ELAPSED}s (>38m). Hentikan loop dengan aman."
               break
             fi
             P=$(echo "$P" | xargs)
@@ -188,12 +188,12 @@ jobs:
             for sf in state/"$P".*; do
               cp -f "$sf" shard_out/state/
             done
+            if [ -d findings ]; then
+              cp -r findings/. shard_out/findings/
+            fi
             rm -rf "data/$P"
             DONE_CNT=$(( DONE_CNT + 1 ))
           done
-          if [ -d findings ]; then
-            cp -r findings shard_out/findings
-          fi
           echo "- Shard ${{ matrix.shard }} selesai diproses penuh: **$DONE_CNT** program" >> "$GITHUB_STEP_SUMMARY"
 
       - name: Upload shard output
@@ -263,7 +263,16 @@ jobs:
           PY
 
       - name: Briefing + Telegram (hanya jika ada lead valid)
-        run: python3 scripts/nova.py brief --send-telegram
+        run: |
+          shopt -s nullglob
+          DATE_DIRS=(findings/20*)
+          if [ ${#DATE_DIRS[@]} -eq 0 ]; then
+            python3 scripts/nova.py brief --send-telegram
+          else
+            for D in "${DATE_DIRS[@]}"; do
+              [ -d "$D" ] && python3 scripts/nova.py brief --date "$(basename "$D")" --send-telegram
+            done
+          fi
 
       - name: Commit memory aset (state/ & targets/)
         run: |

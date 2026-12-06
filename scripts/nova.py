@@ -2167,7 +2167,7 @@ def cmd_verify(args) -> None:
         host_urls[host] = base
         for js_url in res.get("scripts", []):
             js_targets.append((js_url, interesting))
-        if status not in (200, 401, 403) and not (interesting and status in (404, 405)):
+        if status not in (200, 401, 403) and not (interesting and status in (301, 302, 307, 308, 404, 405)):
             continue
         if not is_catchall and (interesting or status == 200) and len(ai_host_candidates) < 4:
             ai_host_candidates.append(
@@ -2228,7 +2228,7 @@ def cmd_verify(args) -> None:
                 r_paths = extract_robots_paths(base, policy)
                 if r_paths:
                     local_findings.extend(verify_extracted_routes(base + "/", r_paths, policy))
-        elif interesting and status in (401, 403, 404, 405) and not is_catchall and time.monotonic() <= host_stage_deadline:
+        elif interesting and status in (301, 302, 307, 308, 401, 403, 404, 405) and not is_catchall and time.monotonic() <= host_stage_deadline:
             local_findings.extend(
                 check_exposed_services(base, host, res.get("title") or "", res.get("body") or "", is_catchall, interesting)
             )
