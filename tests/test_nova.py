@@ -1522,6 +1522,114 @@ class TestNovaV22(unittest.TestCase):
                 reports = list((fdir / nova.today_str() / "demo").glob("REPORT-demo-service-exposure-*.md"))
                 self.assertEqual(len(reports), 1)
 
+    def test_ai_validator_prompt_grounds_live_evidence_and_covers_service_exposure(self):
+        captured = {}
+
+        def fake_query(prompt, max_tokens=1500, fast=False, required_key="verdict"):
+            captured["prompt"] = prompt
+            return {
+                "verdict": "VALID",
+                "confidence_score": 95,
+                "rejection_reason": "",
+                "title": "Unauthenticated Prometheus Targets API Exposed",
+                "severity": "critical",
+                "summary": "Exposed Prometheus targets endpoint.",
+                "technical_analysis": "Confirmed live JSON response.",
+                "steps_to_reproduce": ["1. GET /api/v1/targets"],
+                "impact": "Internal service topology disclosure.",
+                "remediation": "Restrict endpoint behind auth.",
+            }
+
+        cand = {
+            "program": "demo",
+            "type": "service-exposure",
+            "url": "https://metrics.demo.org/api/v1/targets",
+            "host": "metrics.demo.org",
+            "severity_hint": "critical",
+            "confidence": "strong",
+            "evidence": "Prometheus Targets API exposed without authentication",
+            "request_evidence": "GET /api/v1/targets HTTP/1.1\nHost: metrics.demo.org",
+            "response_evidence": 'HTTP/1.1 200 OK\n\n{"status":"success","data":{"activeTargets":[{"scrapeUrl":"http://10.0.1.5:9090"}]}}',
+        }
+        with (
+            patch.dict("os.environ", {"NVIDIA_API_KEY": "nv-test-key"}),
+            patch("ai_brief._query_llm_providers", side_effect=fake_query),
+        ):
+            draft = ai_brief.validate_and_draft_report(cand)
+
+        self.assertIsNotNone(draft)
+        self.assertIn("service-exposure", captured["prompt"])
+        self.assertIn("NS delegation", captured["prompt"])
+        self.assertIn("pretraining memory", captured["prompt"])
+
+    def test_diff_retroactively_audits_inline_state_and_exposed_services(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            tdir, sdir, ddir, fdir = root / "targets", root / "state", root / "data", root / "findings"
+            tdir.mkdir()
+            sdir.mkdir()
+            ddir.mkdir()
+            fdir.mkdir()
+            (tdir / "demo.txt").write_text("*.demo.org\n", encoding="utf-8")
+            (sdir / "demo.hosts.json").write_text(
+                json.dumps(
+                    {
+                        "metrics-internal.demo.org": {
+                            "url": "https://metrics-internal.demo.org/",
+                            "http_status": 200,
+                            "title": "Prometheus",
+                            "redirect": "",
+                            "scripts": [],
+                            "catchall": False,
+                            "interesting": True,
+                            "last_checked": "2026-12-05 00:00:00 UTC",
+                        }
+                    }
+                ),
+                encoding="utf-8",
+            )
+
+            gl_prefix = "gl" + "pat-"
+            tok = gl_prefix + "d3R8kM2nP9xQ4wV7yL1cZ5tB"
+            padding = "<div>" + ("a" * 28_000) + "</div>"
+            html_payload = (
+                f"<html><head><title>Prometheus</title></head><body>{padding}"
+                f'<script id="__NEXT_DATA__" type="application/json">{{"token":"{tok}"}}</script>'
+                "</body></html>"
+            )
+
+            def fake_http(url, **kwargs):
+                r = MagicMock()
+                if url == "https://metrics-internal.demo.org/":
+                    r.status_code = 200
+                    r.headers = {"Content-Type": "text/html"}
+                    r._nova_body = html_payload.encode("utf-8")
+                    return r, None
+                if url == "https://metrics-internal.demo.org/api/v1/targets":
+                    r.status_code = 200
+                    r.headers = {"Content-Type": "application/json"}
+                    r._nova_body = b'{"status":"success","data":{"activeTargets":[{"scrapeUrl":"http://10.0.1.9:8080/metrics"}]}}'
+                    return r, None
+                r.status_code = 404
+                r.headers = {"Content-Type": "text/plain"}
+                r._nova_body = b"404 not found"
+                return r, None
+
+            with (
+                patch.object(nova, "TARGETS_DIR", tdir),
+                patch.object(nova, "STATE_DIR", sdir),
+                patch.object(nova, "DATA_DIR", ddir),
+                patch.object(nova, "FINDINGS_DIR", fdir),
+                patch.object(nova, "http_get", side_effect=fake_http),
+                patch.dict("os.environ", {"NVIDIA_API_KEY": ""}),
+            ):
+                nova.cmd_diff(argparse.Namespace(program="demo", budget=10))
+                day_dir = fdir / nova.today_str() / "demo"
+                sec_reports = list(day_dir.glob("REPORT-demo-js-secret-*.md"))
+                svc_reports = list(day_dir.glob("REPORT-demo-service-exposure-*.md"))
+                self.assertEqual(len(sec_reports), 1)
+                self.assertEqual(len(svc_reports), 1)
+
 
 if __name__ == "__main__":
     unittest.main()

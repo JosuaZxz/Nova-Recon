@@ -1,4 +1,4 @@
-name: NOVA v3.2 - Parallel 6-Shard Recon, Service Audit & Reporting Pipeline
+name: NOVA v3.3 - Parallel 6-Shard Recon, Service Audit & Reporting Pipeline
 
 on:
   schedule:
@@ -73,7 +73,7 @@ jobs:
             --programs "$INPUT_PROGRAMS" \
             --github-output "$GITHUB_OUTPUT"
           {
-            echo "### NOVA v3.2 run #${{ github.run_number }} (6-Shard Matrix)"
+            echo "### NOVA v3.3 run #${{ github.run_number }} (6-Shard Matrix)"
             echo "- Target per shard: **$PER_SHARD**"
           } >> "$GITHUB_STEP_SUMMARY"
 

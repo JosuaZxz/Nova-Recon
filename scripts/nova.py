@@ -2451,15 +2451,29 @@ def cmd_diff(args) -> None:
 
     print(f"[*] {program}: diff monitor pada {len(selected)}/{len(hosts_state)} tracked host...")
     LIMITER.reset_hosts()
+    diff_deadline = time.monotonic() + 95.0
+    probe_dl = diff_deadline - 30.0
     refreshed: list[dict] = []
-    with concurrent.futures.ThreadPoolExecutor(max_workers=MAX_CONC) as ex:
-        for res in ex.map(lambda h: probe_host(h, policy), selected):
-            if res:
-                refreshed.append(res)
+    ex = concurrent.futures.ThreadPoolExecutor(max_workers=MAX_CONC)
+    try:
+        futures = [ex.submit(probe_host, h, policy, probe_dl) for h in selected]
+        try:
+            for fut in concurrent.futures.as_completed(futures, timeout=max(2.0, probe_dl - time.monotonic())):
+                try:
+                    res = fut.result()
+                    if res:
+                        refreshed.append(res)
+                except Exception:
+                    continue
+        except concurrent.futures.TimeoutError:
+            pass
+    finally:
+        ex.shutdown(wait=False, cancel_futures=True)
 
     findings: list[dict] = []
     js_targets: list[tuple[str, bool]] = []
     stamp = now_utc()
+    svc_checks_done = 0
 
     WAF_PREV_TITLES = (
         "vercel security checkpoint",
@@ -2471,38 +2485,65 @@ def cmd_diff(args) -> None:
         host = res["host"]
         prev = hosts_state.get(host, {})
         if res.get("url") and res.get("http_status"):
+            status = res.get("http_status")
+            is_catchall = bool(res.get("catchall", False))
+            interesting = is_interesting_host(host, policy)
             transition = detect_host_transition(host, prev, res)
             prev_title = (prev.get("title") or "").lower()
-            if transition and not res.get("catchall") and not any(m in prev_title for m in WAF_PREV_TITLES):
+            genuine_transition = bool(
+                transition and not is_catchall and not any(m in prev_title for m in WAF_PREV_TITLES)
+            )
+            base = f"{urlparse(res['url']).scheme}://{urlparse(res['url']).netloc}"
+            html_body = res.get("body") or ""
+
+            if genuine_transition:
                 # Treat genuine -> 200 transitions as verification triggers, not standalone reports.
-                base = f"{urlparse(res['url']).scheme}://{urlparse(res['url']).netloc}"
                 findings.extend(check_exposures(base, False))
                 cors_hit = check_cors(base)
                 if cors_hit:
                     findings.append(cors_hit)
                 findings.extend(check_openapi_routes(base, policy))
-                html_body = res.get("body") or ""
                 if html_body:
                     findings.extend(scan_js_secrets(html_body, res["url"]))
                     findings.extend(verify_cloud_assets(res["url"], html_body, program=program, policy=policy))
+
+            if status == 200 and not is_catchall:
+                inline_state = res.get("inline_state") or ""
+                if inline_state:
+                    findings.extend(scan_js_secrets(inline_state, res["url"]))
+                    findings.extend(verify_cloud_assets(res["url"], inline_state, program=program, policy=policy))
+
+            if (
+                (genuine_transition or (interesting and status in (200, 301, 302, 307, 308, 401, 403, 404)))
+                and not is_catchall
+                and svc_checks_done < 20
+                and time.monotonic() <= diff_deadline - 20.0
+            ):
+                svc_checks_done += 1
+                findings.extend(
+                    check_exposed_services(base, host, res.get("title") or "", html_body, False, interesting)
+                )
+
             hosts_state[host] = {
                 "url": res["url"],
-                "http_status": res["http_status"],
+                "http_status": status,
                 "title": res.get("title") or "",
                 "redirect": res.get("redirect") or "",
                 "scripts": sorted(set(res.get("scripts", [])))[:30],
-                "catchall": bool(res.get("catchall", False)),
-                "interesting": is_interesting_host(host, policy),
+                "catchall": is_catchall,
+                "interesting": interesting,
                 "last_checked": stamp,
             }
             for js_url in res.get("scripts", []):
-                js_targets.append((js_url, is_interesting_host(host, policy)))
+                js_targets.append((js_url, interesting))
         elif host in hosts_state:
             hosts_state[host]["last_checked"] = stamp
 
-    if js_targets:
+    if js_targets and time.monotonic() <= diff_deadline:
         js_state = load_js_state(STATE_DIR, program)
-        findings.extend(_fetch_and_analyze_js(js_targets, policy, js_state, run_diff=True, program=program))
+        findings.extend(
+            _fetch_and_analyze_js(js_targets, policy, js_state, run_diff=True, program=program, deadline=diff_deadline)
+        )
         save_js_state(STATE_DIR, program, js_state)
 
     save_hosts_state(program, hosts_state)
