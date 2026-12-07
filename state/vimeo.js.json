@@ -4,7 +4,7 @@
   "sha256": "99e0835e78c82a0bc770",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-06 00:41:31 UTC"
+  "updated": "2026-12-07 04:22:57 UTC"
  },
  "https://sfmc-qa.vimeo.com/assets/static/js/main.HASH.js": {
   "last_url": "https://sfmc-qa.vimeo.com/assets/static/js/main.bafd8e52.js",
@@ -16,7 +16,20 @@
    "/api/vimeo/videos/"
   ],
   "graphql_ops": [],
-  "updated": "2026-12-06 00:41:32 UTC",
+  "updated": "2026-12-07 04:22:57 UTC",
+  "v28_swept": true
+ },
+ "https://sfmc.vimeo.com/assets/static/js/main.HASH.js": {
+  "last_url": "https://sfmc.vimeo.com/assets/static/js/main.47bacee9.js",
+  "sha256": "3018d0ba240ea36c60ed",
+  "routes": [
+   "/api/vimeo/auth/jwt_token",
+   "/api/vimeo/user/me",
+   "/api/vimeo/user/me/presets",
+   "/api/vimeo/videos/"
+  ],
+  "graphql_ops": [],
+  "updated": "2026-12-07 04:22:45 UTC",
   "v28_swept": true
  }
 }

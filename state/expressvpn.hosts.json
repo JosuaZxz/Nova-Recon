@@ -1,7 +1,7 @@
 {
  "_last_passive_date": "2026-12-06",
  "_seeded": true,
- "_last_wayback_date": "2026-12-06",
+ "_last_wayback_date": "2026-12-07",
  "prod-rewrite.portal.expressvpn.com": {
   "url": "https://prod-rewrite.portal.expressvpn.com/",
   "http_status": 403,
@@ -10,7 +10,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-06 22:46:27 UTC"
+  "last_checked": "2026-12-07 04:44:32 UTC"
  },
  "staging-pr-443.teams.expressvpn.com": {
   "url": "https://staging-pr-443.teams.expressvpn.com/",
@@ -20,7 +20,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-06 22:46:27 UTC"
+  "last_checked": "2026-12-07 04:44:32 UTC"
  },
  "staging.teams.expressvpn.com": {
   "url": "https://staging.teams.expressvpn.com/",
@@ -30,7 +30,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-06 22:46:27 UTC"
+  "last_checked": "2026-12-07 04:44:32 UTC"
  },
  "staging-pr-429.teams.expressvpn.com": {
   "url": "https://staging-pr-429.teams.expressvpn.com/",
@@ -40,7 +40,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-06 22:46:27 UTC"
+  "last_checked": "2026-12-07 04:44:32 UTC"
  },
  "gateway.apis-staging.xvtest.net": {
   "url": "https://gateway.apis-staging.xvtest.net/",
@@ -50,7 +50,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-06 22:46:27 UTC"
+  "last_checked": "2026-12-07 04:44:32 UTC"
  },
  "staging.hydra-v2.xvtest.net": {
   "url": "https://staging.hydra-v2.xvtest.net/",
@@ -60,6 +60,128 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-06 22:46:27 UTC"
+  "last_checked": "2026-12-07 04:44:32 UTC"
+ },
+ "cdn.portal.expressvpn.com": {
+  "url": "https://cdn.portal.expressvpn.com/",
+  "http_status": 404,
+  "title": "Not Found",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-07 04:44:32 UTC"
+ },
+ "cg-cp.apis-staging.xvtest.net": {
+  "url": "https://cg-cp.apis-staging.xvtest.net/",
+  "http_status": 503,
+  "title": "503 Service Temporarily Unavailable",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-07 04:44:32 UTC"
+ },
+ "test-auth.nonprodv2.pac.xvservice.net": {
+  "url": "https://test-auth.nonprodv2.pac.xvservice.net/",
+  "http_status": 404,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-07 04:44:32 UTC"
+ },
+ "internal.prod.support.intego.xvservice.net": {
+  "url": "https://internal.prod.support.intego.xvservice.net/",
+  "http_status": 403,
+  "title": "403 Forbidden",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-07 04:44:32 UTC"
+ },
+ "de-02.grafana.sys.xvservice.net": {
+  "url": "https://de-02.grafana.sys.xvservice.net/",
+  "http_status": 403,
+  "title": "403 Forbidden",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-07 04:44:32 UTC"
+ },
+ "www.expresskeys.xvtest.net": {
+  "url": "https://www.expresskeys.xvtest.net/",
+  "http_status": 301,
+  "title": "",
+  "redirect": "https://web-frontend-staging.frontend-qa.xvtest.net/express-keys",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-07 04:44:32 UTC"
+ },
+ "www.fe-singapore-3.web-staging.xvtest.net": {
+  "url": "https://www.fe-singapore-3.web-staging.xvtest.net/",
+  "http_status": 200,
+  "title": "ExpressVPN: Best VPN Service for Speed & Privacy in 2026",
+  "redirect": "",
+  "scripts": [
+   "https://www.fe-singapore-3.web-staging.xvtest.net/wp-ws-cache/themes/expressvpn/assets/js/general.js?ver=1796602891"
+  ],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-07 04:44:32 UTC"
+ },
+ "internal.prod.support.cg.xvservice.net": {
+  "url": "https://internal.prod.support.cg.xvservice.net/",
+  "http_status": 403,
+  "title": "403 Forbidden",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-07 04:44:32 UTC"
+ },
+ "speedtest.expressvpn.com": {
+  "url": "https://speedtest.expressvpn.com/",
+  "http_status": 404,
+  "title": "404",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-07 04:44:32 UTC"
+ },
+ "xvpn-cms-staging-data.mtech.xvservice.net": {
+  "url": "https://xvpn-cms-staging-data.mtech.xvservice.net/",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-07 04:44:32 UTC"
+ },
+ "expresskeys.xvtest.net": {
+  "url": "https://expresskeys.xvtest.net/",
+  "http_status": 301,
+  "title": "",
+  "redirect": "https://web-frontend-staging.frontend-qa.xvtest.net/express-keys",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-07 04:44:32 UTC"
+ },
+ "fe-singapore-2.web-staging.xvtest.net": {
+  "url": "https://fe-singapore-2.web-staging.xvtest.net/",
+  "http_status": 200,
+  "title": "High-Speed, Secure & Anonymous VPN Service | ExpressVPN",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-07 04:44:32 UTC"
  }
 }

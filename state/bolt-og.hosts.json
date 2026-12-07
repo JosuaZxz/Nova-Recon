@@ -1,7 +1,7 @@
 {
  "_seeded": true,
- "_last_passive_date": "2026-12-06",
- "_last_wayback_date": "2026-12-06",
+ "_last_passive_date": "2026-12-07",
+ "_last_wayback_date": "2026-12-07",
  "claim.prelive.bolt.eu": {
   "url": "https://claim.prelive.bolt.eu/",
   "http_status": 430,
@@ -140,7 +140,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-06 23:05:45 UTC"
+  "last_checked": "2026-12-07 04:35:11 UTC"
  },
  "rental-search.prelive.bolt.eu": {
   "url": "https://rental-search.prelive.bolt.eu/",
@@ -180,7 +180,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-06 23:05:45 UTC"
+  "last_checked": "2026-12-07 04:35:11 UTC"
  },
  "m.prelive.taxify.eu": {
   "url": "https://m.prelive.taxify.eu/",
@@ -331,7 +331,7 @@
   ],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-06 23:05:45 UTC"
+  "last_checked": "2026-12-07 04:35:11 UTC"
  },
  "admin-panel-csp.applog.prelive.bolt.eu": {
   "url": "https://admin-panel-csp.applog.prelive.bolt.eu/",
@@ -356,7 +356,7 @@
   ],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-06 23:05:45 UTC"
+  "last_checked": "2026-12-07 04:35:11 UTC"
  },
  "price-review.prelive.bolt.eu": {
   "url": "https://price-review.prelive.bolt.eu/",
@@ -459,7 +459,7 @@
   ],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-06 23:05:45 UTC"
+  "last_checked": "2026-12-07 04:35:11 UTC"
  },
  "incident-reporting.bolt.eu": {
   "url": "https://incident-reporting.bolt.eu/",
@@ -521,7 +521,7 @@
   ],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-06 23:05:45 UTC"
+  "last_checked": "2026-12-07 04:35:11 UTC"
  },
  "fleet-registration.prelive.taxify.eu": {
   "url": "https://fleet-registration.prelive.taxify.eu/",
@@ -531,7 +531,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-11-24 23:26:04 UTC"
+  "last_checked": "2026-12-07 04:35:11 UTC"
  },
  "user-billing-profile.prelive.taxify.eu": {
   "url": "https://user-billing-profile.prelive.taxify.eu/",
@@ -565,13 +565,19 @@
  },
  "wms.prelive.bolt.eu": {
   "url": "https://wms.prelive.bolt.eu/",
-  "http_status": 430,
-  "title": "",
+  "http_status": 200,
+  "title": "Bolt Market Store Hub",
   "redirect": "",
-  "scripts": [],
-  "catchall": false,
+  "scripts": [
+   "https://wms.prelive.bolt.eu/versions/4.93.0/static/AccessDeniedScreen-Cl0hpdrl.js",
+   "https://wms.prelive.bolt.eu/versions/4.93.0/static/TopBar-D41b_bQ6.js",
+   "https://wms.prelive.bolt.eu/versions/4.93.0/static/index-DPN0u9rp.js",
+   "https://wms.prelive.bolt.eu/versions/4.93.0/static/useIsSessionEnded-B1-F2o32.js",
+   "https://wms.prelive.bolt.eu/versions/4.93.0/static/useT-DeBN__3C.js"
+  ],
+  "catchall": true,
   "interesting": true,
-  "last_checked": "2026-11-24 23:26:04 UTC"
+  "last_checked": "2026-12-07 04:35:11 UTC"
  },
  "azerbaijan-company.prelive.taxify.eu": {
   "url": "https://azerbaijan-company.prelive.taxify.eu/",
@@ -603,7 +609,7 @@
   ],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-06 23:05:45 UTC"
+  "last_checked": "2026-12-07 04:35:11 UTC"
  },
  "invoicing-report.prelive.taxify.eu": {
   "url": "https://invoicing-report.prelive.taxify.eu/",
@@ -625,7 +631,7 @@
   ],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-06 23:05:45 UTC"
+  "last_checked": "2026-12-07 04:35:11 UTC"
  },
  "wms-bolt-eu.applog.prelive.bolt.eu": {
   "url": "https://wms-bolt-eu.applog.prelive.bolt.eu/",
@@ -647,7 +653,7 @@
   ],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-06 23:05:45 UTC"
+  "last_checked": "2026-12-07 04:35:11 UTC"
  },
  "partners.food.bolt.eu": {
   "url": "https://partners.food.bolt.eu/",
@@ -683,7 +689,7 @@
   ],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-06 23:05:45 UTC"
+  "last_checked": "2026-12-07 04:35:11 UTC"
  },
  "smart-pickups.prelive.taxify.eu": {
   "url": "https://smart-pickups.prelive.taxify.eu/",
@@ -713,7 +719,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-06 23:05:45 UTC"
+  "last_checked": "2026-12-07 04:35:11 UTC"
  },
  "driver-broker.prelive.bolt.eu": {
   "url": "https://driver-broker.prelive.bolt.eu/",
@@ -753,7 +759,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-06 23:05:45 UTC"
+  "last_checked": "2026-12-07 04:35:11 UTC"
  },
  "price-review.prelive.taxify.eu": {
   "url": "https://price-review.prelive.taxify.eu/",
@@ -845,7 +851,7 @@
   ],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-06 23:05:45 UTC"
+  "last_checked": "2026-12-07 04:35:11 UTC"
  },
  "ukraine-company.prelive.taxify.eu": {
   "url": "https://ukraine-company.prelive.taxify.eu/",
@@ -897,7 +903,7 @@
   ],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-06 23:05:45 UTC"
+  "last_checked": "2026-12-07 04:35:11 UTC"
  },
  "supportwebform.prelive.bolt.eu": {
   "url": "https://supportwebform.prelive.bolt.eu/",
@@ -909,7 +915,7 @@
   ],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-06 23:05:45 UTC"
+  "last_checked": "2026-12-07 04:35:11 UTC"
  },
  "kazakhstan-company.prelive.bolt.eu": {
   "url": "https://kazakhstan-company.prelive.bolt.eu/",
@@ -919,7 +925,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-11-26 10:31:28 UTC"
+  "last_checked": "2026-12-07 04:35:11 UTC"
  },
  "driver-portal-cspi.ws.bolt.eu": {
   "url": "https://driver-portal-cspi.ws.bolt.eu/",
@@ -929,7 +935,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-11-26 10:31:28 UTC"
+  "last_checked": "2026-12-07 04:35:11 UTC"
  },
  "rider-njsc-broker.prelive.bolt.eu": {
   "url": "https://rider-njsc-broker.prelive.bolt.eu/",
@@ -1079,7 +1085,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-06 23:05:45 UTC"
+  "last_checked": "2026-12-07 04:35:11 UTC"
  },
  "dummy.prelive.taxify.eu": {
   "url": "https://dummy.prelive.taxify.eu/",
@@ -1129,7 +1135,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-06 23:05:45 UTC"
+  "last_checked": "2026-12-07 04:35:11 UTC"
  },
  "rental-admin.bolt.eu": {
   "url": "https://rental-admin.bolt.eu/",
@@ -1202,7 +1208,7 @@
   ],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-06 23:05:45 UTC"
+  "last_checked": "2026-12-07 04:35:11 UTC"
  },
  "customer-support.prelive.bolt.eu": {
   "url": "https://customer-support.prelive.bolt.eu/",
@@ -1234,7 +1240,7 @@
   ],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-06 23:05:45 UTC"
+  "last_checked": "2026-12-07 04:35:11 UTC"
  },
  "africa-company.prelive.bolt.eu": {
   "url": "https://africa-company.prelive.bolt.eu/",
@@ -1277,7 +1283,7 @@
   ],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-06 23:05:45 UTC"
+  "last_checked": "2026-12-07 04:35:11 UTC"
  },
  "southafrica-company.prelive.taxify.eu": {
   "url": "https://southafrica-company.prelive.taxify.eu/",
@@ -1420,7 +1426,7 @@
   ],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-06 23:05:45 UTC"
+  "last_checked": "2026-12-07 04:35:11 UTC"
  },
  "assets.cms.bolt.eu": {
   "url": "https://assets.cms.bolt.eu/",
@@ -1430,7 +1436,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-06 23:05:45 UTC"
+  "last_checked": "2026-12-07 04:35:11 UTC"
  },
  "fleet-owner-portal-broker.prelive.bolt.eu": {
   "url": "https://fleet-owner-portal-broker.prelive.bolt.eu/",
@@ -1472,7 +1478,7 @@
   ],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-06 23:05:45 UTC"
+  "last_checked": "2026-12-07 04:35:11 UTC"
  },
  "route-sharing.prelive.bolt.eu": {
   "url": "https://route-sharing.prelive.bolt.eu/",
@@ -1494,7 +1500,7 @@
   ],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-06 23:05:45 UTC"
+  "last_checked": "2026-12-07 04:35:11 UTC"
  },
  "prelive.little-think-tank.bolt.eu": {
   "url": "https://prelive.little-think-tank.bolt.eu/",
@@ -1509,7 +1515,7 @@
   ],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-06 23:05:45 UTC"
+  "last_checked": "2026-12-07 04:35:11 UTC"
  },
  "tracking.prelive.bolt.eu": {
   "url": "https://tracking.prelive.bolt.eu/",
@@ -1539,7 +1545,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-06 23:05:45 UTC"
+  "last_checked": "2026-12-07 04:35:11 UTC"
  },
  "node.prelive.bolt.eu": {
   "url": "https://node.prelive.bolt.eu/",
@@ -1599,7 +1605,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-06 23:05:45 UTC"
+  "last_checked": "2026-12-07 04:35:11 UTC"
  },
  "kazakhstan-company.prelive.taxify.eu": {
   "url": "https://kazakhstan-company.prelive.taxify.eu/",
@@ -1642,7 +1648,7 @@
   ],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-06 23:05:45 UTC"
+  "last_checked": "2026-12-07 04:35:11 UTC"
  },
  "campaign.prelive.taxify.eu": {
   "url": "https://campaign.prelive.taxify.eu/",
@@ -1742,7 +1748,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-06 23:05:45 UTC"
+  "last_checked": "2026-12-07 04:35:11 UTC"
  },
  "support.prelive.bolt.eu": {
   "url": "https://support.prelive.bolt.eu/",
@@ -1775,7 +1781,7 @@
   ],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-06 23:05:45 UTC"
+  "last_checked": "2026-12-07 04:35:11 UTC"
  },
  "driver.prelive.bolt.eu": {
   "url": "https://driver.prelive.bolt.eu/",
@@ -1792,7 +1798,7 @@
   ],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-06 23:05:45 UTC"
+  "last_checked": "2026-12-07 04:35:11 UTC"
  },
  "wms-testing.prelive.bolt.eu": {
   "url": "https://wms-testing.prelive.bolt.eu/",
@@ -1822,7 +1828,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-06 23:05:45 UTC"
+  "last_checked": "2026-12-07 04:35:11 UTC"
  },
  "m-prelive-bolt-eu.applog.prelive.bolt.eu": {
   "url": "https://m-prelive-bolt-eu.applog.prelive.bolt.eu/",
@@ -1912,7 +1918,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-06 23:05:45 UTC"
+  "last_checked": "2026-12-07 04:35:11 UTC"
  },
  "ghana-admin.prelive.bolt.eu": {
   "url": "https://ghana-admin.prelive.bolt.eu/",
@@ -1984,7 +1990,7 @@
   ],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-06 23:05:45 UTC"
+  "last_checked": "2026-12-07 04:35:11 UTC"
  },
  "incident-reporting.prelive.bolt.eu": {
   "url": "https://incident-reporting.prelive.bolt.eu/",
@@ -2018,7 +2024,7 @@
   ],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-06 23:05:45 UTC"
+  "last_checked": "2026-12-07 04:35:11 UTC"
  },
  "targeting.prelive.taxify.eu": {
   "url": "https://targeting.prelive.taxify.eu/",
@@ -2071,7 +2077,7 @@
   ],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-06 23:05:45 UTC"
+  "last_checked": "2026-12-07 04:35:11 UTC"
  },
  "help.prelive.bolt.eu": {
   "url": "https://help.prelive.bolt.eu/",
@@ -2084,7 +2090,7 @@
   ],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-06 23:05:45 UTC"
+  "last_checked": "2026-12-07 04:35:11 UTC"
  },
  "courier-app.applog.prelive.bolt.eu": {
   "url": "https://courier-app.applog.prelive.bolt.eu/",
@@ -2147,7 +2153,7 @@
   ],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-06 23:05:45 UTC"
+  "last_checked": "2026-12-07 04:35:11 UTC"
  },
  "eater-broker.prelive.bolt.eu": {
   "url": "https://eater-broker.prelive.bolt.eu/",
@@ -2172,7 +2178,7 @@
   ],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-06 23:05:45 UTC"
+  "last_checked": "2026-12-07 04:35:11 UTC"
  },
  "fleet-auth.prelive.bolt.eu": {
   "url": "https://fleet-auth.prelive.bolt.eu/",
@@ -2223,7 +2229,7 @@
   ],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-06 23:05:45 UTC"
+  "last_checked": "2026-12-07 04:35:11 UTC"
  },
  "m-prelive-bolt-eu.applog.bolt.eu": {
   "url": "https://m-prelive-bolt-eu.applog.bolt.eu/",
@@ -2245,7 +2251,7 @@
   ],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-06 23:05:45 UTC"
+  "last_checked": "2026-12-07 04:35:11 UTC"
  },
  "admin-panel-bolt-eu.applog.prelive.bolt.eu": {
   "url": "https://admin-panel-bolt-eu.applog.prelive.bolt.eu/",
@@ -2425,7 +2431,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-06 23:05:45 UTC"
+  "last_checked": "2026-12-07 04:35:11 UTC"
  },
  "user.prelive.taxify.eu": {
   "url": "https://user.prelive.taxify.eu/",
@@ -2445,7 +2451,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-06 23:05:45 UTC"
+  "last_checked": "2026-12-07 04:35:11 UTC"
  },
  "westasia-company.prelive.taxify.eu": {
   "url": "https://westasia-company.prelive.taxify.eu/",
@@ -2501,7 +2507,7 @@
   ],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-06 23:05:45 UTC"
+  "last_checked": "2026-12-07 04:35:11 UTC"
  },
  "australia-admin.taxify.eu": {
   "url": "https://australia-admin.taxify.eu/",
@@ -2653,7 +2659,7 @@
   ],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-06 23:05:45 UTC"
+  "last_checked": "2026-12-07 04:35:11 UTC"
  },
  "loyalty.prelive.bolt.eu": {
   "url": "https://loyalty.prelive.bolt.eu/",
@@ -2665,7 +2671,7 @@
   ],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-06 23:05:45 UTC"
+  "last_checked": "2026-12-07 04:35:11 UTC"
  },
  "delivery-eater-broker.prelive.bolt.eu": {
   "url": "https://delivery-eater-broker.prelive.bolt.eu/",
@@ -2765,7 +2771,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-06 23:05:45 UTC"
+  "last_checked": "2026-12-07 04:35:11 UTC"
  },
  "driver.applog.prelive.bolt.eu": {
   "url": "https://driver.applog.prelive.bolt.eu/",
@@ -2957,7 +2963,7 @@
   ],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-06 23:05:45 UTC"
+  "last_checked": "2026-12-07 04:35:11 UTC"
  },
  "westeu-rental.bolt.eu": {
   "url": "https://westeu-rental.bolt.eu/",
@@ -3039,7 +3045,7 @@
   ],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-06 23:05:45 UTC"
+  "last_checked": "2026-12-07 04:35:11 UTC"
  },
  "balance-bolt-eu.applog.bolt.eu": {
   "url": "https://balance-bolt-eu.applog.bolt.eu/",
@@ -3192,7 +3198,7 @@
   ],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-06 23:05:45 UTC"
+  "last_checked": "2026-12-07 04:35:11 UTC"
  },
  "badger.bolt.eu": {
   "url": "https://badger.bolt.eu/",
@@ -5700,7 +5706,7 @@
   ],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-06 23:05:45 UTC"
+  "last_checked": "2026-12-07 04:35:11 UTC"
  },
  "www.button.bolt.eu": {
   "url": "https://www.button.bolt.eu/",
@@ -5722,7 +5728,7 @@
   ],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-06 23:05:45 UTC"
+  "last_checked": "2026-12-07 04:35:11 UTC"
  },
  "route-sharing.bolt.eu": {
   "url": "https://route-sharing.bolt.eu/",
@@ -5744,7 +5750,7 @@
   ],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-06 23:05:45 UTC"
+  "last_checked": "2026-12-07 04:35:11 UTC"
  },
  "datafactory.bolt.eu": {
   "url": "https://datafactory.bolt.eu/",
@@ -5756,7 +5762,7 @@
   ],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-06 23:05:45 UTC"
+  "last_checked": "2026-12-07 04:35:11 UTC"
  },
  "static.food.bolt.eu": {
   "url": "https://static.food.bolt.eu/",
@@ -5823,7 +5829,7 @@
   ],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-06 23:05:45 UTC"
+  "last_checked": "2026-12-07 04:35:11 UTC"
  },
  "delivery-invoicing.bolt.eu": {
   "url": "https://delivery-invoicing.bolt.eu/",
@@ -5888,7 +5894,7 @@
   ],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-06 23:05:45 UTC"
+  "last_checked": "2026-12-07 04:35:11 UTC"
  },
  "dcfo.bolt.eu": {
   "url": "https://dcfo.bolt.eu/",
