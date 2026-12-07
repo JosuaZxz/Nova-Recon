@@ -2517,7 +2517,7 @@
   "scripts": [],
   "catchall": true,
   "interesting": false,
-  "last_checked": "2026-12-07 13:02:23 UTC"
+  "last_checked": "2026-12-07 17:00:38 UTC"
  },
  "sendgrid.com": {
   "url": "https://sendgrid.com/en-us",
@@ -2527,7 +2527,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-07 13:02:23 UTC"
+  "last_checked": "2026-12-07 17:00:38 UTC"
  },
  "signup.sendgrid.com": {
   "url": "https://signup.sendgrid.com/",
@@ -2537,7 +2537,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-07 13:02:23 UTC"
+  "last_checked": "2026-12-07 17:00:38 UTC"
  },
  "mc.sendgrid.com": {
   "url": "https://mc.sendgrid.com/",
@@ -2557,27 +2557,50 @@
   ],
   "catchall": true,
   "interesting": false,
-  "last_checked": "2026-12-07 13:02:23 UTC"
+  "last_checked": "2026-12-07 17:00:38 UTC"
  },
  "connectedapps.dev": {
   "url": "https://connectedapps.dev/",
-  "http_status": 403,
-  "title": "Vercel Security Checkpoint",
+  "http_status": 200,
+  "title": "Stytch Connected Apps Flow",
   "redirect": "",
-  "scripts": [],
+  "scripts": [
+   "https://connectedapps.dev/_next/static/chunks/0487dcf119c456b7.js",
+   "https://connectedapps.dev/_next/static/chunks/0ff423a9fcc0186e.js",
+   "https://connectedapps.dev/_next/static/chunks/247eb132b7f7b574.js",
+   "https://connectedapps.dev/_next/static/chunks/4a2e6ca9bc162ffe.js",
+   "https://connectedapps.dev/_next/static/chunks/5bab93f39577e409.js",
+   "https://connectedapps.dev/_next/static/chunks/6740f161f60c6ab5.js",
+   "https://connectedapps.dev/_next/static/chunks/796e69ae18b2784c.js",
+   "https://connectedapps.dev/_next/static/chunks/a6dad97d9634a72d.js",
+   "https://connectedapps.dev/_next/static/chunks/e5a32dc6c98b1c24.js",
+   "https://connectedapps.dev/_next/static/chunks/ff1a16fafef87110.js",
+   "https://connectedapps.dev/_next/static/chunks/turbopack-f4c650f6bfc79185.js"
+  ],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-07 13:02:23 UTC"
+  "last_checked": "2026-12-07 17:00:38 UTC"
  },
  "client.dev": {
   "url": "https://client.dev/",
-  "http_status": 403,
-  "title": "Vercel Security Checkpoint",
+  "http_status": 200,
+  "title": "CIMD - OAuth Client ID Metadata Documents",
   "redirect": "",
-  "scripts": [],
+  "scripts": [
+   "https://client.dev/_next/static/chunks/1255-1cb08ac9816c1a45.js?dpl=dpl_FmfgWZMRhGbATUu4ck1tuQp9icbV",
+   "https://client.dev/_next/static/chunks/2619-04bc32f026a0d946.js?dpl=dpl_FmfgWZMRhGbATUu4ck1tuQp9icbV",
+   "https://client.dev/_next/static/chunks/3358-fac277b3fc52ca6c.js?dpl=dpl_FmfgWZMRhGbATUu4ck1tuQp9icbV",
+   "https://client.dev/_next/static/chunks/3844-5f7b3b0e2123df94.js?dpl=dpl_FmfgWZMRhGbATUu4ck1tuQp9icbV",
+   "https://client.dev/_next/static/chunks/4bd1b696-100b9d70ed4e49c1.js?dpl=dpl_FmfgWZMRhGbATUu4ck1tuQp9icbV",
+   "https://client.dev/_next/static/chunks/8641-04ac1f8a2d16d046.js?dpl=dpl_FmfgWZMRhGbATUu4ck1tuQp9icbV",
+   "https://client.dev/_next/static/chunks/app/layout-b8ee5301a7a199e0.js?dpl=dpl_FmfgWZMRhGbATUu4ck1tuQp9icbV",
+   "https://client.dev/_next/static/chunks/app/page-510a82ad27a17ae8.js?dpl=dpl_FmfgWZMRhGbATUu4ck1tuQp9icbV",
+   "https://client.dev/_next/static/chunks/main-app-b7ac91ae224968d9.js?dpl=dpl_FmfgWZMRhGbATUu4ck1tuQp9icbV",
+   "https://client.dev/_next/static/chunks/webpack-237caa04474ac39d.js?dpl=dpl_FmfgWZMRhGbATUu4ck1tuQp9icbV"
+  ],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-07 13:02:23 UTC"
+  "last_checked": "2026-12-07 17:00:38 UTC"
  },
  "blog.twilio.com": {
   "url": "https://blog.twilio.com/",
@@ -2587,7 +2610,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-07 13:02:23 UTC"
+  "last_checked": "2026-12-07 17:00:38 UTC"
  },
  "tsock.us1.twilio.com": {
   "url": "https://tsock.us1.twilio.com/",
@@ -2597,7 +2620,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-07 13:02:23 UTC"
+  "last_checked": "2026-12-07 17:00:38 UTC"
  },
  "help.twilio.com": {
   "url": "https://help.twilio.com/",
@@ -2609,7 +2632,7 @@
   ],
   "catchall": true,
   "interesting": false,
-  "last_checked": "2026-12-07 13:02:23 UTC"
+  "last_checked": "2026-12-07 17:00:38 UTC"
  },
  "1console.twilio.com": {
   "url": "https://1console.twilio.com/",
@@ -2619,7 +2642,7 @@
   "scripts": [],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-07 13:02:23 UTC"
+  "last_checked": "2026-12-07 17:00:38 UTC"
  },
  "console.twilio.com": {
   "url": "https://console.twilio.com/",
@@ -2634,17 +2657,17 @@
   ],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-07 13:02:23 UTC"
+  "last_checked": "2026-12-07 17:00:38 UTC"
  },
  "isagent.dev": {
   "url": "https://www.isagent.dev/",
-  "http_status": 403,
-  "title": "Vercel Security Checkpoint",
+  "http_status": 200,
+  "title": "IsAgent - AI Agent Detection SDK",
   "redirect": "https://www.isagent.dev/",
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-07 13:02:23 UTC"
+  "last_checked": "2026-12-07 17:00:38 UTC"
  },
  "app.sendgrid.com": {
   "url": "https://app.sendgrid.com/",
@@ -2659,7 +2682,7 @@
   ],
   "catchall": true,
   "interesting": false,
-  "last_checked": "2026-12-07 13:02:23 UTC"
+  "last_checked": "2026-12-07 17:00:38 UTC"
  },
  "twilio.com": {
   "url": "https://www.twilio.com/en-us",
@@ -2669,6 +2692,6 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-07 13:02:23 UTC"
+  "last_checked": "2026-12-07 17:00:38 UTC"
  }
 }
