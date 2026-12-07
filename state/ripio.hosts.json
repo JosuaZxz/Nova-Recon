@@ -4,82 +4,124 @@
  "_last_wayback_date": "2026-12-07",
  "sandbox-b2b.ripio.com": {
   "url": "https://sandbox-b2b.ripio.com/",
-  "http_status": 429,
-  "title": "",
+  "http_status": 404,
+  "title": "Not Found",
   "redirect": "",
   "scripts": [],
   "catchall": false,
-  "interesting": false,
-  "last_checked": "2026-12-07 10:30:18 UTC"
+  "interesting": true,
+  "last_checked": "2026-12-07 12:59:32 UTC"
  },
  "defi.ripio.com": {
   "url": "https://defi.ripio.com/",
-  "http_status": 429,
-  "title": "",
+  "http_status": 404,
+  "title": "Not Found",
   "redirect": "",
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-07 10:30:18 UTC"
+  "last_checked": "2026-12-07 12:59:32 UTC"
  },
  "trade.ripio.com": {
   "url": "https://trade.ripio.com/",
-  "http_status": 429,
+  "http_status": 200,
   "title": "",
   "redirect": "",
-  "scripts": [],
+  "scripts": [
+   "https://trade.ripio.com/main.89305e4aead62e390632.js",
+   "https://trade.ripio.com/runtime~main.e2ce7db895d51879c9ae.js"
+  ],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-07 10:30:18 UTC"
+  "last_checked": "2026-12-07 12:59:32 UTC"
  },
  "app.ripio.com": {
   "url": "https://app.ripio.com/",
-  "http_status": 429,
-  "title": "",
+  "http_status": 200,
+  "title": "Ripio",
   "redirect": "",
-  "scripts": [],
+  "scripts": [
+   "https://app.ripio.com/main59323b16a11cad8ba712.js",
+   "https://app.ripio.com/seleneModuleEntry.js"
+  ],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-07 10:30:18 UTC"
+  "last_checked": "2026-12-07 12:59:32 UTC"
  },
  "kyc.ripio.com": {
   "url": "https://kyc.ripio.com/",
-  "http_status": 429,
-  "title": "",
+  "http_status": 200,
+  "title": "Ripio",
   "redirect": "",
-  "scripts": [],
+  "scripts": [
+   "https://kyc.ripio.com/assets/index-DknO0afH.js",
+   "https://kyc.ripio.com/assets/preload-helper-DhEA4wP8.js"
+  ],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-07 10:30:18 UTC"
+  "last_checked": "2026-12-07 12:59:32 UTC"
  },
  "auth.ripio.com": {
   "url": "https://auth.ripio.com/",
-  "http_status": 429,
-  "title": "",
+  "http_status": 200,
+  "title": "Ripio",
   "redirect": "",
-  "scripts": [],
+  "scripts": [
+   "https://auth.ripio.com/669643d1444e8e9c3504978.js",
+   "https://auth.ripio.com/main16a8435fbc6d8251e8ab.js"
+  ],
   "catchall": false,
-  "interesting": false,
-  "last_checked": "2026-12-07 10:30:18 UTC"
+  "interesting": true,
+  "last_checked": "2026-12-07 12:59:32 UTC"
  },
  "platform.ripio.com": {
   "url": "https://platform.ripio.com/",
-  "http_status": 429,
-  "title": "",
+  "http_status": 200,
+  "title": "Ripio Platform | Local-currency stablecoins and 1:1 ramps for LatAm",
   "redirect": "",
-  "scripts": [],
+  "scripts": [
+   "https://platform.ripio.com/_next/static/CAAYq-pYfSYl45KlCDzhh/_buildManifest.js",
+   "https://platform.ripio.com/_next/static/CAAYq-pYfSYl45KlCDzhh/_ssgManifest.js",
+   "https://platform.ripio.com/_next/static/chunks/2874-33bdcbc0af6806a9.js",
+   "https://platform.ripio.com/_next/static/chunks/4587-450d3719abaef4f0.js",
+   "https://platform.ripio.com/_next/static/chunks/4697-8281f2dc5fd5be8f.js",
+   "https://platform.ripio.com/_next/static/chunks/6353-5977d0da87de7919.js",
+   "https://platform.ripio.com/_next/static/chunks/6483-37f512fa94c66d20.js",
+   "https://platform.ripio.com/_next/static/chunks/framework-d7945a8ad0653f37.js",
+   "https://platform.ripio.com/_next/static/chunks/main-6305a78573a01cdd.js",
+   "https://platform.ripio.com/_next/static/chunks/pages/_app-eb6fa85f43cc7c06.js",
+   "https://platform.ripio.com/_next/static/chunks/pages/index-9d48718120472698.js",
+   "https://platform.ripio.com/_next/static/chunks/webpack-6aeb43b284cdbcc7.js"
+  ],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-07 10:30:18 UTC"
+  "last_checked": "2026-12-07 12:59:32 UTC"
  },
  "bridge.ripio.com": {
   "url": "https://bridge.ripio.com/",
-  "http_status": 429,
-  "title": "",
+  "http_status": 200,
+  "title": "Ripio | Buy, sell and bridge stablecoins",
   "redirect": "",
-  "scripts": [],
+  "scripts": [
+   "https://bridge.ripio.com/_next/static/immutable/chunks/0-ldomep89d_f.js",
+   "https://bridge.ripio.com/_next/static/immutable/chunks/0670acw_u1wsr.js",
+   "https://bridge.ripio.com/_next/static/immutable/chunks/068rqc0f08t6x.js",
+   "https://bridge.ripio.com/_next/static/immutable/chunks/0aik3_r302gkr.js",
+   "https://bridge.ripio.com/_next/static/immutable/chunks/0c0hxoamwjsbw.js",
+   "https://bridge.ripio.com/_next/static/immutable/chunks/0fb_p4fzl5cwb.js",
+   "https://bridge.ripio.com/_next/static/immutable/chunks/0mgt4rgt16l4n.js",
+   "https://bridge.ripio.com/_next/static/immutable/chunks/0r--cqhgzyafr.js",
+   "https://bridge.ripio.com/_next/static/immutable/chunks/18i_6z6a7prv5.js",
+   "https://bridge.ripio.com/_next/static/immutable/chunks/1v16gdij1ab7u.js",
+   "https://bridge.ripio.com/_next/static/immutable/chunks/2ex3ysw353obl.js",
+   "https://bridge.ripio.com/_next/static/immutable/chunks/2ru3qk5dcuzyt.js",
+   "https://bridge.ripio.com/_next/static/immutable/chunks/2ybw_9ld6b5fo.js",
+   "https://bridge.ripio.com/_next/static/immutable/chunks/3t38khmy7iy0j.js",
+   "https://bridge.ripio.com/_next/static/immutable/chunks/431g5qgrz5ox5.js",
+   "https://bridge.ripio.com/_next/static/immutable/chunks/turbopack-1byz1flvc-bu1.js"
+  ],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-07 10:30:18 UTC"
+  "last_checked": "2026-12-07 12:59:32 UTC"
  }
 }

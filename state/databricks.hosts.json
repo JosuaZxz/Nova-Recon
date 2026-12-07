@@ -1597,7 +1597,7 @@
   "scripts": [],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-07 10:33:27 UTC"
+  "last_checked": "2026-12-07 12:55:07 UTC"
  },
  "waf-test-ext-14.dev.databricks.com": {
   "url": "https://waf-test-ext-14.dev.databricks.com/",
@@ -1668,5 +1668,15 @@
   "catchall": false,
   "interesting": true,
   "last_checked": "2026-12-07 10:33:27 UTC"
+ },
+ "databricks.com": {
+  "url": "https://www.databricks.com/",
+  "http_status": 200,
+  "title": "",
+  "redirect": "https://www.databricks.com/",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-07 12:55:07 UTC"
  }
 }

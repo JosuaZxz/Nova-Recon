@@ -320,7 +320,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-07 10:46:40 UTC"
+  "last_checked": "2026-12-07 12:55:00 UTC"
  },
  "www.getaroom.com": {
   "url": "https://www.getaroom.com/sunset",
@@ -330,6 +330,87 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-07 10:46:40 UTC"
+  "last_checked": "2026-12-07 12:55:00 UTC"
+ },
+ "www.priceline.com": {
+  "url": "https://www.priceline.com/",
+  "http_status": 403,
+  "title": "Access to this page has been denied",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-07 12:55:00 UTC"
+ },
+ "flyiin.com": {
+  "url": "https://flyiin.com/",
+  "http_status": 404,
+  "title": "ConnectYourDomain Error | Wix.com",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-07 12:55:00 UTC"
+ },
+ "priceline.com": {
+  "url": "https://www.priceline.com/",
+  "http_status": 403,
+  "title": "Access to this page has been denied",
+  "redirect": "https://www.priceline.com/",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-07 12:55:00 UTC"
+ },
+ "ir.bookingholdings.com": {
+  "url": "https://ir.bookingholdings.com/overview/default.aspx",
+  "http_status": 200,
+  "title": "Booking Holdings Inc. - Investor Relations",
+  "redirect": "https://ir.bookingholdings.com/overview/default.aspx",
+  "scripts": [
+   "https://ir.bookingholdings.com/js/headings-a11y-levels.fix.js",
+   "https://ir.bookingholdings.com/js/module/widgets/dist/dependencies/evergreen.app.1.0.0.min.js",
+   "https://ir.bookingholdings.com/js/module/widgets/dist/dependencies/evergreen.core.1.0.0.min.js",
+   "https://ir.bookingholdings.com/js/module/widgets/dist/evergreen.q4Navigation.1.0.0.min.js",
+   "https://ir.bookingholdings.com/js/module/widgets/dist/latest/evergreen.q4Api.min.js",
+   "https://ir.bookingholdings.com/js/module/widgets/dist/latest/evergreen.q4MultiSecFilings.min.js",
+   "https://ir.bookingholdings.com/js/module/widgets/dist/latest/evergreen.q4Pager.min.js",
+   "https://ir.bookingholdings.com/js/module/widgets/dist/latest/evergreen.q4Slideshow.min.js",
+   "https://ir.bookingholdings.com/js/respond.proxy.js",
+   "https://ir.bookingholdings.com/js/typescript/dist/index.js",
+   "https://ir.bookingholdings.com/js/typescript/dist/q4CookieConsent/index.js"
+  ],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-07 12:55:00 UTC"
+ },
+ "cruises.priceline.com": {
+  "url": "https://cruises.priceline.com/",
+  "http_status": 200,
+  "title": "Home Page | Priceline Cruises",
+  "redirect": "",
+  "scripts": [
+   "https://cruises.priceline.com/lib/javascript/desktop/custom_c.js",
+   "https://cruises.priceline.com/lib/javascript/desktop/megamenu.js",
+   "https://cruises.priceline.com/lib/javascript/desktop/wcag-dropdown.js?version=1.0.1",
+   "https://cruises.priceline.com/lib/javascript/error/logerror.js",
+   "https://cruises.priceline.com/lib/javascript/general/datalayer.js",
+   "https://cruises.priceline.com/lib/javascript/general/timer-promo.js"
+  ],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-07 12:55:00 UTC"
+ },
+ "press.priceline.com": {
+  "url": "https://press.priceline.com/",
+  "http_status": 200,
+  "title": "Priceline Press Center",
+  "redirect": "",
+  "scripts": [
+   "https://press.priceline.com/wp-content/plugins/wordpress-popular-posts/assets/js/wpp.min.js?ver=7.4.0"
+  ],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-07 12:55:00 UTC"
  }
 }

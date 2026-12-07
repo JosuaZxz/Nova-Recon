@@ -110,7 +110,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-07 10:43:19 UTC"
+  "last_checked": "2026-12-07 12:54:12 UTC"
  },
  "api.sorare.com": {
   "url": "https://api.sorare.com/",
@@ -119,8 +119,8 @@
   "redirect": "",
   "scripts": [],
   "catchall": false,
-  "interesting": false,
-  "last_checked": "2026-12-07 10:43:19 UTC"
+  "interesting": true,
+  "last_checked": "2026-12-07 12:54:12 UTC"
  },
  "get.sorare.com": {
   "url": "https://get.sorare.com/",
@@ -198,5 +198,20 @@
   "catchall": false,
   "interesting": false,
   "last_checked": "2026-12-07 10:43:19 UTC"
+ },
+ "sorare.com": {
+  "url": "https://sorare.com/",
+  "http_status": 200,
+  "title": "Sorare: Own Your Game",
+  "redirect": "",
+  "scripts": [
+   "https://sorare.com/assets/app-LUrKuBDq.js",
+   "https://sorare.com/assets/index-BDFY3G3U.js",
+   "https://sorare.com/assets/preload-Cv02XErM.js",
+   "https://sorare.com/assets/vendor-B5ZldUb7.js"
+  ],
+  "catchall": true,
+  "interesting": false,
+  "last_checked": "2026-12-07 12:54:12 UTC"
  }
 }

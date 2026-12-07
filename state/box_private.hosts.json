@@ -4681,5 +4681,85 @@
   "catchall": false,
   "interesting": true,
   "last_checked": "2026-12-07 10:27:21 UTC"
+ },
+ "m.box.com": {
+  "url": "https://m.box.com/",
+  "http_status": 301,
+  "title": "",
+  "redirect": "https://app.box.com/",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-07 12:58:07 UTC"
+ },
+ "upload.box.com": {
+  "url": "https://upload.box.com/",
+  "http_status": 404,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-07 12:58:07 UTC"
+ },
+ "dl.boxcloud.com": {
+  "url": "https://dl.boxcloud.com/",
+  "http_status": 404,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-07 12:58:07 UTC"
+ },
+ "api.box.com": {
+  "url": "https://api.box.com/",
+  "http_status": 401,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-07 12:58:07 UTC"
+ },
+ "cloud.app.box.com": {
+  "url": "https://cloud.app.box.com/",
+  "http_status": 302,
+  "title": "",
+  "redirect": "https://cloud.account.box.com/login?redirect_url=%2F",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-07 12:58:07 UTC"
+ },
+ "app.box.com": {
+  "url": "https://app.box.com/",
+  "http_status": 302,
+  "title": "",
+  "redirect": "https://account.box.com/login",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-07 12:58:07 UTC"
+ },
+ "account.box.com": {
+  "url": "https://account.box.com/",
+  "http_status": 302,
+  "title": "",
+  "redirect": "https://account.box.com/login",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-07 12:58:07 UTC"
+ },
+ "notes.services.box.com": {
+  "url": "https://notes.services.box.com/",
+  "http_status": 302,
+  "title": "",
+  "redirect": "https://services.app.box.com/",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-07 12:58:07 UTC"
  }
 }

@@ -316,7 +316,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-11-23 11:45:24 UTC"
+  "last_checked": "2026-12-07 12:55:46 UTC"
  },
  "admin.people.uat.unico.app": {
   "url": "https://admin.people.uat.unico.app/",
@@ -539,7 +539,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-11-23 15:26:33 UTC"
+  "last_checked": "2026-12-07 12:55:46 UTC"
  },
  "secure.api.idcash.uat.unico.app": {
   "url": "https://secure.api.idcash.uat.unico.app/",
@@ -855,18 +855,18 @@
   "title": "Unico",
   "redirect": "",
   "scripts": [
-   "https://cadastro.unico.app/assets/buildApp-B6WA2ApZ.js",
-   "https://cadastro.unico.app/assets/index-Bs5RD02e.js",
-   "https://cadastro.unico.app/assets/vendor-genoma-Y142wixk.js",
-   "https://cadastro.unico.app/assets/vendor-i18n-CaoDoQdO.js",
-   "https://cadastro.unico.app/assets/vendor-launchdarkly-CL7tU_Pk.js",
-   "https://cadastro.unico.app/assets/vendor-monitoring-6TXQy-5h.js",
-   "https://cadastro.unico.app/assets/vendor-react-CxmyFFvy.js",
-   "https://cadastro.unico.app/assets/vendor-ui-_qpRCPeM.js"
+   "https://cadastro.unico.app/assets/buildApp-9fYmxMsO.js",
+   "https://cadastro.unico.app/assets/index-DBEDs2s-.js",
+   "https://cadastro.unico.app/assets/vendor-genoma-B6zvXtq8.js",
+   "https://cadastro.unico.app/assets/vendor-i18n-C9XE-77U.js",
+   "https://cadastro.unico.app/assets/vendor-launchdarkly-DOTBnm5Q.js",
+   "https://cadastro.unico.app/assets/vendor-monitoring-C9VTEMek.js",
+   "https://cadastro.unico.app/assets/vendor-react-DS_NViOy.js",
+   "https://cadastro.unico.app/assets/vendor-ui-BmuEsP4W.js"
   ],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-11-23 11:44:22 UTC"
+  "last_checked": "2026-12-07 12:55:46 UTC"
  },
  "dashboard-uat.unico.app": {
   "url": "https://dashboard-uat.unico.app/",
@@ -971,13 +971,13 @@
  },
  "humantoken.unico.app": {
   "url": "https://humantoken.unico.app/",
-  "http_status": 500,
+  "http_status": 404,
   "title": "",
   "redirect": "",
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-11-23 15:26:20 UTC"
+  "last_checked": "2026-12-07 12:55:46 UTC"
  },
  "mobile-integration.unico.app": {
   "url": "https://mobile-integration.unico.app/",
@@ -1078,5 +1078,38 @@
   "catchall": true,
   "interesting": false,
   "last_checked": "2026-11-23 15:26:20 UTC"
+ },
+ "backend-sdk.uat.private.unico.run": {
+  "url": "https://backend-sdk.uat.private.unico.run/",
+  "http_status": 500,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-07 12:55:46 UTC"
+ },
+ "backend-sdk.prod.private.unico.run": {
+  "url": "https://backend-sdk.prod.private.unico.run/",
+  "http_status": 404,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-07 12:55:46 UTC"
+ },
+ "developer.unico.io": {
+  "url": "https://developer.unico.io/index.html",
+  "http_status": 200,
+  "title": "IDCloud | Unico Developer Portal",
+  "redirect": "https://developer.unico.io/index.html",
+  "scripts": [
+   "https://developer.unico.io/assets/js/main.8f7b94c8.js",
+   "https://developer.unico.io/assets/js/runtime~main.0514045a.js"
+  ],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-07 12:55:46 UTC"
  }
 }

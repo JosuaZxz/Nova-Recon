@@ -341,7 +341,7 @@
   ],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-07 10:37:05 UTC"
+  "last_checked": "2026-12-07 13:00:13 UTC"
  },
  "privacy.clearme.com": {
   "url": "https://privacy.clearme.com/",
@@ -424,7 +424,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-07 10:37:05 UTC"
+  "last_checked": "2026-12-07 13:00:13 UTC"
  },
  "scan.clearme.com": {
   "url": "https://scan.clearme.com/",
@@ -434,7 +434,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-07 10:37:05 UTC"
+  "last_checked": "2026-12-07 13:00:13 UTC"
  },
  "security.clearme.com": {
   "url": "https://security.clearme.com/",
@@ -522,7 +522,7 @@
   ],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-07 10:37:05 UTC"
+  "last_checked": "2026-12-07 13:00:13 UTC"
  },
  "den.clearme.com": {
   "url": "https://den.clearme.com/",
@@ -642,7 +642,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-07 10:37:05 UTC"
+  "last_checked": "2026-12-07 13:00:13 UTC"
  },
  "scripts-cdn.clearme.com": {
   "url": "https://scripts-cdn.clearme.com/",
@@ -662,7 +662,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-07 10:37:05 UTC"
+  "last_checked": "2026-12-07 13:00:13 UTC"
  },
  "ams.clearme.com": {
   "url": "https://ams.clearme.com/",
@@ -730,7 +730,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-07 10:36:03 UTC"
+  "last_checked": "2026-12-07 13:00:13 UTC"
  },
  "view.t.clearme.com": {
   "url": "http://view.t.clearme.com/",
@@ -749,8 +749,8 @@
   "redirect": "",
   "scripts": [],
   "catchall": false,
-  "interesting": false,
-  "last_checked": "2026-12-07 10:37:05 UTC"
+  "interesting": true,
+  "last_checked": "2026-12-07 13:00:13 UTC"
  },
  "groups.clearme.com": {
   "url": "http://groups.clearme.com/",
@@ -787,12 +787,10 @@
   "http_status": 200,
   "title": "CLEAR | Secure Identity at Airports, Stadiums, &amp; More",
   "redirect": "",
-  "scripts": [
-   "https://scripts-cdn.clearme.com/webflow-sierra-chat/latest/webflow-sierra-chat.global.js"
-  ],
+  "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-07 10:37:05 UTC"
+  "last_checked": "2026-12-07 13:00:13 UTC"
  },
  "mco.clearme.com": {
   "url": "https://mco.clearme.com/",
@@ -852,7 +850,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-07 10:37:05 UTC"
+  "last_checked": "2026-12-07 13:00:13 UTC"
  },
  "incident-status.clearme.com": {
   "url": "https://incident-status.clearme.com/auth/dex/auth/saml?req=snygkkultdjrstykqfsbrf6uh",
@@ -883,5 +881,15 @@
   "catchall": false,
   "interesting": false,
   "last_checked": "2026-12-07 10:36:03 UTC"
+ },
+ "clearme.com": {
+  "url": "https://www.clearme.com/",
+  "http_status": 200,
+  "title": "CLEAR | Secure Identity at Airports, Stadiums, &amp; More",
+  "redirect": "https://www.clearme.com/",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-07 13:00:13 UTC"
  }
 }

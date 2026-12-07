@@ -20,7 +20,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-07 10:41:43 UTC"
+  "last_checked": "2026-12-07 12:58:31 UTC"
  },
  "staging-cdn.onboarding.greenhouse.io": {
   "url": "https://staging-cdn.onboarding.greenhouse.io/",
@@ -50,7 +50,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-07 10:41:43 UTC"
+  "last_checked": "2026-12-07 12:58:31 UTC"
  },
  "link.app.greenhouse.io": {
   "url": "https://link.app.greenhouse.io/",
@@ -89,8 +89,8 @@
   "redirect": "https://api.greenhouse.io/users/sign_in",
   "scripts": [],
   "catchall": false,
-  "interesting": false,
-  "last_checked": "2026-12-07 10:41:43 UTC"
+  "interesting": true,
+  "last_checked": "2026-12-07 12:58:31 UTC"
  },
  "app.greenhouse.io": {
   "url": "https://app.greenhouse.io/users/sign_in",
@@ -100,7 +100,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-07 10:41:43 UTC"
+  "last_checked": "2026-12-07 12:58:31 UTC"
  },
  "app.interseller.io": {
   "url": "https://app.interseller.io/",
@@ -113,7 +113,7 @@
   ],
   "catchall": true,
   "interesting": false,
-  "last_checked": "2026-12-07 10:41:43 UTC"
+  "last_checked": "2026-12-07 12:58:31 UTC"
  },
  "t.interseller.io": {
   "url": "https://t.interseller.io/",
@@ -135,7 +135,7 @@
   ],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-07 10:41:43 UTC"
+  "last_checked": "2026-12-07 12:58:31 UTC"
  },
  "interseller.io": {
   "url": "https://www.interseller.io/",
@@ -145,7 +145,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-07 10:41:43 UTC"
+  "last_checked": "2026-12-07 12:58:31 UTC"
  },
  "help.interseller.io": {
   "url": "https://help.interseller.io/",
@@ -162,13 +162,9 @@
   "http_status": 200,
   "title": "Sign In | Greenhouse Onboarding",
   "redirect": "https://onboarding.greenhouse.io/users/sign_in",
-  "scripts": [
-   "https://cdn.onboarding.greenhouse.io/assets/webpack/explicit-4af24452992e2a13.js",
-   "https://cdn.onboarding.greenhouse.io/assets/webpack/login_flow-a043b7b225a04bdc.js",
-   "https://cdn.onboarding.greenhouse.io/assets/webpack/runtime-d4efba88e5cb344f.js"
-  ],
+  "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-07 10:41:43 UTC"
+  "last_checked": "2026-12-07 12:58:31 UTC"
  }
 }

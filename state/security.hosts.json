@@ -1,5 +1,129 @@
 {
  "_seeded": true,
  "_last_passive_date": "2026-12-07",
- "_last_wayback_date": "2026-12-07"
+ "_last_wayback_date": "2026-12-07",
+ "hackerone-ext-content.com": {
+  "url": "https://hackerone-ext-content.com/",
+  "http_status": 302,
+  "title": "302 Found",
+  "redirect": "https://www.hackerone.com",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-07 12:47:01 UTC"
+ },
+ "mta-sts.wearehackerone.com": {
+  "url": "https://mta-sts.wearehackerone.com/",
+  "http_status": 404,
+  "title": "Page not found &middot; GitHub Pages",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-07 12:47:01 UTC"
+ },
+ "www.wearehackerone.com": {
+  "url": "https://www.wearehackerone.com/",
+  "http_status": 301,
+  "title": "301 Moved Permanently",
+  "redirect": "https://docs.hackerone.com/hackers/hacker-email-alias.html",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-07 12:47:01 UTC"
+ },
+ "app.pullrequest.com": {
+  "url": "https://app.pullrequest.com/",
+  "http_status": 301,
+  "title": "Redirecting to /login",
+  "redirect": "https://app.pullrequest.com/login",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-07 12:47:01 UTC"
+ },
+ "api.hackerone.com": {
+  "url": "https://api.hackerone.com/",
+  "http_status": 200,
+  "title": "HackerOne API",
+  "redirect": "",
+  "scripts": [
+   "https://api.hackerone.com/assets/javascripts/all-6f28b40b.js",
+   "https://api.hackerone.com/assets/javascripts/app/breadcrumbs-cdf04b49.js",
+   "https://api.hackerone.com/assets/javascripts/app/lang-88b01eee.js",
+   "https://api.hackerone.com/assets/javascripts/app/toc-8871687e.js",
+   "https://api.hackerone.com/assets/javascripts/lib/energize-c9ca2008.js"
+  ],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-07 12:47:01 UTC"
+ },
+ "errors.hackerone.net": {
+  "url": "https://errors.hackerone.net/",
+  "http_status": 403,
+  "title": "403 Forbidden",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-07 12:47:01 UTC"
+ },
+ "reviewer.pullrequest.com": {
+  "url": "https://reviewer.pullrequest.com/",
+  "http_status": 200,
+  "title": "HackerOne Code | Reviewer",
+  "redirect": "",
+  "scripts": [
+   "https://reviewer.pullrequest.com/assets/index-LDPESSp7.js"
+  ],
+  "catchall": true,
+  "interesting": false,
+  "last_checked": "2026-12-07 12:47:01 UTC"
+ },
+ "a5s.hackerone-ext-content.com": {
+  "url": "https://a5s.hackerone-ext-content.com/",
+  "http_status": 200,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-07 12:47:01 UTC"
+ },
+ "b5s.hackerone-ext-content.com": {
+  "url": "https://b5s.hackerone-ext-content.com/",
+  "http_status": 200,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-07 12:47:01 UTC"
+ },
+ "www.hackerone.com": {
+  "url": "https://www.hackerone.com/",
+  "http_status": 200,
+  "title": "HackerOne | Leader in Continuous Threat Exposure Management | Security for AI",
+  "redirect": "",
+  "scripts": [
+   "https://www.hackerone.com/modules/contrib/google_tag/js/gtm.js?tpfjmt",
+   "https://www.hackerone.com/sites/default/files/js/js_7gNnZ5WRF8iu0xHlUQ1fRJeJMvrryhO5pKbIadqb6o8.js?scope=header&amp;delta=0&amp;language=en&amp;theme=hackerone&amp;include=eJxdzuEKgzAMBOAXsit7onLVLGamjdRM9O0n22BufwL3HRyhzVXqFIf2mKEXeseOzVgpOTjycf7zBXdsv1i6Ef1EzSpFVsvQsPRNZl9OxXgtaBO5nWyGjzf0bm0PtlJT7KfWaXEpVgV6HlqhMsDF6hcTShaqnjKnVQay-IGQObwguPHx8RNLsV7S"
+  ],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-07 12:47:01 UTC"
+ },
+ "hackerone.com": {
+  "url": "https://www.hackerone.com/",
+  "http_status": 200,
+  "title": "HackerOne | Leader in Continuous Threat Exposure Management | Security for AI",
+  "redirect": "https://www.hackerone.com/",
+  "scripts": [
+   "https://www.hackerone.com/modules/contrib/google_tag/js/gtm.js?tpfjmt",
+   "https://www.hackerone.com/sites/default/files/js/js_7gNnZ5WRF8iu0xHlUQ1fRJeJMvrryhO5pKbIadqb6o8.js?scope=header&amp;delta=0&amp;language=en&amp;theme=hackerone&amp;include=eJxdzuEKgzAMBOAXsit7onLVLGamjdRM9O0n22BufwL3HRyhzVXqFIf2mKEXeseOzVgpOTjycf7zBXdsv1i6Ef1EzSpFVsvQsPRNZl9OxXgtaBO5nWyGjzf0bm0PtlJT7KfWaXEpVgV6HlqhMsDF6hcTShaqnjKnVQay-IGQObwguPHx8RNLsV7S"
+  ],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-07 12:47:01 UTC"
+ }
 }
