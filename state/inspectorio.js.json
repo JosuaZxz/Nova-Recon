@@ -1,0 +1,63 @@
+{
+ "https://id.stg.inspectorio.com/23.HASH.js": {
+  "last_url": "https://id.stg.inspectorio.com/23.d906f6b64a93594a1aab.js",
+  "sha256": "93dfd65e480e08386a19",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 10:43:18 UTC"
+ },
+ "https://id.stg.inspectorio.com/app.HASH.js": {
+  "last_url": "https://id.stg.inspectorio.com/app.2545c37a7b868abc2922.js",
+  "sha256": "0f476e1f081e2adde028",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 10:43:18 UTC"
+ },
+ "https://rise.stg.inspectorio.com/static/js/runtime.HASH.js": {
+  "last_url": "https://rise.stg.inspectorio.com/static/js/runtime.5c6d76878ca0364e.js",
+  "sha256": "1b70db09afacdaca3866",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 10:43:18 UTC"
+ },
+ "https://rise.stg.inspectorio.com/static/js/1189.HASH.js": {
+  "last_url": "https://rise.stg.inspectorio.com/static/js/1189.d6838a9bfe9ca198.js",
+  "sha256": "b3842b822b56c699e921",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 10:43:18 UTC"
+ },
+ "https://rise.stg.inspectorio.com/static/js/main.HASH.js": {
+  "last_url": "https://rise.stg.inspectorio.com/static/js/main.cbd0dc1bf3ed0554.js",
+  "sha256": "80713a716026bd2521c1",
+  "routes": [
+   "/v1/session/"
+  ],
+  "graphql_ops": [
+   "ActiveUsers",
+   "GetActingOrganizationView",
+   "GetActivation",
+   "GetActivationOrganizationsForSelection",
+   "GetAssessmentDetail",
+   "GetAssessmentSupplyChainMapping",
+   "GetAssessmentsForScheduledConfig",
+   "GetAssociatedOrganizationsForTable",
+   "GetOrganizationContactPersons",
+   "GetRiskIndicators",
+   "GetSmOrganizationFieldsCatalog",
+   "GetSupplierCustomFieldDefinitions",
+   "GetUsersAndRolesForAssessmentAssign",
+   "GrantedFeaturesForEcosystem",
+   "NetworkProfile",
+   "NetworkProfileCopyDocuments",
+   "OrderedAnswerDataIntegrationReport",
+   "OrganizationInfo",
+   "QualifyingStakeholderOrganizationIds",
+   "SupplierOrganizationCountries",
+   "UpdateSubQuestion",
+   "UpdateUser",
+   "ValidOrganizationsForEntity"
+  ],
+  "updated": "2026-12-07 10:43:19 UTC"
+ }
+}

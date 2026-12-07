@@ -1,0 +1,737 @@
+{
+ "_last_passive_date": "2026-12-07",
+ "_seeded": true,
+ "_last_wayback_date": "2026-12-07",
+ "mtlspoc-root.vistaro.dev.cloud.forescout.com": {
+  "url": "https://mtlspoc-root.vistaro.dev.cloud.forescout.com/",
+  "http_status": 403,
+  "title": "Service unavailable",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-07 10:22:35 UTC"
+ },
+ "api.cind.app.cloud.forescout.com": {
+  "url": "http://api.cind.app.cloud.forescout.com/",
+  "http_status": 404,
+  "title": "Page not found",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-07 10:22:35 UTC"
+ },
+ "content.vistaro.stg.cloud.forescout.com": {
+  "url": "https://content.vistaro.stg.cloud.forescout.com/",
+  "http_status": 404,
+  "title": "Page not found",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-07 10:22:35 UTC"
+ },
+ "api.vistaro.stg.cloud.forescout.com": {
+  "url": "https://api.vistaro.stg.cloud.forescout.com/",
+  "http_status": 404,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-07 10:22:35 UTC"
+ },
+ "eaus.dapi-ingest.dev.cloud.forescout.com": {
+  "url": "https://eaus.dapi-ingest.dev.cloud.forescout.com/",
+  "http_status": 403,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-07 10:22:35 UTC"
+ },
+ "eaus.stg.cloud.forescout.com": {
+  "url": "https://eaus.stg.cloud.forescout.com/",
+  "http_status": 302,
+  "title": "Forescout Cloud",
+  "redirect": "https://eaus.stg.cloud.forescout.com/login?universalLogin=true",
+  "scripts": [
+   "https://eaus.stg.cloud.forescout.com/helpers.js",
+   "https://eaus.stg.cloud.forescout.com/login.js",
+   "https://eaus.stg.cloud.forescout.com/loginConfig.js"
+  ],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-07 10:22:35 UTC"
+ },
+ "cacn.dapi-ingest.prod.cloud.forescout.com": {
+  "url": "https://cacn.dapi-ingest.prod.cloud.forescout.com/",
+  "http_status": 403,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-07 10:22:35 UTC"
+ },
+ "api.cacn.stg.cloud.forescout.com": {
+  "url": "https://api.cacn.stg.cloud.forescout.com/",
+  "http_status": 404,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-07 10:22:35 UTC"
+ },
+ "api.eaus.dev.cloud.forescout.com": {
+  "url": "https://api.eaus.dev.cloud.forescout.com/",
+  "http_status": 404,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-07 10:22:35 UTC"
+ },
+ "stg.cloud.forescout.com": {
+  "url": "https://stg.cloud.forescout.com/",
+  "http_status": 302,
+  "title": "Forescout Cloud",
+  "redirect": "https://stg.cloud.forescout.com/login?universalLogin=true",
+  "scripts": [
+   "https://stg.cloud.forescout.com/helpers.js",
+   "https://stg.cloud.forescout.com/login.js",
+   "https://stg.cloud.forescout.com/loginConfig.js"
+  ],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-07 10:22:35 UTC"
+ },
+ "eaus.dapi-query.prod.cloud.forescout.com": {
+  "url": "https://eaus.dapi-query.prod.cloud.forescout.com/",
+  "http_status": 403,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-07 10:22:35 UTC"
+ },
+ "api.eaus.stg.cloud.forescout.com": {
+  "url": "https://api.eaus.stg.cloud.forescout.com/",
+  "http_status": 404,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-07 10:22:35 UTC"
+ },
+ "eaus.dapi-ingest.stg.cloud.forescout.com": {
+  "url": "https://eaus.dapi-ingest.stg.cloud.forescout.com/",
+  "http_status": 403,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-07 10:22:35 UTC"
+ },
+ "eaus.dapi-query.stg.cloud.forescout.com": {
+  "url": "https://eaus.dapi-query.stg.cloud.forescout.com/",
+  "http_status": 403,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-07 10:22:35 UTC"
+ },
+ "eaus.datalake.dev.cloud.forescout.com": {
+  "url": "https://eaus.datalake.dev.cloud.forescout.com/",
+  "http_status": 404,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-07 10:22:35 UTC"
+ },
+ "login.dev.cloud.forescout.com": {
+  "url": "https://login.dev.cloud.forescout.com/",
+  "http_status": 302,
+  "title": "",
+  "redirect": "https://dev.cloud.forescout.com/login-okta",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-07 10:22:35 UTC"
+ },
+ "eaus.dev.cloud.forescout.com": {
+  "url": "https://eaus.dev.cloud.forescout.com/",
+  "http_status": 302,
+  "title": "Forescout Cloud",
+  "redirect": "https://eaus.dev.cloud.forescout.com/login?universalLogin=true",
+  "scripts": [
+   "https://eaus.dev.cloud.forescout.com/helpers.js",
+   "https://eaus.dev.cloud.forescout.com/login.js",
+   "https://eaus.dev.cloud.forescout.com/loginConfig.js"
+  ],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-07 10:22:35 UTC"
+ },
+ "api.cacn.app.cloud.forescout.com": {
+  "url": "https://api.cacn.app.cloud.forescout.com/",
+  "http_status": 404,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-07 10:22:35 UTC"
+ },
+ "mirror.connectors.stg.cloud.forescout.com": {
+  "url": "https://mirror.connectors.stg.cloud.forescout.com/",
+  "http_status": 404,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-07 10:22:35 UTC"
+ },
+ "mirror.edge.stg.cloud.forescout.com": {
+  "url": "https://mirror.edge.stg.cloud.forescout.com/",
+  "http_status": 404,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-07 10:22:35 UTC"
+ },
+ "mtlspoc-int.vistaro.dev.cloud.forescout.com": {
+  "url": "https://mtlspoc-int.vistaro.dev.cloud.forescout.com/",
+  "http_status": 403,
+  "title": "Service unavailable",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-07 10:22:35 UTC"
+ },
+ "content.vistaro.dev.cloud.forescout.com": {
+  "url": "https://content.vistaro.dev.cloud.forescout.com/",
+  "http_status": 404,
+  "title": "Page not found",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-07 10:22:35 UTC"
+ },
+ "login.demo.cloud.forescout.com": {
+  "url": "https://login.demo.cloud.forescout.com/",
+  "http_status": 302,
+  "title": "",
+  "redirect": "https://demo.cloud.forescout.com/login-okta",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-07 10:22:35 UTC"
+ },
+ "loginnpd.cloud.forescout.com": {
+  "url": "https://loginnpd.cloud.forescout.com/",
+  "http_status": 302,
+  "title": "",
+  "redirect": "https://cloud.forescout.com/",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-07 10:22:35 UTC"
+ },
+ "api.eaus.demo.cloud.forescout.com": {
+  "url": "https://api.eaus.demo.cloud.forescout.com/",
+  "http_status": 404,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-07 10:22:35 UTC"
+ },
+ "mirror.edge.public.stg.cloud.forescout.com": {
+  "url": "https://mirror.edge.public.stg.cloud.forescout.com/",
+  "http_status": 404,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-07 10:22:35 UTC"
+ },
+ "cacn.dev.cloud.forescout.com": {
+  "url": "https://cacn.dev.cloud.forescout.com/",
+  "http_status": 502,
+  "title": "Service unavailable",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-07 10:22:35 UTC"
+ },
+ "dev.cloud.forescout.com": {
+  "url": "https://dev.cloud.forescout.com/",
+  "http_status": 302,
+  "title": "Forescout Cloud",
+  "redirect": "https://dev.cloud.forescout.com/login?universalLogin=true",
+  "scripts": [
+   "https://dev.cloud.forescout.com/helpers.js",
+   "https://dev.cloud.forescout.com/login.js",
+   "https://dev.cloud.forescout.com/loginConfig.js"
+  ],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-07 10:22:35 UTC"
+ },
+ "api.cacn.dev.cloud.forescout.com": {
+  "url": "https://api.cacn.dev.cloud.forescout.com/",
+  "http_status": 404,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-07 10:22:35 UTC"
+ },
+ "ukso.dapi-query.prod.cloud.forescout.com": {
+  "url": "https://ukso.dapi-query.prod.cloud.forescout.com/",
+  "http_status": 403,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-07 10:22:35 UTC"
+ },
+ "eaus.dapi-ingest.prod.cloud.forescout.com": {
+  "url": "https://eaus.dapi-ingest.prod.cloud.forescout.com/",
+  "http_status": 403,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-07 10:22:35 UTC"
+ },
+ "api.cacn.demo.cloud.forescout.com": {
+  "url": "http://api.cacn.demo.cloud.forescout.com/",
+  "http_status": 404,
+  "title": "Page not found",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-07 10:22:35 UTC"
+ },
+ "eaus.dapi-query.dev.cloud.forescout.com": {
+  "url": "https://eaus.dapi-query.dev.cloud.forescout.com/",
+  "http_status": 403,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-07 10:22:35 UTC"
+ },
+ "cacn.dapi-query.prod.cloud.forescout.com": {
+  "url": "https://cacn.dapi-query.prod.cloud.forescout.com/",
+  "http_status": 403,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-07 10:22:35 UTC"
+ },
+ "wcde.dapi-ingest.prod.cloud.forescout.com": {
+  "url": "https://wcde.dapi-ingest.prod.cloud.forescout.com/",
+  "http_status": 403,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-07 10:22:35 UTC"
+ },
+ "cacn.stg.cloud.forescout.com": {
+  "url": "https://cacn.stg.cloud.forescout.com/",
+  "http_status": 404,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-07 10:22:35 UTC"
+ },
+ "eaus.datalake.prod.cloud.forescout.com": {
+  "url": "https://eaus.datalake.prod.cloud.forescout.com/",
+  "http_status": 404,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-07 10:22:35 UTC"
+ },
+ "copilot-dashboard.srv.vistaro.cloud.forescout.com": {
+  "url": "https://copilot-dashboard.srv.vistaro.cloud.forescout.com/",
+  "http_status": 302,
+  "title": "",
+  "redirect": "https://login.microsoftonline.com/fbf8dce3-e4a1-4a3b-84c7-ef2261b8499e/oauth2/v2.0/authorize?response_type=code+id_token&redirect_uri=https%3A%2F%2Fcopilot-dashboard.srv.vistaro.cloud.forescout.com%2F",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-07 10:22:35 UTC"
+ },
+ "cacn.demo.cloud.forescout.com": {
+  "url": "http://cacn.demo.cloud.forescout.com/",
+  "http_status": 404,
+  "title": "Page not found",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-07 10:22:35 UTC"
+ },
+ "app.cloud.forescout.com": {
+  "url": "https://app.cloud.forescout.com/",
+  "http_status": 302,
+  "title": "Forescout Cloud",
+  "redirect": "https://app.cloud.forescout.com/login?universalLogin=true",
+  "scripts": [
+   "https://app.cloud.forescout.com/helpers.js",
+   "https://app.cloud.forescout.com/login.js",
+   "https://app.cloud.forescout.com/loginConfig.js"
+  ],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-07 10:22:35 UTC"
+ },
+ "login.stg.cloud.forescout.com": {
+  "url": "https://login.stg.cloud.forescout.com/",
+  "http_status": 302,
+  "title": "",
+  "redirect": "https://stg.cloud.forescout.com/login-okta",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-07 10:22:35 UTC"
+ },
+ "api.ause.app.cloud.forescout.com": {
+  "url": "https://api.ause.app.cloud.forescout.com/",
+  "http_status": 404,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-07 10:22:35 UTC"
+ },
+ "api.eaus.app.cloud.forescout.com": {
+  "url": "https://api.eaus.app.cloud.forescout.com/",
+  "http_status": 404,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-07 10:22:35 UTC"
+ },
+ "api.vistaro.dev.cloud.forescout.com": {
+  "url": "https://api.vistaro.dev.cloud.forescout.com/",
+  "http_status": 404,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-07 10:22:35 UTC"
+ },
+ "www.forescout.com": {
+  "url": "https://www.forescout.com/",
+  "http_status": 403,
+  "title": "403 Forbidden",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-07 10:22:35 UTC"
+ },
+ "datapod-1-druid-ingest.production.forescoutcloud.net": {
+  "url": "https://datapod-1-druid-ingest.production.forescoutcloud.net/",
+  "http_status": 403,
+  "title": "Attention Required! | Cloudflare",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-07 10:22:35 UTC"
+ },
+ "ukso.dapi-ingest.prod.cloud.forescout.com": {
+  "url": "https://ukso.dapi-ingest.prod.cloud.forescout.com/",
+  "http_status": 403,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-07 10:22:35 UTC"
+ },
+ "eaus.demo.cloud.forescout.com": {
+  "url": "https://eaus.demo.cloud.forescout.com/",
+  "http_status": 302,
+  "title": "Forescout Cloud",
+  "redirect": "https://eaus.demo.cloud.forescout.com/login?universalLogin=true",
+  "scripts": [
+   "https://eaus.demo.cloud.forescout.com/helpers.js",
+   "https://eaus.demo.cloud.forescout.com/login.js",
+   "https://eaus.demo.cloud.forescout.com/loginConfig.js"
+  ],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-07 10:22:35 UTC"
+ },
+ "api.ukso.app.cloud.forescout.com": {
+  "url": "https://api.ukso.app.cloud.forescout.com/",
+  "http_status": 404,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-07 10:22:35 UTC"
+ },
+ "de.forescout.cloud": {
+  "url": "https://de.forescout.cloud/",
+  "http_status": 530,
+  "title": "Origin DNS error | de.forescout.cloud | Cloudflare",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-07 10:22:35 UTC"
+ },
+ "mirror.connectors.app.cloud.forescout.com": {
+  "url": "https://mirror.connectors.app.cloud.forescout.com/",
+  "http_status": 404,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-07 10:22:35 UTC"
+ },
+ "community.forescout.com": {
+  "url": "https://community.forescout.com/",
+  "http_status": 403,
+  "title": "403 Forbidden",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-07 10:22:35 UTC"
+ },
+ "api.wcde.app.cloud.forescout.com": {
+  "url": "https://api.wcde.app.cloud.forescout.com/",
+  "http_status": 404,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-07 10:22:35 UTC"
+ },
+ "cind.app.cloud.forescout.com": {
+  "url": "http://cind.app.cloud.forescout.com/",
+  "http_status": 404,
+  "title": "Page not found",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-07 10:22:35 UTC"
+ },
+ "api.uaen.app.cloud.forescout.com": {
+  "url": "https://api.uaen.app.cloud.forescout.com/",
+  "http_status": 404,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-07 10:22:35 UTC"
+ },
+ "login.app.cloud.forescout.com": {
+  "url": "https://login.app.cloud.forescout.com/",
+  "http_status": 302,
+  "title": "",
+  "redirect": "https://app.cloud.forescout.com/login-okta",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-07 10:22:35 UTC"
+ },
+ "us.forescout.cloud": {
+  "url": "https://us.forescout.cloud/",
+  "http_status": 526,
+  "title": "forescout.cloud | 526: Invalid SSL certificate",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-07 10:22:35 UTC"
+ },
+ "updates.forescout.com": {
+  "url": "https://updates.forescout.com/",
+  "http_status": 301,
+  "title": "301 Moved Permanently",
+  "redirect": "https://forescout.force.com/support/cp_communitylogin",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-07 10:22:35 UTC"
+ },
+ "uk.forescout.cloud": {
+  "url": "https://uk.forescout.cloud/",
+  "http_status": 530,
+  "title": "Origin DNS error | uk.forescout.cloud | Cloudflare",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-07 10:22:35 UTC"
+ },
+ "mirror.edge.public.app.cloud.forescout.com": {
+  "url": "https://mirror.edge.public.app.cloud.forescout.com/",
+  "http_status": 404,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-07 10:21:18 UTC"
+ },
+ "cacn.app.cloud.forescout.com": {
+  "url": "https://cacn.app.cloud.forescout.com/",
+  "http_status": 404,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-07 10:21:18 UTC"
+ },
+ "demo.cloud.forescout.com": {
+  "url": "https://demo.cloud.forescout.com/",
+  "http_status": 302,
+  "title": "Forescout Cloud",
+  "redirect": "https://demo.cloud.forescout.com/login?universalLogin=true",
+  "scripts": [
+   "https://demo.cloud.forescout.com/helpers.js",
+   "https://demo.cloud.forescout.com/login.js",
+   "https://demo.cloud.forescout.com/loginConfig.js"
+  ],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-07 10:21:18 UTC"
+ },
+ "mirror.edge.app.cloud.forescout.com": {
+  "url": "https://mirror.edge.app.cloud.forescout.com/",
+  "http_status": 404,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-07 10:21:18 UTC"
+ },
+ "wcde.dapi-query.prod.cloud.forescout.com": {
+  "url": "https://wcde.dapi-query.prod.cloud.forescout.com/",
+  "http_status": 403,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-07 10:22:35 UTC"
+ },
+ "mgmtpod-1.production.forescoutcloud.net": {
+  "url": "https://mgmtpod-1.production.forescoutcloud.net/",
+  "http_status": 404,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-07 10:21:18 UTC"
+ },
+ "eaus.app.cloud.forescout.com": {
+  "url": "https://eaus.app.cloud.forescout.com/",
+  "http_status": 302,
+  "title": "Forescout Cloud",
+  "redirect": "https://eaus.app.cloud.forescout.com/login?universalLogin=true",
+  "scripts": [
+   "https://eaus.app.cloud.forescout.com/helpers.js",
+   "https://eaus.app.cloud.forescout.com/login.js",
+   "https://eaus.app.cloud.forescout.com/loginConfig.js"
+  ],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-07 10:21:18 UTC"
+ },
+ "wcde.app.cloud.forescout.com": {
+  "url": "https://wcde.app.cloud.forescout.com/",
+  "http_status": 404,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-07 10:21:18 UTC"
+ },
+ "ukso.app.cloud.forescout.com": {
+  "url": "https://ukso.app.cloud.forescout.com/",
+  "http_status": 404,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-07 10:21:18 UTC"
+ },
+ "ause.app.cloud.forescout.com": {
+  "url": "https://ause.app.cloud.forescout.com/",
+  "http_status": 404,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-07 10:21:18 UTC"
+ },
+ "uaen.app.cloud.forescout.com": {
+  "url": "https://uaen.app.cloud.forescout.com/",
+  "http_status": 404,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-07 10:21:18 UTC"
+ }
+}
