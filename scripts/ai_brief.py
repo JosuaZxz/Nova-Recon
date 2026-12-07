@@ -93,11 +93,11 @@ def deterministic_fp_check(finding: dict) -> tuple[bool, str]:
             return True, "Public client-side analytics/telemetry key"
 
     if ftype == "unauth-api":
-        if any(p in url_l for p in ("/authmethods", "/auth-methods", "/auth/providers", "/login-config")):
-            return True, "Pre-login authentication provider discovery endpoint (intentional public UI config)"
+        if any(p in url_l for p in ("/authmethods", "/auth-methods", "/auth/providers", "/login-config", "/actions/users/session-info")):
+            return True, "Pre-login authentication/CSRF provider discovery endpoint (intentional public UI config)"
         compact_res = re.sub(r"\s+", "", res_ev)
-        if '"password":{"enabled":' in compact_res or ('"password":{"' in compact_res and '"oidc":{' in compact_res):
-            return True, "Pre-login auth method boolean config, not credential exposure"
+        if '"csrftokenvalue"' in compact_res or '"password":{"enabled":' in compact_res or ('"password":{"' in compact_res and '"oidc":{' in compact_res):
+            return True, "Pre-login guest CSRF or auth method boolean config, not credential exposure"
 
     if ftype == "cloud-exposure":
         compact_res = re.sub(r"\s+", "", res_ev)
@@ -487,8 +487,8 @@ def validate_and_draft_report(finding: dict) -> dict | None:
         "1. REJECT AS FALSE_POSITIVE if:\n"
         "   - The response is a generic HTML page, SPA catch-all, login redirect, or 403/401 WAF block.\n"
         "   - A secret/key is a public client-side placeholder, dummy/example key, sourcemap node_modules package/filesystem hash string resembling a token prefix, or intentional frontend telemetry/analytics key (PostHog phc_, Raygun rg4js, Dreamdata writeKey, Amplitude apiKey/experimentKey, Segment, Mixpanel, Sentry DSN, GTM, third-party UI library artifact).\n"
-        "   - An unauth-api endpoint is merely pre-login UI discovery (such as /authmethods returning enabled providers like password: {enabled: true} or OIDC icons) or public config.\n"
-        "   - A subdomain takeover points to a non-claimable CDN/ELB or apex domain without a claimable resource name.\n"
+        "   - An unauth-api endpoint is merely pre-login UI discovery (such as /authmethods returning enabled providers like password: {enabled: true} or Craft CMS /actions/users/session-info guest CSRF tokens) or public config.\n"
+        "   - A subdomain takeover points to a non-claimable CDN/ELB, private *.map.fastly.net enterprise map, Freshdesk load balancer, Azure asuid TXT-locked/regional-hash hostname, or apex domain without a claimable resource name, or an exposure is generic Go runtime /metrics without internal IPs or secrets.\n"
         "   - The finding has no plausible security impact or verifiable evidence.\n"
         "2. MARK AS VALID if the evidence shows:\n"
         "   - service-exposure: unauthenticated internal engineering/telemetry/registry services (Elasticsearch, Docker Registry /v2/_catalog, Harbor, Jenkins, Airflow, MLflow, Jupyter, Grafana datasources, Prometheus targets, Consul, Kubernetes API, CouchDB) returning valid non-HTML operational JSON/text.\n"

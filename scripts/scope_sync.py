@@ -199,6 +199,7 @@ def _parse_hackerone(data: list[dict]) -> list[dict]:
             continue
         targets = p.get("targets") or {}
         wildcards = set()
+        domains = set()
         excludes = set()
 
         for item in targets.get("in_scope") or []:
@@ -212,7 +213,7 @@ def _parse_hackerone(data: list[dict]) -> list[dict]:
             if not item.get("eligible_for_bounty"):
                 continue
             sev = str(item.get("max_severity") or "").lower()
-            if sev not in ("critical", "high"):
+            if sev not in ("critical", "high", "medium"):
                 continue
             instr = str(item.get("instruction") or "").lower()
             if "vpn required" in instr or "only accessible via vpn" in instr:
@@ -221,6 +222,10 @@ def _parse_hackerone(data: list[dict]) -> list[dict]:
                 clean = _extract_clean_host(ident, allow_wildcard=True)
                 if clean and clean.startswith("*."):
                     wildcards.add(clean)
+            elif atype in ("URL", "DOMAIN"):
+                clean = _extract_clean_host(ident, allow_wildcard=False)
+                if clean and not clean.startswith("*."):
+                    domains.add(clean)
 
         for item in targets.get("out_of_scope") or []:
             ident = str(item.get("asset_identifier") or "")
@@ -229,16 +234,27 @@ def _parse_hackerone(data: list[dict]) -> list[dict]:
                 if ex:
                     excludes.add(ex)
 
-        if 1 <= len(wildcards) <= 25:
+        wc_roots = [w[2:] for w in wildcards]
+        extra_domains = sorted(
+            d for d in domains if not any(d == wr or d.endswith("." + wr) for wr in wc_roots)
+        )
+        if 1 <= len(wildcards) <= 25 or (not wildcards and extra_domains):
             eff = int(p.get("response_efficiency_percentage") or 80)
+            combined_targets = sorted(wildcards) + extra_domains[: max(0, 60 - len(wildcards))]
             programs.append(
                 {
                     "slug": handle,
                     "platform": "hackerone",
                     "url": p.get("url", ""),
-                    "wildcards": sorted(wildcards),
-                    "excludes": sorted(excludes - wildcards),
-                    "score": eff + (15 if p.get("allows_bounty_splitting") else 0) + len(wildcards) * 4,
+                    "wildcards": combined_targets,
+                    "excludes": sorted(excludes - set(combined_targets)),
+                    "score": (
+                        eff
+                        + (15 if p.get("allows_bounty_splitting") else 0)
+                        + (30 if wildcards else 0)
+                        + len(wildcards) * 4
+                        + min(len(extra_domains), 15)
+                    ),
                 }
             )
     return programs
@@ -386,18 +402,23 @@ def sync_paid_scopes(
     limit: int = 210,
     include_intigriti: bool = False,
     preserve_focus: list[str] | None = None,
+    platforms: tuple[str, ...] = ("hackerone",),
 ) -> list[str]:
-    """Fetch public paid wildcard programs, write targets/<slug>.txt, and update _focus.txt."""
+    """Fetch public paid bounty programs for selected platforms, write targets/<slug>.txt, and update _focus.txt."""
     targets_dir.mkdir(parents=True, exist_ok=True)
     candidates: list[dict] = []
 
-    parsers = [
+    allowed_platforms = {pl.strip().lower() for pl in (platforms or ("hackerone",)) if pl.strip()}
+    if include_intigriti:
+        allowed_platforms.add("intigriti")
+
+    all_parsers = [
         ("hackerone", _parse_hackerone),
         ("bugcrowd", _parse_bugcrowd),
         ("yeswehack", _parse_yeswehack),
+        ("intigriti", _parse_intigriti),
     ]
-    if include_intigriti:
-        parsers.append(("intigriti", _parse_intigriti))
+    parsers = [(name, fn) for name, fn in all_parsers if name in allowed_platforms]
 
     for name, fn in parsers:
         try:
@@ -454,15 +475,21 @@ def sync_paid_scopes(
 
     focus_list: list[str] = []
     for p in preserve_focus or []:
-        if p not in OVERSATURATED_HANDLES and (targets_dir / f"{p}.txt").exists() and p not in focus_list:
-            focus_list.append(p)
+        tfile = targets_dir / f"{p}.txt"
+        if p in OVERSATURATED_HANDLES or not tfile.exists() or p in focus_list:
+            continue
+        if allowed_platforms == {"hackerone"}:
+            hdr = (tfile.read_text(encoding="utf-8", errors="ignore").splitlines() or [""])[0].lower()
+            if "hackerone" not in hdr:
+                continue
+        focus_list.append(p)
     for slug in written_slugs:
         if slug not in focus_list:
             focus_list.append(slug)
 
     focus_lines = [
-        "# Active Paid Mid-Tier Wildcard Bug Bounty Focus List (NOVA v3.1)",
-        "# Filtered strictly for offers_bounties=true, wildcard scopes, and official !exclude rules.",
+        "# Active Paid HackerOne Bug Bounty Focus List (NOVA v3.4)",
+        "# Filtered strictly for HackerOne offers_bounties=true scopes and official !exclude rules.",
         "",
         *focus_list[:limit],
     ]
@@ -471,8 +498,9 @@ def sync_paid_scopes(
 
 
 def main() -> None:
-    ap = argparse.ArgumentParser(description="Sync paid wildcard bug bounty scopes into targets/")
+    ap = argparse.ArgumentParser(description="Sync paid HackerOne bug bounty scopes into targets/")
     ap.add_argument("--limit", type=int, default=210, help="Target count for _focus.txt (default: 210)")
+    ap.add_argument("--platforms", default="hackerone", help="Comma-separated platforms (default: hackerone)")
     ap.add_argument("--include-intigriti", action="store_true", help="Include public Intigriti programs without TAC")
     args = ap.parse_args()
 
@@ -498,6 +526,7 @@ def main() -> None:
         limit=args.limit,
         include_intigriti=args.include_intigriti,
         preserve_focus=keep,
+        platforms=tuple(p.strip().lower() for p in args.platforms.split(",") if p.strip()),
     )
     print(f"[=] Synced {len(active)} active paid wildcard programs into targets/_focus.txt")
 

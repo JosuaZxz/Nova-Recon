@@ -1,4 +1,4 @@
-name: NOVA v3.3 - Parallel 6-Shard Recon, Service Audit & Reporting Pipeline
+name: NOVA v3.4 - Pure HackerOne 6-Shard Recon, Service Audit & Reporting Pipeline
 
 on:
   schedule:
@@ -44,6 +44,7 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
         with:
+          ref: main
           fetch-depth: 1
 
       - name: Setup Python
@@ -73,7 +74,7 @@ jobs:
             --programs "$INPUT_PROGRAMS" \
             --github-output "$GITHUB_OUTPUT"
           {
-            echo "### NOVA v3.3 run #${{ github.run_number }} (6-Shard Matrix)"
+            echo "### NOVA v3.4 run #${{ github.run_number }} (Pure HackerOne 6-Shard Matrix)"
             echo "- Target per shard: **$PER_SHARD**"
           } >> "$GITHUB_STEP_SUMMARY"
 
@@ -117,6 +118,7 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
         with:
+          ref: main
           fetch-depth: 1
 
       - name: Download prepared targets
@@ -221,6 +223,7 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
         with:
+          ref: main
           fetch-depth: 1
 
       - name: Download prepared targets
@@ -282,7 +285,7 @@ jobs:
           git add state/ targets/
           git commit -m "nova: sync asset state" || echo "No changes"
           for i in 1 2 3 4 5; do
-            git pull origin main --rebase || (git rebase --abort || true)
+            git pull origin main --rebase -X theirs || (git rebase --abort || true)
             if git push origin main; then
               echo "Memory tersinkron."
               break

@@ -209,7 +209,10 @@ class TestNovaV22(unittest.TestCase):
                 return (["abandoned-app.azurewebsites.net"], [])
             return ([], [])
 
-        with patch.object(nova, "dns_lookup", side_effect=fake_dual_dns):
+        with (
+            patch.object(nova, "dns_lookup", side_effect=fake_dual_dns),
+            patch.object(nova, "_has_azure_asuid_lock", return_value=False),
+        ):
             hit = nova.check_takeover("dev.demo.org", policy)
             self.assertIsNotNone(hit)
             self.assertEqual(hit["type"], "takeover")
@@ -1312,12 +1315,27 @@ class TestNovaV22(unittest.TestCase):
             paths = nova.extract_robots_paths("https://api.demo.org", policy)
             self.assertEqual(paths, ["/internal/metrics", "/api/v1/export"])
 
-        def fake_metrics(url, **kwargs):
+        def fake_generic_metrics(url, **kwargs):
             r = MagicMock()
             if url == "https://api.demo.org/metrics":
                 r.status_code = 200
                 r.headers = {"Content-Type": "text/plain"}
                 r._nova_body = b"# HELP go_goroutines Number of goroutines\n# TYPE go_goroutines gauge\ngo_goroutines 42\n"
+                return r, None
+            r.status_code = 404
+            r.headers = {"Content-Type": "text/plain"}
+            r._nova_body = b"404"
+            return r, None
+
+        with patch.object(nova, "http_get", side_effect=fake_generic_metrics):
+            self.assertEqual(nova.check_exposures("https://api.demo.org", False), [])
+
+        def fake_metrics(url, **kwargs):
+            r = MagicMock()
+            if url == "https://api.demo.org/metrics":
+                r.status_code = 200
+                r.headers = {"Content-Type": "text/plain"}
+                r._nova_body = b'# HELP target_up Backend target health\ntarget_up{instance="10.0.1.5:9100"} 1\n'
                 return r, None
             r.status_code = 404
             r.headers = {"Content-Type": "text/plain"}
@@ -1629,6 +1647,130 @@ class TestNovaV22(unittest.TestCase):
                 svc_reports = list(day_dir.glob("REPORT-demo-service-exposure-*.md"))
                 self.assertEqual(len(sec_reports), 1)
                 self.assertEqual(len(svc_reports), 1)
+
+    def test_scope_sync_defaults_to_hackerone_only_with_wildcards_and_explicit_domains(self):
+        import scope_sync
+
+        h1_data = [
+            {
+                "handle": "wc_prog",
+                "submission_state": "open",
+                "offers_bounties": True,
+                "url": "https://hackerone.com/wc_prog",
+                "targets": {
+                    "in_scope": [
+                        {
+                            "asset_identifier": "*.wcprog.com",
+                            "asset_type": "WILDCARD",
+                            "eligible_for_bounty": True,
+                            "eligible_for_submission": True,
+                            "max_severity": "medium",
+                        }
+                    ],
+                    "out_of_scope": [],
+                },
+            },
+            {
+                "handle": "explicit_prog",
+                "submission_state": "open",
+                "offers_bounties": True,
+                "url": "https://hackerone.com/explicit_prog",
+                "targets": {
+                    "in_scope": [
+                        {
+                            "asset_identifier": "https://api.explicitprog.com",
+                            "asset_type": "URL",
+                            "eligible_for_bounty": True,
+                            "eligible_for_submission": True,
+                            "max_severity": "high",
+                        }
+                    ],
+                    "out_of_scope": [],
+                },
+            },
+        ]
+
+        called_urls = []
+
+        def fake_get(url, **kwargs):
+            called_urls.append(url)
+            r = MagicMock()
+            r.status_code = 200
+            r.json.return_value = h1_data
+            return r
+
+        with tempfile.TemporaryDirectory() as tmp:
+            tdir = Path(tmp) / "targets"
+            tdir.mkdir()
+            (tdir / "old_bugcrowd.txt").write_text(
+                "# Auto-synced paid bounty scope (bugcrowd): https://bugcrowd.com/engagements/old\n*.oldbc.com\n",
+                encoding="utf-8",
+            )
+            with patch.object(scope_sync.requests, "get", side_effect=fake_get):
+                synced = scope_sync.sync_paid_scopes(
+                    tdir, limit=50, preserve_focus=["old_bugcrowd"]
+                )
+
+            self.assertEqual(called_urls, [scope_sync.FEEDS["hackerone"]])
+            self.assertNotIn("old_bugcrowd", synced)
+            self.assertEqual(synced, ["wc_prog", "explicit_prog"])
+            self.assertIn("api.explicitprog.com", (tdir / "explicit_prog.txt").read_text(encoding="utf-8"))
+
+    def test_takeover_filters_asuid_lock_regional_azure_private_fastly_and_freshdesk_lb(self):
+        policy = scope_guard.ProgramPolicy(program="demo", includes=["*.demo.org"])
+
+        def fake_fastly_private(host, resolver_url=""):
+            return (["twimg.twitter.map.fastly.net"], [])
+
+        with patch.object(nova, "dns_lookup", side_effect=fake_fastly_private):
+            self.assertIsNone(nova.check_takeover("amp.demo.org", policy))
+
+        def fake_regional_azure(host, resolver_url=""):
+            return (["pipeline-iq-dev-e7e7c8cqdnhsb2bq.westeurope-01.azurewebsites.net"], [])
+
+        with patch.object(nova, "dns_lookup", side_effect=fake_regional_azure):
+            self.assertIsNone(nova.check_takeover("bizdev.demo.org", policy))
+
+        def fake_freshdesk_lb(host, resolver_url=""):
+            return (["fdus-lb70-d58.freshdesk.com"], [])
+
+        with patch.object(nova, "dns_lookup", side_effect=fake_freshdesk_lb):
+            self.assertIsNone(nova.check_takeover("support.demo.org", policy))
+
+        def fake_asuid_locked(host, resolver_url=""):
+            if host == "locked.demo.org":
+                return (["locked-app.azurewebsites.net"], [])
+            return ([], [])
+
+        with (
+            patch.object(nova, "dns_lookup", side_effect=fake_asuid_locked),
+            patch.object(nova, "dns_lookup_record", return_value=(['"verified123"'], 0)),
+        ):
+            self.assertIsNone(nova.check_takeover("locked.demo.org", policy))
+
+    def test_craft_cms_session_info_and_third_party_cdn_buckets_are_filtered(self):
+        is_fp, _ = ai_brief.deterministic_fp_check(
+            {
+                "type": "unauth-api",
+                "url": "https://www.demo.org/actions/users/session-info",
+                "response_evidence": 'HTTP/1.1 200\n\n{"isGuest":true,"csrfTokenValue":"abc123"}',
+            }
+        )
+        self.assertTrue(is_fp)
+
+        policy = scope_guard.ProgramPolicy(program="moonpay", includes=["*.moonpay.com"])
+        js_code = 'const x = "https://storage.googleapis.com/conduit-prd-apps-web-cdn/app.js";'
+
+        def fake_gcs(url, **kwargs):
+            r = MagicMock()
+            r.status_code = 200
+            r.headers = {"Content-Type": "application/xml"}
+            r._nova_body = b"<ListBucketResult><Contents><Key>token-list.json</Key></Contents></ListBucketResult>"
+            return r, None
+
+        with patch.object(nova, "http_get", side_effect=fake_gcs):
+            hits = nova.verify_cloud_assets("https://scan.moonpay.com/app.js", js_code, program="moonpay", policy=policy)
+            self.assertEqual(hits, [])
 
 
 if __name__ == "__main__":

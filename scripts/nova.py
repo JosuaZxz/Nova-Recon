@@ -363,7 +363,7 @@ def dns_lookup(host: str, resolver_url: str = "https://1.1.1.1/dns-query") -> tu
     return ([cname] if cname else []), ips
 
 
-DOH_RTYPE_CODES = {"A": 1, "NS": 2, "CNAME": 5}
+DOH_RTYPE_CODES = {"A": 1, "NS": 2, "CNAME": 5, "TXT": 16}
 CLAIMABLE_NS_SUFFIXES = (
     "awsdns-",
     "azure-dns.",
@@ -680,11 +680,18 @@ def cmd_monitor(args) -> None:
     discovered: set[str] = set()
     today = today_str()
 
-    run_passive = bool(PASSIVE_SOURCES) and len(old_queue) < MAX_NEW_PROBE and hosts_state.get("_last_passive_date") != today
+    for inc in policy.includes:
+        if not inc.startswith("*.") and len(inc.split(".")) >= 3 and policy.in_scope(inc) and inc not in known:
+            discovered.add(inc)
+
+    wildcard_roots = [r.lstrip("*.") for r in policy.includes if r.startswith("*.")]
+    passive_roots = wildcard_roots if wildcard_roots else roots[:6]
+
+    run_passive = bool(PASSIVE_SOURCES) and bool(passive_roots) and len(old_queue) < MAX_NEW_PROBE and hosts_state.get("_last_passive_date") != today
     if run_passive:
         budget = int(os.environ.get("NOVA_MONITOR_BUDGET", "75"))
         start = time.monotonic()
-        tasks = [(root, src) for root in roots for src in PASSIVE_SOURCES]
+        tasks = [(root, src) for root in passive_roots for src in PASSIVE_SOURCES]
         holders = []
         skipped = 0
 
@@ -1021,8 +1028,12 @@ EXPOSURE_CHECKS = [
     (
         "/metrics",
         lambda b, h: (
-            "# HELP " in b and any(k in b for k in ("process_cpu", "go_goroutines", "http_requests", "jvm_memory")),
-            "Prometheus metrics endpoint exposed",
+            "# HELP " in b
+            and (
+                bool(re.search(r"\b(?:10\.\d+\.\d+\.\d+|172\.(?:1[6-9]|2\d|3[01])\.\d+\.\d+|192\.168\.\d+\.\d+)\b", b))
+                or any(k in b.lower() for k in ("jdbc:", "postgres", "redis://", "scrape_url", "internal_"))
+            ),
+            "Prometheus metrics endpoint exposing internal host/service metadata",
         ),
     ),
     ("/appsettings.json", lambda b, h: ("ConnectionStrings" in b or _env_secret(b)[0], "ASP.NET appsettings.json config exposed")),
@@ -1115,10 +1126,20 @@ def check_ns_takeover(host: str, policy: ProgramPolicy) -> dict | None:
     }
 
 
+AZURE_REGIONAL_HASH_RE = re.compile(r"-[a-z0-9]{12,}\.[a-z0-9\-]+-\d+\.azurewebsites\.net$", re.IGNORECASE)
+FRESHDESK_LB_RE = re.compile(r"fd[a-z0-9]+-lb\d+\.freshdesk\.com$", re.IGNORECASE)
+
+
+def _has_azure_asuid_lock(host: str) -> bool:
+    """Return True if an Azure asuid.<host> TXT verification record blocks cross-tenant takeover."""
+    vals, st = dns_lookup_record(f"asuid.{host}", "TXT", DOH_ENDPOINTS[0][1])
+    return st == 0 and bool(vals)
+
+
 def check_takeover(host: str, policy: ProgramPolicy) -> dict | None:
     """
     Verify claimable subdomain takeovers across dual independent DoH resolvers
-    (Cloudflare 1.1.1.1 + Google 8.8.8.8). Non-claimable CDN/ELB records are ignored.
+    (Cloudflare 1.1.1.1 + Google 8.8.8.8). Non-claimable CDN/ELB/locked records are ignored.
     """
     if not policy.in_scope(host):
         return None
@@ -1128,6 +1149,8 @@ def check_takeover(host: str, policy: ProgramPolicy) -> dict | None:
             return check_ns_takeover(host, policy)
         return None
     cname = cns_cf[-1]
+    if cname.endswith(".map.fastly.net") or AZURE_REGIONAL_HASH_RE.search(cname) or FRESHDESK_LB_RE.search(cname):
+        return None
     claimable = any(cname.endswith(sfx) or sfx in cname for sfx in HIGH_CLAIMABLE_SUFFIXES)
     if not claimable or cname in SERVICE_APEXES:
         return None
@@ -1138,6 +1161,12 @@ def check_takeover(host: str, policy: ProgramPolicy) -> dict | None:
         cns_gg, _ = dns_lookup(host, DOH_ENDPOINTS[1][1])
         _, ips_gg = dns_lookup(cname, DOH_ENDPOINTS[1][1])
         if not ips_gg and (not cns_gg or cns_gg[-1] == cname):
+            if cname.endswith(".freshdesk.com"):
+                _, fd_st = dns_lookup_record(cname, "A", DOH_ENDPOINTS[0][1])
+                if fd_st == 0:
+                    return None
+            if cname.endswith(".azurewebsites.net") and _has_azure_asuid_lock(host):
+                return None
             return {
                 "type": "takeover",
                 "url": f"https://{host}",
@@ -1541,6 +1570,7 @@ PUBLIC_PRELOGIN_PATHS = (
     "/auth/providers",
     "/remote_config",
     "/feature-flags",
+    "/actions/users/session-info",
 )
 SENSITIVE_JSON_FIELD_NAMES = {
     "email", "phone", "phone_number", "ssn", "iban", "credit_card",
@@ -1708,13 +1738,18 @@ def _inspect_bucket_keys(xml_body: str) -> tuple[bool, bool]:
     return has_non_static, has_sensitive
 
 
+_VENDOR_CDN_MARKERS = ("kochava", "conduit", "crowdriff")
+
+
 def _is_first_party_cloud(
     resource_name: str, brand_tokens: set[str], has_sensitive: bool = False
 ) -> bool:
-    """Allow exposure if resource name matches target brand tokens or holds sensitive keys."""
+    """Allow exposure if resource name matches target brand tokens or holds sensitive first-party keys."""
+    res_l = resource_name.lower()
+    if any(v in res_l for v in _VENDOR_CDN_MARKERS):
+        return bool(brand_tokens and any(tok in res_l for tok in brand_tokens) and has_sensitive)
     if has_sensitive or not brand_tokens:
         return True
-    res_l = resource_name.lower()
     return any(tok in res_l for tok in brand_tokens)
 
 
@@ -3101,12 +3136,19 @@ def sync_scopes_if_needed(
     from scope_sync import sync_paid_scopes
 
     old_focus = set(load_focus_programs(targets_dir))
-    focus_now = load_focus_programs(targets_dir)[:14]
+    focus_now = [
+        p
+        for p in load_focus_programs(targets_dir)[:14]
+        if (targets_dir / f"{p}.txt").exists()
+        and "hackerone"
+        in ((targets_dir / f"{p}.txt").read_text(encoding="utf-8", errors="ignore").splitlines() or [""])[0].lower()
+    ]
     synced = sync_paid_scopes(
         targets_dir,
         limit=limit,
         include_intigriti=include_intigriti,
         preserve_focus=focus_now,
+        platforms=("hackerone",),
     )
     if synced:
         state_dir.mkdir(parents=True, exist_ok=True)
