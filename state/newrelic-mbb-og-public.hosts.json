@@ -1,7 +1,7 @@
 {
  "_last_passive_date": "2026-12-06",
  "_seeded": true,
- "_last_wayback_date": "2026-12-06",
+ "_last_wayback_date": "2026-12-07",
  "fastly-tls12-log-api.eu01.nr-data.net": {
   "url": "https://fastly-tls12-log-api.eu01.nr-data.net/",
   "http_status": 404,
@@ -10,17 +10,17 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-06 22:49:25 UTC"
+  "last_checked": "2026-12-07 09:19:07 UTC"
  },
  "fastly-staging-bam-cell.nr-data.net": {
   "url": "https://fastly-staging-bam-cell.nr-data.net/",
-  "http_status": 404,
+  "http_status": 200,
   "title": "",
   "redirect": "",
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-06 22:49:25 UTC"
+  "last_checked": "2026-12-07 09:19:07 UTC"
  },
  "log-api.jp.nr-data.net": {
   "url": "https://log-api.jp.nr-data.net/",
@@ -30,7 +30,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-06 22:49:25 UTC"
+  "last_checked": "2026-12-07 09:19:07 UTC"
  },
  "metric-api.cell.nr-data.net": {
   "url": "http://metric-api.cell.nr-data.net/",
@@ -40,7 +40,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-06 22:49:25 UTC"
+  "last_checked": "2026-12-07 09:19:07 UTC"
  },
  "staging-trace-api.cell.nr-data.net": {
   "url": "http://staging-trace-api.cell.nr-data.net/",
@@ -50,7 +50,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-06 22:49:25 UTC"
+  "last_checked": "2026-12-07 09:19:07 UTC"
  },
  "gov-staging-bam.cell.nr-data.net": {
   "url": "http://gov-staging-bam.cell.nr-data.net/",
@@ -60,17 +60,17 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-06 22:49:25 UTC"
+  "last_checked": "2026-12-07 09:19:07 UTC"
  },
  "log-api.dualstack.nr-data.net": {
   "url": "https://log-api.dualstack.nr-data.net/",
-  "http_status": 404,
+  "http_status": 200,
   "title": "",
   "redirect": "",
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-06 22:49:25 UTC"
+  "last_checked": "2026-12-07 09:19:07 UTC"
  },
  "staging-log-api.cell.nr-data.net": {
   "url": "http://staging-log-api.cell.nr-data.net/",
@@ -80,17 +80,17 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-06 22:49:25 UTC"
+  "last_checked": "2026-12-07 09:19:07 UTC"
  },
  "staging-bam.nr-data.net": {
   "url": "https://staging-bam.nr-data.net/",
-  "http_status": 404,
+  "http_status": 200,
   "title": "",
   "redirect": "",
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-06 22:49:25 UTC"
+  "last_checked": "2026-12-07 09:19:07 UTC"
  },
  "infra-api.cell.eu.nr-data.net": {
   "url": "http://infra-api.cell.eu.nr-data.net/",
@@ -100,7 +100,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-06 22:49:25 UTC"
+  "last_checked": "2026-12-07 09:19:07 UTC"
  },
  "ingest-integration.dualstack.dev.nr-data.net": {
   "url": "https://ingest-integration.dualstack.dev.nr-data.net/",
@@ -110,6 +110,136 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-06 22:49:25 UTC"
+  "last_checked": "2026-12-07 09:19:07 UTC"
+ },
+ "staging-infra-api.cell.nr-data.net": {
+  "url": "http://staging-infra-api.cell.nr-data.net/",
+  "http_status": 409,
+  "title": "DNS resolution error | staging-infra-api.cell.nr-data.net | Cloudflare",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-07 09:19:07 UTC"
+ },
+ "staging-synthetics-horde.nr-data.net": {
+  "url": "https://staging-synthetics-horde.nr-data.net/",
+  "http_status": 418,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-07 09:19:07 UTC"
+ },
+ "staging-synthetics-horde.dualstack.nr-data.net": {
+  "url": "https://staging-synthetics-horde.dualstack.nr-data.net/",
+  "http_status": 418,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-07 09:19:07 UTC"
+ },
+ "gov-metric-api.cell.nr-data.net": {
+  "url": "http://gov-metric-api.cell.nr-data.net/",
+  "http_status": 409,
+  "title": "DNS resolution error | gov-metric-api.cell.nr-data.net | Cloudflare",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-07 09:19:07 UTC"
+ },
+ "staging-mobile-crash.cell.nr-data.net": {
+  "url": "http://staging-mobile-crash.cell.nr-data.net/",
+  "http_status": 409,
+  "title": "DNS resolution error | staging-mobile-crash.cell.nr-data.net | Cloudflare",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-07 09:19:07 UTC"
+ },
+ "staging-otlp.cell.nr-data.net": {
+  "url": "http://staging-otlp.cell.nr-data.net/",
+  "http_status": 409,
+  "title": "DNS resolution error | staging-otlp.cell.nr-data.net | Cloudflare",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-07 09:19:07 UTC"
+ },
+ "identity-api.jp.nr-data.net": {
+  "url": "https://identity-api.jp.nr-data.net/",
+  "http_status": 404,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-07 09:19:07 UTC"
+ },
+ "gov-infra-api.cell.nr-data.net": {
+  "url": "http://gov-infra-api.cell.nr-data.net/",
+  "http_status": 409,
+  "title": "DNS resolution error | gov-infra-api.cell.nr-data.net | Cloudflare",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-07 09:19:07 UTC"
+ },
+ "infrastructure-command-api.jp.nr-data.net": {
+  "url": "https://infrastructure-command-api.jp.nr-data.net/",
+  "http_status": 404,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-07 09:19:07 UTC"
+ },
+ "chi-staging-infra-alert-auth.nr-data.net": {
+  "url": "https://chi-staging-infra-alert-auth.nr-data.net/",
+  "http_status": 418,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-07 09:19:07 UTC"
+ },
+ "switchboard-gov-staging.nr-data.net": {
+  "url": "https://switchboard-gov-staging.nr-data.net/",
+  "http_status": 404,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-07 09:19:07 UTC"
+ },
+ "chi-staging-infra-inventory-ingest.nr-data.net": {
+  "url": "https://chi-staging-infra-inventory-ingest.nr-data.net/",
+  "http_status": 418,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-07 09:19:07 UTC"
+ },
+ "log-api.eu01.nr-data.net": {
+  "url": "https://log-api.eu01.nr-data.net/",
+  "http_status": 404,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-07 09:19:07 UTC"
  }
 }

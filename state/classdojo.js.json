@@ -1,4 +1,2205 @@
 {
+ "https://new-teach-static.classdojo.com/assets/queries-BIRv7gZK.js": {
+  "last_url": "https://new-teach-static.classdojo.com/assets/queries-BIRv7gZK.js",
+  "sha256": "424c4d701facc5879aec",
+  "routes": [
+   "/api/dojoSchool/{schoolId}/teacher/{teacherId}/active-classes",
+   "/api/dojoSchool/{schoolId}/teacher/{teacherId}/archived-classes",
+   "/api/dojoSchool/{schoolId}/teacher/{teacherId}/pending-classes",
+   "/api/school/{schoolId}/pending-teachers"
+  ],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:04:36 UTC"
+ },
+ "https://new-teach-static.classdojo.com/assets/session-language-store-DWc-kWZ-.js": {
+  "last_url": "https://new-teach-static.classdojo.com/assets/session-language-store-DWc-kWZ-.js",
+  "sha256": "0641ea684e59e1edc757",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:04:34 UTC"
+ },
+ "https://new-teach-static.classdojo.com/assets/src-DXKkKUc1.js": {
+  "last_url": "https://new-teach-static.classdojo.com/assets/src-DXKkKUc1.js",
+  "sha256": "8c5afe8402d38319b0a5",
+  "routes": [
+   "/api/featureSwitch/v2",
+   "/api/featureSwitch/v3"
+  ],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:04:32 UTC"
+ },
+ "https://new-teach-static.classdojo.com/assets/isEqual-CXpbN1A-.js": {
+  "last_url": "https://new-teach-static.classdojo.com/assets/isEqual-CXpbN1A-.js",
+  "sha256": "43ec82c3176c6747ec41",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:04:31 UTC"
+ },
+ "https://new-teach-static.classdojo.com/assets/isEqualsSameValueZero-CzrI1jdV.js": {
+  "last_url": "https://new-teach-static.classdojo.com/assets/isEqualsSameValueZero-CzrI1jdV.js",
+  "sha256": "eee508897e5bf543c44b",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:04:31 UTC"
+ },
+ "https://new-teach-static.classdojo.com/assets/tags-Be5rb2zY.js": {
+  "last_url": "https://new-teach-static.classdojo.com/assets/tags-Be5rb2zY.js",
+  "sha256": "13fb47f4b61262183699",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:04:30 UTC"
+ },
+ "https://new-teach-static.classdojo.com/assets/isBuffer-BpXK0Vkp.js": {
+  "last_url": "https://new-teach-static.classdojo.com/assets/isBuffer-BpXK0Vkp.js",
+  "sha256": "87dcd64174904760b1b6",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:04:29 UTC"
+ },
+ "https://new-teach-static.classdojo.com/assets/featureSwitchSource-BwWiUZLO.js": {
+  "last_url": "https://new-teach-static.classdojo.com/assets/featureSwitchSource-BwWiUZLO.js",
+  "sha256": "8b2d66a5fb638b699a8a",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:04:28 UTC"
+ },
+ "https://new-teach-static.classdojo.com/assets/nessie-core-Bpa1P6gP.js": {
+  "last_url": "https://new-teach-static.classdojo.com/assets/nessie-core-Bpa1P6gP.js",
+  "sha256": "bd3af4d34332ffab7b6c",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:04:28 UTC"
+ },
+ "https://new-teach-static.classdojo.com/assets/location-DiicokLL.js": {
+  "last_url": "https://new-teach-static.classdojo.com/assets/location-DiicokLL.js",
+  "sha256": "ed8bb756ad12b92ad2af",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:04:27 UTC"
+ },
+ "https://new-teach-static.classdojo.com/assets/auth-UbJqiY_t.js": {
+  "last_url": "https://new-teach-static.classdojo.com/assets/auth-UbJqiY_t.js",
+  "sha256": "3f3e36a9c09f3c2f21d8",
+  "routes": [
+   "/api/archived-classes",
+   "/api/archived-classes/count",
+   "/api/classWhereNotVerifiedInSchool",
+   "/api/demo-classes",
+   "/api/dojo-school/{schoolId}/parent-count",
+   "/api/dojoClass",
+   "/api/dojoSchool",
+   "/api/dojoSchool/{id}",
+   "/api/dojoSchool/{schoolId}/all-classes",
+   "/api/dojoSchool/{schoolId}/archived-classes",
+   "/api/dojoSchool/{schoolId}/class-invites",
+   "/api/dojoSchool/{schoolId}/class/v2",
+   "/api/dojoSchool/{schoolId}/directory/student",
+   "/api/dojoSchool/{schoolId}/domain-usage",
+   "/api/dojoSchool/{schoolId}/highSchoolMode",
+   "/api/dojoSchool/{schoolId}/info",
+   "/api/dojoSchool/{schoolId}/link-student",
+   "/api/dojoSchool/{schoolId}/message-settings",
+   "/api/dojoSchool/{schoolId}/my-classes",
+   "/api/dojoSchool/{schoolId}/other-classes",
+   "/api/dojoSchool/{schoolId}/other-classes/count",
+   "/api/dojoSchool/{schoolId}/person",
+   "/api/dojoSchool/{schoolId}/phone-eligibility",
+   "/api/dojoSchool/{schoolId}/school-admin-explainer",
+   "/api/dojoSchool/{schoolId}/school-settings",
+   "/api/dojoSchool/{schoolId}/settings",
+   "/api/dojoSchool/{schoolId}/student",
+   "/api/dojoSchool/{schoolId}/student-matching-dismissal",
+   "/api/dojoSchool/{schoolId}/student/{studentId}",
+   "/api/dojoSchool/{schoolId}/student/{studentId}/hide",
+   "/api/dojoSchool/{schoolId}/studentBatch",
+   "/api/dojoSchool/{schoolId}/studentList",
+   "/api/dojoSchool/{schoolId}/unreadNotificationCounts",
+   "/api/needsDataTransferConsent",
+   "/api/oidc/link_login",
+   "/api/oidc/teacher",
+   "/api/oneTimeCode",
+   "/api/passwordReset",
+   "/api/personal-class-invites",
+   "/api/personal-classes",
+   "/api/school/{schoolId}/bulk-student-list",
+   "/api/school/{schoolId}/bulk-student-upload",
+   "/api/school/{schoolId}/student/{studentId}",
+   "/api/school/{schoolId}/teacher/{teacherId}/unreads",
+   "/api/schoolTeacher/schools",
+   "/api/sendEmailVerification",
+   "/api/sendEmailVerificationCode",
+   "/api/session",
+   "/api/studentsForTeacher",
+   "/api/teacher",
+   "/api/teacher/capabilities",
+   "/api/teacher/contact-info",
+   "/api/teacher/me",
+   "/api/teacher/sms-verification-confirm",
+   "/api/teacher/sms-verification-request",
+   "/api/teacher/unreads",
+   "/api/teacher/verification-info",
+   "/api/teacher/{id}",
+   "/api/teacher/{teacherId}/email-notification-settings",
+   "/api/teacher/{teacherId}/email-notification-settings/{category}",
+   "/api/teacher/{teacherId}/email-tracking",
+   "/api/teacher/{teacherId}/mailInteraction",
+   "/api/teacher/{teacherId}/messaging/email-notification-status",
+   "/api/teacher/{teacherId}/schoolVerificationRequest"
+  ],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:04:27 UTC",
+  "v28_swept": true
+ },
+ "https://new-teach-static.classdojo.com/assets/_fetchers-Dp_CUn2-.js": {
+  "last_url": "https://new-teach-static.classdojo.com/assets/_fetchers-Dp_CUn2-.js",
+  "sha256": "bfdfbca94e923dd592f0",
+  "routes": [
+   "/api/district/{districtId}/teacher/{teacherId}/bulletin-message",
+   "/api/message-thread/{messageThreadId}",
+   "/api/message-thread/{messageThreadId}/archive",
+   "/api/message-thread/{messageThreadId}/participants/self",
+   "/api/school/{schoolId}/teacher/{teacherId}/audience",
+   "/api/school/{schoolId}/teacher/{teacherId}/message-thread",
+   "/api/school/{schoolId}/teacher/{teacherId}/message-thread/archived"
+  ],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:04:27 UTC",
+  "v28_swept": true
+ },
+ "https://new-teach-static.classdojo.com/assets/runtime-Cw70BM8a.js": {
+  "last_url": "https://new-teach-static.classdojo.com/assets/runtime-Cw70BM8a.js",
+  "sha256": "bc3110021377e5b380ee",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:04:27 UTC"
+ },
+ "https://new-teach-static.classdojo.com/assets/partition-lgyVQXWv.js": {
+  "last_url": "https://new-teach-static.classdojo.com/assets/partition-lgyVQXWv.js",
+  "sha256": "e7dedd37855bd51de196",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:04:27 UTC"
+ },
+ "https://new-teach-static.classdojo.com/assets/useSchoolMessageSettingsFetcher-C9_5qPUh.js": {
+  "last_url": "https://new-teach-static.classdojo.com/assets/useSchoolMessageSettingsFetcher-C9_5qPUh.js",
+  "sha256": "ef62dab66b964d2f33c7",
+  "routes": [
+   "/api/dojoSchool/{schoolId}/message-settings"
+  ],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:04:27 UTC"
+ },
+ "https://new-teach-static.classdojo.com/assets/noop-BPxsTfLn.js": {
+  "last_url": "https://new-teach-static.classdojo.com/assets/noop-BPxsTfLn.js",
+  "sha256": "5475a6913c5624a753ef",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:04:27 UTC"
+ },
+ "https://new-teach-static.classdojo.com/assets/DDSDialog-VN0rPJNg.js": {
+  "last_url": "https://new-teach-static.classdojo.com/assets/DDSDialog-VN0rPJNg.js",
+  "sha256": "7d48320b1a162dc820d7",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:04:26 UTC"
+ },
+ "https://new-teach-static.classdojo.com/assets/DDSIconButton-Bzrop9Bh.js": {
+  "last_url": "https://new-teach-static.classdojo.com/assets/DDSIconButton-Bzrop9Bh.js",
+  "sha256": "120c98f1e9ba87abff51",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:04:26 UTC"
+ },
+ "https://new-teach-static.classdojo.com/assets/DDSIconButton.module-BYHeWuHE.js": {
+  "last_url": "https://new-teach-static.classdojo.com/assets/DDSIconButton.module-BYHeWuHE.js",
+  "sha256": "efb3dca82196b2abb6e8",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:04:26 UTC"
+ },
+ "https://new-teach-static.classdojo.com/assets/DDSOverlaysRadixImport-BWTLQmCK.js": {
+  "last_url": "https://new-teach-static.classdojo.com/assets/DDSOverlaysRadixImport-BWTLQmCK.js",
+  "sha256": "53eeeb0039d7f3611e5b",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:04:26 UTC"
+ },
+ "https://new-teach-static.classdojo.com/assets/DDSScrollLayout-DGPUUGd_.js": {
+  "last_url": "https://new-teach-static.classdojo.com/assets/DDSScrollLayout-DGPUUGd_.js",
+  "sha256": "6b8cc21410bb2d5378e0",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:04:26 UTC"
+ },
+ "https://new-teach-static.classdojo.com/assets/DDSTooltip-BKDzaF-d.js": {
+  "last_url": "https://new-teach-static.classdojo.com/assets/DDSTooltip-BKDzaF-d.js",
+  "sha256": "0afd9a02e647a4e07ef0",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:04:26 UTC"
+ },
+ "https://new-teach-static.classdojo.com/assets/PendingSurface-BkNjjENA.js": {
+  "last_url": "https://new-teach-static.classdojo.com/assets/PendingSurface-BkNjjENA.js",
+  "sha256": "3301e0f65ac49cb03f8f",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:04:26 UTC"
+ },
+ "https://new-teach-static.classdojo.com/assets/addMonths-BBWueQUX.js": {
+  "last_url": "https://new-teach-static.classdojo.com/assets/addMonths-BBWueQUX.js",
+  "sha256": "85a59e8019cdeee355ac",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:04:26 UTC"
+ },
+ "https://new-teach-static.classdojo.com/assets/toastHelpers-BCBArli4.js": {
+  "last_url": "https://new-teach-static.classdojo.com/assets/toastHelpers-BCBArli4.js",
+  "sha256": "a8ee1700b87ffc1daabe",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:04:26 UTC"
+ },
+ "https://new-teach-static.classdojo.com/assets/pendingEscape-CYE8soP-.js": {
+  "last_url": "https://new-teach-static.classdojo.com/assets/pendingEscape-CYE8soP-.js",
+  "sha256": "54d47671677afac6cf38",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:04:26 UTC"
+ },
+ "https://new-teach-static.classdojo.com/assets/pendingPopupTrigger--O66-X0Z.js": {
+  "last_url": "https://new-teach-static.classdojo.com/assets/pendingPopupTrigger--O66-X0Z.js",
+  "sha256": "160bfb7ca7c6a42f304b",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:04:26 UTC"
+ },
+ "https://new-teach-static.classdojo.com/assets/surfaceEscape-CeyX9Jmb.js": {
+  "last_url": "https://new-teach-static.classdojo.com/assets/surfaceEscape-CeyX9Jmb.js",
+  "sha256": "761e16442864c63fcbe1",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:04:26 UTC"
+ },
+ "https://new-teach-static.classdojo.com/assets/classroom-fetcher-CbA_88pe.js": {
+  "last_url": "https://new-teach-static.classdojo.com/assets/classroom-fetcher-CbA_88pe.js",
+  "sha256": "a2339260c2b1f78484fb",
+  "routes": [
+   "/api/dojoClass/{id}"
+  ],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:04:25 UTC",
+  "v28_swept": true
+ },
+ "https://new-teach-static.classdojo.com/assets/DDSToast-DNF695Az.js": {
+  "last_url": "https://new-teach-static.classdojo.com/assets/DDSToast-DNF695Az.js",
+  "sha256": "552af12475992151f0f3",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:04:25 UTC"
+ },
+ "https://new-teach-static.classdojo.com/assets/DDSButton-CdOCC7SB.js": {
+  "last_url": "https://new-teach-static.classdojo.com/assets/DDSButton-CdOCC7SB.js",
+  "sha256": "8af39854d1ab138a6929",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:04:25 UTC"
+ },
+ "https://new-teach-static.classdojo.com/assets/metrics-BIgUlFo-.js": {
+  "last_url": "https://new-teach-static.classdojo.com/assets/metrics-BIgUlFo-.js",
+  "sha256": "0b1282c12514be0e7166",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:04:25 UTC"
+ },
+ "https://new-teach-static.classdojo.com/assets/onboardingMetrics-DUg5DQUb.js": {
+  "last_url": "https://new-teach-static.classdojo.com/assets/onboardingMetrics-DUg5DQUb.js",
+  "sha256": "fe6a638b42d0e50396c9",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:04:25 UTC"
+ },
+ "https://new-teach-static.classdojo.com/assets/fetchers-DBQH5Z3m.js": {
+  "last_url": "https://new-teach-static.classdojo.com/assets/fetchers-DBQH5Z3m.js",
+  "sha256": "02af988bfb31e6e9a868",
+  "routes": [
+   "/api/dojoClass/{classId}/behavior",
+   "/api/dojoClass/{classId}/behavior/{id}",
+   "/api/dojoClass/{classId}/needs-work-behaviors",
+   "/api/dojoSchool/{schoolId}/award/{awardId}",
+   "/api/dojoSchool/{schoolId}/behaviors",
+   "/api/dojoSchool/{schoolId}/needs-work-behaviors",
+   "/api/dojoSchool/{schoolId}/point",
+   "/api/dojoSchool/{schoolId}/pointNotify",
+   "/api/dojoSchool/{schoolId}/pointsDashboard",
+   "/api/dojoSchool/{schoolId}/report/behavior",
+   "/api/dojoSchool/{schoolId}/report/class",
+   "/api/dojoSchool/{schoolId}/report/house",
+   "/api/dojoSchool/{schoolId}/report/student",
+   "/api/importBehaviors",
+   "/api/school/{schoolId}/points/balances",
+   "/api/school/{schoolId}/redeemAward",
+   "/api/school/{schoolId}/school-house",
+   "/api/school/{schoolId}/school-house-assignment",
+   "/api/school/{schoolId}/school-house-assignment/bulk-upload",
+   "/api/school/{schoolId}/school-house-assignment/bulk-upload/template",
+   "/api/school/{schoolId}/school-house-assignment/bulk-upload/template/{jobId}",
+   "/api/school/{schoolId}/school-house-assignment/bulk-upload/{jobId}",
+   "/api/school/{schoolId}/school-house-assignment/bulk-upload/{jobId}/apply",
+   "/api/school/{schoolId}/school-house-assignment/bulk-upload/{jobId}/results",
+   "/api/school/{schoolId}/school-house/{schoolHouseId}",
+   "/api/school/{schoolId}/student-schoolwide-balance/reset"
+  ],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:04:25 UTC"
+ },
+ "https://new-teach-static.classdojo.com/assets/constants-BIqX12FA.js": {
+  "last_url": "https://new-teach-static.classdojo.com/assets/constants-BIqX12FA.js",
+  "sha256": "7a4553d63578dd32b3a3",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:04:25 UTC"
+ },
+ "https://new-teach-static.classdojo.com/assets/parseISO-B1J6FKnN.js": {
+  "last_url": "https://new-teach-static.classdojo.com/assets/parseISO-B1J6FKnN.js",
+  "sha256": "0526ae2b918b86afb2fd",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:04:25 UTC"
+ },
+ "https://new-teach-static.classdojo.com/assets/parse-i44lM9vC.js": {
+  "last_url": "https://new-teach-static.classdojo.com/assets/parse-i44lM9vC.js",
+  "sha256": "a8c87fb9bc189c1927c6",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:04:25 UTC"
+ },
+ "https://new-teach-static.classdojo.com/assets/quiet-hours-xUF5T2Jr.js": {
+  "last_url": "https://new-teach-static.classdojo.com/assets/quiet-hours-xUF5T2Jr.js",
+  "sha256": "80b6067e922f687b79be",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:04:25 UTC"
+ },
+ "https://new-teach-static.classdojo.com/assets/userConfig-CABjeZak.js": {
+  "last_url": "https://new-teach-static.classdojo.com/assets/userConfig-CABjeZak.js",
+  "sha256": "11f5d89f2d74351baac1",
+  "routes": [
+   "/api/entityConfigValueStore/notificationPreferences",
+   "/api/notificationSettings",
+   "/api/userConfig",
+   "/api/userConfig/metadata/{metaDataName}"
+  ],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:04:25 UTC"
+ },
+ "https://new-home-static.classdojo.com/assets/signup-CPdQK9w4.js": {
+  "last_url": "https://new-home-static.classdojo.com/assets/signup-CPdQK9w4.js",
+  "sha256": "058e1fa2cb0e69e07a28",
+  "routes": [
+   "/api/needsDataTransferConsent",
+   "/api/parent",
+   "/api/parentRequestPassword",
+   "/api/user/emailValidation/{email}"
+  ],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:04:24 UTC",
+  "v28_swept": true
+ },
+ "https://new-home-static.classdojo.com/assets/layerOverlay-DosRY3Yi.js": {
+  "last_url": "https://new-home-static.classdojo.com/assets/layerOverlay-DosRY3Yi.js",
+  "sha256": "a7c68294f9910c1e4bb3",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:04:24 UTC"
+ },
+ "https://new-home-static.classdojo.com/assets/dist-C_h070_U.js": {
+  "last_url": "https://new-home-static.classdojo.com/assets/dist-C_h070_U.js",
+  "sha256": "9c9fa5588c8b1f1aa49b",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:04:24 UTC"
+ },
+ "https://new-home-static.classdojo.com/assets/errors-CZp5imM4.js": {
+  "last_url": "https://new-home-static.classdojo.com/assets/errors-CZp5imM4.js",
+  "sha256": "2648fbc2977adf212276",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:04:24 UTC"
+ },
+ "https://new-home-static.classdojo.com/assets/dist-BEAdo7i2.js": {
+  "last_url": "https://new-home-static.classdojo.com/assets/dist-BEAdo7i2.js",
+  "sha256": "ad375bd73cc41da81f46",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:04:24 UTC"
+ },
+ "https://new-home-static.classdojo.com/assets/dist-BidIQhlQ.js": {
+  "last_url": "https://new-home-static.classdojo.com/assets/dist-BidIQhlQ.js",
+  "sha256": "36604911dbfe30d7e18d",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:04:24 UTC"
+ },
+ "https://new-home-static.classdojo.com/assets/classPrivateFieldGet2-Br5jEJCI.js": {
+  "last_url": "https://new-home-static.classdojo.com/assets/classPrivateFieldGet2-Br5jEJCI.js",
+  "sha256": "5d73396592c5c854c8f1",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:04:24 UTC"
+ },
+ "https://new-teach-static.classdojo.com/assets/index-DpjktO6M.js": {
+  "last_url": "https://new-teach-static.classdojo.com/assets/index-DpjktO6M.js",
+  "sha256": "2f1ec2d3a8e1ce09d52e",
+  "routes": [
+   "/api/abuseFlag",
+   "/api/district/search",
+   "/api/district/search/{districtId}",
+   "/api/dojo-school/{schoolId}/teacher/{teacherId}/verify",
+   "/api/dojoSchool/{schoolId}/applyToBeMentor",
+   "/api/dojoSchool/{schoolId}/archive-classes",
+   "/api/dojoSchool/{schoolId}/bulk-add-coteacher-to-class",
+   "/api/dojoSchool/{schoolId}/bulk-remove-teachers",
+   "/api/dojoSchool/{schoolId}/nudgeMentorsAndSchoolAdmins",
+   "/api/dojoSchool/{schoolId}/schoolwideCenterTeacher",
+   "/api/dojoSchool/{schoolId}/student",
+   "/api/dojoSchool/{schoolId}/teacher",
+   "/api/dojoSchool/{schoolId}/teacher/{teacherId}",
+   "/api/dojoSchool/{schoolId}/teacher/{teacherId}/verify",
+   "/api/dojoSchool/{schoolId}/transferClass",
+   "/api/oidc/link",
+   "/api/oidc/profile",
+   "/api/parentConnectionRequest",
+   "/api/parentConnectionRequest/{id}",
+   "/api/parentConnectionRequest/{requestId}/accept",
+   "/api/removeReport",
+   "/api/school/parentConnectionRequest",
+   "/api/school/parentConnectionRequest/{requestId}",
+   "/api/school/parentConnectionRequest/{requestId}/accept",
+   "/api/school/{schoolId}/one-to-one/latest",
+   "/api/school/{schoolId}/suggestedTeacherInvites",
+   "/api/school/{schoolId}/suggestedTeacherInvites/{emailAddress}",
+   "/api/schoolLinkInvitation",
+   "/api/schoolLinkInvitation/{code}",
+   "/api/schoolTeacher/school/{schoolId}",
+   "/api/student/{studentId}/addToClasses",
+   "/api/teacher/district-leader-verification-request",
+   "/api/teacher/onboarding/rostered-activation-eligibility/{schoolId}",
+   "/api/teacher/onboarding/school-context/{schoolId}",
+   "/api/teacher/onboarding/signup-entry",
+   "/api/teacher/{teacherId}/preapproval",
+   "/api/user/emailValidation/{email}"
+  ],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:04:24 UTC",
+  "v28_swept": true
+ },
+ "https://new-teach-static.classdojo.com/browsersupportblocker.vZMk9XZP.min.js": {
+  "last_url": "https://new-teach-static.classdojo.com/browsersupportblocker.vZMk9XZP.min.js",
+  "sha256": "113066c70f8abc25b262",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:04:24 UTC"
+ },
+ "https://new-teach-static.classdojo.com/assets/rolldown-runtime-Bm6mAuDu.js": {
+  "last_url": "https://new-teach-static.classdojo.com/assets/rolldown-runtime-Bm6mAuDu.js",
+  "sha256": "09148c163031d56ae932",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:04:24 UTC"
+ },
+ "https://new-teach-static.classdojo.com/assets/core-xC4-kdmd.js": {
+  "last_url": "https://new-teach-static.classdojo.com/assets/core-xC4-kdmd.js",
+  "sha256": "90c9d0bc4839daebecbb",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:04:24 UTC"
+ },
+ "https://new-teach-static.classdojo.com/assets/badge-states-DtcAMgaV.js": {
+  "last_url": "https://new-teach-static.classdojo.com/assets/badge-states-DtcAMgaV.js",
+  "sha256": "2174f1e939e2ab64087a",
+  "routes": [
+   "/api/attendance",
+   "/api/award",
+   "/api/comment",
+   "/api/comment/{id}",
+   "/api/commentBatch",
+   "/api/dojo-class/{classId}/archived-student",
+   "/api/dojoClass/{classId}/award/{awardId}/commentBatch",
+   "/api/dojoClass/{classId}/award/{awardId}/student/{studentId}",
+   "/api/dojoClass/{classId}/onboarding-checklist",
+   "/api/dojoClass/{classId}/sidekick-insights",
+   "/api/dojoClass/{classId}/sidekick-insights/{jobKey}",
+   "/api/dojoClass/{classId}/student",
+   "/api/dojoClass/{classId}/student-messaging-consent-recipient-status",
+   "/api/dojoClass/{classId}/student/{studentId}/pointRedemption/{redemptionId}",
+   "/api/dojoSchool/{schoolId}/award/{awardId}/student/{studentId}",
+   "/api/elevated-student-invitation",
+   "/api/elevated-student-invitation/bulk",
+   "/api/marketplace/block/{personProfileId}",
+   "/api/marketplace/message-thread",
+   "/api/marketplace/message-thread/{messageThreadId}",
+   "/api/marketplace/message-thread/{messageThreadId}/archive",
+   "/api/marketplace/message-thread/{messageThreadId}/mark-unread",
+   "/api/marketplace/message-thread/{messageThreadId}/markReadOffset",
+   "/api/marketplace/message-thread/{messageThreadId}/message",
+   "/api/marketplace/message-thread/{messageThreadId}/message/{messageId}",
+   "/api/marketplace/message-thread/{messageThreadId}/message/{messageId}/reaction",
+   "/api/marketplace/message-thread/{messageThreadId}/settings",
+   "/api/marketplace/message-threads",
+   "/api/message-thread/{messageThreadId}",
+   "/api/message-thread/{messageThreadId}/message",
+   "/api/message-thread/{messageThreadId}/message/scheduled",
+   "/api/message-thread/{messageThreadId}/message/v2",
+   "/api/parent/{parentId}/message-thread/archived",
+   "/api/parent/{parentId}/message-thread/page",
+   "/api/reportsPDF",
+   "/api/school/{schoolId}/teacher/{teacherId}/message-thread",
+   "/api/school/{schoolId}/teacher/{teacherId}/message-thread/archived",
+   "/api/student-messaging-connection-summary",
+   "/api/student-messaging-invitation",
+   "/api/student-messaging-invitation/all-classes",
+   "/api/student-messaging-invitation/bulk",
+   "/api/student-user/{pstudentId}/message-thread",
+   "/api/student-user/{pstudentId}/message-thread/archived",
+   "/api/teacher-student-messaging-attestation",
+   "/api/teacher-student-messaging-attestation/all-classes",
+   "/api/teacher-student-messaging-attestation/{classId}",
+   "/api/teacher/{teacherId}/class/{classId}/message-thread",
+   "/api/teacher/{teacherId}/class/{classId}/message-thread/archived",
+   "/api/teacherPointRedemptionReport"
+  ],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:04:24 UTC"
+ },
+ "https://new-home-static.classdojo.com/assets/toInteger-BXnW-KqC.js": {
+  "last_url": "https://new-home-static.classdojo.com/assets/toInteger-BXnW-KqC.js",
+  "sha256": "8d7e508ec6f5a54b315b",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:04:23 UTC"
+ },
+ "https://new-home-static.classdojo.com/assets/triggerBridge-V2B0KLxM.js": {
+  "last_url": "https://new-home-static.classdojo.com/assets/triggerBridge-V2B0KLxM.js",
+  "sha256": "ba3ad548584bd854af1b",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:04:23 UTC"
+ },
+ "https://new-home-static.classdojo.com/assets/src-CsJ35FQ5.js": {
+  "last_url": "https://new-home-static.classdojo.com/assets/src-CsJ35FQ5.js",
+  "sha256": "43c5f0762f41a135742f",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:04:23 UTC"
+ },
+ "https://new-home-static.classdojo.com/assets/src-T3tXoakH.js": {
+  "last_url": "https://new-home-static.classdojo.com/assets/src-T3tXoakH.js",
+  "sha256": "119d6bdc78eb2013a37a",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:04:23 UTC"
+ },
+ "https://new-home-static.classdojo.com/assets/toDate-BEKALuz6.js": {
+  "last_url": "https://new-home-static.classdojo.com/assets/toDate-BEKALuz6.js",
+  "sha256": "b1d9668dbbc77752147f",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:04:23 UTC"
+ },
+ "https://new-home-static.classdojo.com/assets/pendingSurfaceUtils-FfrrdfKd.js": {
+  "last_url": "https://new-home-static.classdojo.com/assets/pendingSurfaceUtils-FfrrdfKd.js",
+  "sha256": "bdce05588e2f73f338f5",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:04:23 UTC"
+ },
+ "https://new-home-static.classdojo.com/assets/nessie-BVZhTJOn.js": {
+  "last_url": "https://new-home-static.classdojo.com/assets/nessie-BVZhTJOn.js",
+  "sha256": "c3e2aef857dfcc23f716",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:04:23 UTC"
+ },
+ "https://new-home-static.classdojo.com/assets/env-i03T22w2.js": {
+  "last_url": "https://new-home-static.classdojo.com/assets/env-i03T22w2.js",
+  "sha256": "f642e47d2c43236c285e",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:04:23 UTC"
+ },
+ "https://new-home-static.classdojo.com/assets/createOnDemandImport-B51XGPIQ.js": {
+  "last_url": "https://new-home-static.classdojo.com/assets/createOnDemandImport-B51XGPIQ.js",
+  "sha256": "d3bec1f7bb13c975904a",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:04:23 UTC"
+ },
+ "https://new-home-static.classdojo.com/assets/core-DJcv9-6i.js": {
+  "last_url": "https://new-home-static.classdojo.com/assets/core-DJcv9-6i.js",
+  "sha256": "b346237c1f02fc3f11df",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:04:23 UTC"
+ },
+ "https://new-home-static.classdojo.com/assets/DDSButton-KzPQOVK9.js": {
+  "last_url": "https://new-home-static.classdojo.com/assets/DDSButton-KzPQOVK9.js",
+  "sha256": "3f5dcf56cf98ab30ad16",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:04:23 UTC"
+ },
+ "https://new-home-static.classdojo.com/assets/QueryClientProvider-CHI7XTfR.js": {
+  "last_url": "https://new-home-static.classdojo.com/assets/QueryClientProvider-CHI7XTfR.js",
+  "sha256": "8419b5c4ffc2b17f53fb",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:04:23 UTC"
+ },
+ "https://new-home-static.classdojo.com/assets/callApi-DIq1b-EJ.js": {
+  "last_url": "https://new-home-static.classdojo.com/assets/callApi-DIq1b-EJ.js",
+  "sha256": "78e8aa5fe8a0453b3862",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:04:23 UTC"
+ },
+ "https://new-home-static.classdojo.com/assets/DDSBodyText.module-Dvpsz6ng.js": {
+  "last_url": "https://new-home-static.classdojo.com/assets/DDSBodyText.module-Dvpsz6ng.js",
+  "sha256": "0b9b43f967369d9170cf",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:04:23 UTC"
+ },
+ "https://new-home.classdojo.com/assets/triggerBridge-V2B0KLxM.js": {
+  "last_url": "https://new-home.classdojo.com/assets/triggerBridge-V2B0KLxM.js",
+  "sha256": "ba3ad548584bd854af1b",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:04:22 UTC"
+ },
+ "https://new-home-static.classdojo.com/browsersupportblocker.vZMk9XZP.min.js": {
+  "last_url": "https://new-home-static.classdojo.com/browsersupportblocker.vZMk9XZP.min.js",
+  "sha256": "113066c70f8abc25b262",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:04:22 UTC"
+ },
+ "https://new-home-static.classdojo.com/assets/rolldown-runtime-Bm6mAuDu.js": {
+  "last_url": "https://new-home-static.classdojo.com/assets/rolldown-runtime-Bm6mAuDu.js",
+  "sha256": "09148c163031d56ae932",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:04:22 UTC"
+ },
+ "https://new-home-static.classdojo.com/assets/index-CJMTU36y.js": {
+  "last_url": "https://new-home-static.classdojo.com/assets/index-CJMTU36y.js",
+  "sha256": "3fcda6284acaa3d04fa6",
+  "routes": [
+   "/api/featureSwitch/v2",
+   "/api/featureSwitch/v3",
+   "/api/home-consent-session",
+   "/api/invitation/{identifier}",
+   "/api/oneTimeCode",
+   "/api/parent/me",
+   "/api/parent/{parentId}/home-consent",
+   "/api/parent/{parentId}/student",
+   "/api/parent/{parentId}/student/limits",
+   "/api/parent/{parentId}/student/{studentId}/homeIslandsAccess",
+   "/api/parent/{parentId}/unreads",
+   "/api/parent/{parentId}/v2/bulletin-thread",
+   "/api/parentGoogleLoginUrl",
+   "/api/passwordReset",
+   "/api/plus-perks",
+   "/api/plus-perks/grant/{perkName}",
+   "/api/school/{schoolId}/teacher/{teacherId}/v2/bulletin-thread",
+   "/api/sendEmailVerification",
+   "/api/session",
+   "/api/student-user/{pstudentId}/v2/bulletin-thread",
+   "/api/userConfig"
+  ],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:04:22 UTC",
+  "v28_swept": true
+ },
+ "https://new-home.classdojo.com/assets/createOnDemandImport-B51XGPIQ.js": {
+  "last_url": "https://new-home.classdojo.com/assets/createOnDemandImport-B51XGPIQ.js",
+  "sha256": "d3bec1f7bb13c975904a",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:04:22 UTC"
+ },
+ "https://new-home.classdojo.com/assets/QueryClientProvider-CHI7XTfR.js": {
+  "last_url": "https://new-home.classdojo.com/assets/QueryClientProvider-CHI7XTfR.js",
+  "sha256": "8419b5c4ffc2b17f53fb",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:04:22 UTC"
+ },
+ "https://new-home.classdojo.com/assets/src-CsJ35FQ5.js": {
+  "last_url": "https://new-home.classdojo.com/assets/src-CsJ35FQ5.js",
+  "sha256": "43c5f0762f41a135742f",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:04:22 UTC"
+ },
+ "https://new-home.classdojo.com/assets/toDate-BEKALuz6.js": {
+  "last_url": "https://new-home.classdojo.com/assets/toDate-BEKALuz6.js",
+  "sha256": "b1d9668dbbc77752147f",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:04:22 UTC"
+ },
+ "https://new-home.classdojo.com/assets/toInteger-BXnW-KqC.js": {
+  "last_url": "https://new-home.classdojo.com/assets/toInteger-BXnW-KqC.js",
+  "sha256": "8d7e508ec6f5a54b315b",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:04:22 UTC"
+ },
+ "https://new-home.classdojo.com/assets/signup-CPdQK9w4.js": {
+  "last_url": "https://new-home.classdojo.com/assets/signup-CPdQK9w4.js",
+  "sha256": "058e1fa2cb0e69e07a28",
+  "routes": [
+   "/api/needsDataTransferConsent",
+   "/api/parent",
+   "/api/parentRequestPassword",
+   "/api/user/emailValidation/{email}"
+  ],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:04:22 UTC"
+ },
+ "https://new-home.classdojo.com/assets/errors-CZp5imM4.js": {
+  "last_url": "https://new-home.classdojo.com/assets/errors-CZp5imM4.js",
+  "sha256": "2648fbc2977adf212276",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:04:22 UTC"
+ },
+ "https://new-home.classdojo.com/assets/classPrivateFieldGet2-Br5jEJCI.js": {
+  "last_url": "https://new-home.classdojo.com/assets/classPrivateFieldGet2-Br5jEJCI.js",
+  "sha256": "5d73396592c5c854c8f1",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:04:22 UTC"
+ },
+ "https://new-home.classdojo.com/assets/dist-BidIQhlQ.js": {
+  "last_url": "https://new-home.classdojo.com/assets/dist-BidIQhlQ.js",
+  "sha256": "36604911dbfe30d7e18d",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:04:22 UTC"
+ },
+ "https://new-home.classdojo.com/assets/dist-C_h070_U.js": {
+  "last_url": "https://new-home.classdojo.com/assets/dist-C_h070_U.js",
+  "sha256": "9c9fa5588c8b1f1aa49b",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:04:22 UTC"
+ },
+ "https://new-home.classdojo.com/assets/dist-BEAdo7i2.js": {
+  "last_url": "https://new-home.classdojo.com/assets/dist-BEAdo7i2.js",
+  "sha256": "ad375bd73cc41da81f46",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:04:22 UTC"
+ },
+ "https://new-home.classdojo.com/assets/layerOverlay-DosRY3Yi.js": {
+  "last_url": "https://new-home.classdojo.com/assets/layerOverlay-DosRY3Yi.js",
+  "sha256": "a7c68294f9910c1e4bb3",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:04:22 UTC"
+ },
+ "https://new-home.classdojo.com/assets/core-DJcv9-6i.js": {
+  "last_url": "https://new-home.classdojo.com/assets/core-DJcv9-6i.js",
+  "sha256": "b346237c1f02fc3f11df",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:04:21 UTC"
+ },
+ "https://new-home.classdojo.com/assets/env-i03T22w2.js": {
+  "last_url": "https://new-home.classdojo.com/assets/env-i03T22w2.js",
+  "sha256": "f642e47d2c43236c285e",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:04:21 UTC"
+ },
+ "https://new-home.classdojo.com/assets/index-CJMTU36y.js": {
+  "last_url": "https://new-home.classdojo.com/assets/index-CJMTU36y.js",
+  "sha256": "3fcda6284acaa3d04fa6",
+  "routes": [
+   "/api/featureSwitch/v2",
+   "/api/featureSwitch/v3",
+   "/api/home-consent-session",
+   "/api/invitation/{identifier}",
+   "/api/oneTimeCode",
+   "/api/parent/me",
+   "/api/parent/{parentId}/home-consent",
+   "/api/parent/{parentId}/student",
+   "/api/parent/{parentId}/student/limits",
+   "/api/parent/{parentId}/student/{studentId}/homeIslandsAccess",
+   "/api/parent/{parentId}/unreads",
+   "/api/parent/{parentId}/v2/bulletin-thread",
+   "/api/parentGoogleLoginUrl",
+   "/api/passwordReset",
+   "/api/plus-perks",
+   "/api/plus-perks/grant/{perkName}",
+   "/api/school/{schoolId}/teacher/{teacherId}/v2/bulletin-thread",
+   "/api/sendEmailVerification",
+   "/api/session",
+   "/api/student-user/{pstudentId}/v2/bulletin-thread",
+   "/api/userConfig"
+  ],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:04:21 UTC",
+  "v28_swept": true
+ },
+ "https://new-home.classdojo.com/assets/nessie-BVZhTJOn.js": {
+  "last_url": "https://new-home.classdojo.com/assets/nessie-BVZhTJOn.js",
+  "sha256": "c3e2aef857dfcc23f716",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:04:21 UTC"
+ },
+ "https://new-home.classdojo.com/assets/pendingSurfaceUtils-FfrrdfKd.js": {
+  "last_url": "https://new-home.classdojo.com/assets/pendingSurfaceUtils-FfrrdfKd.js",
+  "sha256": "bdce05588e2f73f338f5",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:04:21 UTC"
+ },
+ "https://new-home.classdojo.com/assets/rolldown-runtime-Bm6mAuDu.js": {
+  "last_url": "https://new-home.classdojo.com/assets/rolldown-runtime-Bm6mAuDu.js",
+  "sha256": "09148c163031d56ae932",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:04:21 UTC"
+ },
+ "https://new-home.classdojo.com/assets/src-T3tXoakH.js": {
+  "last_url": "https://new-home.classdojo.com/assets/src-T3tXoakH.js",
+  "sha256": "119d6bdc78eb2013a37a",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:04:21 UTC"
+ },
+ "https://new-home.classdojo.com/browsersupportblocker.vZMk9XZP.min.js": {
+  "last_url": "https://new-home.classdojo.com/browsersupportblocker.vZMk9XZP.min.js",
+  "sha256": "113066c70f8abc25b262",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:04:21 UTC"
+ },
+ "https://new-home.classdojo.com/assets/DDSBodyText.module-Dvpsz6ng.js": {
+  "last_url": "https://new-home.classdojo.com/assets/DDSBodyText.module-Dvpsz6ng.js",
+  "sha256": "0b9b43f967369d9170cf",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:04:21 UTC"
+ },
+ "https://new-home.classdojo.com/assets/DDSButton-KzPQOVK9.js": {
+  "last_url": "https://new-home.classdojo.com/assets/DDSButton-KzPQOVK9.js",
+  "sha256": "3f5dcf56cf98ab30ad16",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:04:21 UTC"
+ },
+ "https://new-home.classdojo.com/assets/callApi-DIq1b-EJ.js": {
+  "last_url": "https://new-home.classdojo.com/assets/callApi-DIq1b-EJ.js",
+  "sha256": "78e8aa5fe8a0453b3862",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:04:21 UTC"
+ },
+ "https://new-student-static.classdojo.com/assets/root-DWdjR3B5.js": {
+  "last_url": "https://new-student-static.classdojo.com/assets/root-DWdjR3B5.js",
+  "sha256": "9f165ee390f7f0f99e97",
+  "routes": [
+   "/api/award",
+   "/api/class-entry-code/:code/redeem",
+   "/api/class-entry-code/{code}",
+   "/api/classStudentByToken",
+   "/api/dojoSchool/{id}",
+   "/api/elevated-student-invitation/check",
+   "/api/oidc/elevated-student",
+   "/api/oidc/elevated-student/elevate",
+   "/api/oidc/elevated-student/invitation-details",
+   "/api/oidc/mobile/{slug}/verification_url",
+   "/api/oidc/profile",
+   "/api/oidc/student-session",
+   "/api/push/{pushId}/ack",
+   "/api/pushRegistration",
+   "/api/session",
+   "/api/sessionEntityDelete",
+   "/api/sessionToken/current",
+   "/api/student-user/{pstudentId}/notification-settings",
+   "/api/student-user/{pstudentId}/notification-settings/{category}",
+   "/api/studentGoogleLoginUrl",
+   "/api/studentUser/{id}",
+   "/api/studentUser/{studentUserId}/school-point-balances",
+   "/api/studentUser/{studentUserId}/student"
+  ],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:04:21 UTC",
+  "v28_swept": true
+ },
+ "https://new-student-static.classdojo.com/assets/web-push-BmLDTb0z.js": {
+  "last_url": "https://new-student-static.classdojo.com/assets/web-push-BmLDTb0z.js",
+  "sha256": "4b29cb4214fdce0ccee8",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:04:20 UTC"
+ },
+ "https://new-student-static.classdojo.com/assets/timezoneContext-DjQrRPYG.js": {
+  "last_url": "https://new-student-static.classdojo.com/assets/timezoneContext-DjQrRPYG.js",
+  "sha256": "d3438152a055bff79d0e",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:04:20 UTC"
+ },
+ "https://new-student-static.classdojo.com/assets/toInteger-BXnW-KqC.js": {
+  "last_url": "https://new-student-static.classdojo.com/assets/toInteger-BXnW-KqC.js",
+  "sha256": "8d7e508ec6f5a54b315b",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:04:20 UTC"
+ },
+ "https://new-student-static.classdojo.com/assets/classPrivateFieldGet2-Br5jEJCI.js": {
+  "last_url": "https://new-student-static.classdojo.com/assets/classPrivateFieldGet2-Br5jEJCI.js",
+  "sha256": "5d73396592c5c854c8f1",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:04:20 UTC"
+ },
+ "https://new-student-static.classdojo.com/assets/DDSOverlaysRadixImport-eCfkrgup.js": {
+  "last_url": "https://new-student-static.classdojo.com/assets/DDSOverlaysRadixImport-eCfkrgup.js",
+  "sha256": "200873732b251247fecc",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:04:20 UTC"
+ },
+ "https://new-student-static.classdojo.com/assets/DDSIconButton-9mMK5GUG.js": {
+  "last_url": "https://new-student-static.classdojo.com/assets/DDSIconButton-9mMK5GUG.js",
+  "sha256": "7a67e1ddb29df5b07937",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:04:20 UTC"
+ },
+ "https://new-student-static.classdojo.com/assets/triggerBridge--N_4Oo3-.js": {
+  "last_url": "https://new-student-static.classdojo.com/assets/triggerBridge--N_4Oo3-.js",
+  "sha256": "88ceb36dda1b0fce51c4",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:04:20 UTC"
+ },
+ "https://new-student-static.classdojo.com/assets/DDSIconButton.module-C-PFBSLi.js": {
+  "last_url": "https://new-student-static.classdojo.com/assets/DDSIconButton.module-C-PFBSLi.js",
+  "sha256": "0089e07008eae87db53f",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:04:20 UTC"
+ },
+ "https://new-student-static.classdojo.com/assets/toDate-DB15PC0z.js": {
+  "last_url": "https://new-student-static.classdojo.com/assets/toDate-DB15PC0z.js",
+  "sha256": "8092b5179255c89d3a00",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:04:20 UTC"
+ },
+ "https://new-student-static.classdojo.com/assets/subDays-0tDV86qO.js": {
+  "last_url": "https://new-student-static.classdojo.com/assets/subDays-0tDV86qO.js",
+  "sha256": "e0f258332e1ad5698fc2",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:04:20 UTC"
+ },
+ "https://new-student-static.classdojo.com/assets/dist-CO4yeQnV.js": {
+  "last_url": "https://new-student-static.classdojo.com/assets/dist-CO4yeQnV.js",
+  "sha256": "c841761072f638284261",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:04:20 UTC"
+ },
+ "https://new-student-static.classdojo.com/assets/DDSLabelText.module-ULxynBEf.js": {
+  "last_url": "https://new-student-static.classdojo.com/assets/DDSLabelText.module-ULxynBEf.js",
+  "sha256": "ac5ef9e745e3136451f1",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:04:20 UTC"
+ },
+ "https://new-student-static.classdojo.com/assets/pendingSurfaceUtils-BnQmIyPh.js": {
+  "last_url": "https://new-student-static.classdojo.com/assets/pendingSurfaceUtils-BnQmIyPh.js",
+  "sha256": "fc63320e5f7cedc5fabf",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:04:20 UTC"
+ },
+ "https://new-student-static.classdojo.com/assets/core-CI0Q_vNE.js": {
+  "last_url": "https://new-student-static.classdojo.com/assets/core-CI0Q_vNE.js",
+  "sha256": "38ae8f20e85749b7d5b5",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:04:19 UTC"
+ },
+ "https://new-student-static.classdojo.com/assets/env-C-hCoTnT.js": {
+  "last_url": "https://new-student-static.classdojo.com/assets/env-C-hCoTnT.js",
+  "sha256": "bb28596156ad74999893",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:04:19 UTC"
+ },
+ "https://new-student-static.classdojo.com/assets/QueryClientProvider-dQjgLdPq.js": {
+  "last_url": "https://new-student-static.classdojo.com/assets/QueryClientProvider-dQjgLdPq.js",
+  "sha256": "cf520b5b99302dc3b95e",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:04:19 UTC"
+ },
+ "https://new-student-static.classdojo.com/assets/nessie-BZDZHs38.js": {
+  "last_url": "https://new-student-static.classdojo.com/assets/nessie-BZDZHs38.js",
+  "sha256": "42d71ca8009173943331",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:04:19 UTC"
+ },
+ "https://new-student-static.classdojo.com/assets/file-upload-DYiBWS0R.js": {
+  "last_url": "https://new-student-static.classdojo.com/assets/file-upload-DYiBWS0R.js",
+  "sha256": "65a7fe1068f49e198ce5",
+  "routes": [
+   "/api/uploadFileURL/v2"
+  ],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:04:19 UTC",
+  "v28_swept": true
+ },
+ "https://new-student-static.classdojo.com/assets/src-C94D8uzA.js": {
+  "last_url": "https://new-student-static.classdojo.com/assets/src-C94D8uzA.js",
+  "sha256": "834ee128d9a0d2471fb9",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:04:19 UTC"
+ },
+ "https://new-student-static.classdojo.com/assets/src-ygJxABeM.js": {
+  "last_url": "https://new-student-static.classdojo.com/assets/src-ygJxABeM.js",
+  "sha256": "eb64e686af81d37346c6",
+  "routes": [
+   "/api/featureSwitch/v2",
+   "/api/featureSwitch/v3"
+  ],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:04:19 UTC",
+  "v28_swept": true
+ },
+ "https://new-student-static.classdojo.com/assets/session-language-store-CXTDCZ1v.js": {
+  "last_url": "https://new-student-static.classdojo.com/assets/session-language-store-CXTDCZ1v.js",
+  "sha256": "37c4fbb426b5d2356e0c",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:04:19 UTC"
+ },
+ "https://new-student-static.classdojo.com/assets/DDSButton-CYPqwcOR.js": {
+  "last_url": "https://new-student-static.classdojo.com/assets/DDSButton-CYPqwcOR.js",
+  "sha256": "d761b09bd8b049e2d25a",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:04:19 UTC"
+ },
+ "https://new-student-static.classdojo.com/assets/DDSHeadlineText-BCeRjDO0.js": {
+  "last_url": "https://new-student-static.classdojo.com/assets/DDSHeadlineText-BCeRjDO0.js",
+  "sha256": "9f2ee738557f5462e784",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:04:19 UTC"
+ },
+ "https://new-student-static.classdojo.com/assets/DDSBodyText.module-oGAlvP6i.js": {
+  "last_url": "https://new-student-static.classdojo.com/assets/DDSBodyText.module-oGAlvP6i.js",
+  "sha256": "fe1b5e2edec98787394b",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:04:19 UTC"
+ },
+ "https://new-student-static.classdojo.com/assets/DDSBodyText-BZVrXOOw.js": {
+  "last_url": "https://new-student-static.classdojo.com/assets/DDSBodyText-BZVrXOOw.js",
+  "sha256": "9dac05538d78ddfcee68",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:04:19 UTC"
+ },
+ "https://new-student.classdojo.com/assets/root-DWdjR3B5.js": {
+  "last_url": "https://new-student.classdojo.com/assets/root-DWdjR3B5.js",
+  "sha256": "9f165ee390f7f0f99e97",
+  "routes": [
+   "/api/award",
+   "/api/class-entry-code/:code/redeem",
+   "/api/class-entry-code/{code}",
+   "/api/classStudentByToken",
+   "/api/dojoSchool/{id}",
+   "/api/elevated-student-invitation/check",
+   "/api/oidc/elevated-student",
+   "/api/oidc/elevated-student/elevate",
+   "/api/oidc/elevated-student/invitation-details",
+   "/api/oidc/mobile/{slug}/verification_url",
+   "/api/oidc/profile",
+   "/api/oidc/student-session",
+   "/api/push/{pushId}/ack",
+   "/api/pushRegistration",
+   "/api/session",
+   "/api/sessionEntityDelete",
+   "/api/sessionToken/current",
+   "/api/student-user/{pstudentId}/notification-settings",
+   "/api/student-user/{pstudentId}/notification-settings/{category}",
+   "/api/studentGoogleLoginUrl",
+   "/api/studentUser/{id}",
+   "/api/studentUser/{studentUserId}/school-point-balances",
+   "/api/studentUser/{studentUserId}/student"
+  ],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:04:19 UTC",
+  "v28_swept": true
+ },
+ "https://new-student-static.classdojo.com/browsersupportblocker.vZMk9XZP.min.js": {
+  "last_url": "https://new-student-static.classdojo.com/browsersupportblocker.vZMk9XZP.min.js",
+  "sha256": "113066c70f8abc25b262",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:04:19 UTC"
+ },
+ "https://new-student-static.classdojo.com/assets/rolldown-runtime-sPqB55HK.js": {
+  "last_url": "https://new-student-static.classdojo.com/assets/rolldown-runtime-sPqB55HK.js",
+  "sha256": "00108f85fb5772e32e60",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:04:19 UTC"
+ },
+ "https://new-student.classdojo.com/assets/web-push-BmLDTb0z.js": {
+  "last_url": "https://new-student.classdojo.com/assets/web-push-BmLDTb0z.js",
+  "sha256": "4b29cb4214fdce0ccee8",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:04:18 UTC"
+ },
+ "https://new-student.classdojo.com/assets/classPrivateFieldGet2-Br5jEJCI.js": {
+  "last_url": "https://new-student.classdojo.com/assets/classPrivateFieldGet2-Br5jEJCI.js",
+  "sha256": "5d73396592c5c854c8f1",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:04:18 UTC"
+ },
+ "https://new-student.classdojo.com/assets/dist-CO4yeQnV.js": {
+  "last_url": "https://new-student.classdojo.com/assets/dist-CO4yeQnV.js",
+  "sha256": "c841761072f638284261",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:04:18 UTC"
+ },
+ "https://new-student.classdojo.com/assets/DDSIconButton-9mMK5GUG.js": {
+  "last_url": "https://new-student.classdojo.com/assets/DDSIconButton-9mMK5GUG.js",
+  "sha256": "7a67e1ddb29df5b07937",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:04:18 UTC"
+ },
+ "https://new-student.classdojo.com/assets/toDate-DB15PC0z.js": {
+  "last_url": "https://new-student.classdojo.com/assets/toDate-DB15PC0z.js",
+  "sha256": "8092b5179255c89d3a00",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:04:18 UTC"
+ },
+ "https://new-student.classdojo.com/assets/timezoneContext-DjQrRPYG.js": {
+  "last_url": "https://new-student.classdojo.com/assets/timezoneContext-DjQrRPYG.js",
+  "sha256": "d3438152a055bff79d0e",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:04:18 UTC"
+ },
+ "https://new-student.classdojo.com/assets/toInteger-BXnW-KqC.js": {
+  "last_url": "https://new-student.classdojo.com/assets/toInteger-BXnW-KqC.js",
+  "sha256": "8d7e508ec6f5a54b315b",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:04:18 UTC"
+ },
+ "https://new-student.classdojo.com/assets/subDays-0tDV86qO.js": {
+  "last_url": "https://new-student.classdojo.com/assets/subDays-0tDV86qO.js",
+  "sha256": "e0f258332e1ad5698fc2",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:04:18 UTC"
+ },
+ "https://new-student.classdojo.com/assets/DDSOverlaysRadixImport-eCfkrgup.js": {
+  "last_url": "https://new-student.classdojo.com/assets/DDSOverlaysRadixImport-eCfkrgup.js",
+  "sha256": "200873732b251247fecc",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:04:18 UTC"
+ },
+ "https://new-student.classdojo.com/assets/pendingSurfaceUtils-BnQmIyPh.js": {
+  "last_url": "https://new-student.classdojo.com/assets/pendingSurfaceUtils-BnQmIyPh.js",
+  "sha256": "fc63320e5f7cedc5fabf",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:04:18 UTC"
+ },
+ "https://new-student.classdojo.com/assets/triggerBridge--N_4Oo3-.js": {
+  "last_url": "https://new-student.classdojo.com/assets/triggerBridge--N_4Oo3-.js",
+  "sha256": "88ceb36dda1b0fce51c4",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:04:18 UTC"
+ },
+ "https://new-student.classdojo.com/assets/DDSIconButton.module-C-PFBSLi.js": {
+  "last_url": "https://new-student.classdojo.com/assets/DDSIconButton.module-C-PFBSLi.js",
+  "sha256": "0089e07008eae87db53f",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:04:18 UTC"
+ },
+ "https://new-student.classdojo.com/assets/DDSBodyText.module-oGAlvP6i.js": {
+  "last_url": "https://new-student.classdojo.com/assets/DDSBodyText.module-oGAlvP6i.js",
+  "sha256": "fe1b5e2edec98787394b",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:04:18 UTC"
+ },
+ "https://new-student.classdojo.com/assets/DDSBodyText-BZVrXOOw.js": {
+  "last_url": "https://new-student.classdojo.com/assets/DDSBodyText-BZVrXOOw.js",
+  "sha256": "9dac05538d78ddfcee68",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:04:18 UTC"
+ },
+ "https://new-student.classdojo.com/assets/DDSLabelText.module-ULxynBEf.js": {
+  "last_url": "https://new-student.classdojo.com/assets/DDSLabelText.module-ULxynBEf.js",
+  "sha256": "ac5ef9e745e3136451f1",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:04:18 UTC"
+ },
+ "https://new-student.classdojo.com/assets/DDSButton-CYPqwcOR.js": {
+  "last_url": "https://new-student.classdojo.com/assets/DDSButton-CYPqwcOR.js",
+  "sha256": "d761b09bd8b049e2d25a",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:04:17 UTC"
+ },
+ "https://new-student.classdojo.com/assets/DDSHeadlineText-BCeRjDO0.js": {
+  "last_url": "https://new-student.classdojo.com/assets/DDSHeadlineText-BCeRjDO0.js",
+  "sha256": "9f2ee738557f5462e784",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:04:17 UTC"
+ },
+ "https://new-student.classdojo.com/assets/session-language-store-CXTDCZ1v.js": {
+  "last_url": "https://new-student.classdojo.com/assets/session-language-store-CXTDCZ1v.js",
+  "sha256": "37c4fbb426b5d2356e0c",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:04:17 UTC"
+ },
+ "https://new-student.classdojo.com/assets/src-ygJxABeM.js": {
+  "last_url": "https://new-student.classdojo.com/assets/src-ygJxABeM.js",
+  "sha256": "eb64e686af81d37346c6",
+  "routes": [
+   "/api/featureSwitch/v2",
+   "/api/featureSwitch/v3"
+  ],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:04:17 UTC",
+  "v28_swept": true
+ },
+ "https://new-student.classdojo.com/assets/src-C94D8uzA.js": {
+  "last_url": "https://new-student.classdojo.com/assets/src-C94D8uzA.js",
+  "sha256": "834ee128d9a0d2471fb9",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:04:17 UTC"
+ },
+ "https://new-student.classdojo.com/assets/file-upload-DYiBWS0R.js": {
+  "last_url": "https://new-student.classdojo.com/assets/file-upload-DYiBWS0R.js",
+  "sha256": "65a7fe1068f49e198ce5",
+  "routes": [
+   "/api/uploadFileURL/v2"
+  ],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:04:17 UTC",
+  "v28_swept": true
+ },
+ "https://new-student.classdojo.com/assets/nessie-BZDZHs38.js": {
+  "last_url": "https://new-student.classdojo.com/assets/nessie-BZDZHs38.js",
+  "sha256": "42d71ca8009173943331",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:04:17 UTC"
+ },
+ "https://new-student.classdojo.com/assets/QueryClientProvider-dQjgLdPq.js": {
+  "last_url": "https://new-student.classdojo.com/assets/QueryClientProvider-dQjgLdPq.js",
+  "sha256": "cf520b5b99302dc3b95e",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:04:17 UTC"
+ },
+ "https://new-student.classdojo.com/assets/env-C-hCoTnT.js": {
+  "last_url": "https://new-student.classdojo.com/assets/env-C-hCoTnT.js",
+  "sha256": "bb28596156ad74999893",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:04:17 UTC"
+ },
+ "https://new-student.classdojo.com/browsersupportblocker.vZMk9XZP.min.js": {
+  "last_url": "https://new-student.classdojo.com/browsersupportblocker.vZMk9XZP.min.js",
+  "sha256": "113066c70f8abc25b262",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:04:17 UTC"
+ },
+ "https://new-student.classdojo.com/assets/rolldown-runtime-sPqB55HK.js": {
+  "last_url": "https://new-student.classdojo.com/assets/rolldown-runtime-sPqB55HK.js",
+  "sha256": "00108f85fb5772e32e60",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:04:17 UTC"
+ },
+ "https://new-student.classdojo.com/assets/core-CI0Q_vNE.js": {
+  "last_url": "https://new-student.classdojo.com/assets/core-CI0Q_vNE.js",
+  "sha256": "38ae8f20e85749b7d5b5",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:04:17 UTC"
+ },
+ "https://studentpwa.classdojo.com/_next/static/chunks/pages/index-HASH.js": {
+  "last_url": "https://studentpwa.classdojo.com/_next/static/chunks/pages/index-6ba5389827ba8ba3.js",
+  "sha256": "0798897deb7c41cf6266",
+  "routes": [
+   "/api/homeRedemption",
+   "/api/studentEgg"
+  ],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:03:43 UTC",
+  "v28_swept": true
+ },
+ "https://studentpwa.classdojo.com/_next/static/chunks/webpack-HASH.js": {
+  "last_url": "https://studentpwa.classdojo.com/_next/static/chunks/webpack-46d08ee980504205.js",
+  "sha256": "759b8cde2a31707c2cbc",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:03:43 UTC"
+ },
+ "https://studentpwa.classdojo.com/_next/static/chunks/pages/_app-HASH.js": {
+  "last_url": "https://studentpwa.classdojo.com/_next/static/chunks/pages/_app-9daf377f2172fb08.js",
+  "sha256": "c967933b0e6e3596ae3a",
+  "routes": [
+   "/api/language",
+   "/api/monsterverseConfig",
+   "/api/studentUser/"
+  ],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:03:41 UTC",
+  "v28_swept": true
+ },
+ "https://studentpwa.classdojo.com/_next/static/chunks/main-HASH.js": {
+  "last_url": "https://studentpwa.classdojo.com/_next/static/chunks/main-72bf5642132ca4d7.js",
+  "sha256": "f7f2d76b9f9350014601",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:03:40 UTC"
+ },
+ "https://studentpwa.classdojo.com/_next/static/chunks/framework-HASH.js": {
+  "last_url": "https://studentpwa.classdojo.com/_next/static/chunks/framework-bda86f6f5ce6c3a1.js",
+  "sha256": "6c1f839eafb53ceaabab",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:03:39 UTC"
+ },
+ "https://studentpwa.classdojo.com/_next/static/chunks/9119-HASH.js": {
+  "last_url": "https://studentpwa.classdojo.com/_next/static/chunks/9119-99b2cedf3ffd94fd.js",
+  "sha256": "8c0b11d910bec7e9aad2",
+  "routes": [
+   "/api/dojoClass/",
+   "/api/dojoClass/{classId}/portfolio",
+   "/api/dojoClass/{classId}/portfolio/{postId}",
+   "/api/dojoClass/{classId}/portfolio/{postId}/comments",
+   "/api/uploadFileURL"
+  ],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:03:38 UTC",
+  "v28_swept": true
+ },
+ "https://studentpwa.classdojo.com/_next/static/chunks/4926-HASH.js": {
+  "last_url": "https://studentpwa.classdojo.com/_next/static/chunks/4926-63d6ead2388bf8ee.js",
+  "sha256": "280acf338e7a1ec5cb2b",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:03:37 UTC"
+ },
+ "https://studentpwa.classdojo.com/_next/static/chunks/4988-HASH.js": {
+  "last_url": "https://studentpwa.classdojo.com/_next/static/chunks/4988-de8980698c8c1f3d.js",
+  "sha256": "5afb209bbbfe047f2b29",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:03:37 UTC"
+ },
+ "https://studentpwa.classdojo.com/_next/static/chunks/5555-HASH.js": {
+  "last_url": "https://studentpwa.classdojo.com/_next/static/chunks/5555-2141f05acd421ab7.js",
+  "sha256": "31e30c46a9259ed1becc",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:03:37 UTC"
+ },
+ "https://studentpwa.classdojo.com/_next/static/chunks/6170-HASH.js": {
+  "last_url": "https://studentpwa.classdojo.com/_next/static/chunks/6170-7019591611d983c1.js",
+  "sha256": "fb30a1ce8a3436add82d",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:03:37 UTC"
+ },
+ "https://studentpwa.classdojo.com/_next/static/chunks/695-HASH.js": {
+  "last_url": "https://studentpwa.classdojo.com/_next/static/chunks/695-f38da6579b70801d.js",
+  "sha256": "f39012e491d468d272e9",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:03:37 UTC"
+ },
+ "https://studentpwa.classdojo.com/_next/static/chunks/7180-HASH.js": {
+  "last_url": "https://studentpwa.classdojo.com/_next/static/chunks/7180-3e959f3a0622ee6b.js",
+  "sha256": "6d60acfadae7ecf5118c",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:03:37 UTC"
+ },
+ "https://studentpwa.classdojo.com/_next/static/chunks/8256-HASH.js": {
+  "last_url": "https://studentpwa.classdojo.com/_next/static/chunks/8256-157ec0f1ea57932e.js",
+  "sha256": "80a422c6272b793acb3e",
+  "routes": [
+   "/api/dojoClass/",
+   "/api/dojoClass/{classId}/storyFeed/{postId}",
+   "/api/dojoClass/{classId}/storyPost/{postId}/comments",
+   "/api/dojoClass/{classId}/storyPost/{postId}/likes",
+   "/api/storyFeed"
+  ],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:03:37 UTC",
+  "v28_swept": true
+ },
+ "https://studentpwa.classdojo.com/_next/static/chunks/4906-HASH.js": {
+  "last_url": "https://studentpwa.classdojo.com/_next/static/chunks/4906-d1b1132113b7923a.js",
+  "sha256": "a69150b4a560e962c3a6",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:03:36 UTC"
+ },
+ "https://studentpwa.classdojo.com/_next/static/chunks/3683-HASH.js": {
+  "last_url": "https://studentpwa.classdojo.com/_next/static/chunks/3683-2c95df43ebe6f27b.js",
+  "sha256": "dd5b26aa2a4195e33405",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:03:35 UTC"
+ },
+ "https://external.classdojo.com/browsersupportblocker.HASH.min.js": {
+  "last_url": "https://external.classdojo.com/browsersupportblocker.cd9f1603.min.js",
+  "sha256": "b31689991d0483adbe26",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:03:34 UTC"
+ },
+ "https://external.classdojo.com/set-on-error-9.js": {
+  "last_url": "https://external.classdojo.com/set-on-error-9.js",
+  "sha256": "7038ad2c0efc5f61423a",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:03:34 UTC"
+ },
+ "https://studentpwa.classdojo.com/_next/static/chunks/2248-HASH.js": {
+  "last_url": "https://studentpwa.classdojo.com/_next/static/chunks/2248-19012ef05541966b.js",
+  "sha256": "57a518f86e63b5cfba9e",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:03:34 UTC"
+ },
+ "https://studentpwa.classdojo.com/_next/static/chunks/3373-HASH.js": {
+  "last_url": "https://studentpwa.classdojo.com/_next/static/chunks/3373-d3f25995f3f82715.js",
+  "sha256": "abcc7ad4458e77837eef",
+  "routes": [
+   "/api/portfolioAssignment"
+  ],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:03:34 UTC"
+ },
+ "https://www.classdojo.com/browsersupportblocker.HASH.min.js": {
+  "last_url": "https://www.classdojo.com/browsersupportblocker.cd9f1603.min.js",
+  "sha256": "b31689991d0483adbe26",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:03:33 UTC"
+ },
+ "https://www.classdojo.com/set-on-error-9.js": {
+  "last_url": "https://www.classdojo.com/set-on-error-9.js",
+  "sha256": "7038ad2c0efc5f61423a",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:03:33 UTC"
+ },
+ "https://mvperftier.classdojo.com/assets/index-Bx-wEs7E.js": {
+  "last_url": "https://mvperftier.classdojo.com/assets/index-Bx-wEs7E.js",
+  "sha256": "748a73acd8b5621a11e1",
+  "routes": [
+   "/api/admin/performance-tier-overrides"
+  ],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:03:33 UTC",
+  "v28_swept": true
+ },
+ "https://sparks-app.classdojo.com/assets/_baseIsEqual-CDNf-l0s.js": {
+  "last_url": "https://sparks-app.classdojo.com/assets/_baseIsEqual-CDNf-l0s.js",
+  "sha256": "f57cebc55fe2b6981304",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:03:32 UTC"
+ },
+ "https://sparks-app.classdojo.com/assets/activityDurationBaselines-rf6df278.js": {
+  "last_url": "https://sparks-app.classdojo.com/assets/activityDurationBaselines-rf6df278.js",
+  "sha256": "bba9264d26d36cea2875",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:03:32 UTC"
+ },
+ "https://sparks-app.classdojo.com/assets/XStateDebuggerContext-BH0NeF-h.js": {
+  "last_url": "https://sparks-app.classdojo.com/assets/XStateDebuggerContext-BH0NeF-h.js",
+  "sha256": "750351fb31ade3e5cb1d",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:03:30 UTC"
+ },
+ "https://sparks-app.classdojo.com/assets/_Set-DF3jaJhk.js": {
+  "last_url": "https://sparks-app.classdojo.com/assets/_Set-DF3jaJhk.js",
+  "sha256": "3e9ff1561e3ad9c315c5",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:03:30 UTC"
+ },
+ "https://sparks-app.classdojo.com/assets/WordStickerButtonBar-CMUGwg9O.js": {
+  "last_url": "https://sparks-app.classdojo.com/assets/WordStickerButtonBar-CMUGwg9O.js",
+  "sha256": "66cc5f17e6a7050bc76d",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:03:29 UTC"
+ },
+ "https://sparks-app.classdojo.com/assets/XStateDebugger-Lf2Lv8mT.js": {
+  "last_url": "https://sparks-app.classdojo.com/assets/XStateDebugger-Lf2Lv8mT.js",
+  "sha256": "24e9ad25058cb48d1871",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:03:29 UTC"
+ },
+ "https://sparks-app.classdojo.com/assets/ToyIconButton-CSPcy77Q.js": {
+  "last_url": "https://sparks-app.classdojo.com/assets/ToyIconButton-CSPcy77Q.js",
+  "sha256": "af48968e3792dd545044",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:03:25 UTC"
+ },
+ "https://sparks-app.classdojo.com/assets/Track-DSF1SH35.js": {
+  "last_url": "https://sparks-app.classdojo.com/assets/Track-DSF1SH35.js",
+  "sha256": "4051d05cc2eb148300a3",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:03:25 UTC"
+ },
+ "https://sparks-app.classdojo.com/assets/Sticker-CoQaUcID.js": {
+  "last_url": "https://sparks-app.classdojo.com/assets/Sticker-CoQaUcID.js",
+  "sha256": "684e070057ad7522896f",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:03:24 UTC"
+ },
+ "https://sparks-app.classdojo.com/assets/ToyButton-ChVjp_Kp.js": {
+  "last_url": "https://sparks-app.classdojo.com/assets/ToyButton-ChVjp_Kp.js",
+  "sha256": "3798c25c5c62533cceeb",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:03:24 UTC"
+ },
+ "https://sparks-app.classdojo.com/assets/SFX-C3GV8mFS.js": {
+  "last_url": "https://sparks-app.classdojo.com/assets/SFX-C3GV8mFS.js",
+  "sha256": "f274ac7f234fca3473f0",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:03:23 UTC"
+ },
+ "https://sparks-app.classdojo.com/assets/ShapeComposer-wtgClMqo.js": {
+  "last_url": "https://sparks-app.classdojo.com/assets/ShapeComposer-wtgClMqo.js",
+  "sha256": "f73d2af6c704705f42da",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:03:23 UTC"
+ },
+ "https://sparks-app.classdojo.com/assets/LettersShapes-CA29-h3G.js": {
+  "last_url": "https://sparks-app.classdojo.com/assets/LettersShapes-CA29-h3G.js",
+  "sha256": "dd4f997b59fb4f81361f",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:03:22 UTC"
+ },
+ "https://sparks-app.classdojo.com/assets/MotionConfigContext-rE9X1Kz0.js": {
+  "last_url": "https://sparks-app.classdojo.com/assets/MotionConfigContext-rE9X1Kz0.js",
+  "sha256": "6dbf41e6c8fde623e66b",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:03:22 UTC"
+ },
+ "https://sparks-app.classdojo.com/assets/PlaySolidSPIcon-DsXAEqZw.js": {
+  "last_url": "https://sparks-app.classdojo.com/assets/PlaySolidSPIcon-DsXAEqZw.js",
+  "sha256": "df8c425d8de031bd6d89",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:03:22 UTC"
+ },
+ "https://sparks-app.classdojo.com/assets/InstructionModeContext-C0U9iwqj.js": {
+  "last_url": "https://sparks-app.classdojo.com/assets/InstructionModeContext-C0U9iwqj.js",
+  "sha256": "b62786a2dc9cc77c15b0",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:03:21 UTC"
+ },
+ "https://sparks-app.classdojo.com/assets/LandscapeEnforcerLayout-CCro4iwy.js": {
+  "last_url": "https://sparks-app.classdojo.com/assets/LandscapeEnforcerLayout-CCro4iwy.js",
+  "sha256": "31a16b857ac1462435d3",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:03:21 UTC"
+ },
+ "https://sparks-app.classdojo.com/assets/GraphemePhonemeDisplay-BeDgwaFB.js": {
+  "last_url": "https://sparks-app.classdojo.com/assets/GraphemePhonemeDisplay-BeDgwaFB.js",
+  "sha256": "2eee9f5ec092f55decc9",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:03:20 UTC"
+ },
+ "https://sparks-app.classdojo.com/assets/ErrorPageExitAppButton-CjVhnXV-.js": {
+  "last_url": "https://sparks-app.classdojo.com/assets/ErrorPageExitAppButton-CjVhnXV-.js",
+  "sha256": "4f00497aa77ea1a1ff45",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:03:19 UTC"
+ },
+ "https://sparks-app.classdojo.com/assets/ExitAppButton-CiVhSIcV.js": {
+  "last_url": "https://sparks-app.classdojo.com/assets/ExitAppButton-CiVhSIcV.js",
+  "sha256": "02201630e1d7b834d2fc",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:03:19 UTC"
+ },
+ "https://sparks-app.classdojo.com/assets/GlobalTestingConfig-C2fTIs8J.js": {
+  "last_url": "https://sparks-app.classdojo.com/assets/GlobalTestingConfig-C2fTIs8J.js",
+  "sha256": "fe03dfa4edd4021f6a0a",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:03:19 UTC"
+ },
+ "https://sparks-app.classdojo.com/assets/CatchBoundary-D1_LHdyH.js": {
+  "last_url": "https://sparks-app.classdojo.com/assets/CatchBoundary-D1_LHdyH.js",
+  "sha256": "1944c6dcca7aea4b2aaa",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:03:18 UTC"
+ },
+ "https://sparks-app.classdojo.com/assets/CrossSPIcon-Hm0XXtRP.js": {
+  "last_url": "https://sparks-app.classdojo.com/assets/CrossSPIcon-Hm0XXtRP.js",
+  "sha256": "4a35df4344ab81a70b76",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:03:18 UTC"
+ },
+ "https://sparks-app.classdojo.com/assets/CurrentAudioPlayersRegistry-CGukjB8f.js": {
+  "last_url": "https://sparks-app.classdojo.com/assets/CurrentAudioPlayersRegistry-CGukjB8f.js",
+  "sha256": "19152a1385ce9554bd4c",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:03:18 UTC"
+ },
+ "https://sparks-app.classdojo.com/assets/AutoSizedText-CQyUbwfE.js": {
+  "last_url": "https://sparks-app.classdojo.com/assets/AutoSizedText-CQyUbwfE.js",
+  "sha256": "6a0c6e391b1cebd17d21",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:03:17 UTC"
+ },
+ "https://sparks-app.classdojo.com/assets/ArrowSvgPrimitive-B918getd.js": {
+  "last_url": "https://sparks-app.classdojo.com/assets/ArrowSvgPrimitive-B918getd.js",
+  "sha256": "5c56216d2feee5636259",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:03:16 UTC"
+ },
+ "https://sparks-app.classdojo.com/assets/AudioAssetsManager-XEV-gNsc.js": {
+  "last_url": "https://sparks-app.classdojo.com/assets/AudioAssetsManager-XEV-gNsc.js",
+  "sha256": "47281c2e330c4bbacdda",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:03:16 UTC"
+ },
+ "https://sparks-app.classdojo.com/assets/AlertDialog-CZ7wNrYY.js": {
+  "last_url": "https://sparks-app.classdojo.com/assets/AlertDialog-CZ7wNrYY.js",
+  "sha256": "605257b027ae29981c6c",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:03:15 UTC"
+ },
+ "https://sparks-app.classdojo.com/assets/ArrowLeftSPIcon-C_hfFf6U.js": {
+  "last_url": "https://sparks-app.classdojo.com/assets/ArrowLeftSPIcon-C_hfFf6U.js",
+  "sha256": "935bb3b04acef6ad094d",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:03:15 UTC"
+ },
+ "https://teach.classdojo.com/assets/auth-UbJqiY_t.js": {
+  "last_url": "https://teach.classdojo.com/assets/auth-UbJqiY_t.js",
+  "sha256": "3f3e36a9c09f3c2f21d8",
+  "routes": [
+   "/api/archived-classes",
+   "/api/archived-classes/count",
+   "/api/classWhereNotVerifiedInSchool",
+   "/api/demo-classes",
+   "/api/dojo-school/{schoolId}/parent-count",
+   "/api/dojoClass",
+   "/api/dojoSchool",
+   "/api/dojoSchool/{id}",
+   "/api/dojoSchool/{schoolId}/all-classes",
+   "/api/dojoSchool/{schoolId}/archived-classes",
+   "/api/dojoSchool/{schoolId}/class-invites",
+   "/api/dojoSchool/{schoolId}/class/v2",
+   "/api/dojoSchool/{schoolId}/directory/student",
+   "/api/dojoSchool/{schoolId}/domain-usage",
+   "/api/dojoSchool/{schoolId}/highSchoolMode",
+   "/api/dojoSchool/{schoolId}/info",
+   "/api/dojoSchool/{schoolId}/link-student",
+   "/api/dojoSchool/{schoolId}/message-settings",
+   "/api/dojoSchool/{schoolId}/my-classes",
+   "/api/dojoSchool/{schoolId}/other-classes",
+   "/api/dojoSchool/{schoolId}/other-classes/count",
+   "/api/dojoSchool/{schoolId}/person",
+   "/api/dojoSchool/{schoolId}/phone-eligibility",
+   "/api/dojoSchool/{schoolId}/school-admin-explainer",
+   "/api/dojoSchool/{schoolId}/school-settings",
+   "/api/dojoSchool/{schoolId}/settings",
+   "/api/dojoSchool/{schoolId}/student",
+   "/api/dojoSchool/{schoolId}/student-matching-dismissal",
+   "/api/dojoSchool/{schoolId}/student/{studentId}",
+   "/api/dojoSchool/{schoolId}/student/{studentId}/hide",
+   "/api/dojoSchool/{schoolId}/studentBatch",
+   "/api/dojoSchool/{schoolId}/studentList",
+   "/api/dojoSchool/{schoolId}/unreadNotificationCounts",
+   "/api/needsDataTransferConsent",
+   "/api/oidc/link_login",
+   "/api/oidc/teacher",
+   "/api/oneTimeCode",
+   "/api/passwordReset",
+   "/api/personal-class-invites",
+   "/api/personal-classes",
+   "/api/school/{schoolId}/bulk-student-list",
+   "/api/school/{schoolId}/bulk-student-upload",
+   "/api/school/{schoolId}/student/{studentId}",
+   "/api/school/{schoolId}/teacher/{teacherId}/unreads",
+   "/api/schoolTeacher/schools",
+   "/api/sendEmailVerification",
+   "/api/sendEmailVerificationCode",
+   "/api/session",
+   "/api/studentsForTeacher",
+   "/api/teacher",
+   "/api/teacher/capabilities",
+   "/api/teacher/contact-info",
+   "/api/teacher/me",
+   "/api/teacher/sms-verification-confirm",
+   "/api/teacher/sms-verification-request",
+   "/api/teacher/unreads",
+   "/api/teacher/verification-info",
+   "/api/teacher/{id}",
+   "/api/teacher/{teacherId}/email-notification-settings",
+   "/api/teacher/{teacherId}/email-notification-settings/{category}",
+   "/api/teacher/{teacherId}/email-tracking",
+   "/api/teacher/{teacherId}/mailInteraction",
+   "/api/teacher/{teacherId}/messaging/email-notification-status",
+   "/api/teacher/{teacherId}/schoolVerificationRequest"
+  ],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:03:14 UTC",
+  "v28_swept": true
+ },
+ "https://teach.classdojo.com/assets/index-DpjktO6M.js": {
+  "last_url": "https://teach.classdojo.com/assets/index-DpjktO6M.js",
+  "sha256": "2f1ec2d3a8e1ce09d52e",
+  "routes": [
+   "/api/abuseFlag",
+   "/api/district/search",
+   "/api/district/search/{districtId}",
+   "/api/dojo-school/{schoolId}/teacher/{teacherId}/verify",
+   "/api/dojoSchool/{schoolId}/applyToBeMentor",
+   "/api/dojoSchool/{schoolId}/archive-classes",
+   "/api/dojoSchool/{schoolId}/bulk-add-coteacher-to-class",
+   "/api/dojoSchool/{schoolId}/bulk-remove-teachers",
+   "/api/dojoSchool/{schoolId}/nudgeMentorsAndSchoolAdmins",
+   "/api/dojoSchool/{schoolId}/schoolwideCenterTeacher",
+   "/api/dojoSchool/{schoolId}/student",
+   "/api/dojoSchool/{schoolId}/teacher",
+   "/api/dojoSchool/{schoolId}/teacher/{teacherId}",
+   "/api/dojoSchool/{schoolId}/teacher/{teacherId}/verify",
+   "/api/dojoSchool/{schoolId}/transferClass",
+   "/api/oidc/link",
+   "/api/oidc/profile",
+   "/api/parentConnectionRequest",
+   "/api/parentConnectionRequest/{id}",
+   "/api/parentConnectionRequest/{requestId}/accept",
+   "/api/removeReport",
+   "/api/school/parentConnectionRequest",
+   "/api/school/parentConnectionRequest/{requestId}",
+   "/api/school/parentConnectionRequest/{requestId}/accept",
+   "/api/school/{schoolId}/one-to-one/latest",
+   "/api/school/{schoolId}/suggestedTeacherInvites",
+   "/api/school/{schoolId}/suggestedTeacherInvites/{emailAddress}",
+   "/api/schoolLinkInvitation",
+   "/api/schoolLinkInvitation/{code}",
+   "/api/schoolTeacher/school/{schoolId}",
+   "/api/student/{studentId}/addToClasses",
+   "/api/teacher/district-leader-verification-request",
+   "/api/teacher/onboarding/rostered-activation-eligibility/{schoolId}",
+   "/api/teacher/onboarding/school-context/{schoolId}",
+   "/api/teacher/onboarding/signup-entry",
+   "/api/teacher/{teacherId}/preapproval",
+   "/api/user/emailValidation/{email}"
+  ],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:03:14 UTC",
+  "v28_swept": true
+ },
+ "https://sparks-app.classdojo.com/assets/AdjustableHeightContainer-tBqz43Qf.js": {
+  "last_url": "https://sparks-app.classdojo.com/assets/AdjustableHeightContainer-tBqz43Qf.js",
+  "sha256": "d0135625a6f861b73326",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:03:14 UTC"
+ },
+ "https://home.classdojo.com/assets/index-CJMTU36y.js": {
+  "last_url": "https://home.classdojo.com/assets/index-CJMTU36y.js",
+  "sha256": "3fcda6284acaa3d04fa6",
+  "routes": [
+   "/api/featureSwitch/v2",
+   "/api/featureSwitch/v3",
+   "/api/home-consent-session",
+   "/api/invitation/{identifier}",
+   "/api/oneTimeCode",
+   "/api/parent/me",
+   "/api/parent/{parentId}/home-consent",
+   "/api/parent/{parentId}/student",
+   "/api/parent/{parentId}/student/limits",
+   "/api/parent/{parentId}/student/{studentId}/homeIslandsAccess",
+   "/api/parent/{parentId}/unreads",
+   "/api/parent/{parentId}/v2/bulletin-thread",
+   "/api/parentGoogleLoginUrl",
+   "/api/passwordReset",
+   "/api/plus-perks",
+   "/api/plus-perks/grant/{perkName}",
+   "/api/school/{schoolId}/teacher/{teacherId}/v2/bulletin-thread",
+   "/api/sendEmailVerification",
+   "/api/session",
+   "/api/student-user/{pstudentId}/v2/bulletin-thread",
+   "/api/userConfig"
+  ],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:03:13 UTC",
+  "v28_swept": true
+ },
+ "https://tutor-test.classdojo.com/browsersupportblocker.vZMk9XZP.min.js": {
+  "last_url": "https://tutor-test.classdojo.com/browsersupportblocker.vZMk9XZP.min.js",
+  "sha256": "113066c70f8abc25b262",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:03:00 UTC"
+ },
+ "https://tutor-test.classdojo.com/assets/queryKey-27Hmzyii.js": {
+  "last_url": "https://tutor-test.classdojo.com/assets/queryKey-27Hmzyii.js",
+  "sha256": "2426dc323fed3842a4e9",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:02:59 UTC"
+ },
+ "https://tutor-test.classdojo.com/assets/rolldown-runtime-sPqB55HK.js": {
+  "last_url": "https://tutor-test.classdojo.com/assets/rolldown-runtime-sPqB55HK.js",
+  "sha256": "00108f85fb5772e32e60",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:02:59 UTC"
+ },
+ "https://tutor-test.classdojo.com/assets/shim-tC-LTW32.js": {
+  "last_url": "https://tutor-test.classdojo.com/assets/shim-tC-LTW32.js",
+  "sha256": "5fe13d2292cb68242cb3",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:02:59 UTC"
+ },
+ "https://tutor-test.classdojo.com/assets/src-BEcPoYUv.js": {
+  "last_url": "https://tutor-test.classdojo.com/assets/src-BEcPoYUv.js",
+  "sha256": "ab6c488b0232ddbaf235",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:02:59 UTC"
+ },
+ "https://tutor-test.classdojo.com/assets/subHours-CZUarXwS.js": {
+  "last_url": "https://tutor-test.classdojo.com/assets/subHours-CZUarXwS.js",
+  "sha256": "344006b25cd1146aad2b",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:02:59 UTC"
+ },
+ "https://tutor-test.classdojo.com/assets/triggerBridge-DGW7o3uo.js": {
+  "last_url": "https://tutor-test.classdojo.com/assets/triggerBridge-DGW7o3uo.js",
+  "sha256": "75dcc62f2f2623366ec8",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:02:59 UTC"
+ },
+ "https://tutor-test.classdojo.com/assets/useInfiniteQuery-e9fLqLHB.js": {
+  "last_url": "https://tutor-test.classdojo.com/assets/useInfiniteQuery-e9fLqLHB.js",
+  "sha256": "a1fe67fc3ad0ae90f7f1",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:02:59 UTC"
+ },
+ "https://tutor-test.classdojo.com/assets/useMutation-DjI-te9I.js": {
+  "last_url": "https://tutor-test.classdojo.com/assets/useMutation-DjI-te9I.js",
+  "sha256": "4d07fd39c443ef1265d0",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:02:59 UTC"
+ },
+ "https://tutor-test.classdojo.com/assets/useSession-CbKY0lVz.js": {
+  "last_url": "https://tutor-test.classdojo.com/assets/useSession-CbKY0lVz.js",
+  "sha256": "5552a37caa50e2c17ff3",
+  "routes": [
+   "/api/marketplace/session"
+  ],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:02:59 UTC",
+  "v28_swept": true
+ },
+ "https://tutor-test.classdojo.com/assets/layerOverlay-k6T4zrV3.js": {
+  "last_url": "https://tutor-test.classdojo.com/assets/layerOverlay-k6T4zrV3.js",
+  "sha256": "6b1c6191c21c8d7fd22d",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:02:58 UTC"
+ },
+ "https://tutor-test.classdojo.com/assets/nessie-cYB23KNd.js": {
+  "last_url": "https://tutor-test.classdojo.com/assets/nessie-cYB23KNd.js",
+  "sha256": "0d3b91a84338d1696913",
+  "routes": [
+   "/api/uploadFileURL/v2"
+  ],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:02:58 UTC",
+  "v28_swept": true
+ },
+ "https://tutor-test.classdojo.com/assets/notification-Bc8U5eIB.js": {
+  "last_url": "https://tutor-test.classdojo.com/assets/notification-Bc8U5eIB.js",
+  "sha256": "4ce0f29595ca824c02aa",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:02:58 UTC"
+ },
+ "https://tutor-test.classdojo.com/assets/parse-Ch-ol2pg.js": {
+  "last_url": "https://tutor-test.classdojo.com/assets/parse-Ch-ol2pg.js",
+  "sha256": "c8877e2ad484a0c6ee0b",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:02:58 UTC"
+ },
+ "https://tutor-test.classdojo.com/assets/pendingSurfaceUtils-BbYQLs1R.js": {
+  "last_url": "https://tutor-test.classdojo.com/assets/pendingSurfaceUtils-BbYQLs1R.js",
+  "sha256": "faf55ba26565e117c2d2",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:02:58 UTC"
+ },
+ "https://tutor-test.classdojo.com/assets/prop-types-DzlZt2kw.js": {
+  "last_url": "https://tutor-test.classdojo.com/assets/prop-types-DzlZt2kw.js",
+  "sha256": "e30cad1647c1d94f3b3c",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:02:58 UTC"
+ },
+ "https://tutor-test.classdojo.com/assets/QueryClientProvider-D_w0pWM5.js": {
+  "last_url": "https://tutor-test.classdojo.com/assets/QueryClientProvider-D_w0pWM5.js",
+  "sha256": "30b546da8bd5f7518a41",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:02:57 UTC"
+ },
+ "https://tutor-test.classdojo.com/assets/TranslationSafeText-CG1c72th.js": {
+  "last_url": "https://tutor-test.classdojo.com/assets/TranslationSafeText-CG1c72th.js",
+  "sha256": "40ddc159d2b92938ec29",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:02:57 UTC"
+ },
+ "https://tutor-test.classdojo.com/assets/core-B3-MDOoV.js": {
+  "last_url": "https://tutor-test.classdojo.com/assets/core-B3-MDOoV.js",
+  "sha256": "ad972a77f2af26f7950f",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:02:57 UTC"
+ },
+ "https://tutor-test.classdojo.com/assets/dates-CSi_zbbT.js": {
+  "last_url": "https://tutor-test.classdojo.com/assets/dates-CSi_zbbT.js",
+  "sha256": "173ab9fa42eba3911b2a",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:02:57 UTC"
+ },
+ "https://tutor-test.classdojo.com/assets/env-Du5VZXdw.js": {
+  "last_url": "https://tutor-test.classdojo.com/assets/env-Du5VZXdw.js",
+  "sha256": "217a7fd2a6617a01e4f5",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:02:57 UTC"
+ },
+ "https://tutor-test.classdojo.com/assets/index-CAGEgxPt.js": {
+  "last_url": "https://tutor-test.classdojo.com/assets/index-CAGEgxPt.js",
+  "sha256": "29f17774b0c1341618d0",
+  "routes": [
+   "/api/featureSwitch/v2",
+   "/api/featureSwitch/v3",
+   "/api/marketplace/decagon/widget-token",
+   "/api/marketplace/parent/redeem-referral",
+   "/api/marketplace/parent/referral-code",
+   "/api/marketplace/parent/session-discount"
+  ],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:02:57 UTC",
+  "v28_swept": true
+ },
+ "https://new-teach.classdojo.com/assets/comparison-BMLsAWbp.js": {
+  "last_url": "https://new-teach.classdojo.com/assets/comparison-BMLsAWbp.js",
+  "sha256": "5ebd5ad2a783313acf6d",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:02:56 UTC"
+ },
+ "https://new-teach.classdojo.com/assets/featureSwitchSource-BwWiUZLO.js": {
+  "last_url": "https://new-teach.classdojo.com/assets/featureSwitchSource-BwWiUZLO.js",
+  "sha256": "8b2d66a5fb638b699a8a",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:02:56 UTC"
+ },
+ "https://new-teach.classdojo.com/assets/isEqual-CXpbN1A-.js": {
+  "last_url": "https://new-teach.classdojo.com/assets/isEqual-CXpbN1A-.js",
+  "sha256": "43ec82c3176c6747ec41",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:02:56 UTC"
+ },
+ "https://tutor-test.classdojo.com/assets/DDSButton-DbE9ey8u.js": {
+  "last_url": "https://tutor-test.classdojo.com/assets/DDSButton-DbE9ey8u.js",
+  "sha256": "531c2d00e227788d74c4",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:02:56 UTC"
+ },
+ "https://tutor-test.classdojo.com/assets/DDSOverlaysRadixImport-BBZhO9WB.js": {
+  "last_url": "https://tutor-test.classdojo.com/assets/DDSOverlaysRadixImport-BBZhO9WB.js",
+  "sha256": "2c9a03538a95447304c8",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:02:56 UTC"
+ },
+ "https://tutor-test.classdojo.com/assets/DDSToast-GeFhLnrm.js": {
+  "last_url": "https://tutor-test.classdojo.com/assets/DDSToast-GeFhLnrm.js",
+  "sha256": "5f73b299aced5fdcca06",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:02:56 UTC"
+ },
+ "https://tutor-test.classdojo.com/assets/DDSTooltip-BsZffhk3.js": {
+  "last_url": "https://tutor-test.classdojo.com/assets/DDSTooltip-BsZffhk3.js",
+  "sha256": "42bfb7832407f71cb88a",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:02:56 UTC"
+ },
+ "https://tutor-test.classdojo.com/assets/DeferredDialogRadixImport-D82U9wLx.js": {
+  "last_url": "https://tutor-test.classdojo.com/assets/DeferredDialogRadixImport-D82U9wLx.js",
+  "sha256": "be241421b8a4b8e3567f",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:02:56 UTC"
+ },
+ "https://tutor-test.classdojo.com/assets/PendingSurface-C8tXVTGO.js": {
+  "last_url": "https://tutor-test.classdojo.com/assets/PendingSurface-C8tXVTGO.js",
+  "sha256": "a5942708c3462db671a2",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:02:56 UTC"
+ },
+ "https://new-teach.classdojo.com/assets/DDSBodyText-7YMEqLmK.js": {
+  "last_url": "https://new-teach.classdojo.com/assets/DDSBodyText-7YMEqLmK.js",
+  "sha256": "8cae1cb6dd26f256195c",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:02:55 UTC"
+ },
+ "https://new-teach.classdojo.com/assets/DDSBodyText.constants-Bej7GJD2.js": {
+  "last_url": "https://new-teach.classdojo.com/assets/DDSBodyText.constants-Bej7GJD2.js",
+  "sha256": "bcc119521d0ad2605b5d",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:02:55 UTC"
+ },
+ "https://new-teach.classdojo.com/assets/DDSBodyText.module-C3Q5PGQm.js": {
+  "last_url": "https://new-teach.classdojo.com/assets/DDSBodyText.module-C3Q5PGQm.js",
+  "sha256": "220ba286ecf6d5b76efd",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:02:55 UTC"
+ },
+ "https://new-teach.classdojo.com/assets/DDSHeadlineText-CksjmbJB.js": {
+  "last_url": "https://new-teach.classdojo.com/assets/DDSHeadlineText-CksjmbJB.js",
+  "sha256": "d3039c57ed202f617b7a",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:02:55 UTC"
+ },
+ "https://new-teach-static.classdojo.com/assets/compact-BVd9n7xS.js": {
+  "last_url": "https://new-teach-static.classdojo.com/assets/compact-BVd9n7xS.js",
+  "sha256": "69cb6834733022e4a3fa",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:02:54 UTC"
+ },
+ "https://new-teach-static.classdojo.com/assets/comparison-BMLsAWbp.js": {
+  "last_url": "https://new-teach-static.classdojo.com/assets/comparison-BMLsAWbp.js",
+  "sha256": "5ebd5ad2a783313acf6d",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:02:54 UTC"
+ },
+ "https://new-teach-static.classdojo.com/assets/DDSHeadlineText-CksjmbJB.js": {
+  "last_url": "https://new-teach-static.classdojo.com/assets/DDSHeadlineText-CksjmbJB.js",
+  "sha256": "d3039c57ed202f617b7a",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:02:53 UTC"
+ },
+ "https://new-teach-static.classdojo.com/assets/DDSBodyText-7YMEqLmK.js": {
+  "last_url": "https://new-teach-static.classdojo.com/assets/DDSBodyText-7YMEqLmK.js",
+  "sha256": "8cae1cb6dd26f256195c",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:02:52 UTC"
+ },
+ "https://new-teach-static.classdojo.com/assets/DDSBodyText.constants-Bej7GJD2.js": {
+  "last_url": "https://new-teach-static.classdojo.com/assets/DDSBodyText.constants-Bej7GJD2.js",
+  "sha256": "bcc119521d0ad2605b5d",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-07 09:02:52 UTC"
+ },
  "https://new-tutor.classdojo.com/assets/DeferredDialogRadixImport-D82U9wLx.js": {
   "last_url": "https://new-tutor.classdojo.com/assets/DeferredDialogRadixImport-D82U9wLx.js",
   "sha256": "be241421b8a4b8e3567f",
@@ -13,7 +2214,8 @@
    "/api/marketplace/session"
   ],
   "graphql_ops": [],
-  "updated": "2026-12-07 04:40:06 UTC"
+  "updated": "2026-12-07 04:40:06 UTC",
+  "v28_swept": true
  },
  "https://new-tutor.classdojo.com/assets/subHours-CZUarXwS.js": {
   "last_url": "https://new-tutor.classdojo.com/assets/subHours-CZUarXwS.js",
@@ -162,7 +2364,8 @@
    "/api/uploadFileURL/v2"
   ],
   "graphql_ops": [],
-  "updated": "2026-12-07 04:40:03 UTC"
+  "updated": "2026-12-07 04:40:03 UTC",
+  "v28_swept": true
  },
  "https://new-tutor.classdojo.com/assets/core-B3-MDOoV.js": {
   "last_url": "https://new-tutor.classdojo.com/assets/core-B3-MDOoV.js",
@@ -206,7 +2409,8 @@
    "/api/event"
   ],
   "graphql_ops": [],
-  "updated": "2026-12-07 04:40:02 UTC"
+  "updated": "2026-12-07 04:40:02 UTC",
+  "v28_swept": true
  },
  "https://new-tutor.classdojo.com/assets/index-CAGEgxPt.js": {
   "last_url": "https://new-tutor.classdojo.com/assets/index-CAGEgxPt.js",
@@ -300,7 +2504,8 @@
    "/api/teacher/{teacherId}/schoolVerificationRequest"
   ],
   "graphql_ops": [],
-  "updated": "2026-12-07 04:40:00 UTC"
+  "updated": "2026-12-07 04:40:00 UTC",
+  "v28_swept": true
  },
  "https://new-teach.classdojo.com/assets/_fetchers-Dp_CUn2-.js": {
   "last_url": "https://new-teach.classdojo.com/assets/_fetchers-Dp_CUn2-.js",
@@ -525,2308 +2730,5 @@
   "graphql_ops": [],
   "updated": "2026-12-07 04:39:52 UTC",
   "v28_swept": true
- },
- "https://new-teach.classdojo.com/assets/metrics-BIgUlFo-.js": {
-  "last_url": "https://new-teach.classdojo.com/assets/metrics-BIgUlFo-.js",
-  "sha256": "0b1282c12514be0e7166",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:39:51 UTC"
- },
- "https://new-teach.classdojo.com/assets/onboardingMetrics-DUg5DQUb.js": {
-  "last_url": "https://new-teach.classdojo.com/assets/onboardingMetrics-DUg5DQUb.js",
-  "sha256": "fe6a638b42d0e50396c9",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:39:51 UTC"
- },
- "https://new-teach.classdojo.com/assets/badge-states-DtcAMgaV.js": {
-  "last_url": "https://new-teach.classdojo.com/assets/badge-states-DtcAMgaV.js",
-  "sha256": "2174f1e939e2ab64087a",
-  "routes": [
-   "/api/attendance",
-   "/api/award",
-   "/api/comment",
-   "/api/comment/{id}",
-   "/api/commentBatch",
-   "/api/dojo-class/{classId}/archived-student",
-   "/api/dojoClass/{classId}/award/{awardId}/commentBatch",
-   "/api/dojoClass/{classId}/award/{awardId}/student/{studentId}",
-   "/api/dojoClass/{classId}/onboarding-checklist",
-   "/api/dojoClass/{classId}/sidekick-insights",
-   "/api/dojoClass/{classId}/sidekick-insights/{jobKey}",
-   "/api/dojoClass/{classId}/student",
-   "/api/dojoClass/{classId}/student-messaging-consent-recipient-status",
-   "/api/dojoClass/{classId}/student/{studentId}/pointRedemption/{redemptionId}",
-   "/api/dojoSchool/{schoolId}/award/{awardId}/student/{studentId}",
-   "/api/elevated-student-invitation",
-   "/api/elevated-student-invitation/bulk",
-   "/api/marketplace/block/{personProfileId}",
-   "/api/marketplace/message-thread",
-   "/api/marketplace/message-thread/{messageThreadId}",
-   "/api/marketplace/message-thread/{messageThreadId}/archive",
-   "/api/marketplace/message-thread/{messageThreadId}/mark-unread",
-   "/api/marketplace/message-thread/{messageThreadId}/markReadOffset",
-   "/api/marketplace/message-thread/{messageThreadId}/message",
-   "/api/marketplace/message-thread/{messageThreadId}/message/{messageId}",
-   "/api/marketplace/message-thread/{messageThreadId}/message/{messageId}/reaction",
-   "/api/marketplace/message-thread/{messageThreadId}/settings",
-   "/api/marketplace/message-threads",
-   "/api/message-thread/{messageThreadId}",
-   "/api/message-thread/{messageThreadId}/message",
-   "/api/message-thread/{messageThreadId}/message/scheduled",
-   "/api/message-thread/{messageThreadId}/message/v2",
-   "/api/parent/{parentId}/message-thread/archived",
-   "/api/parent/{parentId}/message-thread/page",
-   "/api/reportsPDF",
-   "/api/school/{schoolId}/teacher/{teacherId}/message-thread",
-   "/api/school/{schoolId}/teacher/{teacherId}/message-thread/archived",
-   "/api/student-messaging-connection-summary",
-   "/api/student-messaging-invitation",
-   "/api/student-messaging-invitation/all-classes",
-   "/api/student-messaging-invitation/bulk",
-   "/api/student-user/{pstudentId}/message-thread",
-   "/api/student-user/{pstudentId}/message-thread/archived",
-   "/api/teacher-student-messaging-attestation",
-   "/api/teacher-student-messaging-attestation/all-classes",
-   "/api/teacher-student-messaging-attestation/{classId}",
-   "/api/teacher/{teacherId}/class/{classId}/message-thread",
-   "/api/teacher/{teacherId}/class/{classId}/message-thread/archived",
-   "/api/teacherPointRedemptionReport"
-  ],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:39:51 UTC",
-  "v28_swept": true
- },
- "https://new-teach.classdojo.com/assets/core-xC4-kdmd.js": {
-  "last_url": "https://new-teach.classdojo.com/assets/core-xC4-kdmd.js",
-  "sha256": "90c9d0bc4839daebecbb",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:39:50 UTC"
- },
- "https://new-teach.classdojo.com/assets/rolldown-runtime-Bm6mAuDu.js": {
-  "last_url": "https://new-teach.classdojo.com/assets/rolldown-runtime-Bm6mAuDu.js",
-  "sha256": "09148c163031d56ae932",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:39:49 UTC"
- },
- "https://new-teach.classdojo.com/assets/index-DpjktO6M.js": {
-  "last_url": "https://new-teach.classdojo.com/assets/index-DpjktO6M.js",
-  "sha256": "2f1ec2d3a8e1ce09d52e",
-  "routes": [
-   "/api/abuseFlag",
-   "/api/district/search",
-   "/api/district/search/{districtId}",
-   "/api/dojo-school/{schoolId}/teacher/{teacherId}/verify",
-   "/api/dojoSchool/{schoolId}/applyToBeMentor",
-   "/api/dojoSchool/{schoolId}/archive-classes",
-   "/api/dojoSchool/{schoolId}/bulk-add-coteacher-to-class",
-   "/api/dojoSchool/{schoolId}/bulk-remove-teachers",
-   "/api/dojoSchool/{schoolId}/nudgeMentorsAndSchoolAdmins",
-   "/api/dojoSchool/{schoolId}/schoolwideCenterTeacher",
-   "/api/dojoSchool/{schoolId}/student",
-   "/api/dojoSchool/{schoolId}/teacher",
-   "/api/dojoSchool/{schoolId}/teacher/{teacherId}",
-   "/api/dojoSchool/{schoolId}/teacher/{teacherId}/verify",
-   "/api/dojoSchool/{schoolId}/transferClass",
-   "/api/oidc/link",
-   "/api/oidc/profile",
-   "/api/parentConnectionRequest",
-   "/api/parentConnectionRequest/{id}",
-   "/api/parentConnectionRequest/{requestId}/accept",
-   "/api/removeReport",
-   "/api/school/parentConnectionRequest",
-   "/api/school/parentConnectionRequest/{requestId}",
-   "/api/school/parentConnectionRequest/{requestId}/accept",
-   "/api/school/{schoolId}/one-to-one/latest",
-   "/api/school/{schoolId}/suggestedTeacherInvites",
-   "/api/school/{schoolId}/suggestedTeacherInvites/{emailAddress}",
-   "/api/schoolLinkInvitation",
-   "/api/schoolLinkInvitation/{code}",
-   "/api/schoolTeacher/school/{schoolId}",
-   "/api/student/{studentId}/addToClasses",
-   "/api/teacher/district-leader-verification-request",
-   "/api/teacher/onboarding/rostered-activation-eligibility/{schoolId}",
-   "/api/teacher/onboarding/school-context/{schoolId}",
-   "/api/teacher/onboarding/signup-entry",
-   "/api/teacher/{teacherId}/preapproval",
-   "/api/user/emailValidation/{email}"
-  ],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:39:47 UTC"
- },
- "https://new-teach.classdojo.com/browsersupportblocker.vZMk9XZP.min.js": {
-  "last_url": "https://new-teach.classdojo.com/browsersupportblocker.vZMk9XZP.min.js",
-  "sha256": "113066c70f8abc25b262",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:39:46 UTC"
- },
- "https://new-toolkit-static.classdojo.com/assets/rolldown-runtime-Bm6mAuDu.js": {
-  "last_url": "https://new-toolkit-static.classdojo.com/assets/rolldown-runtime-Bm6mAuDu.js",
-  "sha256": "09148c163031d56ae932",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:39:46 UTC"
- },
- "https://new-toolkit-static.classdojo.com/assets/core-CEGQ8eL3.js": {
-  "last_url": "https://new-toolkit-static.classdojo.com/assets/core-CEGQ8eL3.js",
-  "sha256": "3b049c3f0b119ee637e1",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:39:46 UTC"
- },
- "https://new-toolkit-static.classdojo.com/assets/index-BLIr2R76.js": {
-  "last_url": "https://new-toolkit-static.classdojo.com/assets/index-BLIr2R76.js",
-  "sha256": "ed9bcd9baff62f47eed4",
-  "routes": [
-   "/api/beyond/quota",
-   "/api/beyond/usage",
-   "/api/dojoClass/{classId}/student",
-   "/api/dojoClass/{classId}/tool",
-   "/api/dojoClass/{classId}/tool/{id}",
-   "/api/session",
-   "/api/userConfig/metadata/{metaDataName}"
-  ],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:39:45 UTC"
- },
- "https://new-toolkit.classdojo.com/assets/rolldown-runtime-Bm6mAuDu.js": {
-  "last_url": "https://new-toolkit.classdojo.com/assets/rolldown-runtime-Bm6mAuDu.js",
-  "sha256": "09148c163031d56ae932",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:39:44 UTC"
- },
- "https://new-toolkit.classdojo.com/assets/core-CEGQ8eL3.js": {
-  "last_url": "https://new-toolkit.classdojo.com/assets/core-CEGQ8eL3.js",
-  "sha256": "3b049c3f0b119ee637e1",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:39:44 UTC"
- },
- "https://new-toolkit.classdojo.com/assets/index-BLIr2R76.js": {
-  "last_url": "https://new-toolkit.classdojo.com/assets/index-BLIr2R76.js",
-  "sha256": "ac708b0cc4a1c60f9fa9",
-  "routes": [
-   "/api/beyond/quota",
-   "/api/beyond/usage",
-   "/api/dojoClass/{classId}/student",
-   "/api/dojoClass/{classId}/tool",
-   "/api/dojoClass/{classId}/tool/{id}",
-   "/api/session",
-   "/api/userConfig/metadata/{metaDataName}"
-  ],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:39:43 UTC"
- },
- "https://toolkit.classdojo.com/assets/rolldown-runtime-Bm6mAuDu.js": {
-  "last_url": "https://toolkit.classdojo.com/assets/rolldown-runtime-Bm6mAuDu.js",
-  "sha256": "09148c163031d56ae932",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:39:42 UTC"
- },
- "https://toolkit.classdojo.com/assets/core-CEGQ8eL3.js": {
-  "last_url": "https://toolkit.classdojo.com/assets/core-CEGQ8eL3.js",
-  "sha256": "3b049c3f0b119ee637e1",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:39:42 UTC"
- },
- "https://toolkit.classdojo.com/assets/index-BLIr2R76.js": {
-  "last_url": "https://toolkit.classdojo.com/assets/index-BLIr2R76.js",
-  "sha256": "6a90ab38a6c706ff3df9",
-  "routes": [
-   "/api/beyond/quota",
-   "/api/beyond/usage",
-   "/api/dojoClass/{classId}/student",
-   "/api/dojoClass/{classId}/tool",
-   "/api/dojoClass/{classId}/tool/{id}",
-   "/api/session",
-   "/api/userConfig/metadata/{metaDataName}"
-  ],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:39:41 UTC"
- },
- "https://new-student-static.classdojo.com/assets/web-push-BmLDTb0z.js": {
-  "last_url": "https://new-student-static.classdojo.com/assets/web-push-BmLDTb0z.js",
-  "sha256": "4b29cb4214fdce0ccee8",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:39:40 UTC"
- },
- "https://new-student-static.classdojo.com/assets/timezoneContext-DjQrRPYG.js": {
-  "last_url": "https://new-student-static.classdojo.com/assets/timezoneContext-DjQrRPYG.js",
-  "sha256": "d3438152a055bff79d0e",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:39:40 UTC"
- },
- "https://new-student-static.classdojo.com/assets/toInteger-BXnW-KqC.js": {
-  "last_url": "https://new-student-static.classdojo.com/assets/toInteger-BXnW-KqC.js",
-  "sha256": "8d7e508ec6f5a54b315b",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:39:40 UTC"
- },
- "https://new-student-static.classdojo.com/assets/classPrivateFieldGet2-Br5jEJCI.js": {
-  "last_url": "https://new-student-static.classdojo.com/assets/classPrivateFieldGet2-Br5jEJCI.js",
-  "sha256": "5d73396592c5c854c8f1",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:39:40 UTC"
- },
- "https://new-student-static.classdojo.com/assets/root-DWdjR3B5.js": {
-  "last_url": "https://new-student-static.classdojo.com/assets/root-DWdjR3B5.js",
-  "sha256": "9f165ee390f7f0f99e97",
-  "routes": [
-   "/api/award",
-   "/api/class-entry-code/:code/redeem",
-   "/api/class-entry-code/{code}",
-   "/api/classStudentByToken",
-   "/api/dojoSchool/{id}",
-   "/api/elevated-student-invitation/check",
-   "/api/oidc/elevated-student",
-   "/api/oidc/elevated-student/elevate",
-   "/api/oidc/elevated-student/invitation-details",
-   "/api/oidc/mobile/{slug}/verification_url",
-   "/api/oidc/profile",
-   "/api/oidc/student-session",
-   "/api/push/{pushId}/ack",
-   "/api/pushRegistration",
-   "/api/session",
-   "/api/sessionEntityDelete",
-   "/api/sessionToken/current",
-   "/api/student-user/{pstudentId}/notification-settings",
-   "/api/student-user/{pstudentId}/notification-settings/{category}",
-   "/api/studentGoogleLoginUrl",
-   "/api/studentUser/{id}",
-   "/api/studentUser/{studentUserId}/school-point-balances",
-   "/api/studentUser/{studentUserId}/student"
-  ],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:39:40 UTC",
-  "v28_swept": true
- },
- "https://new-student-static.classdojo.com/assets/DDSOverlaysRadixImport-eCfkrgup.js": {
-  "last_url": "https://new-student-static.classdojo.com/assets/DDSOverlaysRadixImport-eCfkrgup.js",
-  "sha256": "200873732b251247fecc",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:39:40 UTC"
- },
- "https://new-student-static.classdojo.com/assets/DDSIconButton-9mMK5GUG.js": {
-  "last_url": "https://new-student-static.classdojo.com/assets/DDSIconButton-9mMK5GUG.js",
-  "sha256": "7a67e1ddb29df5b07937",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:39:40 UTC"
- },
- "https://new-student-static.classdojo.com/assets/triggerBridge--N_4Oo3-.js": {
-  "last_url": "https://new-student-static.classdojo.com/assets/triggerBridge--N_4Oo3-.js",
-  "sha256": "88ceb36dda1b0fce51c4",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:39:40 UTC"
- },
- "https://new-student-static.classdojo.com/assets/DDSIconButton.module-C-PFBSLi.js": {
-  "last_url": "https://new-student-static.classdojo.com/assets/DDSIconButton.module-C-PFBSLi.js",
-  "sha256": "0089e07008eae87db53f",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:39:40 UTC"
- },
- "https://new-student-static.classdojo.com/assets/toDate-DB15PC0z.js": {
-  "last_url": "https://new-student-static.classdojo.com/assets/toDate-DB15PC0z.js",
-  "sha256": "8092b5179255c89d3a00",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:39:40 UTC"
- },
- "https://new-student-static.classdojo.com/assets/subDays-0tDV86qO.js": {
-  "last_url": "https://new-student-static.classdojo.com/assets/subDays-0tDV86qO.js",
-  "sha256": "e0f258332e1ad5698fc2",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:39:40 UTC"
- },
- "https://new-student-static.classdojo.com/assets/dist-CO4yeQnV.js": {
-  "last_url": "https://new-student-static.classdojo.com/assets/dist-CO4yeQnV.js",
-  "sha256": "c841761072f638284261",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:39:40 UTC"
- },
- "https://new-student-static.classdojo.com/assets/core-CI0Q_vNE.js": {
-  "last_url": "https://new-student-static.classdojo.com/assets/core-CI0Q_vNE.js",
-  "sha256": "38ae8f20e85749b7d5b5",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:39:39 UTC"
- },
- "https://new-student-static.classdojo.com/assets/env-C-hCoTnT.js": {
-  "last_url": "https://new-student-static.classdojo.com/assets/env-C-hCoTnT.js",
-  "sha256": "bb28596156ad74999893",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:39:39 UTC"
- },
- "https://new-student-static.classdojo.com/assets/QueryClientProvider-dQjgLdPq.js": {
-  "last_url": "https://new-student-static.classdojo.com/assets/QueryClientProvider-dQjgLdPq.js",
-  "sha256": "cf520b5b99302dc3b95e",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:39:39 UTC"
- },
- "https://new-student-static.classdojo.com/assets/nessie-BZDZHs38.js": {
-  "last_url": "https://new-student-static.classdojo.com/assets/nessie-BZDZHs38.js",
-  "sha256": "42d71ca8009173943331",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:39:39 UTC"
- },
- "https://new-student-static.classdojo.com/assets/file-upload-DYiBWS0R.js": {
-  "last_url": "https://new-student-static.classdojo.com/assets/file-upload-DYiBWS0R.js",
-  "sha256": "65a7fe1068f49e198ce5",
-  "routes": [
-   "/api/uploadFileURL/v2"
-  ],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:39:39 UTC"
- },
- "https://new-student-static.classdojo.com/assets/src-C94D8uzA.js": {
-  "last_url": "https://new-student-static.classdojo.com/assets/src-C94D8uzA.js",
-  "sha256": "834ee128d9a0d2471fb9",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:39:39 UTC"
- },
- "https://new-student-static.classdojo.com/assets/src-ygJxABeM.js": {
-  "last_url": "https://new-student-static.classdojo.com/assets/src-ygJxABeM.js",
-  "sha256": "eb64e686af81d37346c6",
-  "routes": [
-   "/api/featureSwitch/v2",
-   "/api/featureSwitch/v3"
-  ],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:39:39 UTC"
- },
- "https://new-student-static.classdojo.com/assets/session-language-store-CXTDCZ1v.js": {
-  "last_url": "https://new-student-static.classdojo.com/assets/session-language-store-CXTDCZ1v.js",
-  "sha256": "37c4fbb426b5d2356e0c",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:39:39 UTC"
- },
- "https://new-student-static.classdojo.com/assets/DDSButton-CYPqwcOR.js": {
-  "last_url": "https://new-student-static.classdojo.com/assets/DDSButton-CYPqwcOR.js",
-  "sha256": "d761b09bd8b049e2d25a",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:39:39 UTC"
- },
- "https://new-student-static.classdojo.com/assets/DDSHeadlineText-BCeRjDO0.js": {
-  "last_url": "https://new-student-static.classdojo.com/assets/DDSHeadlineText-BCeRjDO0.js",
-  "sha256": "9f2ee738557f5462e784",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:39:39 UTC"
- },
- "https://new-student-static.classdojo.com/assets/DDSBodyText.module-oGAlvP6i.js": {
-  "last_url": "https://new-student-static.classdojo.com/assets/DDSBodyText.module-oGAlvP6i.js",
-  "sha256": "fe1b5e2edec98787394b",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:39:39 UTC"
- },
- "https://new-student-static.classdojo.com/assets/DDSBodyText-BZVrXOOw.js": {
-  "last_url": "https://new-student-static.classdojo.com/assets/DDSBodyText-BZVrXOOw.js",
-  "sha256": "9dac05538d78ddfcee68",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:39:39 UTC"
- },
- "https://new-student-static.classdojo.com/assets/DDSLabelText.module-ULxynBEf.js": {
-  "last_url": "https://new-student-static.classdojo.com/assets/DDSLabelText.module-ULxynBEf.js",
-  "sha256": "ac5ef9e745e3136451f1",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:39:39 UTC"
- },
- "https://new-student-static.classdojo.com/assets/pendingSurfaceUtils-BnQmIyPh.js": {
-  "last_url": "https://new-student-static.classdojo.com/assets/pendingSurfaceUtils-BnQmIyPh.js",
-  "sha256": "fc63320e5f7cedc5fabf",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:39:39 UTC"
- },
- "https://new-student.classdojo.com/assets/root-DWdjR3B5.js": {
-  "last_url": "https://new-student.classdojo.com/assets/root-DWdjR3B5.js",
-  "sha256": "9f165ee390f7f0f99e97",
-  "routes": [
-   "/api/award",
-   "/api/class-entry-code/:code/redeem",
-   "/api/class-entry-code/{code}",
-   "/api/classStudentByToken",
-   "/api/dojoSchool/{id}",
-   "/api/elevated-student-invitation/check",
-   "/api/oidc/elevated-student",
-   "/api/oidc/elevated-student/elevate",
-   "/api/oidc/elevated-student/invitation-details",
-   "/api/oidc/mobile/{slug}/verification_url",
-   "/api/oidc/profile",
-   "/api/oidc/student-session",
-   "/api/push/{pushId}/ack",
-   "/api/pushRegistration",
-   "/api/session",
-   "/api/sessionEntityDelete",
-   "/api/sessionToken/current",
-   "/api/student-user/{pstudentId}/notification-settings",
-   "/api/student-user/{pstudentId}/notification-settings/{category}",
-   "/api/studentGoogleLoginUrl",
-   "/api/studentUser/{id}",
-   "/api/studentUser/{studentUserId}/school-point-balances",
-   "/api/studentUser/{studentUserId}/student"
-  ],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:39:38 UTC",
-  "v28_swept": true
- },
- "https://new-student.classdojo.com/assets/web-push-BmLDTb0z.js": {
-  "last_url": "https://new-student.classdojo.com/assets/web-push-BmLDTb0z.js",
-  "sha256": "4b29cb4214fdce0ccee8",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:39:38 UTC"
- },
- "https://new-student.classdojo.com/assets/classPrivateFieldGet2-Br5jEJCI.js": {
-  "last_url": "https://new-student.classdojo.com/assets/classPrivateFieldGet2-Br5jEJCI.js",
-  "sha256": "5d73396592c5c854c8f1",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:39:38 UTC"
- },
- "https://new-student.classdojo.com/assets/dist-CO4yeQnV.js": {
-  "last_url": "https://new-student.classdojo.com/assets/dist-CO4yeQnV.js",
-  "sha256": "c841761072f638284261",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:39:38 UTC"
- },
- "https://new-student-static.classdojo.com/browsersupportblocker.vZMk9XZP.min.js": {
-  "last_url": "https://new-student-static.classdojo.com/browsersupportblocker.vZMk9XZP.min.js",
-  "sha256": "113066c70f8abc25b262",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:39:38 UTC"
- },
- "https://new-student-static.classdojo.com/assets/rolldown-runtime-sPqB55HK.js": {
-  "last_url": "https://new-student-static.classdojo.com/assets/rolldown-runtime-sPqB55HK.js",
-  "sha256": "00108f85fb5772e32e60",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:39:38 UTC"
- },
- "https://new-student.classdojo.com/assets/DDSIconButton-9mMK5GUG.js": {
-  "last_url": "https://new-student.classdojo.com/assets/DDSIconButton-9mMK5GUG.js",
-  "sha256": "7a67e1ddb29df5b07937",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:39:37 UTC"
- },
- "https://new-student.classdojo.com/assets/toDate-DB15PC0z.js": {
-  "last_url": "https://new-student.classdojo.com/assets/toDate-DB15PC0z.js",
-  "sha256": "8092b5179255c89d3a00",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:39:37 UTC"
- },
- "https://new-student.classdojo.com/assets/timezoneContext-DjQrRPYG.js": {
-  "last_url": "https://new-student.classdojo.com/assets/timezoneContext-DjQrRPYG.js",
-  "sha256": "d3438152a055bff79d0e",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:39:37 UTC"
- },
- "https://new-student.classdojo.com/assets/toInteger-BXnW-KqC.js": {
-  "last_url": "https://new-student.classdojo.com/assets/toInteger-BXnW-KqC.js",
-  "sha256": "8d7e508ec6f5a54b315b",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:39:37 UTC"
- },
- "https://new-student.classdojo.com/assets/subDays-0tDV86qO.js": {
-  "last_url": "https://new-student.classdojo.com/assets/subDays-0tDV86qO.js",
-  "sha256": "e0f258332e1ad5698fc2",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:39:37 UTC"
- },
- "https://new-student.classdojo.com/assets/DDSOverlaysRadixImport-eCfkrgup.js": {
-  "last_url": "https://new-student.classdojo.com/assets/DDSOverlaysRadixImport-eCfkrgup.js",
-  "sha256": "200873732b251247fecc",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:39:36 UTC"
- },
- "https://new-student.classdojo.com/assets/pendingSurfaceUtils-BnQmIyPh.js": {
-  "last_url": "https://new-student.classdojo.com/assets/pendingSurfaceUtils-BnQmIyPh.js",
-  "sha256": "fc63320e5f7cedc5fabf",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:39:36 UTC"
- },
- "https://new-student.classdojo.com/assets/triggerBridge--N_4Oo3-.js": {
-  "last_url": "https://new-student.classdojo.com/assets/triggerBridge--N_4Oo3-.js",
-  "sha256": "88ceb36dda1b0fce51c4",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:39:36 UTC"
- },
- "https://new-student.classdojo.com/assets/DDSIconButton.module-C-PFBSLi.js": {
-  "last_url": "https://new-student.classdojo.com/assets/DDSIconButton.module-C-PFBSLi.js",
-  "sha256": "0089e07008eae87db53f",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:39:36 UTC"
- },
- "https://new-student.classdojo.com/assets/DDSBodyText.module-oGAlvP6i.js": {
-  "last_url": "https://new-student.classdojo.com/assets/DDSBodyText.module-oGAlvP6i.js",
-  "sha256": "fe1b5e2edec98787394b",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:39:35 UTC"
- },
- "https://new-student.classdojo.com/assets/DDSBodyText-BZVrXOOw.js": {
-  "last_url": "https://new-student.classdojo.com/assets/DDSBodyText-BZVrXOOw.js",
-  "sha256": "9dac05538d78ddfcee68",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:39:35 UTC"
- },
- "https://new-student.classdojo.com/assets/DDSLabelText.module-ULxynBEf.js": {
-  "last_url": "https://new-student.classdojo.com/assets/DDSLabelText.module-ULxynBEf.js",
-  "sha256": "ac5ef9e745e3136451f1",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:39:35 UTC"
- },
- "https://new-student.classdojo.com/assets/DDSButton-CYPqwcOR.js": {
-  "last_url": "https://new-student.classdojo.com/assets/DDSButton-CYPqwcOR.js",
-  "sha256": "d761b09bd8b049e2d25a",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:39:34 UTC"
- },
- "https://new-student.classdojo.com/assets/DDSHeadlineText-BCeRjDO0.js": {
-  "last_url": "https://new-student.classdojo.com/assets/DDSHeadlineText-BCeRjDO0.js",
-  "sha256": "9f2ee738557f5462e784",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:39:34 UTC"
- },
- "https://new-student.classdojo.com/assets/session-language-store-CXTDCZ1v.js": {
-  "last_url": "https://new-student.classdojo.com/assets/session-language-store-CXTDCZ1v.js",
-  "sha256": "37c4fbb426b5d2356e0c",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:39:33 UTC"
- },
- "https://new-student.classdojo.com/assets/src-ygJxABeM.js": {
-  "last_url": "https://new-student.classdojo.com/assets/src-ygJxABeM.js",
-  "sha256": "eb64e686af81d37346c6",
-  "routes": [
-   "/api/featureSwitch/v2",
-   "/api/featureSwitch/v3"
-  ],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:39:31 UTC"
- },
- "https://new-student.classdojo.com/assets/src-C94D8uzA.js": {
-  "last_url": "https://new-student.classdojo.com/assets/src-C94D8uzA.js",
-  "sha256": "834ee128d9a0d2471fb9",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:39:30 UTC"
- },
- "https://new-student.classdojo.com/assets/file-upload-DYiBWS0R.js": {
-  "last_url": "https://new-student.classdojo.com/assets/file-upload-DYiBWS0R.js",
-  "sha256": "65a7fe1068f49e198ce5",
-  "routes": [
-   "/api/uploadFileURL/v2"
-  ],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:39:29 UTC"
- },
- "https://new-student.classdojo.com/assets/nessie-BZDZHs38.js": {
-  "last_url": "https://new-student.classdojo.com/assets/nessie-BZDZHs38.js",
-  "sha256": "42d71ca8009173943331",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:39:28 UTC"
- },
- "https://new-student.classdojo.com/assets/QueryClientProvider-dQjgLdPq.js": {
-  "last_url": "https://new-student.classdojo.com/assets/QueryClientProvider-dQjgLdPq.js",
-  "sha256": "cf520b5b99302dc3b95e",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:39:27 UTC"
- },
- "https://new-student.classdojo.com/assets/env-C-hCoTnT.js": {
-  "last_url": "https://new-student.classdojo.com/assets/env-C-hCoTnT.js",
-  "sha256": "bb28596156ad74999893",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:39:26 UTC"
- },
- "https://new-student.classdojo.com/browsersupportblocker.vZMk9XZP.min.js": {
-  "last_url": "https://new-student.classdojo.com/browsersupportblocker.vZMk9XZP.min.js",
-  "sha256": "113066c70f8abc25b262",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:39:24 UTC"
- },
- "https://new-student.classdojo.com/assets/rolldown-runtime-sPqB55HK.js": {
-  "last_url": "https://new-student.classdojo.com/assets/rolldown-runtime-sPqB55HK.js",
-  "sha256": "00108f85fb5772e32e60",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:39:24 UTC"
- },
- "https://new-student.classdojo.com/assets/core-CI0Q_vNE.js": {
-  "last_url": "https://new-student.classdojo.com/assets/core-CI0Q_vNE.js",
-  "sha256": "38ae8f20e85749b7d5b5",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:39:24 UTC"
- },
- "https://sparks-app.classdojo.com/assets/ToyIconButton-mCH3fLf-.js": {
-  "last_url": "https://sparks-app.classdojo.com/assets/ToyIconButton-mCH3fLf-.js",
-  "sha256": "bb46431fcbc1415ea722",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:38:46 UTC"
- },
- "https://sparks-app.classdojo.com/assets/ToyButton-CeNTxTkG.js": {
-  "last_url": "https://sparks-app.classdojo.com/assets/ToyButton-CeNTxTkG.js",
-  "sha256": "573685d0eb525d22d5e9",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:38:45 UTC"
- },
- "https://sparks-app.classdojo.com/assets/ShapeComposer-DCpg1-eg.js": {
-  "last_url": "https://sparks-app.classdojo.com/assets/ShapeComposer-DCpg1-eg.js",
-  "sha256": "1d5c271d7ad8a93a9426",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:38:44 UTC"
- },
- "https://sparks-app.classdojo.com/assets/Sticker-iyroKae4.js": {
-  "last_url": "https://sparks-app.classdojo.com/assets/Sticker-iyroKae4.js",
-  "sha256": "58dcca231865ec592616",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:38:44 UTC"
- },
- "https://sparks-app.classdojo.com/assets/PlaySolidSPIcon-x_2q_P3C.js": {
-  "last_url": "https://sparks-app.classdojo.com/assets/PlaySolidSPIcon-x_2q_P3C.js",
-  "sha256": "8a0057f19bd772100bac",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:38:43 UTC"
- },
- "https://sparks-app.classdojo.com/assets/SFX-BNRR8Eh0.js": {
-  "last_url": "https://sparks-app.classdojo.com/assets/SFX-BNRR8Eh0.js",
-  "sha256": "9c91b8dced0f1345abad",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:38:43 UTC"
- },
- "https://sparks-app.classdojo.com/assets/MotionConfigContext-BOkFw8RO.js": {
-  "last_url": "https://sparks-app.classdojo.com/assets/MotionConfigContext-BOkFw8RO.js",
-  "sha256": "92c5bcef0f7b64a09bf8",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:38:42 UTC"
- },
- "https://sparks-app.classdojo.com/assets/LandscapeEnforcerLayout-CHcYjekw.js": {
-  "last_url": "https://sparks-app.classdojo.com/assets/LandscapeEnforcerLayout-CHcYjekw.js",
-  "sha256": "f6a861c7675d42f24f01",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:38:41 UTC"
- },
- "https://sparks-app.classdojo.com/assets/LettersShapes-CnSIbcmu.js": {
-  "last_url": "https://sparks-app.classdojo.com/assets/LettersShapes-CnSIbcmu.js",
-  "sha256": "ced6b64bd2376d510452",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:38:41 UTC"
- },
- "https://sparks-app.classdojo.com/assets/GraphemePhonemeDisplay-CwpDrtf4.js": {
-  "last_url": "https://sparks-app.classdojo.com/assets/GraphemePhonemeDisplay-CwpDrtf4.js",
-  "sha256": "9bbf22cf792bd0edd76e",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:38:40 UTC"
- },
- "https://sparks-app.classdojo.com/assets/InstructionModeContext-Bz9MOZWr.js": {
-  "last_url": "https://sparks-app.classdojo.com/assets/InstructionModeContext-Bz9MOZWr.js",
-  "sha256": "785d3658101f1385171e",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:38:40 UTC"
- },
- "https://sparks-app.classdojo.com/assets/GlobalTestingConfig-DSUrfd8P.js": {
-  "last_url": "https://sparks-app.classdojo.com/assets/GlobalTestingConfig-DSUrfd8P.js",
-  "sha256": "bb2feefdb4a8ac54ae04",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:38:39 UTC"
- },
- "https://sparks-app.classdojo.com/assets/ErrorPageExitAppButton-BynBZNPt.js": {
-  "last_url": "https://sparks-app.classdojo.com/assets/ErrorPageExitAppButton-BynBZNPt.js",
-  "sha256": "f4696b6837f01f94b4d5",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:38:38 UTC"
- },
- "https://sparks-app.classdojo.com/assets/ExitAppButton-DeotbkvU.js": {
-  "last_url": "https://sparks-app.classdojo.com/assets/ExitAppButton-DeotbkvU.js",
-  "sha256": "72165512c0acfd2dc4e4",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:38:38 UTC"
- },
- "https://sparks-app.classdojo.com/assets/CrossSPIcon-BCdQQSob.js": {
-  "last_url": "https://sparks-app.classdojo.com/assets/CrossSPIcon-BCdQQSob.js",
-  "sha256": "6488079e6e035537cd16",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:38:37 UTC"
- },
- "https://sparks-app.classdojo.com/assets/CurrentAudioPlayersRegistry-_04Fq_hg.js": {
-  "last_url": "https://sparks-app.classdojo.com/assets/CurrentAudioPlayersRegistry-_04Fq_hg.js",
-  "sha256": "01489215d276c7463593",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:38:37 UTC"
- },
- "https://sparks-app.classdojo.com/assets/CatchBoundary-Binalfez.js": {
-  "last_url": "https://sparks-app.classdojo.com/assets/CatchBoundary-Binalfez.js",
-  "sha256": "bea3fe2cad920440acdb",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:38:36 UTC"
- },
- "https://sparks-app.classdojo.com/assets/AudioAssetsManager-ObOpZ3_f.js": {
-  "last_url": "https://sparks-app.classdojo.com/assets/AudioAssetsManager-ObOpZ3_f.js",
-  "sha256": "81e77c07b4d4acf5f6cb",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:38:35 UTC"
- },
- "https://sparks-app.classdojo.com/assets/AutoSizedText-DraGNtMQ.js": {
-  "last_url": "https://sparks-app.classdojo.com/assets/AutoSizedText-DraGNtMQ.js",
-  "sha256": "987d9dcf0eee28d542ab",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:38:35 UTC"
- },
- "https://sparks-app.classdojo.com/assets/ArrowLeftSPIcon-DsZz0EQB.js": {
-  "last_url": "https://sparks-app.classdojo.com/assets/ArrowLeftSPIcon-DsZz0EQB.js",
-  "sha256": "312269a4ec9469c14777",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:38:34 UTC"
- },
- "https://sparks-app.classdojo.com/assets/ArrowSvgPrimitive-iW0_R5fz.js": {
-  "last_url": "https://sparks-app.classdojo.com/assets/ArrowSvgPrimitive-iW0_R5fz.js",
-  "sha256": "fb73a0a89b5fdfae9693",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:38:34 UTC"
- },
- "https://sparks-app.classdojo.com/assets/AlertDialog-Dh1NMf28.js": {
-  "last_url": "https://sparks-app.classdojo.com/assets/AlertDialog-Dh1NMf28.js",
-  "sha256": "e08db3b18ba32c719a4e",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:38:33 UTC"
- },
- "https://sparks-app.classdojo.com/assets/AdjustableHeightContainer-BK514AzQ.js": {
-  "last_url": "https://sparks-app.classdojo.com/assets/AdjustableHeightContainer-BK514AzQ.js",
-  "sha256": "36f9b079382be504c9fa",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:38:32 UTC"
- },
- "https://teach.classdojo.com/assets/isEqualsSameValueZero-CzrI1jdV.js": {
-  "last_url": "https://teach.classdojo.com/assets/isEqualsSameValueZero-CzrI1jdV.js",
-  "sha256": "eee508897e5bf543c44b",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:38:28 UTC"
- },
- "https://teach.classdojo.com/assets/location-DiicokLL.js": {
-  "last_url": "https://teach.classdojo.com/assets/location-DiicokLL.js",
-  "sha256": "ed8bb756ad12b92ad2af",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:38:28 UTC"
- },
- "https://share.classdojo.com/hs/hsstatic/HubspotToolsMenu/static-1.640/js/index.js": {
-  "last_url": "https://share.classdojo.com/hs/hsstatic/HubspotToolsMenu/static-1.640/js/index.js",
-  "sha256": "670ef6db4f8e2233eb56",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:38:28 UTC"
- },
- "https://share.classdojo.com/hs/hsstatic/content-cwv-embed/static-1.1293/embed.js": {
-  "last_url": "https://share.classdojo.com/hs/hsstatic/content-cwv-embed/static-1.1293/embed.js",
-  "sha256": "cb5224674e43d02db003",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:38:28 UTC"
- },
- "https://share.classdojo.com/hs/hsstatic/cos-i18n/static-1.53/bundles/project.js": {
-  "last_url": "https://share.classdojo.com/hs/hsstatic/cos-i18n/static-1.53/bundles/project.js",
-  "sha256": "8da927b6b1240ffca432",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:38:28 UTC"
- },
- "https://share.classdojo.com/hs/scriptloader/243899479.js": {
-  "last_url": "https://share.classdojo.com/hs/scriptloader/243899479.js",
-  "sha256": "5a3e549f9885bf61eefd",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:38:28 UTC"
- },
- "https://teach.classdojo.com/assets/index-uMrHrgEn.js": {
-  "last_url": "https://teach.classdojo.com/assets/index-uMrHrgEn.js",
-  "sha256": "c56ad50c10c73ac58715",
-  "routes": [
-   "/api/abuseFlag",
-   "/api/district/search",
-   "/api/district/search/{districtId}",
-   "/api/dojo-school/{schoolId}/teacher/{teacherId}/verify",
-   "/api/dojoSchool/{schoolId}/applyToBeMentor",
-   "/api/dojoSchool/{schoolId}/archive-classes",
-   "/api/dojoSchool/{schoolId}/bulk-add-coteacher-to-class",
-   "/api/dojoSchool/{schoolId}/bulk-remove-teachers",
-   "/api/dojoSchool/{schoolId}/nudgeMentorsAndSchoolAdmins",
-   "/api/dojoSchool/{schoolId}/schoolwideCenterTeacher",
-   "/api/dojoSchool/{schoolId}/student",
-   "/api/dojoSchool/{schoolId}/teacher",
-   "/api/dojoSchool/{schoolId}/teacher/{teacherId}",
-   "/api/dojoSchool/{schoolId}/teacher/{teacherId}/verify",
-   "/api/dojoSchool/{schoolId}/transferClass",
-   "/api/oidc/link",
-   "/api/oidc/profile",
-   "/api/parentConnectionRequest",
-   "/api/parentConnectionRequest/{id}",
-   "/api/parentConnectionRequest/{requestId}/accept",
-   "/api/removeReport",
-   "/api/school/parentConnectionRequest",
-   "/api/school/parentConnectionRequest/{requestId}",
-   "/api/school/parentConnectionRequest/{requestId}/accept",
-   "/api/school/{schoolId}/one-to-one/latest",
-   "/api/school/{schoolId}/suggestedTeacherInvites",
-   "/api/school/{schoolId}/suggestedTeacherInvites/{emailAddress}",
-   "/api/schoolLinkInvitation",
-   "/api/schoolLinkInvitation/{code}",
-   "/api/schoolTeacher/school/{schoolId}",
-   "/api/student/{studentId}/addToClasses",
-   "/api/teacher/district-leader-verification-request",
-   "/api/teacher/onboarding/rostered-activation-eligibility/{schoolId}",
-   "/api/teacher/onboarding/school-context/{schoolId}",
-   "/api/teacher/onboarding/signup-entry",
-   "/api/teacher/{teacherId}/preapproval",
-   "/api/user/emailValidation/{email}"
-  ],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:38:27 UTC",
-  "v28_swept": true
- },
- "https://teach.classdojo.com/assets/isBuffer-BpXK0Vkp.js": {
-  "last_url": "https://teach.classdojo.com/assets/isBuffer-BpXK0Vkp.js",
-  "sha256": "87dcd64174904760b1b6",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:38:27 UTC"
- },
- "https://teach.classdojo.com/assets/isEqual-CXpbN1A-.js": {
-  "last_url": "https://teach.classdojo.com/assets/isEqual-CXpbN1A-.js",
-  "sha256": "43ec82c3176c6747ec41",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:38:27 UTC"
- },
- "https://teach.classdojo.com/assets/core-xC4-kdmd.js": {
-  "last_url": "https://teach.classdojo.com/assets/core-xC4-kdmd.js",
-  "sha256": "90c9d0bc4839daebecbb",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:38:26 UTC"
- },
- "https://teach.classdojo.com/assets/featureSwitchSource-BwWiUZLO.js": {
-  "last_url": "https://teach.classdojo.com/assets/featureSwitchSource-BwWiUZLO.js",
-  "sha256": "8b2d66a5fb638b699a8a",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:38:26 UTC"
- },
- "https://teach.classdojo.com/assets/fetchers-DBQH5Z3m.js": {
-  "last_url": "https://teach.classdojo.com/assets/fetchers-DBQH5Z3m.js",
-  "sha256": "02af988bfb31e6e9a868",
-  "routes": [
-   "/api/dojoClass/{classId}/behavior",
-   "/api/dojoClass/{classId}/behavior/{id}",
-   "/api/dojoClass/{classId}/needs-work-behaviors",
-   "/api/dojoSchool/{schoolId}/award/{awardId}",
-   "/api/dojoSchool/{schoolId}/behaviors",
-   "/api/dojoSchool/{schoolId}/needs-work-behaviors",
-   "/api/dojoSchool/{schoolId}/point",
-   "/api/dojoSchool/{schoolId}/pointNotify",
-   "/api/dojoSchool/{schoolId}/pointsDashboard",
-   "/api/dojoSchool/{schoolId}/report/behavior",
-   "/api/dojoSchool/{schoolId}/report/class",
-   "/api/dojoSchool/{schoolId}/report/house",
-   "/api/dojoSchool/{schoolId}/report/student",
-   "/api/importBehaviors",
-   "/api/school/{schoolId}/points/balances",
-   "/api/school/{schoolId}/redeemAward",
-   "/api/school/{schoolId}/school-house",
-   "/api/school/{schoolId}/school-house-assignment",
-   "/api/school/{schoolId}/school-house-assignment/bulk-upload",
-   "/api/school/{schoolId}/school-house-assignment/bulk-upload/template",
-   "/api/school/{schoolId}/school-house-assignment/bulk-upload/template/{jobId}",
-   "/api/school/{schoolId}/school-house-assignment/bulk-upload/{jobId}",
-   "/api/school/{schoolId}/school-house-assignment/bulk-upload/{jobId}/apply",
-   "/api/school/{schoolId}/school-house-assignment/bulk-upload/{jobId}/results",
-   "/api/school/{schoolId}/school-house/{schoolHouseId}",
-   "/api/school/{schoolId}/student-schoolwide-balance/reset"
-  ],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:38:26 UTC",
-  "v28_swept": true
- },
- "https://teach.classdojo.com/assets/comparison-BMLsAWbp.js": {
-  "last_url": "https://teach.classdojo.com/assets/comparison-BMLsAWbp.js",
-  "sha256": "5ebd5ad2a783313acf6d",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:38:25 UTC"
- },
- "https://teach.classdojo.com/assets/constants-BIqX12FA.js": {
-  "last_url": "https://teach.classdojo.com/assets/constants-BIqX12FA.js",
-  "sha256": "7a4553d63578dd32b3a3",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:38:25 UTC"
- },
- "https://teach.classdojo.com/assets/badge-states-DtcAMgaV.js": {
-  "last_url": "https://teach.classdojo.com/assets/badge-states-DtcAMgaV.js",
-  "sha256": "2174f1e939e2ab64087a",
-  "routes": [
-   "/api/attendance",
-   "/api/award",
-   "/api/comment",
-   "/api/comment/{id}",
-   "/api/commentBatch",
-   "/api/dojo-class/{classId}/archived-student",
-   "/api/dojoClass/{classId}/award/{awardId}/commentBatch",
-   "/api/dojoClass/{classId}/award/{awardId}/student/{studentId}",
-   "/api/dojoClass/{classId}/onboarding-checklist",
-   "/api/dojoClass/{classId}/sidekick-insights",
-   "/api/dojoClass/{classId}/sidekick-insights/{jobKey}",
-   "/api/dojoClass/{classId}/student",
-   "/api/dojoClass/{classId}/student-messaging-consent-recipient-status",
-   "/api/dojoClass/{classId}/student/{studentId}/pointRedemption/{redemptionId}",
-   "/api/dojoSchool/{schoolId}/award/{awardId}/student/{studentId}",
-   "/api/elevated-student-invitation",
-   "/api/elevated-student-invitation/bulk",
-   "/api/marketplace/block/{personProfileId}",
-   "/api/marketplace/message-thread",
-   "/api/marketplace/message-thread/{messageThreadId}",
-   "/api/marketplace/message-thread/{messageThreadId}/archive",
-   "/api/marketplace/message-thread/{messageThreadId}/mark-unread",
-   "/api/marketplace/message-thread/{messageThreadId}/markReadOffset",
-   "/api/marketplace/message-thread/{messageThreadId}/message",
-   "/api/marketplace/message-thread/{messageThreadId}/message/{messageId}",
-   "/api/marketplace/message-thread/{messageThreadId}/message/{messageId}/reaction",
-   "/api/marketplace/message-thread/{messageThreadId}/settings",
-   "/api/marketplace/message-threads",
-   "/api/message-thread/{messageThreadId}",
-   "/api/message-thread/{messageThreadId}/message",
-   "/api/message-thread/{messageThreadId}/message/scheduled",
-   "/api/message-thread/{messageThreadId}/message/v2",
-   "/api/parent/{parentId}/message-thread/archived",
-   "/api/parent/{parentId}/message-thread/page",
-   "/api/reportsPDF",
-   "/api/school/{schoolId}/teacher/{teacherId}/message-thread",
-   "/api/school/{schoolId}/teacher/{teacherId}/message-thread/archived",
-   "/api/student-messaging-connection-summary",
-   "/api/student-messaging-invitation",
-   "/api/student-messaging-invitation/all-classes",
-   "/api/student-messaging-invitation/bulk",
-   "/api/student-user/{pstudentId}/message-thread",
-   "/api/student-user/{pstudentId}/message-thread/archived",
-   "/api/teacher-student-messaging-attestation",
-   "/api/teacher-student-messaging-attestation/all-classes",
-   "/api/teacher-student-messaging-attestation/{classId}",
-   "/api/teacher/{teacherId}/class/{classId}/message-thread",
-   "/api/teacher/{teacherId}/class/{classId}/message-thread/archived",
-   "/api/teacherPointRedemptionReport"
-  ],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:38:24 UTC",
-  "v28_swept": true
- },
- "https://teach.classdojo.com/assets/classroom-fetcher-CbA_88pe.js": {
-  "last_url": "https://teach.classdojo.com/assets/classroom-fetcher-CbA_88pe.js",
-  "sha256": "a2339260c2b1f78484fb",
-  "routes": [
-   "/api/dojoClass/{id}"
-  ],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:38:24 UTC",
-  "v28_swept": true
- },
- "https://teach.classdojo.com/assets/compact-BVd9n7xS.js": {
-  "last_url": "https://teach.classdojo.com/assets/compact-BVd9n7xS.js",
-  "sha256": "69cb6834733022e4a3fa",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:38:24 UTC"
- },
- "https://teach.classdojo.com/assets/PendingSurface-BkNjjENA.js": {
-  "last_url": "https://teach.classdojo.com/assets/PendingSurface-BkNjjENA.js",
-  "sha256": "3301e0f65ac49cb03f8f",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:38:23 UTC"
- },
- "https://teach.classdojo.com/assets/_fetchers-Dp_CUn2-.js": {
-  "last_url": "https://teach.classdojo.com/assets/_fetchers-Dp_CUn2-.js",
-  "sha256": "bfdfbca94e923dd592f0",
-  "routes": [
-   "/api/district/{districtId}/teacher/{teacherId}/bulletin-message",
-   "/api/message-thread/{messageThreadId}",
-   "/api/message-thread/{messageThreadId}/archive",
-   "/api/message-thread/{messageThreadId}/participants/self",
-   "/api/school/{schoolId}/teacher/{teacherId}/audience",
-   "/api/school/{schoolId}/teacher/{teacherId}/message-thread",
-   "/api/school/{schoolId}/teacher/{teacherId}/message-thread/archived"
-  ],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:38:23 UTC",
-  "v28_swept": true
- },
- "https://teach.classdojo.com/assets/addMonths-BBWueQUX.js": {
-  "last_url": "https://teach.classdojo.com/assets/addMonths-BBWueQUX.js",
-  "sha256": "85a59e8019cdeee355ac",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:38:23 UTC"
- },
- "https://teach.classdojo.com/assets/auth-iMKFu3Cs.js": {
-  "last_url": "https://teach.classdojo.com/assets/auth-iMKFu3Cs.js",
-  "sha256": "be7372088af17fcd29e2",
-  "routes": [
-   "/api/archived-classes",
-   "/api/archived-classes/count",
-   "/api/classWhereNotVerifiedInSchool",
-   "/api/demo-classes",
-   "/api/dojo-school/{schoolId}/parent-count",
-   "/api/dojoClass",
-   "/api/dojoSchool",
-   "/api/dojoSchool/{id}",
-   "/api/dojoSchool/{schoolId}/all-classes",
-   "/api/dojoSchool/{schoolId}/archived-classes",
-   "/api/dojoSchool/{schoolId}/class-invites",
-   "/api/dojoSchool/{schoolId}/class/v2",
-   "/api/dojoSchool/{schoolId}/directory/student",
-   "/api/dojoSchool/{schoolId}/domain-usage",
-   "/api/dojoSchool/{schoolId}/highSchoolMode",
-   "/api/dojoSchool/{schoolId}/info",
-   "/api/dojoSchool/{schoolId}/link-student",
-   "/api/dojoSchool/{schoolId}/message-settings",
-   "/api/dojoSchool/{schoolId}/my-classes",
-   "/api/dojoSchool/{schoolId}/other-classes",
-   "/api/dojoSchool/{schoolId}/other-classes/count",
-   "/api/dojoSchool/{schoolId}/person",
-   "/api/dojoSchool/{schoolId}/phone-eligibility",
-   "/api/dojoSchool/{schoolId}/school-admin-explainer",
-   "/api/dojoSchool/{schoolId}/school-settings",
-   "/api/dojoSchool/{schoolId}/settings",
-   "/api/dojoSchool/{schoolId}/student",
-   "/api/dojoSchool/{schoolId}/student-matching-dismissal",
-   "/api/dojoSchool/{schoolId}/student/{studentId}",
-   "/api/dojoSchool/{schoolId}/student/{studentId}/hide",
-   "/api/dojoSchool/{schoolId}/studentBatch",
-   "/api/dojoSchool/{schoolId}/studentList",
-   "/api/dojoSchool/{schoolId}/unreadNotificationCounts",
-   "/api/needsDataTransferConsent",
-   "/api/oidc/link_login",
-   "/api/oidc/teacher",
-   "/api/oneTimeCode",
-   "/api/passwordReset",
-   "/api/personal-class-invites",
-   "/api/personal-classes",
-   "/api/school/{schoolId}/bulk-student-list",
-   "/api/school/{schoolId}/bulk-student-upload",
-   "/api/school/{schoolId}/student/{studentId}",
-   "/api/school/{schoolId}/teacher/{teacherId}/unreads",
-   "/api/schoolTeacher/schools",
-   "/api/sendEmailVerification",
-   "/api/sendEmailVerificationCode",
-   "/api/session",
-   "/api/studentsForTeacher",
-   "/api/teacher",
-   "/api/teacher/capabilities",
-   "/api/teacher/contact-info",
-   "/api/teacher/me",
-   "/api/teacher/sms-verification-confirm",
-   "/api/teacher/sms-verification-request",
-   "/api/teacher/unreads",
-   "/api/teacher/verification-info",
-   "/api/teacher/{id}",
-   "/api/teacher/{teacherId}/email-notification-settings",
-   "/api/teacher/{teacherId}/email-notification-settings/{category}",
-   "/api/teacher/{teacherId}/email-tracking",
-   "/api/teacher/{teacherId}/mailInteraction",
-   "/api/teacher/{teacherId}/messaging/email-notification-status",
-   "/api/teacher/{teacherId}/schoolVerificationRequest"
-  ],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:38:23 UTC",
-  "v28_swept": true
- },
- "https://teach.classdojo.com/assets/DDSScrollLayout-DGPUUGd_.js": {
-  "last_url": "https://teach.classdojo.com/assets/DDSScrollLayout-DGPUUGd_.js",
-  "sha256": "6b8cc21410bb2d5378e0",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:38:22 UTC"
- },
- "https://teach.classdojo.com/assets/DDSToast-DNF695Az.js": {
-  "last_url": "https://teach.classdojo.com/assets/DDSToast-DNF695Az.js",
-  "sha256": "552af12475992151f0f3",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:38:22 UTC"
- },
- "https://teach.classdojo.com/assets/DDSTooltip-BKDzaF-d.js": {
-  "last_url": "https://teach.classdojo.com/assets/DDSTooltip-BKDzaF-d.js",
-  "sha256": "0afd9a02e647a4e07ef0",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:38:22 UTC"
- },
- "https://teach.classdojo.com/assets/DDSIconButton-Bzrop9Bh.js": {
-  "last_url": "https://teach.classdojo.com/assets/DDSIconButton-Bzrop9Bh.js",
-  "sha256": "120c98f1e9ba87abff51",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:38:21 UTC"
- },
- "https://teach.classdojo.com/assets/DDSIconButton.module-BYHeWuHE.js": {
-  "last_url": "https://teach.classdojo.com/assets/DDSIconButton.module-BYHeWuHE.js",
-  "sha256": "efb3dca82196b2abb6e8",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:38:21 UTC"
- },
- "https://teach.classdojo.com/assets/DDSLabelText.module-C6bdTCxQ.js": {
-  "last_url": "https://teach.classdojo.com/assets/DDSLabelText.module-C6bdTCxQ.js",
-  "sha256": "4ca1769af78a7c3100af",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:38:21 UTC"
- },
- "https://teach.classdojo.com/assets/DDSOverlaysRadixImport-BWTLQmCK.js": {
-  "last_url": "https://teach.classdojo.com/assets/DDSOverlaysRadixImport-BWTLQmCK.js",
-  "sha256": "53eeeb0039d7f3611e5b",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:38:21 UTC"
- },
- "https://teach.classdojo.com/assets/DDSButton-CdOCC7SB.js": {
-  "last_url": "https://teach.classdojo.com/assets/DDSButton-CdOCC7SB.js",
-  "sha256": "8af39854d1ab138a6929",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:38:20 UTC"
- },
- "https://teach.classdojo.com/assets/DDSDialog-VN0rPJNg.js": {
-  "last_url": "https://teach.classdojo.com/assets/DDSDialog-VN0rPJNg.js",
-  "sha256": "7d48320b1a162dc820d7",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:38:20 UTC"
- },
- "https://teach.classdojo.com/assets/DDSHeadlineText-CksjmbJB.js": {
-  "last_url": "https://teach.classdojo.com/assets/DDSHeadlineText-CksjmbJB.js",
-  "sha256": "d3039c57ed202f617b7a",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:38:20 UTC"
- },
- "https://home.classdojo.com/assets/triggerBridge-V2B0KLxM.js": {
-  "last_url": "https://home.classdojo.com/assets/triggerBridge-V2B0KLxM.js",
-  "sha256": "ba3ad548584bd854af1b",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:38:19 UTC"
- },
- "https://home.classdojo.com/browsersupportblocker.vZMk9XZP.min.js": {
-  "last_url": "https://home.classdojo.com/browsersupportblocker.vZMk9XZP.min.js",
-  "sha256": "113066c70f8abc25b262",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:38:19 UTC"
- },
- "https://teach.classdojo.com/assets/DDSBodyText-7YMEqLmK.js": {
-  "last_url": "https://teach.classdojo.com/assets/DDSBodyText-7YMEqLmK.js",
-  "sha256": "8cae1cb6dd26f256195c",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:38:19 UTC"
- },
- "https://teach.classdojo.com/assets/DDSBodyText.constants-Bej7GJD2.js": {
-  "last_url": "https://teach.classdojo.com/assets/DDSBodyText.constants-Bej7GJD2.js",
-  "sha256": "bcc119521d0ad2605b5d",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:38:19 UTC"
- },
- "https://teach.classdojo.com/assets/DDSBodyText.module-C3Q5PGQm.js": {
-  "last_url": "https://teach.classdojo.com/assets/DDSBodyText.module-C3Q5PGQm.js",
-  "sha256": "220ba286ecf6d5b76efd",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:38:19 UTC"
- },
- "https://home.classdojo.com/assets/src-CsJ35FQ5.js": {
-  "last_url": "https://home.classdojo.com/assets/src-CsJ35FQ5.js",
-  "sha256": "43c5f0762f41a135742f",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:38:18 UTC"
- },
- "https://home.classdojo.com/assets/src-T3tXoakH.js": {
-  "last_url": "https://home.classdojo.com/assets/src-T3tXoakH.js",
-  "sha256": "119d6bdc78eb2013a37a",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:38:18 UTC"
- },
- "https://home.classdojo.com/assets/toDate-BEKALuz6.js": {
-  "last_url": "https://home.classdojo.com/assets/toDate-BEKALuz6.js",
-  "sha256": "b1d9668dbbc77752147f",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:38:18 UTC"
- },
- "https://home.classdojo.com/assets/toInteger-BXnW-KqC.js": {
-  "last_url": "https://home.classdojo.com/assets/toInteger-BXnW-KqC.js",
-  "sha256": "8d7e508ec6f5a54b315b",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:38:18 UTC"
- },
- "https://home.classdojo.com/assets/nessie-BVZhTJOn.js": {
-  "last_url": "https://home.classdojo.com/assets/nessie-BVZhTJOn.js",
-  "sha256": "c3e2aef857dfcc23f716",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:38:17 UTC"
- },
- "https://home.classdojo.com/assets/pendingSurfaceUtils-FfrrdfKd.js": {
-  "last_url": "https://home.classdojo.com/assets/pendingSurfaceUtils-FfrrdfKd.js",
-  "sha256": "bdce05588e2f73f338f5",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:38:17 UTC"
- },
- "https://home.classdojo.com/assets/rolldown-runtime-Bm6mAuDu.js": {
-  "last_url": "https://home.classdojo.com/assets/rolldown-runtime-Bm6mAuDu.js",
-  "sha256": "09148c163031d56ae932",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:38:17 UTC"
- },
- "https://home.classdojo.com/assets/signup-CPdQK9w4.js": {
-  "last_url": "https://home.classdojo.com/assets/signup-CPdQK9w4.js",
-  "sha256": "058e1fa2cb0e69e07a28",
-  "routes": [
-   "/api/needsDataTransferConsent",
-   "/api/parent",
-   "/api/parentRequestPassword",
-   "/api/user/emailValidation/{email}"
-  ],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:38:17 UTC",
-  "v28_swept": true
- },
- "https://home.classdojo.com/assets/index-CN_VSi_Z.js": {
-  "last_url": "https://home.classdojo.com/assets/index-CN_VSi_Z.js",
-  "sha256": "5d16bf5f7c970ac2d89f",
-  "routes": [
-   "/api/featureSwitch/v2",
-   "/api/featureSwitch/v3",
-   "/api/home-consent-session",
-   "/api/invitation/{identifier}",
-   "/api/oneTimeCode",
-   "/api/parent/me",
-   "/api/parent/{parentId}/home-consent",
-   "/api/parent/{parentId}/student",
-   "/api/parent/{parentId}/student/limits",
-   "/api/parent/{parentId}/student/{studentId}/homeIslandsAccess",
-   "/api/parent/{parentId}/unreads",
-   "/api/parent/{parentId}/v2/bulletin-thread",
-   "/api/parentGoogleLoginUrl",
-   "/api/passwordReset",
-   "/api/plus-perks",
-   "/api/plus-perks/grant/{perkName}",
-   "/api/school/{schoolId}/teacher/{teacherId}/v2/bulletin-thread",
-   "/api/sendEmailVerification",
-   "/api/session",
-   "/api/student-user/{pstudentId}/v2/bulletin-thread",
-   "/api/userConfig"
-  ],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:38:16 UTC",
-  "v28_swept": true
- },
- "https://home.classdojo.com/assets/layerOverlay-DosRY3Yi.js": {
-  "last_url": "https://home.classdojo.com/assets/layerOverlay-DosRY3Yi.js",
-  "sha256": "a7c68294f9910c1e4bb3",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:38:16 UTC"
- },
- "https://home.classdojo.com/assets/dist-C_h070_U.js": {
-  "last_url": "https://home.classdojo.com/assets/dist-C_h070_U.js",
-  "sha256": "9c9fa5588c8b1f1aa49b",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:38:15 UTC"
- },
- "https://home.classdojo.com/assets/env-i03T22w2.js": {
-  "last_url": "https://home.classdojo.com/assets/env-i03T22w2.js",
-  "sha256": "f642e47d2c43236c285e",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:38:15 UTC"
- },
- "https://home.classdojo.com/assets/errors-CZp5imM4.js": {
-  "last_url": "https://home.classdojo.com/assets/errors-CZp5imM4.js",
-  "sha256": "2648fbc2977adf212276",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:38:15 UTC"
- },
- "https://home.classdojo.com/assets/core-DJcv9-6i.js": {
-  "last_url": "https://home.classdojo.com/assets/core-DJcv9-6i.js",
-  "sha256": "b346237c1f02fc3f11df",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:38:14 UTC"
- },
- "https://home.classdojo.com/assets/createOnDemandImport-B51XGPIQ.js": {
-  "last_url": "https://home.classdojo.com/assets/createOnDemandImport-B51XGPIQ.js",
-  "sha256": "d3bec1f7bb13c975904a",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:38:14 UTC"
- },
- "https://home.classdojo.com/assets/dist-BEAdo7i2.js": {
-  "last_url": "https://home.classdojo.com/assets/dist-BEAdo7i2.js",
-  "sha256": "ad375bd73cc41da81f46",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:38:14 UTC"
- },
- "https://home.classdojo.com/assets/dist-BidIQhlQ.js": {
-  "last_url": "https://home.classdojo.com/assets/dist-BidIQhlQ.js",
-  "sha256": "36604911dbfe30d7e18d",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:38:14 UTC"
- },
- "https://home.classdojo.com/assets/callApi-DIq1b-EJ.js": {
-  "last_url": "https://home.classdojo.com/assets/callApi-DIq1b-EJ.js",
-  "sha256": "78e8aa5fe8a0453b3862",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:38:13 UTC"
- },
- "https://home.classdojo.com/assets/classPrivateFieldGet2-Br5jEJCI.js": {
-  "last_url": "https://home.classdojo.com/assets/classPrivateFieldGet2-Br5jEJCI.js",
-  "sha256": "5d73396592c5c854c8f1",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:38:13 UTC"
- },
- "https://home.classdojo.com/assets/DDSBodyText.module-Dvpsz6ng.js": {
-  "last_url": "https://home.classdojo.com/assets/DDSBodyText.module-Dvpsz6ng.js",
-  "sha256": "0b9b43f967369d9170cf",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:38:12 UTC"
- },
- "https://home.classdojo.com/assets/DDSButton-KzPQOVK9.js": {
-  "last_url": "https://home.classdojo.com/assets/DDSButton-KzPQOVK9.js",
-  "sha256": "3f5dcf56cf98ab30ad16",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:38:12 UTC"
- },
- "https://home.classdojo.com/assets/QueryClientProvider-CHI7XTfR.js": {
-  "last_url": "https://home.classdojo.com/assets/QueryClientProvider-CHI7XTfR.js",
-  "sha256": "8419b5c4ffc2b17f53fb",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:38:12 UTC"
- },
- "https://new-external.classdojo.com/_next/static/chunks/9406-HASH.js": {
-  "last_url": "https://new-external.classdojo.com/_next/static/chunks/9406-c306f3fc2eb2ff72.js",
-  "sha256": "7fae9147339049a269d3",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:38:11 UTC"
- },
- "https://new-external.classdojo.com/_next/static/chunks/98a8576a-HASH.js": {
-  "last_url": "https://new-external.classdojo.com/_next/static/chunks/98a8576a-477c541c3635b862.js",
-  "sha256": "c8773d498d113a782fdc",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:38:11 UTC"
- },
- "https://new-external.classdojo.com/_next/static/chunks/app/%5Blocale%5D/layout-HASH.js": {
-  "last_url": "https://new-external.classdojo.com/_next/static/chunks/app/%5Blocale%5D/layout-56af7e0798ed8986.js",
-  "sha256": "15a39ddeca57294bd8ff",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:38:11 UTC"
- },
- "https://new-external.classdojo.com/_next/static/chunks/app/%5Blocale%5D/page-HASH.js": {
-  "last_url": "https://new-external.classdojo.com/_next/static/chunks/app/%5Blocale%5D/page-4319ab06dd9e8a64.js",
-  "sha256": "f81f2b598cec7abb8cb4",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:38:11 UTC"
- },
- "https://new-external.classdojo.com/_next/static/chunks/4604-HASH.js": {
-  "last_url": "https://new-external.classdojo.com/_next/static/chunks/4604-f34dce17b80fcdf8.js",
-  "sha256": "8d0e9a1d3185624c3bdd",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:38:10 UTC"
- },
- "https://new-external.classdojo.com/_next/static/chunks/5066-HASH.js": {
-  "last_url": "https://new-external.classdojo.com/_next/static/chunks/5066-1224b9d3c38977b5.js",
-  "sha256": "2a5584711345f1b483b3",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:38:10 UTC"
- },
- "https://new-external.classdojo.com/_next/static/chunks/5396-HASH.js": {
-  "last_url": "https://new-external.classdojo.com/_next/static/chunks/5396-93873fa7a4e63530.js",
-  "sha256": "d6eb378066929478ec84",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:38:10 UTC"
- },
- "https://new-external.classdojo.com/_next/static/chunks/5641-HASH.js": {
-  "last_url": "https://new-external.classdojo.com/_next/static/chunks/5641-fad84ca1b0d65818.js",
-  "sha256": "80d734e8da1073477fee",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:38:10 UTC"
- },
- "https://new-external.classdojo.com/_next/static/chunks/5757-HASH.js": {
-  "last_url": "https://new-external.classdojo.com/_next/static/chunks/5757-12729b6726e43a9e.js",
-  "sha256": "2be73aa790df1a80a79d",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:38:10 UTC"
- },
- "https://new-external.classdojo.com/_next/static/chunks/6062-HASH.js": {
-  "last_url": "https://new-external.classdojo.com/_next/static/chunks/6062-270866a9ce5e8156.js",
-  "sha256": "896b70dbff4164a3c42a",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:38:10 UTC"
- },
- "https://new-external.classdojo.com/_next/static/chunks/6824-HASH.js": {
-  "last_url": "https://new-external.classdojo.com/_next/static/chunks/6824-c180d79b5d955c88.js",
-  "sha256": "39a9671de03c62ebbbdd",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:38:10 UTC"
- },
- "https://new-external.classdojo.com/_next/static/chunks/8060-HASH.js": {
-  "last_url": "https://new-external.classdojo.com/_next/static/chunks/8060-d22e9d61e4e7f24b.js",
-  "sha256": "3bb236278fa57957f036",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:38:10 UTC"
- },
- "https://new-external.classdojo.com/_next/static/chunks/8351-HASH.js": {
-  "last_url": "https://new-external.classdojo.com/_next/static/chunks/8351-b7ad5ac8c1af7dac.js",
-  "sha256": "887e31715fa0d7ff636d",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:38:10 UTC"
- },
- "https://new-external.classdojo.com/_next/static/chunks/8467-HASH.js": {
-  "last_url": "https://new-external.classdojo.com/_next/static/chunks/8467-3ac0926fc4c7035a.js",
-  "sha256": "cea7f2d4106376344c6f",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:38:10 UTC"
- },
- "https://new-external.classdojo.com/_next/static/chunks/8647-HASH.js": {
-  "last_url": "https://new-external.classdojo.com/_next/static/chunks/8647-68f9c016f588e99c.js",
-  "sha256": "2da5b4ba5db0bda23254",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:38:10 UTC"
- },
- "https://new-external.classdojo.com/_next/static/chunks/87514991-HASH.js": {
-  "last_url": "https://new-external.classdojo.com/_next/static/chunks/87514991-547e3898d6c4fd7a.js",
-  "sha256": "dd32014dcd4fbf119ada",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:38:10 UTC"
- },
- "https://new-external.classdojo.com/_next/static/chunks/9400-HASH.js": {
-  "last_url": "https://new-external.classdojo.com/_next/static/chunks/9400-ceae735a446da9ff.js",
-  "sha256": "ab3825cf7c7264f388b3",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:38:10 UTC"
- },
- "https://new-external.classdojo.com/_next/static/chunks/2142-HASH.js": {
-  "last_url": "https://new-external.classdojo.com/_next/static/chunks/2142-2445b69b11f7466c.js",
-  "sha256": "bf5d8fed7f2ddd0a9144",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:38:09 UTC"
- },
- "https://new-external.classdojo.com/_next/static/chunks/2437-HASH.js": {
-  "last_url": "https://new-external.classdojo.com/_next/static/chunks/2437-fa2188f34018976e.js",
-  "sha256": "9c7a03c0c68fad0338c5",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:38:09 UTC"
- },
- "https://new-external.classdojo.com/_next/static/chunks/2602-HASH.js": {
-  "last_url": "https://new-external.classdojo.com/_next/static/chunks/2602-683b3b3e85a03b3a.js",
-  "sha256": "07857c31ff0dca249659",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:38:09 UTC"
- },
- "https://new-external.classdojo.com/_next/static/chunks/273-HASH.js": {
-  "last_url": "https://new-external.classdojo.com/_next/static/chunks/273-b7301e4caf3a1237.js",
-  "sha256": "e03db46daf67f4b674a7",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:38:09 UTC"
- },
- "https://new-external.classdojo.com/_next/static/chunks/3252-HASH.js": {
-  "last_url": "https://new-external.classdojo.com/_next/static/chunks/3252-844a993b3a5f0586.js",
-  "sha256": "2daca318f14d7e3a9153",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:38:09 UTC"
- },
- "https://new-external.classdojo.com/_next/static/chunks/366-HASH.js": {
-  "last_url": "https://new-external.classdojo.com/_next/static/chunks/366-7dcff8eafb8af0a1.js",
-  "sha256": "b9ae8f50930580dc4cfe",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:38:09 UTC"
- },
- "https://new-external.classdojo.com/_next/static/chunks/3773-HASH.js": {
-  "last_url": "https://new-external.classdojo.com/_next/static/chunks/3773-d557fdd32b26168c.js",
-  "sha256": "7b2b07c6044e121cfb39",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:38:09 UTC"
- },
- "https://new-external.classdojo.com/_next/static/chunks/4391-HASH.js": {
-  "last_url": "https://new-external.classdojo.com/_next/static/chunks/4391-d195a007291772d8.js",
-  "sha256": "a7b680f50b490f6004a3",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:38:09 UTC"
- },
- "https://new-external.classdojo.com/_next/static/chunks/4530-HASH.js": {
-  "last_url": "https://new-external.classdojo.com/_next/static/chunks/4530-2d34876c8db27ccf.js",
-  "sha256": "c5c72870bedc28dde714",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:38:09 UTC"
- },
- "https://new-external.classdojo.com/_next/static/chunks/4586-HASH.js": {
-  "last_url": "https://new-external.classdojo.com/_next/static/chunks/4586-e662c1a814361878.js",
-  "sha256": "5239be02d853ad722696",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:38:09 UTC"
- },
- "https://new-external.classdojo.com/_next/static/chunks/1604-HASH.js": {
-  "last_url": "https://new-external.classdojo.com/_next/static/chunks/1604-859339639b5203b9.js",
-  "sha256": "1d4f206a5290c43bea98",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:38:08 UTC"
- },
- "https://new-external.classdojo.com/_next/static/chunks/1103-HASH.js": {
-  "last_url": "https://new-external.classdojo.com/_next/static/chunks/1103-4e606960b91fe783.js",
-  "sha256": "b799590d2a1e252b3dfa",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:38:07 UTC"
- },
- "https://new-external.classdojo.com/_next/static/chunks/1349-HASH.js": {
-  "last_url": "https://new-external.classdojo.com/_next/static/chunks/1349-8d119bac3359604b.js",
-  "sha256": "7686ee20ee90c409a82c",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:38:07 UTC"
- },
- "https://new-teach.classdojo.com/assets/isBuffer-BpXK0Vkp.js": {
-  "last_url": "https://new-teach.classdojo.com/assets/isBuffer-BpXK0Vkp.js",
-  "sha256": "87dcd64174904760b1b6",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:38:03 UTC"
- },
- "https://new-teach.classdojo.com/assets/isEqualsSameValueZero-CzrI1jdV.js": {
-  "last_url": "https://new-teach.classdojo.com/assets/isEqualsSameValueZero-CzrI1jdV.js",
-  "sha256": "eee508897e5bf543c44b",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:38:03 UTC"
- },
- "https://tutor-test.classdojo.com/assets/DDSIconButton.module-B92CY29o.js": {
-  "last_url": "https://tutor-test.classdojo.com/assets/DDSIconButton.module-B92CY29o.js",
-  "sha256": "8f67394f853c5a798410",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:38:03 UTC"
- },
- "https://new-teach.classdojo.com/assets/DDSLabelText.module-C6bdTCxQ.js": {
-  "last_url": "https://new-teach.classdojo.com/assets/DDSLabelText.module-C6bdTCxQ.js",
-  "sha256": "4ca1769af78a7c3100af",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:38:02 UTC"
- },
- "https://new-teach.classdojo.com/assets/compact-BVd9n7xS.js": {
-  "last_url": "https://new-teach.classdojo.com/assets/compact-BVd9n7xS.js",
-  "sha256": "69cb6834733022e4a3fa",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:38:02 UTC"
- },
- "https://new-teach-static.classdojo.com/assets/auth-DKKKqhcs.js": {
-  "last_url": "https://new-teach-static.classdojo.com/assets/auth-DKKKqhcs.js",
-  "sha256": "02c3f98a1b67d8029749",
-  "routes": [
-   "/api/archived-classes",
-   "/api/archived-classes/count",
-   "/api/classWhereNotVerifiedInSchool",
-   "/api/demo-classes",
-   "/api/dojo-school/{schoolId}/parent-count",
-   "/api/dojoClass",
-   "/api/dojoSchool",
-   "/api/dojoSchool/{id}",
-   "/api/dojoSchool/{schoolId}/all-classes",
-   "/api/dojoSchool/{schoolId}/archived-classes",
-   "/api/dojoSchool/{schoolId}/class-invites",
-   "/api/dojoSchool/{schoolId}/class/v2",
-   "/api/dojoSchool/{schoolId}/directory/student",
-   "/api/dojoSchool/{schoolId}/domain-usage",
-   "/api/dojoSchool/{schoolId}/highSchoolMode",
-   "/api/dojoSchool/{schoolId}/info",
-   "/api/dojoSchool/{schoolId}/link-student",
-   "/api/dojoSchool/{schoolId}/message-settings",
-   "/api/dojoSchool/{schoolId}/my-classes",
-   "/api/dojoSchool/{schoolId}/other-classes",
-   "/api/dojoSchool/{schoolId}/other-classes/count",
-   "/api/dojoSchool/{schoolId}/person",
-   "/api/dojoSchool/{schoolId}/phone-eligibility",
-   "/api/dojoSchool/{schoolId}/school-admin-explainer",
-   "/api/dojoSchool/{schoolId}/school-settings",
-   "/api/dojoSchool/{schoolId}/settings",
-   "/api/dojoSchool/{schoolId}/student",
-   "/api/dojoSchool/{schoolId}/student-matching-dismissal",
-   "/api/dojoSchool/{schoolId}/student/{studentId}",
-   "/api/dojoSchool/{schoolId}/student/{studentId}/hide",
-   "/api/dojoSchool/{schoolId}/studentBatch",
-   "/api/dojoSchool/{schoolId}/studentList",
-   "/api/dojoSchool/{schoolId}/unreadNotificationCounts",
-   "/api/needsDataTransferConsent",
-   "/api/oidc/link_login",
-   "/api/oidc/teacher",
-   "/api/oneTimeCode",
-   "/api/passwordReset",
-   "/api/personal-class-invites",
-   "/api/personal-classes",
-   "/api/school/{schoolId}/bulk-student-list",
-   "/api/school/{schoolId}/bulk-student-upload",
-   "/api/school/{schoolId}/student/{studentId}",
-   "/api/school/{schoolId}/teacher/{teacherId}/unreads",
-   "/api/schoolTeacher/schools",
-   "/api/sendEmailVerification",
-   "/api/sendEmailVerificationCode",
-   "/api/session",
-   "/api/studentsForTeacher",
-   "/api/teacher",
-   "/api/teacher/capabilities",
-   "/api/teacher/contact-info",
-   "/api/teacher/me",
-   "/api/teacher/sms-verification-confirm",
-   "/api/teacher/sms-verification-request",
-   "/api/teacher/unreads",
-   "/api/teacher/verification-info",
-   "/api/teacher/{id}",
-   "/api/teacher/{teacherId}/email-notification-settings",
-   "/api/teacher/{teacherId}/email-notification-settings/{category}",
-   "/api/teacher/{teacherId}/email-tracking",
-   "/api/teacher/{teacherId}/mailInteraction",
-   "/api/teacher/{teacherId}/messaging/email-notification-status",
-   "/api/teacher/{teacherId}/schoolVerificationRequest"
-  ],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:37:56 UTC",
-  "v28_swept": true
- },
- "https://new-teach-static.classdojo.com/assets/DDSBodyText.module-C3Q5PGQm.js": {
-  "last_url": "https://new-teach-static.classdojo.com/assets/DDSBodyText.module-C3Q5PGQm.js",
-  "sha256": "220ba286ecf6d5b76efd",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:37:54 UTC"
- },
- "https://new-teach-static.classdojo.com/assets/DDSLabelText.module-C6bdTCxQ.js": {
-  "last_url": "https://new-teach-static.classdojo.com/assets/DDSLabelText.module-C6bdTCxQ.js",
-  "sha256": "4ca1769af78a7c3100af",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-07 04:37:54 UTC"
- },
- "https://new-teach-static.classdojo.com/assets/constants-BIqX12FA.js": {
-  "last_url": "https://new-teach-static.classdojo.com/assets/constants-BIqX12FA.js",
-  "sha256": "7a4553d63578dd32b3a3",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-06 23:09:44 UTC"
- },
- "https://new-teach-static.classdojo.com/assets/fetchers-DBQH5Z3m.js": {
-  "last_url": "https://new-teach-static.classdojo.com/assets/fetchers-DBQH5Z3m.js",
-  "sha256": "02af988bfb31e6e9a868",
-  "routes": [
-   "/api/dojoClass/{classId}/behavior",
-   "/api/dojoClass/{classId}/behavior/{id}",
-   "/api/dojoClass/{classId}/needs-work-behaviors",
-   "/api/dojoSchool/{schoolId}/award/{awardId}",
-   "/api/dojoSchool/{schoolId}/behaviors",
-   "/api/dojoSchool/{schoolId}/needs-work-behaviors",
-   "/api/dojoSchool/{schoolId}/point",
-   "/api/dojoSchool/{schoolId}/pointNotify",
-   "/api/dojoSchool/{schoolId}/pointsDashboard",
-   "/api/dojoSchool/{schoolId}/report/behavior",
-   "/api/dojoSchool/{schoolId}/report/class",
-   "/api/dojoSchool/{schoolId}/report/house",
-   "/api/dojoSchool/{schoolId}/report/student",
-   "/api/importBehaviors",
-   "/api/school/{schoolId}/points/balances",
-   "/api/school/{schoolId}/redeemAward",
-   "/api/school/{schoolId}/school-house",
-   "/api/school/{schoolId}/school-house-assignment",
-   "/api/school/{schoolId}/school-house-assignment/bulk-upload",
-   "/api/school/{schoolId}/school-house-assignment/bulk-upload/template",
-   "/api/school/{schoolId}/school-house-assignment/bulk-upload/template/{jobId}",
-   "/api/school/{schoolId}/school-house-assignment/bulk-upload/{jobId}",
-   "/api/school/{schoolId}/school-house-assignment/bulk-upload/{jobId}/apply",
-   "/api/school/{schoolId}/school-house-assignment/bulk-upload/{jobId}/results",
-   "/api/school/{schoolId}/school-house/{schoolHouseId}",
-   "/api/school/{schoolId}/student-schoolwide-balance/reset"
-  ],
-  "graphql_ops": [],
-  "updated": "2026-12-06 23:09:44 UTC",
-  "v28_swept": true
- },
- "https://new-teach-static.classdojo.com/assets/onboardingMetrics-DUg5DQUb.js": {
-  "last_url": "https://new-teach-static.classdojo.com/assets/onboardingMetrics-DUg5DQUb.js",
-  "sha256": "fe6a638b42d0e50396c9",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-06 23:09:44 UTC"
- },
- "https://new-teach-static.classdojo.com/assets/metrics-BIgUlFo-.js": {
-  "last_url": "https://new-teach-static.classdojo.com/assets/metrics-BIgUlFo-.js",
-  "sha256": "0b1282c12514be0e7166",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-06 23:09:44 UTC"
- },
- "https://new-teach-static.classdojo.com/assets/badge-states-DtcAMgaV.js": {
-  "last_url": "https://new-teach-static.classdojo.com/assets/badge-states-DtcAMgaV.js",
-  "sha256": "2174f1e939e2ab64087a",
-  "routes": [
-   "/api/attendance",
-   "/api/award",
-   "/api/comment",
-   "/api/comment/{id}",
-   "/api/commentBatch",
-   "/api/dojo-class/{classId}/archived-student",
-   "/api/dojoClass/{classId}/award/{awardId}/commentBatch",
-   "/api/dojoClass/{classId}/award/{awardId}/student/{studentId}",
-   "/api/dojoClass/{classId}/onboarding-checklist",
-   "/api/dojoClass/{classId}/sidekick-insights",
-   "/api/dojoClass/{classId}/sidekick-insights/{jobKey}",
-   "/api/dojoClass/{classId}/student",
-   "/api/dojoClass/{classId}/student-messaging-consent-recipient-status",
-   "/api/dojoClass/{classId}/student/{studentId}/pointRedemption/{redemptionId}",
-   "/api/dojoSchool/{schoolId}/award/{awardId}/student/{studentId}",
-   "/api/elevated-student-invitation",
-   "/api/elevated-student-invitation/bulk",
-   "/api/marketplace/block/{personProfileId}",
-   "/api/marketplace/message-thread",
-   "/api/marketplace/message-thread/{messageThreadId}",
-   "/api/marketplace/message-thread/{messageThreadId}/archive",
-   "/api/marketplace/message-thread/{messageThreadId}/mark-unread",
-   "/api/marketplace/message-thread/{messageThreadId}/markReadOffset",
-   "/api/marketplace/message-thread/{messageThreadId}/message",
-   "/api/marketplace/message-thread/{messageThreadId}/message/{messageId}",
-   "/api/marketplace/message-thread/{messageThreadId}/message/{messageId}/reaction",
-   "/api/marketplace/message-thread/{messageThreadId}/settings",
-   "/api/marketplace/message-threads",
-   "/api/message-thread/{messageThreadId}",
-   "/api/message-thread/{messageThreadId}/message",
-   "/api/message-thread/{messageThreadId}/message/scheduled",
-   "/api/message-thread/{messageThreadId}/message/v2",
-   "/api/parent/{parentId}/message-thread/archived",
-   "/api/parent/{parentId}/message-thread/page",
-   "/api/reportsPDF",
-   "/api/school/{schoolId}/teacher/{teacherId}/message-thread",
-   "/api/school/{schoolId}/teacher/{teacherId}/message-thread/archived",
-   "/api/student-messaging-connection-summary",
-   "/api/student-messaging-invitation",
-   "/api/student-messaging-invitation/all-classes",
-   "/api/student-messaging-invitation/bulk",
-   "/api/student-user/{pstudentId}/message-thread",
-   "/api/student-user/{pstudentId}/message-thread/archived",
-   "/api/teacher-student-messaging-attestation",
-   "/api/teacher-student-messaging-attestation/all-classes",
-   "/api/teacher-student-messaging-attestation/{classId}",
-   "/api/teacher/{teacherId}/class/{classId}/message-thread",
-   "/api/teacher/{teacherId}/class/{classId}/message-thread/archived",
-   "/api/teacherPointRedemptionReport"
-  ],
-  "graphql_ops": [],
-  "updated": "2026-12-06 23:09:44 UTC",
-  "v28_swept": true
- },
- "https://new-teach-static.classdojo.com/assets/core-xC4-kdmd.js": {
-  "last_url": "https://new-teach-static.classdojo.com/assets/core-xC4-kdmd.js",
-  "sha256": "90c9d0bc4839daebecbb",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-06 23:09:44 UTC"
- },
- "https://new-teach-static.classdojo.com/assets/parseISO-B1J6FKnN.js": {
-  "last_url": "https://new-teach-static.classdojo.com/assets/parseISO-B1J6FKnN.js",
-  "sha256": "0526ae2b918b86afb2fd",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-06 23:09:44 UTC"
- },
- "https://new-teach-static.classdojo.com/assets/parse-i44lM9vC.js": {
-  "last_url": "https://new-teach-static.classdojo.com/assets/parse-i44lM9vC.js",
-  "sha256": "a8c87fb9bc189c1927c6",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-06 23:09:44 UTC"
- },
- "https://new-tutor-static.classdojo.com/assets/useSession-CbKY0lVz.js": {
-  "last_url": "https://new-tutor-static.classdojo.com/assets/useSession-CbKY0lVz.js",
-  "sha256": "5552a37caa50e2c17ff3",
-  "routes": [
-   "/api/marketplace/session"
-  ],
-  "graphql_ops": [],
-  "updated": "2026-12-06 23:09:43 UTC",
-  "v28_swept": true
- },
- "https://new-tutor-static.classdojo.com/assets/subHours-CZUarXwS.js": {
-  "last_url": "https://new-tutor-static.classdojo.com/assets/subHours-CZUarXwS.js",
-  "sha256": "344006b25cd1146aad2b",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-06 23:09:43 UTC"
- },
- "https://new-tutor-static.classdojo.com/assets/prop-types-DzlZt2kw.js": {
-  "last_url": "https://new-tutor-static.classdojo.com/assets/prop-types-DzlZt2kw.js",
-  "sha256": "e30cad1647c1d94f3b3c",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-06 23:09:43 UTC"
- },
- "https://new-tutor-static.classdojo.com/assets/notification-Bc8U5eIB.js": {
-  "last_url": "https://new-tutor-static.classdojo.com/assets/notification-Bc8U5eIB.js",
-  "sha256": "4ce0f29595ca824c02aa",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-06 23:09:43 UTC"
- },
- "https://new-tutor-static.classdojo.com/assets/parse-Ch-ol2pg.js": {
-  "last_url": "https://new-tutor-static.classdojo.com/assets/parse-Ch-ol2pg.js",
-  "sha256": "c8877e2ad484a0c6ee0b",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-06 23:09:43 UTC"
- },
- "https://new-tutor-static.classdojo.com/assets/dates-CSi_zbbT.js": {
-  "last_url": "https://new-tutor-static.classdojo.com/assets/dates-CSi_zbbT.js",
-  "sha256": "173ab9fa42eba3911b2a",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-06 23:09:43 UTC"
- },
- "https://new-tutor-static.classdojo.com/assets/layerOverlay-k6T4zrV3.js": {
-  "last_url": "https://new-tutor-static.classdojo.com/assets/layerOverlay-k6T4zrV3.js",
-  "sha256": "6b1c6191c21c8d7fd22d",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-06 23:09:43 UTC"
- },
- "https://new-tutor-static.classdojo.com/assets/DeferredDialogRadixImport-D82U9wLx.js": {
-  "last_url": "https://new-tutor-static.classdojo.com/assets/DeferredDialogRadixImport-D82U9wLx.js",
-  "sha256": "be241421b8a4b8e3567f",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-06 23:09:43 UTC"
- },
- "https://new-tutor-static.classdojo.com/assets/DDSToast-GeFhLnrm.js": {
-  "last_url": "https://new-tutor-static.classdojo.com/assets/DDSToast-GeFhLnrm.js",
-  "sha256": "5f73b299aced5fdcca06",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-06 23:09:43 UTC"
- },
- "https://new-tutor-static.classdojo.com/assets/DDSTooltip-BsZffhk3.js": {
-  "last_url": "https://new-tutor-static.classdojo.com/assets/DDSTooltip-BsZffhk3.js",
-  "sha256": "42bfb7832407f71cb88a",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-06 23:09:43 UTC"
- },
- "https://new-tutor-static.classdojo.com/assets/DDSIconButton.module-B92CY29o.js": {
-  "last_url": "https://new-tutor-static.classdojo.com/assets/DDSIconButton.module-B92CY29o.js",
-  "sha256": "8f67394f853c5a798410",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-06 23:09:43 UTC"
- },
- "https://new-tutor-static.classdojo.com/assets/DDSOverlaysRadixImport-BBZhO9WB.js": {
-  "last_url": "https://new-tutor-static.classdojo.com/assets/DDSOverlaysRadixImport-BBZhO9WB.js",
-  "sha256": "2c9a03538a95447304c8",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-06 23:09:43 UTC"
- },
- "https://new-teach-static.classdojo.com/assets/rolldown-runtime-Bm6mAuDu.js": {
-  "last_url": "https://new-teach-static.classdojo.com/assets/rolldown-runtime-Bm6mAuDu.js",
-  "sha256": "09148c163031d56ae932",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-06 23:09:43 UTC"
- },
- "https://new-teach-static.classdojo.com/browsersupportblocker.vZMk9XZP.min.js": {
-  "last_url": "https://new-teach-static.classdojo.com/browsersupportblocker.vZMk9XZP.min.js",
-  "sha256": "113066c70f8abc25b262",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-06 23:09:43 UTC"
- },
- "https://new-teach-static.classdojo.com/assets/index-BWlKKAYt.js": {
-  "last_url": "https://new-teach-static.classdojo.com/assets/index-BWlKKAYt.js",
-  "sha256": "4500ef0dac065bc6840b",
-  "routes": [
-   "/api/abuseFlag",
-   "/api/district/search",
-   "/api/district/search/{districtId}",
-   "/api/dojo-school/{schoolId}/teacher/{teacherId}/verify",
-   "/api/dojoSchool/{schoolId}/applyToBeMentor",
-   "/api/dojoSchool/{schoolId}/archive-classes",
-   "/api/dojoSchool/{schoolId}/bulk-add-coteacher-to-class",
-   "/api/dojoSchool/{schoolId}/bulk-remove-teachers",
-   "/api/dojoSchool/{schoolId}/nudgeMentorsAndSchoolAdmins",
-   "/api/dojoSchool/{schoolId}/schoolwideCenterTeacher",
-   "/api/dojoSchool/{schoolId}/student",
-   "/api/dojoSchool/{schoolId}/teacher",
-   "/api/dojoSchool/{schoolId}/teacher/{teacherId}",
-   "/api/dojoSchool/{schoolId}/teacher/{teacherId}/verify",
-   "/api/dojoSchool/{schoolId}/transferClass",
-   "/api/oidc/link",
-   "/api/oidc/profile",
-   "/api/parentConnectionRequest",
-   "/api/parentConnectionRequest/{id}",
-   "/api/parentConnectionRequest/{requestId}/accept",
-   "/api/removeReport",
-   "/api/school/parentConnectionRequest",
-   "/api/school/parentConnectionRequest/{requestId}",
-   "/api/school/parentConnectionRequest/{requestId}/accept",
-   "/api/school/{schoolId}/one-to-one/latest",
-   "/api/school/{schoolId}/suggestedTeacherInvites",
-   "/api/school/{schoolId}/suggestedTeacherInvites/{emailAddress}",
-   "/api/schoolLinkInvitation",
-   "/api/schoolLinkInvitation/{code}",
-   "/api/schoolTeacher/school/{schoolId}",
-   "/api/student/{studentId}/addToClasses",
-   "/api/teacher/district-leader-verification-request",
-   "/api/teacher/onboarding/rostered-activation-eligibility/{schoolId}",
-   "/api/teacher/onboarding/school-context/{schoolId}",
-   "/api/teacher/onboarding/signup-entry",
-   "/api/teacher/{teacherId}/preapproval",
-   "/api/user/emailValidation/{email}"
-  ],
-  "graphql_ops": [],
-  "updated": "2026-12-06 23:09:43 UTC",
-  "v28_swept": true
- },
- "https://new-tutor-static.classdojo.com/assets/triggerBridge-DGW7o3uo.js": {
-  "last_url": "https://new-tutor-static.classdojo.com/assets/triggerBridge-DGW7o3uo.js",
-  "sha256": "75dcc62f2f2623366ec8",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-06 23:09:42 UTC"
- },
- "https://new-tutor-static.classdojo.com/assets/pendingSurfaceUtils-BbYQLs1R.js": {
-  "last_url": "https://new-tutor-static.classdojo.com/assets/pendingSurfaceUtils-BbYQLs1R.js",
-  "sha256": "faf55ba26565e117c2d2",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-06 23:09:42 UTC"
- },
- "https://new-tutor-static.classdojo.com/assets/src-BEcPoYUv.js": {
-  "last_url": "https://new-tutor-static.classdojo.com/assets/src-BEcPoYUv.js",
-  "sha256": "ab6c488b0232ddbaf235",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-06 23:09:42 UTC"
- },
- "https://new-tutor-static.classdojo.com/assets/TranslationSafeText-CG1c72th.js": {
-  "last_url": "https://new-tutor-static.classdojo.com/assets/TranslationSafeText-CG1c72th.js",
-  "sha256": "40ddc159d2b92938ec29",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-06 23:09:42 UTC"
- },
- "https://new-tutor-static.classdojo.com/assets/PendingSurface-C8tXVTGO.js": {
-  "last_url": "https://new-tutor-static.classdojo.com/assets/PendingSurface-C8tXVTGO.js",
-  "sha256": "a5942708c3462db671a2",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-06 23:09:42 UTC"
- },
- "https://new-tutor-static.classdojo.com/assets/DDSButton-DbE9ey8u.js": {
-  "last_url": "https://new-tutor-static.classdojo.com/assets/DDSButton-DbE9ey8u.js",
-  "sha256": "531c2d00e227788d74c4",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-06 23:09:42 UTC"
- },
- "https://new-tutor-static.classdojo.com/assets/useMutation-DjI-te9I.js": {
-  "last_url": "https://new-tutor-static.classdojo.com/assets/useMutation-DjI-te9I.js",
-  "sha256": "4d07fd39c443ef1265d0",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-06 23:09:42 UTC"
- },
- "https://new-tutor-static.classdojo.com/assets/useInfiniteQuery-e9fLqLHB.js": {
-  "last_url": "https://new-tutor-static.classdojo.com/assets/useInfiniteQuery-e9fLqLHB.js",
-  "sha256": "a1fe67fc3ad0ae90f7f1",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-06 23:09:42 UTC"
- },
- "https://new-tutor-static.classdojo.com/assets/shim-tC-LTW32.js": {
-  "last_url": "https://new-tutor-static.classdojo.com/assets/shim-tC-LTW32.js",
-  "sha256": "5fe13d2292cb68242cb3",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-06 23:09:42 UTC"
- },
- "https://new-tutor-static.classdojo.com/assets/queryKey-27Hmzyii.js": {
-  "last_url": "https://new-tutor-static.classdojo.com/assets/queryKey-27Hmzyii.js",
-  "sha256": "2426dc323fed3842a4e9",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-06 23:09:42 UTC"
- },
- "https://new-tutor-static.classdojo.com/assets/nessie-cYB23KNd.js": {
-  "last_url": "https://new-tutor-static.classdojo.com/assets/nessie-cYB23KNd.js",
-  "sha256": "0d3b91a84338d1696913",
-  "routes": [
-   "/api/uploadFileURL/v2"
-  ],
-  "graphql_ops": [],
-  "updated": "2026-12-06 23:09:41 UTC",
-  "v28_swept": true
- },
- "https://new-tutor-static.classdojo.com/assets/QueryClientProvider-D_w0pWM5.js": {
-  "last_url": "https://new-tutor-static.classdojo.com/assets/QueryClientProvider-D_w0pWM5.js",
-  "sha256": "30b546da8bd5f7518a41",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-06 23:09:41 UTC"
- },
- "https://new-tutor-static.classdojo.com/assets/env-Du5VZXdw.js": {
-  "last_url": "https://new-tutor-static.classdojo.com/assets/env-Du5VZXdw.js",
-  "sha256": "217a7fd2a6617a01e4f5",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-06 23:09:41 UTC"
- },
- "https://new-tutor-static.classdojo.com/assets/core-B3-MDOoV.js": {
-  "last_url": "https://new-tutor-static.classdojo.com/assets/core-B3-MDOoV.js",
-  "sha256": "ad972a77f2af26f7950f",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-06 23:09:41 UTC"
- },
- "https://new-tutor-static.classdojo.com/assets/rolldown-runtime-sPqB55HK.js": {
-  "last_url": "https://new-tutor-static.classdojo.com/assets/rolldown-runtime-sPqB55HK.js",
-  "sha256": "00108f85fb5772e32e60",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-06 23:09:41 UTC"
- },
- "https://new-tutor-static.classdojo.com/assets/index-CAGEgxPt.js": {
-  "last_url": "https://new-tutor-static.classdojo.com/assets/index-CAGEgxPt.js",
-  "sha256": "29f17774b0c1341618d0",
-  "routes": [
-   "/api/featureSwitch/v2",
-   "/api/featureSwitch/v3",
-   "/api/marketplace/decagon/widget-token",
-   "/api/marketplace/parent/redeem-referral",
-   "/api/marketplace/parent/referral-code",
-   "/api/marketplace/parent/session-discount"
-  ],
-  "graphql_ops": [],
-  "updated": "2026-12-06 23:09:41 UTC",
-  "v28_swept": true
- },
- "https://new-tutor-static.classdojo.com/browsersupportblocker.vZMk9XZP.min.js": {
-  "last_url": "https://new-tutor-static.classdojo.com/browsersupportblocker.vZMk9XZP.min.js",
-  "sha256": "113066c70f8abc25b262",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-06 23:09:40 UTC"
- },
- "https://new-home.classdojo.com/assets/createOnDemandImport-B51XGPIQ.js": {
-  "last_url": "https://new-home.classdojo.com/assets/createOnDemandImport-B51XGPIQ.js",
-  "sha256": "d3bec1f7bb13c975904a",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-06 23:09:40 UTC"
- },
- "https://new-home.classdojo.com/assets/QueryClientProvider-CHI7XTfR.js": {
-  "last_url": "https://new-home.classdojo.com/assets/QueryClientProvider-CHI7XTfR.js",
-  "sha256": "8419b5c4ffc2b17f53fb",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-06 23:09:40 UTC"
- },
- "https://new-home.classdojo.com/assets/src-CsJ35FQ5.js": {
-  "last_url": "https://new-home.classdojo.com/assets/src-CsJ35FQ5.js",
-  "sha256": "43c5f0762f41a135742f",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-06 23:09:40 UTC"
- },
- "https://new-home.classdojo.com/assets/toDate-BEKALuz6.js": {
-  "last_url": "https://new-home.classdojo.com/assets/toDate-BEKALuz6.js",
-  "sha256": "b1d9668dbbc77752147f",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-06 23:09:40 UTC"
- },
- "https://new-home.classdojo.com/assets/toInteger-BXnW-KqC.js": {
-  "last_url": "https://new-home.classdojo.com/assets/toInteger-BXnW-KqC.js",
-  "sha256": "8d7e508ec6f5a54b315b",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-06 23:09:40 UTC"
- },
- "https://new-home.classdojo.com/assets/signup-CPdQK9w4.js": {
-  "last_url": "https://new-home.classdojo.com/assets/signup-CPdQK9w4.js",
-  "sha256": "058e1fa2cb0e69e07a28",
-  "routes": [
-   "/api/needsDataTransferConsent",
-   "/api/parent",
-   "/api/parentRequestPassword",
-   "/api/user/emailValidation/{email}"
-  ],
-  "graphql_ops": [],
-  "updated": "2026-12-06 23:09:40 UTC",
-  "v28_swept": true
- },
- "https://new-home.classdojo.com/assets/errors-CZp5imM4.js": {
-  "last_url": "https://new-home.classdojo.com/assets/errors-CZp5imM4.js",
-  "sha256": "2648fbc2977adf212276",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-06 23:09:40 UTC"
- },
- "https://new-home.classdojo.com/assets/classPrivateFieldGet2-Br5jEJCI.js": {
-  "last_url": "https://new-home.classdojo.com/assets/classPrivateFieldGet2-Br5jEJCI.js",
-  "sha256": "5d73396592c5c854c8f1",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-06 23:09:40 UTC"
- },
- "https://new-home.classdojo.com/assets/dist-BidIQhlQ.js": {
-  "last_url": "https://new-home.classdojo.com/assets/dist-BidIQhlQ.js",
-  "sha256": "36604911dbfe30d7e18d",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-06 23:09:40 UTC"
- },
- "https://new-home.classdojo.com/assets/dist-C_h070_U.js": {
-  "last_url": "https://new-home.classdojo.com/assets/dist-C_h070_U.js",
-  "sha256": "9c9fa5588c8b1f1aa49b",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-06 23:09:40 UTC"
- },
- "https://new-home.classdojo.com/assets/dist-BEAdo7i2.js": {
-  "last_url": "https://new-home.classdojo.com/assets/dist-BEAdo7i2.js",
-  "sha256": "ad375bd73cc41da81f46",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-06 23:09:40 UTC"
- },
- "https://new-home.classdojo.com/assets/layerOverlay-DosRY3Yi.js": {
-  "last_url": "https://new-home.classdojo.com/assets/layerOverlay-DosRY3Yi.js",
-  "sha256": "a7c68294f9910c1e4bb3",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-06 23:09:40 UTC"
  }
 }
