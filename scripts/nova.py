@@ -31,6 +31,7 @@ from pathlib import Path
 import random
 import re
 import socket
+import ssl
 import subprocess
 import sys
 import threading
@@ -662,15 +663,14 @@ def _persist_findings(program: str, findings: list[dict], rebuild: bool = False)
 # ------------------------------------------------------------------ monitor
 
 def _query_root_roots(policy: ProgramPolicy) -> list[str]:
-    return [r.lstrip("*.") for r in policy.includes]
+    return sorted({r.lstrip("*.") for r in policy.includes} | set(policy.exact_includes))
 
 
 def cmd_monitor(args) -> None:
     """Passive discovery + scope/exclusion filtering + lossless probe queue."""
     program = args.program
     policy = load_program_policy(program, TARGETS_DIR)
-    roots = _query_root_roots(policy)
-    if not roots:
+    if not policy.has_targets:
         print(f"[!] targets/{program}.txt kosong/tidak ada. Lewati.")
         return
 
@@ -680,12 +680,15 @@ def cmd_monitor(args) -> None:
     discovered: set[str] = set()
     today = today_str()
 
+    for exact in sorted(policy.exact_includes):
+        if policy.in_scope(exact) and exact not in known:
+            discovered.add(exact)
+
     for inc in policy.includes:
         if not inc.startswith("*.") and len(inc.split(".")) >= 3 and policy.in_scope(inc) and inc not in known:
             discovered.add(inc)
 
-    wildcard_roots = [r.lstrip("*.") for r in policy.includes if r.startswith("*.")]
-    passive_roots = wildcard_roots if wildcard_roots else roots[:6]
+    passive_roots = [r.lstrip("*.") for r in policy.includes]
 
     run_passive = bool(PASSIVE_SOURCES) and bool(passive_roots) and len(old_queue) < MAX_NEW_PROBE and hosts_state.get("_last_passive_date") != today
     if run_passive:
@@ -696,7 +699,7 @@ def cmd_monitor(args) -> None:
         skipped = 0
 
         print(
-            f"[*] {program}: passive discovery {len(roots)} root x {len(PASSIVE_SOURCES)} sumber (budget {budget}s)..."
+            f"[*] {program}: passive discovery {len(passive_roots)} root x {len(PASSIVE_SOURCES)} sumber (budget {budget}s)..."
         )
         ex = concurrent.futures.ThreadPoolExecutor(max_workers=6)
         futs = {}
@@ -730,9 +733,14 @@ def cmd_monitor(args) -> None:
         hosts_state["_last_passive_date"] = today
         save_hosts_state(program, hosts_state)
     else:
-        print(
-            f"[*] {program}: passive cache aktif ({len(old_queue)} antrean siap, {len(known)} known) -> lanjut kuras batch."
-        )
+        if not passive_roots and policy.exact_includes:
+            print(
+                f"[*] {program}: exact-scope mode ({len(policy.exact_includes)} host eksplisit) -> lewati passive discovery."
+            )
+        else:
+            print(
+                f"[*] {program}: passive cache aktif ({len(old_queue)} antrean siap, {len(known)} known) -> lanjut kuras batch."
+            )
 
     if args.merge_file and Path(args.merge_file).exists():
         for line in Path(args.merge_file).read_text(encoding="utf-8", errors="ignore").splitlines():
@@ -904,7 +912,7 @@ def cmd_probe(args) -> None:
     """Probe hosts in probe_batch.txt and record live snapshots."""
     program = args.program
     policy = load_program_policy(program, TARGETS_DIR)
-    if not policy.includes:
+    if not policy.has_targets:
         print(f"[!] targets/{program}.txt kosong. Lewati.")
         return
 
@@ -1136,6 +1144,39 @@ def _has_azure_asuid_lock(host: str) -> bool:
     return st == 0 and bool(vals)
 
 
+def _has_active_host_tls_cert(host: str, timeout: float = 5.0) -> bool:
+    """Return True when port 443 serves a verified TLS cert matching host or its single-level wildcard."""
+    host_l = host.lower().strip(".")
+    if not host_l:
+        return False
+    try:
+        ctx = ssl.create_default_context()
+        with socket.create_connection((host_l, 443), timeout=timeout) as sock:
+            with ctx.wrap_socket(sock, server_hostname=host_l) as ssock:
+                cert = ssock.getpeercert() or {}
+    except Exception:
+        return False
+
+    names: list[str] = [
+        str(val).lower().strip(".")
+        for kind, val in cert.get("subjectAltName", ())
+        if kind == "DNS" and val
+    ]
+    for rdn in cert.get("subject", ()):
+        for k, v in rdn:
+            if k == "commonName" and v:
+                names.append(str(v).lower().strip("."))
+
+    for name in names:
+        if name == host_l:
+            return True
+        if name.startswith("*."):
+            parent = name[2:]
+            if parent and host_l.endswith("." + parent) and host_l.count(".") == parent.count(".") + 1:
+                return True
+    return False
+
+
 def check_takeover(host: str, policy: ProgramPolicy) -> dict | None:
     """
     Verify claimable subdomain takeovers across dual independent DoH resolvers
@@ -1188,6 +1229,8 @@ def check_takeover(host: str, policy: ProgramPolicy) -> dict | None:
         body = getattr(r, "_nova_body", b"")[:4000].decode("utf-8", "ignore")
         for sig, sev in TAKEOVER_BODY_SIGS:
             if sig.lower() in body.lower():
+                if "fastly" in cname.lower() and sig.lower().startswith("fastly error:") and _has_active_host_tls_cert(host):
+                    return None
                 return {
                     "type": "takeover",
                     "url": f"https://{host}",
@@ -1717,6 +1760,7 @@ def _extract_brand_tokens(
     raw_sources = [program, urlparse(js_url).netloc]
     if policy:
         raw_sources.extend(policy.includes)
+        raw_sources.extend(sorted(policy.exact_includes))
     tokens: set[str] = set()
     for src in raw_sources:
         for tok in re.split(r"[^a-z0-9]+", str(src).lower()):
@@ -2159,7 +2203,7 @@ def cmd_verify(args) -> None:
     """Verify exposures, CORS, GraphQL, JS secrets, AI-predicted endpoints, and takeover on probed hosts."""
     program = args.program
     policy = load_program_policy(program, TARGETS_DIR)
-    if not policy.includes:
+    if not policy.has_targets:
         print(f"[!] targets/{program}.txt kosong. Lewati.")
         return
 

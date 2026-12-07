@@ -240,14 +240,15 @@ def _parse_hackerone(data: list[dict]) -> list[dict]:
         )
         if 1 <= len(wildcards) <= 25 or (not wildcards and extra_domains):
             eff = int(p.get("response_efficiency_percentage") or 80)
-            combined_targets = sorted(wildcards) + extra_domains[: max(0, 60 - len(wildcards))]
+            selected_exact = extra_domains[: max(0, 60 - len(wildcards))]
+            combined_targets = sorted(wildcards) + [f"={d}" for d in selected_exact]
             programs.append(
                 {
                     "slug": handle,
                     "platform": "hackerone",
                     "url": p.get("url", ""),
                     "wildcards": combined_targets,
-                    "excludes": sorted(excludes - set(combined_targets)),
+                    "excludes": sorted(excludes - set(wildcards) - set(extra_domains)),
                     "score": (
                         eff
                         + (15 if p.get("allows_bounty_splitting") else 0)
@@ -488,7 +489,7 @@ def sync_paid_scopes(
             focus_list.append(slug)
 
     focus_lines = [
-        "# Active Paid HackerOne Bug Bounty Focus List (NOVA v3.4)",
+        "# Active Paid HackerOne Bug Bounty Focus List (NOVA v3.4.1)",
         "# Filtered strictly for HackerOne offers_bounties=true scopes and official !exclude rules.",
         "",
         *focus_list[:limit],

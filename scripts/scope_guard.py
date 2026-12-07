@@ -22,9 +22,14 @@ class ProgramPolicy:
 
     program: str
     includes: list[str] = field(default_factory=list)
+    exact_includes: set[str] = field(default_factory=set)
     exact_excludes: set[str] = field(default_factory=set)
     wildcard_excludes: list[str] = field(default_factory=list)
     regex_excludes: list[re.Pattern] = field(default_factory=list)
+
+    @property
+    def has_targets(self) -> bool:
+        return bool(self.includes or self.exact_includes)
 
     def _matches_exclude(self, host: str) -> bool:
         if host in self.exact_excludes:
@@ -35,6 +40,8 @@ class ProgramPolicy:
         return any(rx.search(host) for rx in self.regex_excludes)
 
     def _matches_include(self, host: str) -> bool:
+        if host in self.exact_includes:
+            return True
         for rule in self.includes:
             if rule.startswith("*."):
                 base = rule[2:]
@@ -99,6 +106,11 @@ def load_program_policy(program: str, targets_dir: Path) -> ProgramPolicy:
             continue
 
         host = line.lower().strip(".")
+        if host.startswith("="):
+            exact_host = host[1:].strip().strip(".")
+            if exact_host:
+                policy.exact_includes.add(exact_host)
+            continue
         if host.startswith("*."):
             clean = "*." + host[2:].strip(".")
         else:
@@ -131,6 +143,14 @@ def audit_target_file(path: Path) -> tuple[str, int, int, list[str]]:
                 excludes.add("!" + excl)
             elif WILDCARD_RE.match(excl.lower()) or DOMAIN_RE.match(excl.lower()):
                 excludes.add("!" + excl.lower())
+            else:
+                invalid.append(stripped)
+            continue
+
+        if stripped.startswith("="):
+            dom = stripped[1:].strip().lower().strip(".")
+            if DOMAIN_RE.match(dom):
+                includes.add("=" + dom)
             else:
                 invalid.append(stripped)
             continue

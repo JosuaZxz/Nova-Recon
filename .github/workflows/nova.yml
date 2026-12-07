@@ -1,4 +1,4 @@
-name: NOVA v3.4 - Pure HackerOne 6-Shard Recon, Service Audit & Reporting Pipeline
+name: NOVA v3.4.1 - Pure HackerOne 6-Shard Recon, Service Audit & Reporting Pipeline
 
 on:
   schedule:
@@ -74,7 +74,7 @@ jobs:
             --programs "$INPUT_PROGRAMS" \
             --github-output "$GITHUB_OUTPUT"
           {
-            echo "### NOVA v3.4 run #${{ github.run_number }} (Pure HackerOne 6-Shard Matrix)"
+            echo "### NOVA v3.4.1 run #${{ github.run_number }} (Pure HackerOne 6-Shard Matrix)"
             echo "- Target per shard: **$PER_SHARD**"
           } >> "$GITHUB_STEP_SUMMARY"
 
@@ -176,7 +176,7 @@ jobs:
             Q_CNT=0
             [ -f "state/$P.queue.txt" ] && Q_CNT=$(wc -l < "state/$P.queue.txt" | tr -d ' ')
             if [ "$Q_CNT" -lt 500 ]; then
-              tr -d '\r' < "targets/$P.txt" | grep -v '^[[:space:]]*[#!]' | sed 's/^\*\.//' | sed '/^[[:space:]]*$/d' > "data/$P/subfinder_roots.txt" || true
+              tr -d '\r' < "targets/$P.txt" | grep -v '^[[:space:]]*[#!=]' | sed 's/^\*\.//' | sed '/^[[:space:]]*$/d' > "data/$P/subfinder_roots.txt" || true
               if [ -s "data/$P/subfinder_roots.txt" ]; then
                 timeout 90s subfinder -dL "data/$P/subfinder_roots.txt" -all -silent -max-time 1 -o "data/$P/subfinder.txt" 2>/dev/null || true
               fi

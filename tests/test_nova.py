@@ -1714,7 +1714,10 @@ class TestNovaV22(unittest.TestCase):
             self.assertEqual(called_urls, [scope_sync.FEEDS["hackerone"]])
             self.assertNotIn("old_bugcrowd", synced)
             self.assertEqual(synced, ["wc_prog", "explicit_prog"])
-            self.assertIn("api.explicitprog.com", (tdir / "explicit_prog.txt").read_text(encoding="utf-8"))
+            self.assertIn("=api.explicitprog.com\n", (tdir / "explicit_prog.txt").read_text(encoding="utf-8"))
+            loaded = scope_guard.load_program_policy("explicit_prog", tdir)
+            self.assertTrue(loaded.in_scope("api.explicitprog.com"))
+            self.assertFalse(loaded.in_scope("sub.api.explicitprog.com"))
 
     def test_takeover_filters_asuid_lock_regional_azure_private_fastly_and_freshdesk_lb(self):
         policy = scope_guard.ProgramPolicy(program="demo", includes=["*.demo.org"])
@@ -1771,6 +1774,74 @@ class TestNovaV22(unittest.TestCase):
         with patch.object(nova, "http_get", side_effect=fake_gcs):
             hits = nova.verify_cloud_assets("https://scan.moonpay.com/app.js", js_code, program="moonpay", policy=policy)
             self.assertEqual(hits, [])
+
+    def test_exact_scope_prefix_prevents_subdomain_matching_and_skips_passive_discovery(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            tmp_path = Path(tmp)
+            tdir = tmp_path / "targets"
+            sdir = tmp_path / "state"
+            ddir = tmp_path / "data"
+            tdir.mkdir()
+            sdir.mkdir()
+            ddir.mkdir()
+            tfile = tdir / "closed_prog.txt"
+            tfile.write_text("# HackerOne closed scope\n=anfcorp.com\n", encoding="utf-8")
+
+            status, inc_cnt, _, invalid = scope_guard.audit_target_file(tfile)
+            self.assertEqual(status, "OK")
+            self.assertEqual(inc_cnt, 1)
+            self.assertEqual(invalid, [])
+
+            policy = scope_guard.load_program_policy("closed_prog", tdir)
+            self.assertTrue(policy.has_targets)
+            self.assertEqual(policy.includes, [])
+            self.assertEqual(policy.exact_includes, {"anfcorp.com"})
+            self.assertTrue(policy.in_scope("anfcorp.com"))
+            self.assertFalse(policy.in_scope("staging-nonmerchvendorprofile.anfcorp.com"))
+
+            passive_called = []
+
+            def fake_passive(root, holder):
+                passive_called.append(root)
+                holder.add(f"sub.{root}")
+
+            with (
+                patch.object(nova, "TARGETS_DIR", tdir),
+                patch.object(nova, "STATE_DIR", sdir),
+                patch.object(nova, "DATA_DIR", ddir),
+                patch.object(nova, "PASSIVE_SOURCES", [fake_passive]),
+            ):
+                nova.cmd_monitor(argparse.Namespace(program="closed_prog", merge_file=None))
+
+            self.assertEqual(passive_called, [])
+            subs = (sdir / "closed_prog.subs.txt").read_text(encoding="utf-8").splitlines()
+            self.assertEqual(subs, ["anfcorp.com"])
+
+    def test_fastly_active_tls_cert_filters_unknown_domain_false_positive(self):
+        policy = scope_guard.ProgramPolicy(program="demo", includes=["*.demo.org"])
+
+        def fake_dns(host, resolver_url=""):
+            if host == "cdn.demo.org":
+                return (["n.sni.global.fastly.net"], ["151.101.1.91"])
+            return ([], ["151.101.1.91"])
+
+        def fake_http(url, **kwargs):
+            r = MagicMock()
+            r.status_code = 500
+            r.headers = {"Server": "Varnish", "Content-Type": "text/html"}
+            r._nova_body = b"<html><body>Fastly error: unknown domain: cdn.demo.org</body></html>"
+            return r, None
+
+        with (
+            patch.object(nova, "dns_lookup", side_effect=fake_dns),
+            patch.object(nova, "http_get", side_effect=fake_http),
+        ):
+            with patch.object(nova, "_has_active_host_tls_cert", return_value=True):
+                self.assertIsNone(nova.check_takeover("cdn.demo.org", policy))
+            with patch.object(nova, "_has_active_host_tls_cert", return_value=False):
+                hit = nova.check_takeover("cdn.demo.org", policy)
+                self.assertIsNotNone(hit)
+                self.assertEqual(hit["type"], "takeover")
 
 
 if __name__ == "__main__":
