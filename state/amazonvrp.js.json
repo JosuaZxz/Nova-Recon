@@ -14,42 +14,95 @@
    "/api/v1/skills/{skillId}/tasks/{taskName}/versions/{taskVersion}/save"
   ],
   "graphql_ops": [],
-  "updated": "2026-12-08 16:40:04 UTC",
+  "updated": "2026-12-08 17:31:06 UTC",
   "v28_swept": true
  },
  "https://atoz-login.integ.amazon.com/main.HASH.js": {
   "last_url": "https://atoz-login.integ.amazon.com/main.d0af2ac6.js",
-  "sha256": "8dc233fa3ac78d2e68d6",
+  "sha256": "b74bc9e2a7382a877dbb",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-08 16:40:03 UTC"
+  "updated": "2026-12-08 17:31:01 UTC"
  },
  "https://panel.amazon.de/tobii/tobii.min.js": {
   "last_url": "https://panel.amazon.de/tobii/tobii.min.js",
   "sha256": "03942cf1359962f829dc",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-08 16:40:04 UTC"
+  "updated": "2026-12-08 17:31:05 UTC"
  },
  "https://panel.amazon.de/what-input/what-input.min.js": {
   "last_url": "https://panel.amazon.de/what-input/what-input.min.js",
   "sha256": "64b8d2ced564cf9ab794",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-08 16:40:04 UTC"
+  "updated": "2026-12-08 17:31:05 UTC"
  },
  "https://storyplayerbeta-photos.amazon.co.uk/app.HASH.js": {
   "last_url": "https://storyplayerbeta-photos.amazon.co.uk/app.e2cdbb9dd5c6bc4efe9c.js",
   "sha256": "add30719eb39443d5014",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-08 16:40:04 UTC"
+  "updated": "2026-12-08 17:31:02 UTC"
  },
  "https://storyplayerbeta-photos.amazon.co.uk/online.HASH.js": {
   "last_url": "https://storyplayerbeta-photos.amazon.co.uk/online.e2cdbb9dd5c6bc4efe9c.js",
   "sha256": "825a2a5953501c362a26",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-08 16:40:04 UTC"
+  "updated": "2026-12-08 17:31:02 UTC"
+ },
+ "https://billing-primevideo-devicepartnerships.amazon.com/vendor.bundle.js": {
+  "last_url": "https://billing-primevideo-devicepartnerships.amazon.com/vendor.bundle.js",
+  "sha256": "c0a14d3a9df37fb361a8",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-08 17:31:03 UTC"
+ },
+ "https://www.panel.amazon.com.au/tobii/tobii.min.js": {
+  "last_url": "https://www.panel.amazon.com.au/tobii/tobii.min.js",
+  "sha256": "03942cf1359962f829dc",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-08 17:31:03 UTC"
+ },
+ "https://www.panel.amazon.com.au/what-input/what-input.min.js": {
+  "last_url": "https://www.panel.amazon.com.au/what-input/what-input.min.js",
+  "sha256": "64b8d2ced564cf9ab794",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-08 17:31:03 UTC"
+ },
+ "https://alexa-skills-beta-eu.amazon.com/main.HASH.min.js": {
+  "last_url": "https://alexa-skills-beta-eu.amazon.com/main.75a86167249d888c5f49.min.js",
+  "sha256": "aa45579f6be9024c635c",
+  "routes": [
+   "/api/v1/csrf",
+   "/api/v1/graphql",
+   "/api/v1/skills/experiences/{api}/{skillId}/{task}",
+   "/api/v1/skills/experiences/{api}/{skillId}/{task}/{version}",
+   "/api/v1/skills/{skillId}/launch",
+   "/api/v1/skills/{skillId}/save",
+   "/api/v1/skills/{skillId}/tasks/{taskName}/versions/{taskVersion}/batch",
+   "/api/v1/skills/{skillId}/tasks/{taskName}/versions/{taskVersion}/launch",
+   "/api/v1/skills/{skillId}/tasks/{taskName}/versions/{taskVersion}/save"
+  ],
+  "graphql_ops": [],
+  "updated": "2026-12-08 17:31:06 UTC",
+  "v28_swept": true
+ },
+ "https://stream.appstream2-beta.us-west-2.aws.amazon.com/static/js/bundle.HASH.js": {
+  "last_url": "https://stream.appstream2-beta.us-west-2.aws.amazon.com/static/js/bundle.b8c10ff3.js",
+  "sha256": "3b2911b08680d7d1c4b9",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-08 17:31:03 UTC"
+ },
+ "https://dev.music.amazon.co.jp/js/cfs-handler.js": {
+  "last_url": "https://dev.music.amazon.co.jp/js/cfs-handler.js",
+  "sha256": "48dc7dea551ccb843e2f",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-08 17:31:03 UTC"
  }
 }
