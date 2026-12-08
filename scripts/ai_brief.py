@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import base64
 import json
 import os
 import re
@@ -47,6 +48,51 @@ DIRECT_IMPACT_TYPES = (
     "cloud-exposure",
 )
 ALLOWED_REPORT_SEVERITIES = {"medium", "high", "critical"}
+
+
+_JWT_TOKEN_RE = re.compile(r"eyJ[A-Za-z0-9_\-]{8,}\.eyJ[A-Za-z0-9_\-]{8,}(?:\.[A-Za-z0-9_\-]*)?")
+_JWT_PUBLIC_MARKER_RE = re.compile(
+    r"(?:^|[._:\-\s/])(public|guest|anonymous|anon|storefront|unauthenticated)(?:$|[._:\-\s/])",
+    re.IGNORECASE,
+)
+_JWT_PRIV_MARKER_RE = re.compile(
+    r"(?:^|[._:\-\s/])(admin|staff|internal|super|superuser|superadmin|write|manage|owner|root|billing)(?:$|[._:\-\s/])",
+    re.IGNORECASE,
+)
+
+
+def is_public_guest_jwt(text: str) -> bool:
+    """Return True if text embeds a JWT whose decoded claims explicitly mark a public/guest/anonymous scope."""
+    if not text:
+        return False
+    found_public = False
+    for m in _JWT_TOKEN_RE.finditer(text):
+        parts = m.group(0).split(".")
+        if len(parts) < 2:
+            continue
+        seg = parts[1]
+        try:
+            padded = seg + ("=" * (-len(seg) % 4))
+            claims = json.loads(base64.urlsafe_b64decode(padded).decode("utf-8", "ignore"))
+        except Exception:
+            continue
+        if not isinstance(claims, dict):
+            continue
+        claim_vals: list[str] = []
+        for ck in ("scope", "scopes", "client_id", "amr", "role", "roles", "aud"):
+            cv = claims.get(ck)
+            if isinstance(cv, list):
+                claim_vals.extend(str(x).lower() for x in cv)
+            elif cv is not None:
+                claim_vals.append(str(cv).lower())
+        joined = " ".join(claim_vals)
+        if not joined:
+            continue
+        if _JWT_PRIV_MARKER_RE.search(joined):
+            return False
+        if _JWT_PUBLIC_MARKER_RE.search(joined):
+            found_public = True
+    return found_public
 
 
 def deterministic_fp_check(finding: dict) -> tuple[bool, str]:
@@ -99,6 +145,13 @@ def deterministic_fp_check(finding: dict) -> tuple[bool, str]:
         compact_res = re.sub(r"\s+", "", res_ev)
         if '"csrftokenvalue"' in compact_res or '"password":{"enabled":' in compact_res or ('"password":{"' in compact_res and '"oidc":{' in compact_res):
             return True, "Pre-login guest CSRF or auth method boolean config, not credential exposure"
+        raw_res_ev = finding.get("response_evidence") or ""
+        non_token_pii_kw = ('"email":', '"phone":', '"phone_number":', '"ssn":', '"iban":', '"password":', '"client_secret":', '"private_key":')
+        if is_public_guest_jwt(raw_res_ev) and not any(k in compact_res for k in non_token_pii_kw):
+            return True, "Public/anonymous guest JWT token (non-privileged client scope), not credential exposure"
+        profile_pii_kw = ('"email":', '"phone":', '"phone_number":', '"password":', '"secret":', '"token":', '"ssn":', '"iban":', '"address":', '"is_admin":', '"isadmin":', '"role":')
+        if any(m in compact_res for m in ('"users":', '"unique_name":', '"avatar":', '"icon":')) and not any(k in compact_res for k in profile_pii_kw):
+            return True, "Public social user profile list without email, phone, token, or private PII"
 
     if ftype == "cloud-exposure":
         compact_res = re.sub(r"\s+", "", res_ev)
@@ -494,7 +547,7 @@ def validate_and_draft_report(finding: dict) -> dict | None:
         "1. REJECT AS FALSE_POSITIVE if:\n"
         "   - The response is a generic HTML page, SPA catch-all, login redirect, or 403/401 WAF block.\n"
         "   - A secret/key is a public client-side placeholder, dummy/example key, sourcemap node_modules package/filesystem hash string resembling a token prefix, or intentional frontend telemetry/analytics key (PostHog phc_, Raygun rg4js, Dreamdata writeKey, Amplitude apiKey/experimentKey, Segment, Mixpanel, Sentry DSN, GTM, third-party UI library artifact).\n"
-        "   - An unauth-api endpoint is merely pre-login UI discovery (such as /authmethods returning enabled providers like password: {enabled: true} or Craft CMS /actions/users/session-info guest CSRF tokens) or public config.\n"
+        "   - An unauth-api endpoint is merely pre-login UI discovery (such as /authmethods returning enabled providers like password: {enabled: true} or Craft CMS /actions/users/session-info guest CSRF tokens), a public/anonymous guest JWT (e.g. scope: [\"*-public\"], client_id: \"*.public\"), a public social user profile list lacking email/phone/tokens, or public config.\n"
         "   - A subdomain takeover points to a non-claimable CDN/ELB, private *.map.fastly.net enterprise map, Freshdesk load balancer, Azure asuid TXT-locked/regional-hash hostname, or apex domain without a claimable resource name, or an exposure is generic Go runtime /metrics without internal IPs or secrets.\n"
         "   - The finding is only informational/low-impact without meaningful Medium/High/Critical security impact (classify trivial/informational findings as 'low' or 'FALSE_POSITIVE').\n"
         "   - The finding has no plausible security impact or verifiable evidence.\n"

@@ -2075,6 +2075,74 @@ class TestNovaV22(unittest.TestCase):
                 self.assertIn("admin-v2.demo.org", digest_msgs[0][1])
                 self.assertIn("/api/v2/export", digest_msgs[0][1])
 
+    def test_unauth_api_filters_public_guest_jwt_and_public_user_profiles(self):
+        import base64
+
+        def _make_jwt(claims: dict) -> str:
+            hdr = base64.urlsafe_b64encode(b'{"alg":"HS256","typ":"JWT"}').decode().rstrip("=")
+            pl = base64.urlsafe_b64encode(json.dumps(claims).encode()).decode().rstrip("=")
+            return f"{hdr}.{pl}.sigdemo12345"
+
+        guest_jwt = _make_jwt({"scope": ["foodstorm-public"], "client_id": "foodstorm.public", "sub": "anon-1"})
+        admin_jwt = _make_jwt({"scope": ["admin:write"], "client_id": "internal-ops", "sub": "ops-admin"})
+
+        guest_payload = json.dumps({"AccessToken": guest_jwt, "ExpiresIn": 3600})
+        admin_payload = json.dumps({"AccessToken": admin_jwt, "ExpiresIn": 3600})
+        public_profiles = json.dumps({
+            "data": {
+                "users": [
+                    {"id": 101, "unique_name": "alice_pub", "name": "Alice", "icon": {"url": "https://img/a.jpg"}}
+                ]
+            }
+        })
+        real_users_pii = json.dumps({
+            "users": [{"id": 1, "email": "ceo@demo.org", "role": "owner"}]
+        })
+
+        fp_jwt, _ = ai_brief.deterministic_fp_check({"type": "unauth-api", "url": "https://a.demo.org/oauth/authenticate", "response_evidence": guest_payload})
+        self.assertTrue(fp_jwt)
+        fp_adm_jwt, _ = ai_brief.deterministic_fp_check({"type": "unauth-api", "url": "https://a.demo.org/oauth/authenticate", "response_evidence": admin_payload})
+        self.assertFalse(fp_adm_jwt)
+        fp_prof, _ = ai_brief.deterministic_fp_check({"type": "unauth-api", "url": "https://a.demo.org/api/tags/users/1", "response_evidence": public_profiles})
+        self.assertTrue(fp_prof)
+        fp_real, _ = ai_brief.deterministic_fp_check({"type": "unauth-api", "url": "https://a.demo.org/api/v1/users", "response_evidence": real_users_pii})
+        self.assertFalse(fp_real)
+
+        policy = scope_guard.ProgramPolicy(program="demo", includes=["*.demo.org"])
+
+        def fake_http(url, **kwargs):
+            r = MagicMock()
+            r.headers = {"Content-Type": "application/json"}
+            if "nova-canary" in url:
+                r.status_code = 404
+                r._nova_body = b"Not Found"
+                return r, None
+            if url.endswith("/oauth/guest"):
+                r.status_code = 200
+                r._nova_body = guest_payload.encode()
+                return r, None
+            if url.endswith("/api/tags/users/1"):
+                r.status_code = 200
+                r._nova_body = public_profiles.encode()
+                return r, None
+            if url.endswith("/api/v1/users"):
+                r.status_code = 200
+                r._nova_body = real_users_pii.encode()
+                return r, None
+            r.status_code = 404
+            r._nova_body = b""
+            return r, None
+
+        with (
+            patch.object(nova, "http_get", side_effect=fake_http),
+            patch.object(nova, "ai_classify_json_response", return_value=(True, "JWT token")),
+        ):
+            self.assertEqual(nova.verify_extracted_routes("https://api.demo.org/app.js", ["/oauth/guest"], policy), [])
+            self.assertEqual(nova.verify_extracted_routes("https://api.demo.org/app.js", ["/api/tags/users/1"], policy), [])
+            hits = nova.verify_extracted_routes("https://api.demo.org/app.js", ["/api/v1/users"], policy)
+            self.assertEqual(len(hits), 1)
+            self.assertEqual(hits[0]["type"], "unauth-api")
+
 
 if __name__ == "__main__":
     unittest.main()

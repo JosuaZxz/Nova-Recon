@@ -48,6 +48,7 @@ from ai_brief import (  # noqa: E402
     ai_classify_json_response,
     ai_hunt_js_bundle,
     ai_suggest_host_paths,
+    is_public_guest_jwt as _is_public_guest_jwt,
     render_markdown_report,
     summarize_findings,
     validate_and_draft_report,
@@ -1689,22 +1690,29 @@ SENSITIVE_JSON_FIELD_NAMES = {
     "email", "phone", "phone_number", "ssn", "iban", "credit_card",
     "password", "secret", "api_key", "apikey", "api_secret", "client_secret",
     "private_key", "access_token", "session_id", "jwt", "db_host",
-    "internal_ip", "balance", "credentials", "token", "users",
+    "internal_ip", "balance", "credentials", "token",
 }
+_TOKEN_FIELD_NAMES = {"token", "access_token", "jwt", "id_token", "refresh_token", "session_id", "credentials", "accesstoken"}
 
 
-def _has_real_sensitive_json_data(body: str) -> bool:
-    """Confirm JSON holds concrete sensitive values rather than boolean pre-login UI flags."""
+def _has_real_sensitive_json_data(body: str, ignore_token_keys: bool = False) -> bool:
+    """Confirm JSON holds concrete sensitive values rather than boolean pre-login UI flags or public profiles."""
     try:
         parsed = json.loads(body)
     except Exception:
-        return True
+        return not ignore_token_keys
+
+    allowed_fields = (
+        SENSITIVE_JSON_FIELD_NAMES - _TOKEN_FIELD_NAMES
+        if ignore_token_keys
+        else SENSITIVE_JSON_FIELD_NAMES
+    )
 
     def _walk(node) -> bool:
         if isinstance(node, dict):
             for k, v in node.items():
                 kl = str(k).lower()
-                if kl in SENSITIVE_JSON_FIELD_NAMES:
+                if kl in allowed_fields:
                     if isinstance(v, str) and len(v.strip()) >= 5 and v.strip().lower() not in ("true", "false", "null", "none", "enabled"):
                         return True
                     if isinstance(v, (int, float)) and not isinstance(v, bool) and kl in ("balance", "ssn", "phone", "phone_number"):
@@ -1773,6 +1781,9 @@ def verify_extracted_routes(
             c_body = getattr(rc, "_nova_body", b"").decode("utf-8", "ignore").strip()
             if c_body[:1] in ("{", "[") and abs(len(c_body) - len(body)) < 80:
                 continue
+
+        if _is_public_guest_jwt(body) and not _has_real_sensitive_json_data(body, ignore_token_keys=True):
+            continue
 
         ev_note = f"Unauthenticated 200 OK JSON on route {target_path} (from {parsed_js.path or '/'})"
         if any(sens in body_l for sens in API_SENSITIVE_MARKERS):
