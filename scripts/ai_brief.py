@@ -46,6 +46,7 @@ DIRECT_IMPACT_TYPES = (
     "cloud-takeover",
     "cloud-exposure",
 )
+ALLOWED_REPORT_SEVERITIES = {"medium", "high", "critical"}
 
 
 def deterministic_fp_check(finding: dict) -> tuple[bool, str]:
@@ -195,7 +196,7 @@ def _fallback_draft(finding: dict) -> dict:
 
     return {
         "verdict": "VALID",
-        "confidence_score": 80 if finding.get("confidence") == "strong" else 70,
+        "confidence_score": 85 if finding.get("confidence") == "verified-live" else (80 if finding.get("confidence") == "strong" else 70),
         "title": titles.get(ftype, f"Security Finding ({ftype}) on {url}"),
         "severity": sev if sev in ("critical", "high", "medium", "low") else "medium",
         "summary": (
@@ -220,7 +221,7 @@ def _fallback_draft(finding: dict) -> dict:
 def _eligible_for_fallback(finding: dict) -> bool:
     """Only allow deterministic fallback reports for strong direct-impact bug categories."""
     return (
-        finding.get("confidence") == "strong"
+        finding.get("confidence") in ("strong", "verified-live")
         and finding.get("type") in DIRECT_IMPACT_TYPES
     )
 
@@ -462,7 +463,13 @@ def validate_and_draft_report(finding: dict) -> dict | None:
 
     if not _has_ai_credentials():
         if _eligible_for_fallback(finding):
-            return _fallback_draft(finding)
+            fb = _fallback_draft(finding)
+            if str(fb.get("severity") or "").lower() not in ALLOWED_REPORT_SEVERITIES:
+                finding["_rejection_reason"] = (
+                    f"Severity '{fb.get('severity')}' below minimum threshold (medium/high/critical)"
+                )
+                return None
+            return fb
         finding["_rejection_reason"] = "Fallback rejected non-direct or medium-confidence finding"
         return None
 
@@ -489,6 +496,7 @@ def validate_and_draft_report(finding: dict) -> dict | None:
         "   - A secret/key is a public client-side placeholder, dummy/example key, sourcemap node_modules package/filesystem hash string resembling a token prefix, or intentional frontend telemetry/analytics key (PostHog phc_, Raygun rg4js, Dreamdata writeKey, Amplitude apiKey/experimentKey, Segment, Mixpanel, Sentry DSN, GTM, third-party UI library artifact).\n"
         "   - An unauth-api endpoint is merely pre-login UI discovery (such as /authmethods returning enabled providers like password: {enabled: true} or Craft CMS /actions/users/session-info guest CSRF tokens) or public config.\n"
         "   - A subdomain takeover points to a non-claimable CDN/ELB, private *.map.fastly.net enterprise map, Freshdesk load balancer, Azure asuid TXT-locked/regional-hash hostname, or apex domain without a claimable resource name, or an exposure is generic Go runtime /metrics without internal IPs or secrets.\n"
+        "   - The finding is only informational/low-impact without meaningful Medium/High/Critical security impact (classify trivial/informational findings as 'low' or 'FALSE_POSITIVE').\n"
         "   - The finding has no plausible security impact or verifiable evidence.\n"
         "2. MARK AS VALID if the evidence shows:\n"
         "   - service-exposure: unauthenticated internal engineering/telemetry/registry services (Elasticsearch, Docker Registry /v2/_catalog, Harbor, Jenkins, Airflow, MLflow, Jupyter, Grafana datasources, Prometheus targets, Consul, Kubernetes API, CouchDB) returning valid non-HTML operational JSON/text.\n"
@@ -517,7 +525,13 @@ def validate_and_draft_report(finding: dict) -> dict | None:
     parsed = _query_llm_providers(prompt)
     if parsed is None:
         if _eligible_for_fallback(finding):
-            return _fallback_draft(finding)
+            fb = _fallback_draft(finding)
+            if str(fb.get("severity") or "").lower() not in ALLOWED_REPORT_SEVERITIES:
+                finding["_rejection_reason"] = (
+                    f"Severity '{fb.get('severity')}' below minimum threshold (medium/high/critical)"
+                )
+                return None
+            return fb
         finding["_rejection_reason"] = "Fallback rejected non-direct or medium-confidence finding"
         return None
 
@@ -526,7 +540,13 @@ def validate_and_draft_report(finding: dict) -> dict | None:
         score = int(parsed.get("confidence_score") or 0)
     except Exception:
         if _eligible_for_fallback(finding):
-            return _fallback_draft(finding)
+            fb = _fallback_draft(finding)
+            if str(fb.get("severity") or "").lower() not in ALLOWED_REPORT_SEVERITIES:
+                finding["_rejection_reason"] = (
+                    f"Severity '{fb.get('severity')}' below minimum threshold (medium/high/critical)"
+                )
+                return None
+            return fb
         finding["_rejection_reason"] = "Fallback rejected malformed AI verdict"
         return None
 
@@ -535,11 +555,17 @@ def validate_and_draft_report(finding: dict) -> dict | None:
         return None
 
     fallback = _fallback_draft(finding)
+    final_sev = (parsed.get("severity") or fallback["severity"]).lower()
+    if final_sev not in ALLOWED_REPORT_SEVERITIES:
+        finding["_rejection_reason"] = (
+            f"Severity '{final_sev}' below minimum threshold (medium/high/critical)"
+        )
+        return None
     return {
         "verdict": "VALID",
         "confidence_score": score,
         "title": parsed.get("title") or fallback["title"],
-        "severity": (parsed.get("severity") or fallback["severity"]).lower(),
+        "severity": final_sev,
         "summary": parsed.get("summary") or fallback["summary"],
         "technical_analysis": parsed.get("technical_analysis") or fallback["technical_analysis"],
         "steps_to_reproduce": parsed.get("steps_to_reproduce") or fallback["steps_to_reproduce"],

@@ -341,7 +341,7 @@ def _has_real_entropy(token: str) -> bool:
     return True
 
 
-def scan_js_secrets(js_text: str, js_url: str) -> list[dict]:
+def scan_js_secrets(js_text: str, js_url: str, verify_live: bool = False) -> list[dict]:
     """Scan JS or HTML text for high-confidence leaked secrets while suppressing known FPs."""
     if is_vendor_js(js_url, js_text):
         return []
@@ -363,6 +363,24 @@ def scan_js_secrets(js_text: str, js_url: str) -> list[dict]:
             continue
         if name != "Google Service Account" and not _has_real_entropy(token):
             continue
+
+        confidence = "strong"
+        ev_suffix = ""
+        resp_suffix = ""
+        if verify_live:
+            try:
+                from secret_verify import verify_credential_status
+
+                cred_status, cred_proof = verify_credential_status(name, token)
+            except Exception:
+                cred_status, cred_proof = "unverified", ""
+            if cred_status == "revoked":
+                continue
+            if cred_status == "active":
+                confidence = "verified-live"
+                ev_suffix = f" [VERIFIED ACTIVE: {cred_proof}]"
+                resp_suffix = f"\n\n[Read-only identity verification]: {cred_proof}"
+
         redacted_token = redact(token, 5)
         safe_snippet = raw_ctx.replace(token, redacted_token).replace("\n", " ").strip()[:300]
         findings.append(
@@ -371,12 +389,12 @@ def scan_js_secrets(js_text: str, js_url: str) -> list[dict]:
                 "url": js_url,
                 "host": parsed.netloc.lower(),
                 "severity_hint": "critical",
-                "confidence": "strong",
-                "evidence": f"{name}: {redacted_token}",
+                "confidence": confidence,
+                "evidence": f"{name}: {redacted_token}{ev_suffix}"[:260],
                 "request_evidence": f"GET {parsed.path or '/'} HTTP/1.1\nHost: {parsed.netloc}",
                 "response_evidence": (
                     f"HTTP/1.1 200 OK\nContent-Type: application/javascript\n\n"
-                    f"... {safe_snippet} ..."
+                    f"... {safe_snippet} ...{resp_suffix}"
                 ),
                 "next": "Verifikasi validitas token secara pasif (jangan eksekusi write/destruct), cek scope program sebelum report.",
             }
@@ -649,3 +667,81 @@ def extract_inline_state(html: str) -> str:
             if val:
                 chunks.append(val)
     return "\n".join(chunks)[:25_000]
+
+
+_NEXT_BUILD_ID_RE = re.compile(r'"buildId"\s*:\s*"([a-zA-Z0-9_\-]{6,64})"')
+_JS_CHUNK_PATH_RE = re.compile(
+    r"""['"]((?:/?(?:_next/)?(?:static|assets)/[^'"\s<>?#]{3,140}\.m?js))['"]""",
+    re.IGNORECASE,
+)
+_MANIFEST_ROUTE_RE = re.compile(
+    r"""['"](/(?:admin|internal|billing|auth|account|user|users|api|graphql|config|vendor|partner|settings|dashboard)[a-zA-Z0-9_\-/:]{0,80})['"]""",
+    re.IGNORECASE,
+)
+_WEBPACK_CHUNK_MAP_RE = re.compile(
+    r"""(?:\b([a-zA-Z0-9_\-]{1,32})|"([a-zA-Z0-9_\-]{1,40})")\s*:\s*"([a-f0-9]{6,20})" """[:-1],
+    re.IGNORECASE,
+)
+_CHUNK_PRIORITY_WORDS = (
+    "admin", "internal", "billing", "auth", "account", "user",
+    "api", "graphql", "config", "vendor", "partner", "settings", "dashboard",
+)
+
+
+def extract_manifest_and_chunk_urls(text: str, base_url: str) -> tuple[list[str], list[str]]:
+    """Extract Next.js build manifests, Webpack lazy chunks, and high-signal page routes."""
+    if not text or not base_url:
+        return [], []
+
+    parsed_base = urlparse(base_url)
+    origin = f"{parsed_base.scheme}://{parsed_base.netloc}" if parsed_base.scheme and parsed_base.netloc else base_url
+    chunk_urls: list[str] = []
+    seen_chunks: set[str] = set()
+    routes: list[str] = []
+    seen_routes: set[str] = set()
+
+    def _add_chunk(raw_path: str) -> None:
+        if not raw_path or is_vendor_js(raw_path):
+            return
+        norm = raw_path if raw_path.startswith(("http://", "https://")) else urljoin(origin.rstrip("/") + "/", raw_path.lstrip("/"))
+        if norm not in seen_chunks:
+            seen_chunks.add(norm)
+            chunk_urls.append(norm)
+
+    m_bid = _NEXT_BUILD_ID_RE.search(text)
+    if m_bid:
+        bid = m_bid.group(1)
+        _add_chunk(f"/_next/static/{bid}/_buildManifest.js")
+        _add_chunk(f"/_next/static/{bid}/_ssgManifest.js")
+
+    for m in _JS_CHUNK_PATH_RE.finditer(text):
+        p = m.group(1)
+        if p.startswith(("static/", "assets/")):
+            p = ("/_next/" + p) if "_next" in text else ("/" + p)
+        _add_chunk(p)
+
+    # Detect webpack chunk hash maps like {12:"a1b2c3d4", admin:"deadbeef"} paired with static/chunks/
+    if "static/chunks" in text or "__webpack_require__" in text:
+        prefix = "/_next/static/chunks/" if "/_next/" in text or "static/chunks" in text else "/static/chunks/"
+        for wm in _WEBPACK_CHUNK_MAP_RE.finditer(text):
+            cid = wm.group(1) or wm.group(2)
+            chash = wm.group(3)
+            if cid and chash and len(chash) >= 8:
+                _add_chunk(f"{prefix}{cid}.{chash}.js")
+                if len(chunk_urls) >= 30:
+                    break
+
+    for rm in _MANIFEST_ROUTE_RE.finditer(text):
+        rp = rm.group(1)
+        if not any(part in rp.lower() for part in IGNORE_ROUTE_PARTS) and rp not in seen_routes:
+            seen_routes.add(rp)
+            routes.append(rp)
+
+    chunk_urls.sort(
+        key=lambda u: (
+            0 if "_buildmanifest" in u.lower() else (1 if any(k in u.lower() for k in _CHUNK_PRIORITY_WORDS) else 2),
+            len(u),
+        )
+    )
+    routes.sort(key=lambda r: (0 if any(k in r.lower() for k in _CHUNK_PRIORITY_WORDS[:6]) else 1, len(r)))
+    return chunk_urls[:12], routes[:20]

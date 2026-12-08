@@ -238,22 +238,23 @@ def _parse_hackerone(data: list[dict]) -> list[dict]:
         extra_domains = sorted(
             d for d in domains if not any(d == wr or d.endswith("." + wr) for wr in wc_roots)
         )
-        if 1 <= len(wildcards) <= 25 or (not wildcards and extra_domains):
+        capped_wildcards = sorted(wildcards)[:25]
+        if capped_wildcards or extra_domains:
             eff = int(p.get("response_efficiency_percentage") or 80)
-            selected_exact = extra_domains[: max(0, 60 - len(wildcards))]
-            combined_targets = sorted(wildcards) + [f"={d}" for d in selected_exact]
+            selected_exact = extra_domains[: max(0, 60 - len(capped_wildcards))]
+            combined_targets = capped_wildcards + [f"={d}" for d in selected_exact]
             programs.append(
                 {
                     "slug": handle,
                     "platform": "hackerone",
                     "url": p.get("url", ""),
                     "wildcards": combined_targets,
-                    "excludes": sorted(excludes - set(wildcards) - set(extra_domains)),
+                    "excludes": sorted(excludes - set(capped_wildcards) - set(extra_domains)),
                     "score": (
                         eff
                         + (15 if p.get("allows_bounty_splitting") else 0)
-                        + (30 if wildcards else 0)
-                        + len(wildcards) * 4
+                        + (30 if capped_wildcards else 0)
+                        + len(capped_wildcards) * 4
                         + min(len(extra_domains), 15)
                     ),
                 }
@@ -400,7 +401,7 @@ def _parse_intigriti(data: list[dict]) -> list[dict]:
 
 def sync_paid_scopes(
     targets_dir: Path,
-    limit: int = 210,
+    limit: int = 240,
     include_intigriti: bool = False,
     preserve_focus: list[str] | None = None,
     platforms: tuple[str, ...] = ("hackerone",),
@@ -489,7 +490,7 @@ def sync_paid_scopes(
             focus_list.append(slug)
 
     focus_lines = [
-        "# Active Paid HackerOne Bug Bounty Focus List (NOVA v3.4.1)",
+        "# Active Paid HackerOne Bug Bounty Focus List (NOVA v4.0)",
         "# Filtered strictly for HackerOne offers_bounties=true scopes and official !exclude rules.",
         "",
         *focus_list[:limit],
@@ -500,7 +501,7 @@ def sync_paid_scopes(
 
 def main() -> None:
     ap = argparse.ArgumentParser(description="Sync paid HackerOne bug bounty scopes into targets/")
-    ap.add_argument("--limit", type=int, default=210, help="Target count for _focus.txt (default: 210)")
+    ap.add_argument("--limit", type=int, default=240, help="Target count for _focus.txt (default: 240)")
     ap.add_argument("--platforms", default="hackerone", help="Comma-separated platforms (default: hackerone)")
     ap.add_argument("--include-intigriti", action="store_true", help="Include public Intigriti programs without TAC")
     args = ap.parse_args()

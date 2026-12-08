@@ -1843,6 +1843,238 @@ class TestNovaV22(unittest.TestCase):
                 self.assertIsNotNone(hit)
                 self.assertEqual(hit["type"], "takeover")
 
+    def test_severity_gate_rejects_low_and_info_findings(self):
+        cand = {
+            "program": "demo",
+            "type": "takeover",
+            "url": "https://old.demo.org",
+            "host": "old.demo.org",
+            "severity_hint": "low",
+            "confidence": "strong",
+            "evidence": "Dual-DoH verified dangling CNAME",
+        }
+        with patch.dict("os.environ", {"NVIDIA_API_KEY": ""}):
+            self.assertIsNone(ai_brief.validate_and_draft_report(dict(cand)))
+            high_cand = dict(cand, severity_hint="high")
+            draft = ai_brief.validate_and_draft_report(high_cand)
+            self.assertIsNotNone(draft)
+            self.assertEqual(draft["severity"], "high")
+
+        with tempfile.TemporaryDirectory() as tmp:
+            fdir = Path(tmp) / "findings"
+            day_dir = fdir / "2026-12-08" / "demo"
+            day_dir.mkdir(parents=True)
+            (day_dir / "low-111.json").write_text(json.dumps({"severity_hint": "low", "type": "exposure"}), encoding="utf-8")
+            (day_dir / "med-222.json").write_text(json.dumps({"severity_hint": "medium", "type": "exposure"}), encoding="utf-8")
+            with patch.object(nova, "FINDINGS_DIR", fdir):
+                rows = nova.collect_findings("2026-12-08")
+                self.assertEqual(len(rows), 1)
+                self.assertEqual(rows[0]["severity_hint"], "medium")
+
+    def test_secret_verify_drops_revoked_and_promotes_active_without_leaking_raw_value(self):
+        import secret_verify
+
+        revoked_tok = "ghp_" + "RevokedDemo9a8b7c6d5e4f3g2h1i0j"
+        active_tok = "ghp_" + "ActiveDemo1k2l3m4n5o6p7q8r9s0t"
+
+        def fake_get(url, **kwargs):
+            auth = kwargs.get("headers", {}).get("Authorization", "")
+            r = MagicMock()
+            if revoked_tok in auth:
+                r.status_code = 401
+                r.headers = {}
+                return r
+            r.status_code = 200
+            r.headers = {"X-OAuth-Scopes": "repo, read:org"}
+            r.json.return_value = {"login": "demo-svc-bot"}
+            return r
+
+        with patch.object(secret_verify.requests, "get", side_effect=fake_get):
+            hits_rev = js_intel.scan_js_secrets(f'const gh = "{revoked_tok}";', "https://app.demo.org/a.js", verify_live=True)
+            self.assertEqual(hits_rev, [])
+
+            hits_act = js_intel.scan_js_secrets(f'const gh = "{active_tok}";', "https://app.demo.org/b.js", verify_live=True)
+            self.assertEqual(len(hits_act), 1)
+            self.assertEqual(hits_act[0]["confidence"], "verified-live")
+            self.assertEqual(hits_act[0]["severity_hint"], "critical")
+            self.assertIn("VERIFIED ACTIVE", hits_act[0]["evidence"])
+            self.assertNotIn(active_tok, json.dumps(hits_act[0]))
+
+    def test_nextjs_manifest_and_webpack_chunk_extraction(self):
+        html = '<script>{"buildId":"rel2026abc"}</script>'
+        manifest_urls, _ = js_intel.extract_manifest_and_chunk_urls(html, "https://app.demo.org/")
+        self.assertIn("https://app.demo.org/_next/static/rel2026abc/_buildManifest.js", manifest_urls)
+
+        manifest_js = 'self.__BUILD_MANIFEST={"/admin":["static/chunks/pages/admin-aa11bb22cc.js"]};'
+        chunk_urls, routes = js_intel.extract_manifest_and_chunk_urls(
+            manifest_js, "https://app.demo.org/_next/static/rel2026abc/_buildManifest.js"
+        )
+        self.assertTrue(any("admin-aa11bb22cc.js" in u for u in chunk_urls))
+        self.assertIn("/admin", routes)
+
+        policy = scope_guard.ProgramPolicy(program="demo", includes=["*.demo.org"])
+
+        def fake_http(url, **kwargs):
+            r = MagicMock()
+            if url.endswith("_buildManifest.js"):
+                r.status_code = 200
+                r.headers = {"Content-Type": "application/javascript"}
+                r._nova_body = manifest_js.encode()
+                return r, None
+            if "admin-aa11bb22cc.js" in url:
+                r.status_code = 200
+                r.headers = {"Content-Type": "application/javascript"}
+                r._nova_body = b'export async function loadAdmin(){return fetch("/api/internal/export");}'
+                return r, None
+            if "/api/internal/export" in url and "nova-canary" not in url:
+                r.status_code = 200
+                r.headers = {"Content-Type": "application/json"}
+                r._nova_body = b'{"users":[{"email":"admin@demo.org","role":"owner"}],"secret":"live_token_9988"}'
+                return r, None
+            r.status_code = 404
+            r.headers = {}
+            r._nova_body = b"Not Found"
+            return r, None
+
+        with tempfile.TemporaryDirectory() as tmp:
+            fdir = Path(tmp) / "findings"
+            sdir = Path(tmp) / "state"
+            with (
+                patch.object(nova, "FINDINGS_DIR", fdir),
+                patch.object(nova, "STATE_DIR", sdir),
+                patch.object(nova, "http_get", side_effect=fake_http),
+                patch.dict("os.environ", {"NVIDIA_API_KEY": ""}),
+            ):
+                hits = nova._fetch_and_analyze_js(
+                    [("https://app.demo.org/_next/static/rel2026abc/_buildManifest.js", True)],
+                    policy,
+                    {},
+                    run_diff=True,
+                    program="demo",
+                )
+                self.assertTrue(any(h["type"] == "unauth-api" and "/api/internal/export" in h["url"] for h in hits))
+
+    def test_probe_alt_ports_detects_internal_service_and_skips_closed(self):
+        policy = scope_guard.ProgramPolicy(program="demo", includes=["*.demo.org"])
+
+        def fake_conn(addr, timeout=1.2):
+            host, port = addr
+            if port == 5601:
+                cm = MagicMock()
+                cm.__enter__ = lambda s: cm
+                cm.__exit__ = lambda s, *a: None
+                return cm
+            raise OSError("refused")
+
+        with patch.object(nova.socket, "create_connection", side_effect=fake_conn):
+            urls = nova.probe_alt_ports("kibana.demo.org", policy)
+            self.assertEqual(urls, ["http://kibana.demo.org:5601"])
+
+        def fake_kibana_http(url, **kwargs):
+            r = MagicMock()
+            if url.endswith(":5601/api/status"):
+                r.status_code = 200
+                r.headers = {"Content-Type": "application/json"}
+                r._nova_body = b'{"version":{"number":"8.12.0"},"status":{"overall":{"level":"available"}},"statuses":[]}'
+                return r, None
+            r.status_code = 404
+            r.headers = {}
+            r._nova_body = b""
+            return r, None
+
+        with patch.object(nova, "http_get", side_effect=fake_kibana_http):
+            hits = nova.check_exposed_services("http://kibana.demo.org:5601", "kibana.demo.org", "", "kibana", False, True)
+            self.assertEqual(len(hits), 1)
+            self.assertEqual(hits[0]["type"], "service-exposure")
+            self.assertIn("Kibana", hits[0]["evidence"])
+
+    def test_expanded_takeover_azure_static_web_and_s3_website(self):
+        policy = scope_guard.ProgramPolicy(program="demo", includes=["*.demo.org"])
+
+        def fake_dns(host, resolver_url=""):
+            if host == "static.demo.org":
+                return (["demostore.web.core.windows.net"], ["20.60.1.2"])
+            return ([], ["20.60.1.2"])
+
+        def fake_http(url, **kwargs):
+            r = MagicMock()
+            r.status_code = 404
+            r.headers = {"Content-Type": "text/html"}
+            r._nova_body = b"<html><title>WebContentNotFound</title>The requested content does not exist.</html>"
+            return r, None
+
+        with (
+            patch.object(nova, "dns_lookup", side_effect=fake_dns),
+            patch.object(nova, "http_get", side_effect=fake_http),
+        ):
+            hit = nova.check_takeover("static.demo.org", policy)
+            self.assertIsNotNone(hit)
+            self.assertEqual(hit["type"], "takeover")
+
+    def test_scope_sync_caps_large_wildcard_programs_instead_of_dropping(self):
+        import scope_sync
+
+        many_wc = [
+            {
+                "asset_identifier": f"*.svc{i}.bigscope.io",
+                "asset_type": "WILDCARD",
+                "eligible_for_bounty": True,
+                "eligible_for_submission": True,
+                "max_severity": "high",
+            }
+            for i in range(30)
+        ]
+        sample = [
+            {
+                "handle": "big_paid_prog",
+                "submission_state": "open",
+                "offers_bounties": True,
+                "url": "https://hackerone.com/big_paid_prog",
+                "targets": {"in_scope": many_wc, "out_of_scope": []},
+            }
+        ]
+        parsed = scope_sync._parse_hackerone(sample)
+        self.assertEqual(len(parsed), 1)
+        self.assertEqual(len(parsed[0]["wildcards"]), 25)
+
+    def test_hot_surface_digest_is_isolated_from_validated_findings_and_sent_once_daily(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            tpath = Path(tmp)
+            fdir = tpath / "findings"
+            sdir = tpath / "state"
+            ddir = tpath / "data"
+            day = "2026-12-08"
+            sent_texts = []
+
+            def fake_tg_send(text, chat_id=""):
+                sent_texts.append((chat_id, text))
+                return True
+
+            with (
+                patch.object(nova, "FINDINGS_DIR", fdir),
+                patch.object(nova, "STATE_DIR", sdir),
+                patch.object(nova, "DATA_DIR", ddir),
+                patch.object(nova, "TG_TOKEN", "bot-token"),
+                patch.object(nova, "TG_GENERAL", "gen-chat"),
+                patch.object(nova, "TG_DATA", "data-chat"),
+                patch.object(nova, "tg_send_text", side_effect=fake_tg_send),
+                patch.object(nova, "tg_send_report_documents", return_value=0),
+                patch.object(nova, "today_str", return_value=day),
+            ):
+                nova._record_hot_surface("demo", new_hosts=["admin-v2.demo.org"], new_routes=["/api/v2/export"])
+                self.assertEqual(nova.collect_findings(day), [])
+
+                args = argparse.Namespace(date=day, send_telegram=True, force=False, no_ai=True)
+                nova.cmd_brief(args)
+                nova.cmd_brief(args)
+
+                digest_msgs = [(cid, txt) for cid, txt in sent_texts if cid == "data-chat"]
+                gen_msgs = [(cid, txt) for cid, txt in sent_texts if cid == "gen-chat"]
+                self.assertEqual(len(gen_msgs), 0)
+                self.assertEqual(len(digest_msgs), 1)
+                self.assertIn("admin-v2.demo.org", digest_msgs[0][1])
+                self.assertIn("/api/v2/export", digest_msgs[0][1])
+
 
 if __name__ == "__main__":
     unittest.main()

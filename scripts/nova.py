@@ -44,6 +44,7 @@ if str(SCRIPTS_DIR) not in sys.path:
     sys.path.insert(0, str(SCRIPTS_DIR))
 
 from ai_brief import (  # noqa: E402
+    ALLOWED_REPORT_SEVERITIES,
     ai_classify_json_response,
     ai_hunt_js_bundle,
     ai_suggest_host_paths,
@@ -62,6 +63,7 @@ from js_intel import (  # noqa: E402
     extract_in_scope_hosts_and_urls,
     extract_inline_state,
     extract_js_intel,
+    extract_manifest_and_chunk_urls,
     is_public_client_key,
     is_vendor_js,
     load_js_state,
@@ -76,6 +78,7 @@ from scope_guard import (  # noqa: E402
     load_focus_programs,
     load_program_policy,
 )
+from secret_verify import verify_credential_status  # noqa: E402
 
 try:
     import requests
@@ -121,6 +124,19 @@ PROBE_BUDGET = int(os.environ.get("NOVA_PROBE_BUDGET", "110"))
 VERIFY_BUDGET = int(os.environ.get("NOVA_VERIFY_BUDGET", "175"))
 MAX_TRACKED_HOSTS = int(os.environ.get("NOVA_MAX_TRACKED_HOSTS", "1200"))
 SEED_CAP = int(os.environ.get("NOVA_SEED_CAP", "1000"))
+ALT_PORT_CAP = int(os.environ.get("NOVA_ALT_PORT_CAP", "25"))
+ALT_WEB_PORTS = (
+    (8080, "http"),
+    (8443, "https"),
+    (8000, "http"),
+    (8888, "http"),
+    (9000, "http"),
+    (9090, "http"),
+    (9200, "http"),
+    (3000, "http"),
+    (5601, "http"),
+    (15672, "http"),
+)
 
 TG_TOKEN = os.environ.get("TELEGRAM_TOKEN", "").strip()
 TG_GENERAL = os.environ.get("TELEGRAM_GENERAL_ID", "").strip()
@@ -640,7 +656,12 @@ def _persist_findings(program: str, findings: list[dict], rebuild: bool = False)
             continue
 
         f["report_title"] = draft.get("title", "")
-        f["severity_hint"] = draft.get("severity", f.get("severity_hint", "medium"))
+        sev_norm = str(draft.get("severity", f.get("severity_hint", "medium"))).lower()
+        if sev_norm not in ALLOWED_REPORT_SEVERITIES:
+            rejected += 1
+            print(f"  [AI-REJECT] {h} {f.get('type')} dropped (severity '{sev_norm}' < medium)")
+            continue
+        f["severity_hint"] = sev_norm
         f["ai_score"] = draft.get("confidence_score", 80)
         report_name = f"REPORT-{program}-{f['type']}-{h}.md"
         f["report_file"] = report_name
@@ -752,6 +773,9 @@ def cmd_monitor(args) -> None:
     new = {h for h in (discovered - known) if policy.in_scope(h)}
     all_known = known | new
     save_state(program, all_known)
+    hot_new_hosts = [h for h in sorted(new) if is_interesting_host(h, policy)]
+    if hot_new_hosts:
+        _record_hot_surface(program, new_hosts=hot_new_hosts)
 
     # Backlog Seeder: bangunkan subdomain lama di subs.txt yang belum pernah diprobe v2.2
     if not old_queue and not hosts_state.get("_seeded") and all_known:
@@ -870,6 +894,10 @@ def probe_host(host: str, policy: ProgramPolicy, deadline: float | None = None) 
                     js_u = urljoin(curr_url, sm.group(1))
                     if policy.in_scope(js_u) and not is_vendor_js(js_u):
                         result["scripts"].append(js_u)
+                manifest_urls, _ = extract_manifest_and_chunk_urls(full_body, curr_url)
+                for mu in manifest_urls:
+                    if policy.in_scope(mu) and not is_vendor_js(mu) and mu not in result["scripts"]:
+                        result["scripts"].append(mu)
                 if r.status_code == 200:
                     rr, _ = http_get(
                         f"{scheme}://{host}/nova-random-probe-{random.randint(1000,9999)}"
@@ -1058,12 +1086,12 @@ EXPOSURE_CHECKS = [
 
 HIGH_CLAIMABLE_SUFFIXES = (
     "s3.amazonaws.com", "s3-website", "s3-accelerate",
-    "azurewebsites.net", "cloudapp.azure.com", "blob.core.windows.net", "trafficmanager.net",
+    "azurewebsites.net", "cloudapp.azure.com", "blob.core.windows.net", "web.core.windows.net", "trafficmanager.net",
     "herokuapp.com", "herokussl.com", "github.io", "gitlab.io", "bitbucket.io",
-    "netlify.app", "vercel.app", "pages.dev", "surge.sh", "fly.dev",
+    "netlify.app", "vercel.app", "pages.dev", "surge.sh", "fly.dev", "onrender.com",
     "firebaseapp.com", "web.app", "readthedocs.io", "tumblr.com",
     "zendesk.com", "helpjuice.com", "helpscout.net", "readme.io",
-    "canny.io", "teamwork.com", "pantheon.io", "myshopify.com",
+    "canny.io", "teamwork.com", "pantheon.io", "pantheonsite.io", "myshopify.com",
     "ghost.io", "webflow.io", "wordpress.com",
     "fastly.net", "unbouncepages.com", "cargo.site", "statuspage.io",
     "freshdesk.com", "kinsta.cloud",
@@ -1086,6 +1114,9 @@ TAKEOVER_BODY_SIGS = [
     ("The thing you were looking for is no longer here", "high"),
     ("Project doesnt exist... yet!", "high"),
     ("404 error unknown site!", "high"),
+    ("404 error unknown site", "high"),
+    ("the requested content does not exist", "high"),
+    ("unknown to read the docs", "high"),
     ("this help center no longer exists", "high"),
     ("help center closed", "high"),
     ("there is no app configured at that hostname", "high"),
@@ -1466,7 +1497,7 @@ def check_exposures(base_url: str, catchall: bool) -> list[dict]:
 
 
 SERVICE_PROBES = (
-    ("/_cat/indices?v", "Elasticsearch _cat/indices", ("elastic", "kibana", "es", "search"), lambda b: ("health" in b and "index" in b) or ("green" in b and "docs.count" in b)),
+    ("/_cat/indices?v", "Elasticsearch _cat/indices", ("elastic", "kibana", "es", "search", "elasticsearch"), lambda b: ("health" in b and "index" in b) or ("green" in b and "docs.count" in b)),
     ("/v2/_catalog", "Docker Registry v2 Catalog", ("registry", "docker", "harbor", "acr", "ecr"), lambda b: b.lstrip().startswith("{") and '"repositories"' in b),
     ("/api/v2.0/projects", "Harbor Container Registry", ("harbor", "registry", "docker"), lambda b: b.lstrip().startswith("[") and ('"project_id"' in b or '"owner_name"' in b)),
     ("/api/json", "Jenkins CI API", ("jenkins", "hudson", "ci", "build"), lambda b: '"jobs"' in b and ('"nodeName"' in b or '"mode"' in b or '"assignedLabels"' in b)),
@@ -1478,9 +1509,47 @@ SERVICE_PROBES = (
     ("/v1/catalog/services", "HashiCorp Consul Catalog", ("consul", "service", "mesh", "infra"), lambda b: b.lstrip().startswith("{") and '"consul"' in b.lower()),
     ("/api/v1/namespaces", "Kubernetes API Server", ("kube", "k8s", "cluster"), lambda b: '"NamespaceList"' in b and '"metadata"' in b),
     ("/_all_dbs", "Apache CouchDB Databases", ("couch", "db"), lambda b: b.lstrip().startswith("[") and ('"_users"' in b or '"_replicator"' in b)),
+    ("/api/status", "Kibana Status API", ("kibana", "elastic"), lambda b: '"version"' in b and '"statuses"' in b),
+    ("/api/overview", "RabbitMQ Management API", ("rabbitmq", "amqp", "rabbit"), lambda b: '"rabbitmq_version"' in b and '"cluster_name"' in b),
+    ("/api/status", "Portainer Control API", ("portainer", "docker"), lambda b: '"Version"' in b and '"InstanceID"' in b),
+    ("/_ignition/health-check", "Laravel Ignition Health", ("laravel", "ignition", "php"), lambda b: '"can_execute_commands"' in b),
+    ("/telescope/telescope-api/requests", "Laravel Telescope API", ("laravel", "telescope"), lambda b: '"entries"' in b and ('"batch_id"' in b or '"method"' in b)),
+    ("/_profiler/latest", "Symfony Profiler Exposed", ("symfony", "_profiler"), lambda b: ("sf-toolbar" in b.lower() or '"token"' in b.lower()) and "method" in b.lower()),
+    ("/actuator/gateway/routes", "Spring Cloud Gateway Routes", ("actuator", "spring", "gateway", "swagger"), lambda b: '"route_id"' in b and '"uri"' in b),
+    ("/actuator/sessions", "Spring Actuator Sessions", ("actuator", "spring", "session"), lambda b: '"sessions"' in b and b.lstrip().startswith("{")),
 )
 _INFRA_HOST_MARKERS = ("ops", "admin", "internal", "monitor", "metrics", "infra", "ci", "data", "ml", "staging", "dev")
-_TOP_INFRA_PATHS = ("/_cat/indices?v", "/api/v1/targets", "/api/datasources", "/v2/_catalog")
+_TOP_INFRA_PATHS = ("/_cat/indices?v", "/api/v1/targets", "/api/datasources", "/v2/_catalog", "/api/status", "/api/overview")
+_ALT_PORT_SERVICE_HINTS = {
+    3000: "grafana",
+    5601: "kibana",
+    8000: "internal metrics",
+    8080: "jenkins actuator swagger",
+    8443: "actuator swagger api",
+    8888: "jupyter",
+    9000: "portainer",
+    9090: "prometheus",
+    9200: "elasticsearch",
+    15672: "rabbitmq",
+}
+
+
+def probe_alt_ports(host: str, policy: ProgramPolicy, deadline: float | None = None) -> list[str]:
+    """Quickly test high-value internal service ports on an in-scope host."""
+    if not policy.in_scope(host):
+        return []
+    open_urls: list[str] = []
+    for port, scheme in ALT_WEB_PORTS:
+        if deadline and time.monotonic() > deadline:
+            break
+        if len(open_urls) >= 3:
+            break
+        try:
+            with socket.create_connection((host, port), timeout=1.2):
+                open_urls.append(f"{scheme}://{host}:{port}")
+        except Exception:
+            continue
+    return open_urls
 
 
 def check_exposed_services(
@@ -1512,17 +1581,18 @@ def check_exposed_services(
 
     context_l = f"{host} {title} {html_body[:1500]}".lower()
     selected: list[tuple] = []
-    seen_paths: set[str] = set()
+    seen_probes: set[tuple[str, str]] = set()
     for probe in SERVICE_PROBES:
         if any(h in context_l for h in probe[2]):
             selected.append(probe)
-            seen_paths.add(probe[0])
+            seen_probes.add((probe[0], probe[1]))
 
     if interesting and any(m in host.lower() for m in _INFRA_HOST_MARKERS):
         for probe in SERVICE_PROBES:
-            if probe[0] in _TOP_INFRA_PATHS and probe[0] not in seen_paths:
+            key = (probe[0], probe[1])
+            if probe[0] in _TOP_INFRA_PATHS and key not in seen_probes:
                 selected.append(probe)
-                seen_paths.add(probe[0])
+                seen_probes.add(key)
 
     for path, svc_name, _, validator in selected[:5]:
         target_url = base_url.rstrip("/") + path
@@ -2064,13 +2134,19 @@ MAX_AI_JS_HUNTS = 8
 
 
 def _build_ai_secret_finding(js_url: str, js_body: str, sec_name: str, val: str) -> dict | None:
-    """Validate an AI-spotted secret literally exists in the bundle and passes entropy/FP checks."""
+    """Validate an AI-spotted secret literally exists in the bundle and passes entropy/FP/status checks."""
     if not val or len(val) < 16 or val not in js_body or not _has_real_entropy(val):
         return None
     idx = js_body.find(val)
     raw_ctx = js_body[max(0, idx - 100) : idx + len(val) + 100]
     if is_public_client_key(sec_name, val, raw_ctx) or any(hint in raw_ctx.lower() for hint in FP_CONTEXT_HINTS):
         return None
+    cred_status, cred_proof = verify_credential_status(sec_name, val)
+    if cred_status == "revoked":
+        return None
+    confidence = "verified-live" if cred_status == "active" else "strong"
+    ev_suffix = f" [VERIFIED ACTIVE: {cred_proof}]" if cred_status == "active" else ""
+    resp_suffix = f"\n\n[Read-only identity verification]: {cred_proof}" if cred_status == "active" else ""
     parsed = urlparse(js_url)
     redacted = redact(val, 5)
     safe_snippet = raw_ctx.replace(val, redacted).replace("\n", " ").strip()[:300]
@@ -2079,10 +2155,10 @@ def _build_ai_secret_finding(js_url: str, js_body: str, sec_name: str, val: str)
         "url": js_url,
         "host": parsed.netloc.lower(),
         "severity_hint": "critical",
-        "confidence": "strong",
-        "evidence": f"{sec_name} (AI-hunter): {redacted}",
+        "confidence": confidence,
+        "evidence": f"{sec_name} (AI-hunter): {redacted}{ev_suffix}"[:260],
         "request_evidence": f"GET {parsed.path or '/'} HTTP/1.1\nHost: {parsed.netloc}",
-        "response_evidence": f"HTTP/1.1 200 OK\nContent-Type: application/javascript\n\n... {safe_snippet} ...",
+        "response_evidence": f"HTTP/1.1 200 OK\nContent-Type: application/javascript\n\n... {safe_snippet} ...{resp_suffix}",
         "next": "Verifikasi validitas token secara pasif (jangan eksekusi write/destruct), cek scope program sebelum report.",
     }
 
@@ -2096,15 +2172,18 @@ def _fetch_and_analyze_js(
     out_subs: set[str] | None = None,
     deadline: float | None = None,
 ) -> list[dict]:
-    """Fetch unique in-scope non-vendor JS bundles and verify secrets, cloud assets, sourcemaps, and AI-hunted routes."""
+    """Fetch unique in-scope non-vendor JS bundles (plus lazy chunks) and verify secrets, cloud assets, sourcemaps, and routes."""
     findings = []
     seen_urls: set[str] = set()
+    queue = list(js_targets)
+    lazy_enqueued = 0
     fetched = 0
     hidden_maps_checked = 0
     ai_hunts_done = 0
     scope_roots = _query_root_roots(policy)
 
-    for js_url, is_interesting in js_targets:
+    while queue:
+        js_url, is_interesting = queue.pop(0)
         if deadline and time.monotonic() > deadline:
             break
         if fetched >= MAX_JS_FETCH:
@@ -2124,8 +2203,16 @@ def _fetch_and_analyze_js(
         if len(body) < 40:
             continue
 
-        findings.extend(scan_js_secrets(body, js_url))
+        findings.extend(scan_js_secrets(body, js_url, verify_live=True))
         findings.extend(verify_cloud_assets(js_url, body, program=program, policy=policy))
+
+        chunk_urls, manifest_routes = extract_manifest_and_chunk_urls(body, js_url)
+        for cu in chunk_urls:
+            if lazy_enqueued >= 8:
+                break
+            if cu not in seen_urls and policy.in_scope(cu) and not is_vendor_js(cu):
+                queue.append((cu, True))
+                lazy_enqueued += 1
 
         det_subs, det_api_urls = extract_in_scope_hosts_and_urls(body, scope_roots)
         if out_subs is not None:
@@ -2141,6 +2228,11 @@ def _fetch_and_analyze_js(
                 or (entry.get("_added_routes") if entry else None)
                 or []
             )
+            if program and diff_finding and diff_finding.get("added_routes"):
+                _record_hot_surface(program, new_routes=diff_finding["added_routes"])
+            for mr in manifest_routes:
+                if mr not in candidate_routes:
+                    candidate_routes.append(mr)
             for u in det_api_urls:
                 if u not in candidate_routes:
                     candidate_routes.append(u)
@@ -2191,7 +2283,7 @@ def _fetch_and_analyze_js(
                     if sm_resp is not None and sm_resp.status_code == 200:
                         sm_body = getattr(sm_resp, "_nova_body", b"").decode("utf-8", "ignore")
                         if ('"mappings"' in sm_body or '"sources"' in sm_body) and not sm_body.lstrip().startswith("<"):
-                            findings.extend(scan_js_secrets(sm_body, sm_url))
+                            findings.extend(scan_js_secrets(sm_body, sm_url, verify_live=True))
                             findings.extend(verify_cloud_assets(sm_url, sm_body, program=program, policy=policy))
                             sm_intel = extract_js_intel(sm_body, sm_url)
                             if sm_intel["routes"]:
@@ -2278,11 +2370,11 @@ def cmd_verify(args) -> None:
         if status == 200 and not is_catchall and time.monotonic() <= host_stage_deadline:
             html_body = res.get("body") or ""
             if html_body:
-                local_findings.extend(scan_js_secrets(html_body, url))
+                local_findings.extend(scan_js_secrets(html_body, url, verify_live=True))
                 local_findings.extend(verify_cloud_assets(url, html_body, program=program, policy=policy))
             inline_state = res.get("inline_state") or ""
             if inline_state:
-                local_findings.extend(scan_js_secrets(inline_state, url))
+                local_findings.extend(scan_js_secrets(inline_state, url, verify_live=True))
                 local_findings.extend(verify_cloud_assets(url, inline_state, program=program, policy=policy))
                 _, inline_urls = extract_in_scope_hosts_and_urls(inline_state, _query_root_roots(policy))
                 if inline_urls and time.monotonic() <= host_stage_deadline:
@@ -2332,6 +2424,33 @@ def cmd_verify(args) -> None:
                 pass
         finally:
             ex.shutdown(wait=False, cancel_futures=True)
+
+    if ALT_PORT_CAP > 0 and time.monotonic() <= host_stage_deadline:
+        alt_interesting: list[str] = []
+        alt_nohttp: list[str] = []
+        seen_alt: set[str] = set()
+        for res in probe_results:
+            ah = res.get("host", "")
+            if not ah or ah in seen_alt or not policy.in_scope(ah):
+                continue
+            seen_alt.add(ah)
+            ips = res.get("ips") or []
+            if res.get("status") == "no-http" and ips and not all(is_private_ip(ip) for ip in ips):
+                alt_nohttp.append(ah)
+            elif is_interesting_host(ah, policy):
+                alt_interesting.append(ah)
+        alt_hosts = (alt_interesting + alt_nohttp)[:ALT_PORT_CAP]
+        for ah in alt_hosts:
+            if time.monotonic() > host_stage_deadline:
+                break
+            for alt_url in probe_alt_ports(ah, policy, host_stage_deadline):
+                if time.monotonic() > host_stage_deadline:
+                    break
+                alt_port = urlparse(alt_url).port
+                alt_hint = _ALT_PORT_SERVICE_HINTS.get(alt_port, "internal metrics")
+                findings.extend(check_exposed_services(alt_url, ah, "", alt_hint, False, True))
+                findings.extend(check_exposures(alt_url, False))
+                findings.extend(check_openapi_routes(alt_url, policy))
 
     if ai_host_candidates and time.monotonic() <= verify_deadline:
         ai_paths_map = ai_suggest_host_paths(program, ai_host_candidates)
@@ -2583,13 +2702,13 @@ def cmd_diff(args) -> None:
                     findings.append(cors_hit)
                 findings.extend(check_openapi_routes(base, policy))
                 if html_body:
-                    findings.extend(scan_js_secrets(html_body, res["url"]))
+                    findings.extend(scan_js_secrets(html_body, res["url"], verify_live=True))
                     findings.extend(verify_cloud_assets(res["url"], html_body, program=program, policy=policy))
 
             if status == 200 and not is_catchall:
                 inline_state = res.get("inline_state") or ""
                 if inline_state:
-                    findings.extend(scan_js_secrets(inline_state, res["url"]))
+                    findings.extend(scan_js_secrets(inline_state, res["url"], verify_live=True))
                     findings.extend(verify_cloud_assets(res["url"], inline_state, program=program, policy=policy))
 
             if (
@@ -2632,17 +2751,90 @@ def cmd_diff(args) -> None:
 
 # ------------------------------------------------------------------- brief
 
+def _record_hot_surface(
+    program: str,
+    new_hosts: list[str] | tuple[str, ...] = (),
+    new_routes: list[str] | tuple[str, ...] = (),
+) -> None:
+    """Persist bounded daily high-signal new hosts and frontend routes for manual hunting."""
+    clean_hosts = [h.strip() for h in new_hosts if h and h.strip()][:10]
+    clean_routes = [r.strip() for r in new_routes if r and r.strip()][:10]
+    if not program or (not clean_hosts and not clean_routes):
+        return
+    hs_dir = FINDINGS_DIR / today_str() / "_hot_surface"
+    hs_dir.mkdir(parents=True, exist_ok=True)
+    hs_file = hs_dir / f"{program}.json"
+    data = {"hosts": [], "routes": []}
+    if hs_file.exists():
+        try:
+            loaded = json.loads(hs_file.read_text(encoding="utf-8"))
+            if isinstance(loaded, dict):
+                data["hosts"] = list(loaded.get("hosts") or [])
+                data["routes"] = list(loaded.get("routes") or [])
+        except Exception:
+            pass
+    for h in clean_hosts:
+        if h not in data["hosts"] and len(data["hosts"]) < 10:
+            data["hosts"].append(h)
+    for r in clean_routes:
+        if r not in data["routes"] and len(data["routes"]) < 10:
+            data["routes"].append(r)
+    hs_file.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
+
+
+def build_hot_surface_digest(date: str | None = None) -> str:
+    """Build a compact daily digest of newly discovered interesting hosts and frontend routes."""
+    day = date or today_str()
+    hs_dir = FINDINGS_DIR / day / "_hot_surface"
+    if not hs_dir.exists():
+        return ""
+    rows: list[str] = []
+    for p in sorted(hs_dir.glob("*.json")):
+        try:
+            item = json.loads(p.read_text(encoding="utf-8"))
+        except Exception:
+            continue
+        hosts = (item.get("hosts") or [])[:5]
+        routes = (item.get("routes") or [])[:5]
+        if not hosts and not routes:
+            continue
+        prog = p.stem
+        parts = []
+        if hosts:
+            parts.append("hosts: " + ", ".join(hosts))
+        if routes:
+            parts.append("routes: " + ", ".join(routes))
+        rows.append(f"- {prog} -> " + " | ".join(parts))
+        if len(rows) >= 25:
+            break
+    if not rows:
+        return ""
+    header = [
+        f"NOVA v4.0 HOT-SURFACE DIGEST ({day})",
+        "=" * 44,
+        "Aset/route baru terdeteksi hari ini (untuk cek manual cepat HTTP/auth/IDOR):",
+        "",
+    ]
+    return "\n".join(header + rows)
+
+
 def collect_findings(date: str | None = None) -> list[dict]:
-    """Collect and severity-sort all validated findings for a given UTC date."""
+    """Collect and severity-sort validated Medium/High/Critical findings for a given UTC date."""
     day_dir = FINDINGS_DIR / (date or today_str())
     out = []
     if not day_dir.exists():
         return out
     for f in sorted(day_dir.rglob("*.json")):
+        if "_hot_surface" in f.parts:
+            continue
         try:
-            out.append(json.loads(f.read_text(encoding="utf-8")))
+            obj = json.loads(f.read_text(encoding="utf-8"))
         except Exception:
             continue
+        sev = str(obj.get("severity_hint") or "").lower()
+        if sev not in ALLOWED_REPORT_SEVERITIES:
+            continue
+        out.append(obj)
     sev_rank = {"critical": 0, "high": 1, "medium": 2, "low": 3, "info": 4}
     out.sort(key=lambda x: sev_rank.get(x.get("severity_hint", "low"), 9))
     return out
@@ -2652,7 +2844,7 @@ def build_briefing(date: str | None = None, include_ai: bool = True) -> str:
     """Build daily Markdown briefing of AI-validated findings."""
     findings = collect_findings(date)
     lines = [
-        f"NOVA v2.2 VALIDATED BRIEFING - {date or today_str()}",
+        f"NOVA v4.0 VALIDATED BRIEFING - {date or today_str()}",
         "=" * 48,
     ]
     if not findings:
@@ -2791,7 +2983,7 @@ def encrypt_findings_vault(secret: str | None = None) -> int:
     candidates = [
         p
         for p in FINDINGS_DIR.rglob("*")
-        if p.is_file() and p.suffix in (".md", ".json")
+        if p.is_file() and p.suffix in (".md", ".json") and "_hot_surface" not in p.parts
     ]
     candidates.sort(key=lambda p: p.stat().st_mtime, reverse=True)
     bundle: dict[str, str] = {}
@@ -2936,7 +3128,7 @@ def cmd_brief(args) -> None:
         zpath = DATA_DIR / f"NOVA_VALIDATED_REPORTS_{day}.zip"
         with zipfile.ZipFile(zpath, "w", zipfile.ZIP_DEFLATED) as z:
             for p in day_dir.rglob("*"):
-                if p.is_file():
+                if p.is_file() and "_hot_surface" not in p.parts:
                     z.write(p, p.relative_to(FINDINGS_DIR))
         try:
             with open(zpath, "rb") as fh:
@@ -2949,9 +3141,20 @@ def cmd_brief(args) -> None:
         except Exception as e:
             print(f"[!] Kirim zip gagal: {type(e).__name__}")
 
+    digest_sent = False
+    if args.send_telegram and TG_TOKEN and TG_DATA and TG_DATA != TG_GENERAL:
+        STATE_DIR.mkdir(exist_ok=True)
+        digest_marker = STATE_DIR / "_last_digest_date.txt"
+        last_digest = digest_marker.read_text(encoding="utf-8", errors="ignore").strip() if digest_marker.exists() else ""
+        if last_digest != day:
+            digest_text = build_hot_surface_digest(day)
+            if digest_text and tg_send_text(digest_text, chat_id=TG_DATA):
+                digest_marker.write_text(day, encoding="utf-8")
+                digest_sent = True
+
     print(
         f"[+] Briefing: {out.name} | validated_reports: {len(findings)} | "
-        f"tg_msg_sent: {msg_ok} | tg_docs_sent: {docs_sent}"
+        f"tg_msg_sent: {msg_ok} | tg_docs_sent: {docs_sent} | digest_sent: {digest_sent}"
     )
 
     step_summary = os.environ.get("GITHUB_STEP_SUMMARY")

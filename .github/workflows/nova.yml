@@ -1,4 +1,4 @@
-name: NOVA v3.4.1 - Pure HackerOne 6-Shard Recon, Service Audit & Reporting Pipeline
+name: NOVA v4.0 - High-Severity HackerOne 6-Shard Recon, Service Audit & Reporting Pipeline
 
 on:
   schedule:
@@ -57,7 +57,7 @@ jobs:
 
       - name: Sync daftar target harian (if stale > 20h)
         continue-on-error: true
-        run: python3 scripts/nova.py sync-scopes --limit 210 --if-stale-hours 20
+        run: python3 scripts/nova.py sync-scopes --limit 240 --if-stale-hours 20
 
       - name: Pick 6 balanced shards
         id: pick
@@ -74,7 +74,7 @@ jobs:
             --programs "$INPUT_PROGRAMS" \
             --github-output "$GITHUB_OUTPUT"
           {
-            echo "### NOVA v3.4.1 run #${{ github.run_number }} (Pure HackerOne 6-Shard Matrix)"
+            echo "### NOVA v4.0 run #${{ github.run_number }} (High-Severity HackerOne 6-Shard Matrix)"
             echo "- Target per shard: **$PER_SHARD**"
           } >> "$GITHUB_STEP_SUMMARY"
 
@@ -111,6 +111,7 @@ jobs:
       NOVA_PROBE_BUDGET: "110"
       NOVA_VERIFY_BUDGET: "175"
       NOVA_TAKEOVER_CAP: "2000"
+      NOVA_ALT_PORT_CAP: "25"
       # Aktifkan bila menguji program Intigriti yang mewajibkan header peneliti:
       # NOVA_EXTRA_HEADERS: '{"X-Intigriti-Username":"${{ secrets.INTIGRITI_USERNAME }}"}'
       NVIDIA_API_KEY: ${{ secrets.NVIDIA_API_KEY }}
