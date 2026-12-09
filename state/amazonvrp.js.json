@@ -88,22 +88,22 @@
    "/api/v1/skills/{skillId}/tasks/{taskName}/versions/{taskVersion}/save"
   ],
   "graphql_ops": [],
-  "updated": "2026-12-09 00:33:07 UTC",
+  "updated": "2026-12-09 12:40:38 UTC",
   "v28_swept": true
  },
  "https://stream.appstream2-beta.us-west-2.aws.amazon.com/static/js/bundle.HASH.js": {
   "last_url": "https://stream.appstream2-beta.us-west-2.aws.amazon.com/static/js/bundle.b8c10ff3.js",
-  "sha256": "1726616e206671c0b8c0",
+  "sha256": "3c79307e1442823d2e83",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-09 00:33:06 UTC"
+  "updated": "2026-12-09 12:40:39 UTC"
  },
  "https://dev.music.amazon.co.jp/js/cfs-handler.js": {
   "last_url": "https://dev.music.amazon.co.jp/js/cfs-handler.js",
   "sha256": "48dc7dea551ccb843e2f",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-09 00:33:05 UTC"
+  "updated": "2026-12-09 12:40:36 UTC"
  },
  "https://beta-us-east-1.musicmaker.kids-play.amazon.ca/main.js": {
   "last_url": "https://beta-us-east-1.musicmaker.kids-play.amazon.ca/main.js",
@@ -140,14 +140,14 @@
   "sha256": "48dc7dea551ccb843e2f",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-09 00:33:05 UTC"
+  "updated": "2026-12-09 12:40:35 UTC"
  },
  "https://app.social.amazon.ca/main.HASH.js": {
-  "last_url": "https://app.social.amazon.ca/main.621b61eb.js",
-  "sha256": "884aed6deef7ab5474a3",
+  "last_url": "https://app.social.amazon.ca/main.8e14974e.js",
+  "sha256": "af3431704d9932889228",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-09 00:33:07 UTC"
+  "updated": "2026-12-09 12:40:36 UTC"
  },
  "https://alexa-skills-beta-eu.amazon.com.br/main.HASH.min.js": {
   "last_url": "https://alexa-skills-beta-eu.amazon.com.br/main.75a86167249d888c5f49.min.js",
@@ -242,7 +242,7 @@
   "sha256": "48dc7dea551ccb843e2f",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-09 03:54:07 UTC"
+  "updated": "2026-12-09 12:40:38 UTC"
  },
  "https://storyplayerbeta-photos.amazon.de/app.HASH.js": {
   "last_url": "https://storyplayerbeta-photos.amazon.de/app.e2cdbb9dd5c6bc4efe9c.js",
@@ -278,5 +278,48 @@
   "routes": [],
   "graphql_ops": [],
   "updated": "2026-12-09 12:07:11 UTC"
+ },
+ "https://beta-eu-west-1.musicmaker.kids-play.amazon.de/main.js": {
+  "last_url": "https://beta-eu-west-1.musicmaker.kids-play.amazon.de/main.js",
+  "sha256": "eaf9f41124ce460e16cd",
+  "routes": [],
+  "graphql_ops": [
+   "Price"
+  ],
+  "updated": "2026-12-09 12:40:14 UTC"
+ },
+ "https://alexa-enterprise-gammatest.amazon.com/assets/index-BHc3F0Ij.js": {
+  "last_url": "https://alexa-enterprise-gammatest.amazon.com/assets/index-BHc3F0Ij.js",
+  "sha256": "981e350a4dcfbc60506d",
+  "routes": [],
+  "graphql_ops": [
+   "Price"
+  ],
+  "updated": "2026-12-09 12:40:16 UTC"
+ },
+ "https://alexa-skills-beta-eu.amazon.it/main.HASH.min.js": {
+  "last_url": "https://alexa-skills-beta-eu.amazon.it/main.75a86167249d888c5f49.min.js",
+  "sha256": "aa45579f6be9024c635c",
+  "routes": [
+   "/api/v1/csrf",
+   "/api/v1/graphql",
+   "/api/v1/skills/experiences/{api}/{skillId}/{task}",
+   "/api/v1/skills/experiences/{api}/{skillId}/{task}/{version}",
+   "/api/v1/skills/{skillId}/launch",
+   "/api/v1/skills/{skillId}/save",
+   "/api/v1/skills/{skillId}/tasks/{taskName}/versions/{taskVersion}/batch",
+   "/api/v1/skills/{skillId}/tasks/{taskName}/versions/{taskVersion}/launch",
+   "/api/v1/skills/{skillId}/tasks/{taskName}/versions/{taskVersion}/save"
+  ],
+  "graphql_ops": [],
+  "updated": "2026-12-09 12:40:17 UTC",
+  "v28_swept": true
+ },
+ "https://partners.buywithprime.amazon.com/main.HASH.js": {
+  "last_url": "https://partners.buywithprime.amazon.com/main.d18a437587c8be79e01e.js",
+  "sha256": "0946a77a7847675edb73",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-09 12:40:18 UTC"
  }
 }
