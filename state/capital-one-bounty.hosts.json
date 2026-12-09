@@ -1,7 +1,7 @@
 {
  "_last_passive_date": "2026-12-06",
  "_seeded": true,
- "_last_wayback_date": "2026-12-08",
+ "_last_wayback_date": "2026-12-09",
  "forgotsew-weighted-waf-ite.aws-stsd-dqa.capitalonegslbex.com": {
   "url": "https://forgotsew-weighted-waf-ite.aws-stsd-dqa.capitalonegslbex.com/",
   "http_status": 503,
@@ -40,7 +40,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-08 11:57:52 UTC"
+  "last_checked": "2026-12-09 00:49:03 UTC"
  },
  "dnstest.aws-cof-cyber-core-pub-prod-waf.capitalonegslbex.com": {
   "url": "http://dnstest.aws-cof-cyber-core-pub-prod-waf.capitalonegslbex.com/",
@@ -70,7 +70,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-08 11:57:52 UTC"
+  "last_checked": "2026-12-09 00:49:03 UTC"
  },
  "supplier-portal-shape-weighted.aws-ito.capitalonegslbex.com": {
   "url": "http://supplier-portal-shape-weighted.aws-ito.capitalonegslbex.com/",
@@ -100,7 +100,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-08 11:57:52 UTC"
+  "last_checked": "2026-12-09 00:49:03 UTC"
  },
  "supplier-portal-ui-qa-shape.aws-ito-dqa.capitalonegslbex.com": {
   "url": "https://supplier-portal-ui-qa-shape.aws-ito-dqa.capitalonegslbex.com/",
@@ -120,7 +120,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-08 11:57:52 UTC"
+  "last_checked": "2026-12-09 00:49:03 UTC"
  },
  "refi-digital-documents-mfe-qa.dc9979a6f7.capitalonegslbex.com": {
   "url": "http://refi-digital-documents-mfe-qa.dc9979a6f7.capitalonegslbex.com/",
@@ -130,7 +130,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-08 11:57:52 UTC"
+  "last_checked": "2026-12-09 00:49:03 UTC"
  },
  "partnerloungenetwork.capitalone.com": {
   "url": "https://partnerloungenetwork.capitalone.com/",
@@ -140,7 +140,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-08 11:57:52 UTC"
+  "last_checked": "2026-12-09 00:49:03 UTC"
  },
  "fs-vehicle-and-loan-mfe-qa.capitalone.com": {
   "url": "https://fs-vehicle-and-loan-mfe-qa.capitalone.com/",
@@ -153,7 +153,7 @@
   ],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-08 11:57:52 UTC"
+  "last_checked": "2026-12-09 00:49:03 UTC"
  },
  "vr-api-qa-travel.capitalone.com": {
   "url": "https://vr-api-qa-travel.capitalone.com/",
@@ -186,7 +186,7 @@
   ],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-08 11:57:52 UTC"
+  "last_checked": "2026-12-09 00:49:03 UTC"
  },
  "dxo-cdn-qa.8df8dfe931.capitalonegslbex.com": {
   "url": "http://dxo-cdn-qa.8df8dfe931.capitalonegslbex.com/",
@@ -196,7 +196,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-08 11:57:52 UTC"
+  "last_checked": "2026-12-09 00:49:03 UTC"
  },
  "maintenance-staging.capitalone.com": {
   "url": "https://maintenance-staging.capitalone.com/",
@@ -215,10 +215,13 @@
   "http_status": 200,
   "title": "Auto Refinancing Customer Central | Capital One",
   "redirect": "",
-  "scripts": [],
+  "scripts": [
+   "https://coaf-refi-wrap-up-mfe-qa.capitalone.com/assets/browser-mock.js",
+   "https://coaf-refi-wrap-up-mfe-qa.capitalone.com/assets/feature-toggle-sanitizer.js"
+  ],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-08 11:57:52 UTC"
+  "last_checked": "2026-12-09 00:49:03 UTC"
  },
  "integrations-manageexpenses-qa.capitalone.com": {
   "url": "https://integrations-manageexpenses-qa.capitalone.com/",
@@ -226,12 +229,12 @@
   "title": "",
   "redirect": "",
   "scripts": [
-   "https://integrations-manageexpenses-qa.capitalone.com/main.b3ee3bcd5babbdc5.js",
-   "https://integrations-manageexpenses-qa.capitalone.com/runtime.90f9ce2421f6cbd2.js"
+   "https://integrations-manageexpenses-qa.capitalone.com/main.3a9a512efa504e5d.js",
+   "https://integrations-manageexpenses-qa.capitalone.com/runtime.8d1984afa9fb63a6.js"
   ],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-08 11:57:52 UTC"
+  "last_checked": "2026-12-09 00:49:03 UTC"
  },
  "auto-digitalretail-waf-qa.capitalone.com": {
   "url": "http://auto-digitalretail-waf-qa.capitalone.com/",
@@ -729,7 +732,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-08 11:57:52 UTC"
+  "last_checked": "2026-12-09 00:49:03 UTC"
  },
  "instant-issuance-ui-qa.capitalone.com": {
   "url": "https://instant-issuance-ui-qa.capitalone.com/",
@@ -739,7 +742,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-08 11:57:52 UTC"
+  "last_checked": "2026-12-09 00:49:03 UTC"
  },
  "acs-qa-challenge.capitalone.com": {
   "url": "https://acs-qa-challenge.capitalone.com/",
@@ -749,7 +752,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-08 11:57:52 UTC"
+  "last_checked": "2026-12-09 00:49:03 UTC"
  },
  "dealerplatform-cdn.aws-fs1-qa.capitalonegslbex.com": {
   "url": "https://dealerplatform-cdn.aws-fs1-qa.capitalonegslbex.com/",
@@ -774,7 +777,7 @@
   ],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-08 11:57:52 UTC"
+  "last_checked": "2026-12-09 00:49:03 UTC"
  },
  "docservice-qa.capitalone.com": {
   "url": "https://docservice-qa.capitalone.com/",
@@ -794,7 +797,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-08 11:57:52 UTC"
+  "last_checked": "2026-12-09 00:49:03 UTC"
  },
  "ane-mobile-qa.aws-fs1-qa.capitalonegslbex.com": {
   "url": "http://ane-mobile-qa.aws-fs1-qa.capitalonegslbex.com/",
@@ -804,7 +807,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-08 11:57:52 UTC"
+  "last_checked": "2026-12-09 00:49:03 UTC"
  },
  "ane-shape-fqdn.aws-fs1-qa.capitalonegslbex.com": {
   "url": "https://ane-shape-fqdn.aws-fs1-qa.capitalonegslbex.com/",
@@ -814,7 +817,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-08 11:57:52 UTC"
+  "last_checked": "2026-12-09 00:49:03 UTC"
  },
  "link-qa.c4cb9d5567.capitalonegslbex.com": {
   "url": "https://link-qa.c4cb9d5567.capitalonegslbex.com/",
@@ -836,7 +839,7 @@
   ],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-08 11:57:52 UTC"
+  "last_checked": "2026-12-09 00:49:03 UTC"
  },
  "fs-personal-mfe.aws-fs1-qa.capitalonegslbex.com": {
   "url": "https://fs-personal-mfe.aws-fs1-qa.capitalonegslbex.com/",
@@ -849,7 +852,7 @@
   ],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-08 11:57:52 UTC"
+  "last_checked": "2026-12-09 00:49:03 UTC"
  },
  "coaf-fs-creditpull-mfe-qa.aws-fs1-qa.capitalonegslbex.com": {
   "url": "http://coaf-fs-creditpull-mfe-qa.aws-fs1-qa.capitalonegslbex.com/",
@@ -859,7 +862,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-08 11:57:52 UTC"
+  "last_checked": "2026-12-09 00:49:03 UTC"
  },
  "dnstest.aws-cof-acq-core-pub-prd-waf-uw2.capitalonegslbex.com": {
   "url": "http://dnstest.aws-cof-acq-core-pub-prd-waf-uw2.capitalonegslbex.com/",
@@ -879,7 +882,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-08 11:57:52 UTC"
+  "last_checked": "2026-12-09 00:49:03 UTC"
  },
  "dnstest.aws-st-pcat1.capitalonegslbex.com": {
   "url": "http://dnstest.aws-st-pcat1.capitalonegslbex.com/",
@@ -909,7 +912,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-08 11:57:52 UTC"
+  "last_checked": "2026-12-09 00:49:03 UTC"
  },
  "intellix-mobile-qa-global-record.aws-cb-dqa.capitalonegslbex.com": {
   "url": "http://intellix-mobile-qa-global-record.aws-cb-dqa.capitalonegslbex.com/",
@@ -929,7 +932,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-08 11:57:52 UTC"
+  "last_checked": "2026-12-09 00:49:03 UTC"
  },
  "commercial-web-shape-post-qa.a75af013a1.capitalonegslbex.com": {
   "url": "https://commercial-web-shape-post-qa.a75af013a1.capitalonegslbex.com/",
@@ -949,7 +952,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-08 11:57:52 UTC"
+  "last_checked": "2026-12-09 00:49:03 UTC"
  },
  "card-apis.e1dc8fdbfa.capitalonegslbex.com": {
   "url": "https://card-apis.e1dc8fdbfa.capitalonegslbex.com/",
@@ -1292,7 +1295,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-08 11:57:52 UTC"
+  "last_checked": "2026-12-09 00:49:03 UTC"
  },
  "travel-app-auth-bff.capitalone.com": {
   "url": "https://travel-app-auth-bff.capitalone.com/",
@@ -1324,7 +1327,7 @@
   ],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-08 11:57:52 UTC"
+  "last_checked": "2026-12-09 00:49:03 UTC"
  },
  "dam-cdn-internal-qa.4645a2bf12.capitalonegslbex.com": {
   "url": "https://dam-cdn-internal-qa.4645a2bf12.capitalonegslbex.com/",
@@ -1334,7 +1337,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-08 11:57:52 UTC"
+  "last_checked": "2026-12-09 00:49:03 UTC"
  },
  "mycard-mobile-shape-qa.aws-cb-core-pcat1.capitalonegslbex.com": {
   "url": "https://mycard-mobile-shape-qa.aws-cb-core-pcat1.capitalonegslbex.com/",
@@ -1354,7 +1357,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-08 11:57:52 UTC"
+  "last_checked": "2026-12-09 00:49:03 UTC"
  },
  "enrollaccountusers-qa.525da55a5c.capitalonegslbex.com": {
   "url": "https://enrollaccountusers-qa.525da55a5c.capitalonegslbex.com/",
@@ -1368,7 +1371,7 @@
   ],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-08 11:57:52 UTC"
+  "last_checked": "2026-12-09 00:49:03 UTC"
  },
  "slingshot-auth-uat.aws-cof-qa-drr-system.capitalonegslbex.com": {
   "url": "https://slingshot-auth-uat.aws-cof-qa-drr-system.capitalonegslbex.com/",
@@ -1388,7 +1391,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-08 11:57:52 UTC"
+  "last_checked": "2026-12-09 00:49:03 UTC"
  },
  "dapp-twixt-spruce-shape-api-latency-parent.aws-card-dqa.capitalonegslbex.com": {
   "url": "https://dapp-twixt-spruce-shape-api-latency-parent.aws-card-dqa.capitalonegslbex.com/",
@@ -1428,7 +1431,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-08 11:57:52 UTC"
+  "last_checked": "2026-12-09 00:49:03 UTC"
  },
  "nextgenew-weighted-waf-ite.aws-stsd-dqa.capitalonegslbex.com": {
   "url": "https://nextgenew-weighted-waf-ite.aws-stsd-dqa.capitalonegslbex.com/",
@@ -1448,7 +1451,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-08 11:57:52 UTC"
+  "last_checked": "2026-12-09 00:49:03 UTC"
  },
  "auto-digital-retail-shape-fqdn.f86ce04c7f.capitalonegslbex.com": {
   "url": "https://auto-digital-retail-shape-fqdn.f86ce04c7f.capitalonegslbex.com/",
@@ -1468,7 +1471,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-08 11:57:52 UTC"
+  "last_checked": "2026-12-09 00:49:03 UTC"
  },
  "vr-admin-qa-travel.capitalone.com": {
   "url": "https://vr-admin-qa-travel.capitalone.com/",
@@ -1510,7 +1513,7 @@
   ],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-08 11:57:52 UTC"
+  "last_checked": "2026-12-09 00:49:03 UTC"
  },
  "coaf-lo-consumer-search-web-ui.aws-fs1-qa.capitalonegslbex.com": {
   "url": "http://coaf-lo-consumer-search-web-ui.aws-fs1-qa.capitalonegslbex.com/",
@@ -1520,7 +1523,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-08 11:57:52 UTC"
+  "last_checked": "2026-12-09 00:49:03 UTC"
  },
  "supplier-portal-waf.d1262cbc5a.capitalonegslbex.com": {
   "url": "http://supplier-portal-waf.d1262cbc5a.capitalonegslbex.com/",
@@ -1530,7 +1533,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-08 11:57:52 UTC"
+  "last_checked": "2026-12-09 00:49:03 UTC"
  },
  "api-tokenization-it.capitalone.com": {
   "url": "https://api-tokenization-it.capitalone.com/",
@@ -1540,7 +1543,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-08 11:57:52 UTC"
+  "last_checked": "2026-12-09 00:49:03 UTC"
  },
  "refi-digital-host-app-ui.380e251cdf.capitalonegslbex.com": {
   "url": "http://refi-digital-host-app-ui.380e251cdf.capitalonegslbex.com/",
@@ -1550,7 +1553,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-08 11:57:52 UTC"
+  "last_checked": "2026-12-09 00:49:03 UTC"
  },
  "vr-vrbo-qa-travel.capitalone.com": {
   "url": "https://vr-vrbo-qa-travel.capitalone.com/",
@@ -1570,7 +1573,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-08 11:57:52 UTC"
+  "last_checked": "2026-12-09 00:49:03 UTC"
  },
  "coaf-shared-np-mfe-qa.capitalone.com": {
   "url": "http://coaf-shared-np-mfe-qa.capitalone.com/",
@@ -1580,7 +1583,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-08 11:57:52 UTC"
+  "last_checked": "2026-12-09 00:49:03 UTC"
  },
  "digital-pass-prod.capitalone.com": {
   "url": "https://digital-pass-prod.capitalone.com/",
@@ -1590,7 +1593,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-08 11:57:52 UTC"
+  "last_checked": "2026-12-09 00:49:03 UTC"
  },
  "hosts-qa-travel.capitalone.com": {
   "url": "https://hosts-qa-travel.capitalone.com/next/",
@@ -1603,7 +1606,7 @@
   ],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-08 11:57:52 UTC"
+  "last_checked": "2026-12-09 00:49:03 UTC"
  },
  "counslr-qa.capitalone.com": {
   "url": "https://counslr-qa.capitalone.com/",
@@ -3186,7 +3189,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-08 11:57:52 UTC"
+  "last_checked": "2026-12-09 00:49:03 UTC"
  },
  "dapp2-shape-api-parent.5274f6690b.capitalonegslbex.com": {
   "url": "http://dapp2-shape-api-parent.5274f6690b.capitalonegslbex.com/",
@@ -3206,7 +3209,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-08 11:57:52 UTC"
+  "last_checked": "2026-12-09 00:49:03 UTC"
  },
  "achonlineselfservice-uate.capitalone.com": {
   "url": "https://achonlineselfservice-uate.capitalone.com/",
@@ -3226,7 +3229,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-08 11:57:52 UTC"
+  "last_checked": "2026-12-09 00:49:03 UTC"
  },
  "creditkeeper-web-shape-qa.19d2778e41.capitalonegslbex.com": {
   "url": "https://creditkeeper-web-shape-qa.19d2778e41.capitalonegslbex.com/",
@@ -3254,7 +3257,7 @@
   ],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-08 11:57:52 UTC"
+  "last_checked": "2026-12-09 00:49:03 UTC"
  },
  "ease-qa2-main.c4cb9d5567.capitalonegslbex.com": {
   "url": "https://ease-qa2-main.c4cb9d5567.capitalonegslbex.com/",
@@ -3264,7 +3267,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-08 11:57:52 UTC"
+  "last_checked": "2026-12-09 00:49:03 UTC"
  },
  "api-sandbox.capitalone.com": {
   "url": "https://api-sandbox.capitalone.com/",
@@ -3274,7 +3277,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-08 11:57:52 UTC"
+  "last_checked": "2026-12-09 00:49:03 UTC"
  },
  "vr-cdn-qa-travel.capitalone.com": {
   "url": "http://vr-cdn-qa-travel.capitalone.com/",
@@ -3284,7 +3287,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-08 11:57:52 UTC"
+  "last_checked": "2026-12-09 00:49:03 UTC"
  },
  "identityedge-qa.capitalone.com": {
   "url": "https://identityedge-qa.capitalone.com/",
@@ -3304,7 +3307,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-08 11:57:52 UTC"
+  "last_checked": "2026-12-09 00:49:03 UTC"
  },
  "click-partnernotification-public.aws-stsd.capitalonegslbex.com": {
   "url": "http://click-partnernotification-public.aws-stsd.capitalonegslbex.com/",
@@ -3344,7 +3347,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-08 11:57:52 UTC"
+  "last_checked": "2026-12-09 00:49:03 UTC"
  },
  "consumerid-mobile-shape-init-qa.41fc2c247b.capitalonegslbex.com": {
   "url": "https://consumerid-mobile-shape-init-qa.41fc2c247b.capitalonegslbex.com/",
@@ -3354,7 +3357,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-08 11:57:52 UTC"
+  "last_checked": "2026-12-09 00:49:03 UTC"
  },
  "auto-lender-navigator-qa.aws-fs1-qa.capitalonegslbex.com": {
   "url": "http://auto-lender-navigator-qa.aws-fs1-qa.capitalonegslbex.com/",
@@ -3364,7 +3367,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-08 11:57:52 UTC"
+  "last_checked": "2026-12-09 00:49:03 UTC"
  },
  "emwp-qa-edge-cap.a2e12872dd.capitalonegslbex.com": {
   "url": "https://emwp-qa-edge-cap.a2e12872dd.capitalonegslbex.com/",
@@ -3372,6 +3375,7 @@
   "title": "Capital One | Credit Cards, Checking, Savings &amp; Auto Loans",
   "redirect": "",
   "scripts": [
+   "https://emwp-qa-edge-cap.a2e12872dd.capitalonegslbex.com/assets/shell/adobe/visitorAPI.js",
    "https://emwp-qa-edge-cap.a2e12872dd.capitalonegslbex.com/assets/shell/homepage/scripts/homepage-es2015.26d21ff36bfe900c.js",
    "https://emwp-qa-edge-cap.a2e12872dd.capitalonegslbex.com/assets/shell/homepage/scripts/runtime.fb5d72aab92c2dfe.js",
    "https://verified.capitalone.com/assets/enterprise/js/cp_common.js?",
@@ -3379,7 +3383,7 @@
   ],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-08 11:57:52 UTC"
+  "last_checked": "2026-12-09 00:49:03 UTC"
  },
  "preprod-creditwise.4c542ef7d6.capitalonegslbex.com": {
   "url": "http://preprod-creditwise.4c542ef7d6.capitalonegslbex.com/",
@@ -3389,7 +3393,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-08 11:57:52 UTC"
+  "last_checked": "2026-12-09 00:49:03 UTC"
  },
  "authdev-slingshot-dev.aws-cof-dev-drr-system.capitalonegslbex.com": {
   "url": "https://authdev-slingshot-dev.aws-cof-dev-drr-system.capitalonegslbex.com/",
@@ -3399,7 +3403,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-08 11:57:52 UTC"
+  "last_checked": "2026-12-09 00:49:03 UTC"
  },
  "dapp-twixt-spruce-shape-api-prod.aws-card.capitalonegslbex.com": {
   "url": "https://dapp-twixt-spruce-shape-api-prod.aws-card.capitalonegslbex.com/",
@@ -3419,7 +3423,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-08 11:57:52 UTC"
+  "last_checked": "2026-12-09 00:49:03 UTC"
  },
  "mycard-mobile-qa.capitalone.com": {
   "url": "https://mycard-mobile-qa.capitalone.com/",
@@ -5154,7 +5158,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-08 16:52:42 UTC"
+  "last_checked": "2026-12-09 00:49:03 UTC"
  },
  "retool-homes-qa-travel.capitalone.com": {
   "url": "https://retool-homes-qa-travel.capitalone.com/",
@@ -5174,7 +5178,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-08 16:52:42 UTC"
+  "last_checked": "2026-12-09 00:49:03 UTC"
  },
  "testteamsites.capitalone.com": {
   "url": "https://testteamsites.capitalone.com/_forms/default.aspx?ReturnUrl=%2f_layouts%2f15%2fAuthenticate.aspx%3fSource%3d%252F&Source=cookie",
@@ -7034,5 +7038,573 @@
   "catchall": false,
   "interesting": false,
   "last_checked": "2026-12-08 23:57:23 UTC"
+ },
+ "lordandtaylor.capitalone.com": {
+  "url": "https://lordandtaylor.capitalone.com/",
+  "http_status": 302,
+  "title": "",
+  "redirect": "https://verified.capitalone.com/auth/signin",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-09 00:46:18 UTC"
+ },
+ "zendesk2.capitaloneshopping.com": {
+  "url": "https://zendesk2.capitaloneshopping.com/",
+  "http_status": 403,
+  "title": "Edge IP Restricted | zendesk2.capitaloneshopping.com | Cloudflare",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-09 00:46:18 UTC"
+ },
+ "slingshot-logrocket.capitalone.com": {
+  "url": "https://slingshot-logrocket.capitalone.com/",
+  "http_status": 404,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-09 00:46:18 UTC"
+ },
+ "sites-pr.d9912d8869.capitalonegslbex.com": {
+  "url": "http://sites-pr.d9912d8869.capitalonegslbex.com/",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-09 00:46:18 UTC"
+ },
+ "acs.capitalone.com": {
+  "url": "https://acs.capitalone.com/",
+  "http_status": 403,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-09 00:46:18 UTC"
+ },
+ "ease-obo-main-cde.cf8e40b84d.capitalonegslbex.com": {
+  "url": "https://ease-obo-main-cde.cf8e40b84d.capitalonegslbex.com/",
+  "http_status": 401,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-09 00:46:18 UTC"
+ },
+ "cloud-cardcommunication.capitalone.com": {
+  "url": "https://cloud-cardcommunication.capitalone.com/",
+  "http_status": 404,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-09 00:46:18 UTC"
+ },
+ "velocity-black.capitalone.com": {
+  "url": "https://velocity-black.capitalone.com/",
+  "http_status": 404,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-09 00:46:18 UTC"
+ },
+ "nm.9d37d877e8.capitalonegslbex.com": {
+  "url": "http://nm.9d37d877e8.capitalonegslbex.com/",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-09 00:46:18 UTC"
+ },
+ "cfxip.capitalone.com": {
+  "url": "https://cfxip.capitalone.com/",
+  "http_status": 302,
+  "title": "",
+  "redirect": "https://developer.capitalone.com/sign-in?mfgredirect=",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-09 00:46:18 UTC"
+ },
+ "card-frl.capitalone.com": {
+  "url": "https://card-frl.capitalone.com/",
+  "http_status": 404,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-09 00:46:18 UTC"
+ },
+ "mycard-mobile-shape.aws-cb-core-cat1.capitalonegslbex.com": {
+  "url": "https://mycard-mobile-shape.aws-cb-core-cat1.capitalonegslbex.com/",
+  "http_status": 404,
+  "title": "404 Not Found",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-09 00:46:18 UTC"
+ },
+ "creditwise-web-shape-fastcache.aws-card.capitalonegslbex.com": {
+  "url": "https://creditwise-web-shape-fastcache.aws-card.capitalonegslbex.com/",
+  "http_status": 502,
+  "title": "502",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-09 00:46:18 UTC"
+ },
+ "slingshot.aws-cof-prd-drr-system.capitalonegslbex.com": {
+  "url": "https://slingshot.aws-cof-prd-drr-system.capitalonegslbex.com/",
+  "http_status": 200,
+  "title": "Slingshot",
+  "redirect": "",
+  "scripts": [
+   "https://slingshot.aws-cof-prd-drr-system.capitalonegslbex.com/assets/index-gWshlyEb.js"
+  ],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-09 00:46:18 UTC"
+ },
+ "www.research.capitalone.com": {
+  "url": "http://www.research.capitalone.com/",
+  "http_status": 404,
+  "title": "404 Not Found",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-09 00:46:18 UTC"
+ },
+ "refi-user-entry-mfe.dc9979a6f7.capitalonegslbex.com": {
+  "url": "https://refi-user-entry-mfe.dc9979a6f7.capitalonegslbex.com/",
+  "http_status": 200,
+  "title": "Refi User Entry MFE",
+  "redirect": "",
+  "scripts": [
+   "https://refi-user-entry-mfe.dc9979a6f7.capitalonegslbex.com/refi-user-entry-mfe.js"
+  ],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-09 00:46:18 UTC"
+ },
+ "clientview.capitalone.com": {
+  "url": "https://clientview.capitalone.com/",
+  "http_status": 301,
+  "title": "301 Moved Permanently",
+  "redirect": "https://clientview.capitalone.com/login",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-09 00:46:18 UTC"
+ },
+ "mymoneytool.capitalone.com": {
+  "url": "https://mymoneytool.capitalone.com/",
+  "http_status": 403,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-09 00:46:18 UTC"
+ },
+ "secureaccesstregistrationnp1.capitalone.com": {
+  "url": "https://secureaccesstregistrationnp1.capitalone.com/",
+  "http_status": 302,
+  "title": "",
+  "redirect": "https://secureaccesstregistrationnp1.capitalone.com/global-protect/login.esp",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-09 00:46:18 UTC"
+ },
+ "retail-wifi.82b9042191.capitalonegslbex.com": {
+  "url": "https://retail-wifi.82b9042191.capitalonegslbex.com/",
+  "http_status": 200,
+  "title": "",
+  "redirect": "",
+  "scripts": [
+   "https://retail-wifi.82b9042191.capitalonegslbex.com/static/js/main.086f1028.js"
+  ],
+  "catchall": true,
+  "interesting": false,
+  "last_checked": "2026-12-09 00:46:18 UTC"
+ },
+ "quickcheck-ui-prod.59fc5a7536.capitalonegslbex.com": {
+  "url": "http://quickcheck-ui-prod.59fc5a7536.capitalonegslbex.com/",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-09 00:46:18 UTC"
+ },
+ "autoimage.capitalone.com": {
+  "url": "https://autoimage.capitalone.com/",
+  "http_status": 403,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-09 00:46:18 UTC"
+ },
+ "bodhi-image-prod.aws-fs1.capitalonegslbex.com": {
+  "url": "http://bodhi-image-prod.aws-fs1.capitalonegslbex.com/",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-09 00:46:18 UTC"
+ },
+ "bloguecredit.capitalone.ca": {
+  "url": "https://bloguecredit.capitalone.ca/",
+  "http_status": 200,
+  "title": "Ma vie, mon crédit | Capital One Canada",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-09 00:46:18 UTC"
+ },
+ "secureaccessregistration-chi1.capitalone.com": {
+  "url": "https://secureaccessregistration-chi1.capitalone.com/",
+  "http_status": 302,
+  "title": "",
+  "redirect": "https://secureaccessregistration-chi1.capitalone.com/global-protect/login.esp",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-09 00:46:18 UTC"
+ },
+ "image-bankcommunication.capitalone.com": {
+  "url": "https://image-bankcommunication.capitalone.com/",
+  "http_status": 403,
+  "title": "Access Denied",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-09 00:46:18 UTC"
+ },
+ "dmi.capitaloneshopping.com": {
+  "url": "https://dmi.capitaloneshopping.com/",
+  "http_status": 400,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-09 00:46:18 UTC"
+ },
+ "app-center-shape-top.aws-card-madtc-prod.capitalonegslbex.com": {
+  "url": "https://app-center-shape-top.aws-card-madtc-prod.capitalonegslbex.com/",
+  "http_status": 403,
+  "title": "403 Forbidden",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-09 00:46:18 UTC"
+ },
+ "nmcard.capitalone.com": {
+  "url": "https://nmcard.capitalone.com/",
+  "http_status": 302,
+  "title": "",
+  "redirect": "https://nm.capitalone.com",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-09 00:46:18 UTC"
+ },
+ "creditwise-fastcache-geo.aws-card.capitalonegslbex.com": {
+  "url": "https://creditwise-fastcache-geo.aws-card.capitalonegslbex.com/",
+  "http_status": 502,
+  "title": "502",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-09 00:46:18 UTC"
+ },
+ "zendesk3.capitaloneshopping.com": {
+  "url": "https://zendesk3.capitaloneshopping.com/",
+  "http_status": 403,
+  "title": "Edge IP Restricted | zendesk3.capitaloneshopping.com | Cloudflare",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-09 00:46:18 UTC"
+ },
+ "coaf-refi-wrap-up-mfe.capitalone.com": {
+  "url": "https://coaf-refi-wrap-up-mfe.capitalone.com/",
+  "http_status": 200,
+  "title": "Auto Refinancing Customer Central | Capital One",
+  "redirect": "",
+  "scripts": [
+   "https://coaf-refi-wrap-up-mfe.capitalone.com/assets/browser-mock.js",
+   "https://coaf-refi-wrap-up-mfe.capitalone.com/assets/feature-toggle-sanitizer.js"
+  ],
+  "catchall": true,
+  "interesting": false,
+  "last_checked": "2026-12-09 00:46:18 UTC"
+ },
+ "clip.bbec26a4c1.capitalonegslbex.com": {
+  "url": "http://clip.bbec26a4c1.capitalonegslbex.com/",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-09 00:46:18 UTC"
+ },
+ "shape-mobile.capitaloneshopping.com": {
+  "url": "https://shape-mobile.capitaloneshopping.com/",
+  "http_status": 502,
+  "title": "502",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-09 00:46:18 UTC"
+ },
+ "consumerid-mobile-shape-post-prod.129c73f2e1.capitalonegslbex.com": {
+  "url": "https://consumerid-mobile-shape-post-prod.129c73f2e1.capitalonegslbex.com/",
+  "http_status": 403,
+  "title": "403 Forbidden",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-09 00:46:18 UTC"
+ },
+ "click-cardcommunication.capitalone.com": {
+  "url": "https://click-cardcommunication.capitalone.com/",
+  "http_status": 403,
+  "title": "We need to verify your connection | Capital One",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-09 00:46:18 UTC"
+ },
+ "aoss-client-shape-prod.da77374a55.capitalonegslbex.com": {
+  "url": "https://aoss-client-shape-prod.da77374a55.capitalonegslbex.com/",
+  "http_status": 502,
+  "title": "502",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-09 00:46:18 UTC"
+ },
+ "cams-bwaf-cde.a52ade817c.capitalonegslbex.com": {
+  "url": "https://cams-bwaf-cde.a52ade817c.capitalonegslbex.com/",
+  "http_status": 503,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-09 00:46:18 UTC"
+ },
+ "thekeyrewardscards.capitalone.com": {
+  "url": "https://thekeyrewardscards.capitalone.com/",
+  "http_status": 302,
+  "title": "",
+  "redirect": "https://thekeyrewards.capitalone.com",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-09 00:46:18 UTC"
+ },
+ "travel-homes-image-cdn.capitalone.com": {
+  "url": "https://travel-homes-image-cdn.capitalone.com/",
+  "http_status": 403,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-09 00:46:18 UTC"
+ },
+ "cashflow.capitalone.com": {
+  "url": "https://cashflow.capitalone.com/",
+  "http_status": 200,
+  "title": "Business Insights",
+  "redirect": "",
+  "scripts": [
+   "https://cashflow.capitalone.com/assets/AuthContext-CNaK5KK9.js",
+   "https://cashflow.capitalone.com/assets/Business-PwFCaGdy.js",
+   "https://cashflow.capitalone.com/assets/Button-KTmlDc7s.js",
+   "https://cashflow.capitalone.com/assets/DatePicker-C2DRFmuX.js",
+   "https://cashflow.capitalone.com/assets/DirectionContext-RZTPSYjh.js",
+   "https://cashflow.capitalone.com/assets/FiChevronDown-Dvmv95hj.js",
+   "https://cashflow.capitalone.com/assets/FiChevronLeft-Ccad8cm7.js",
+   "https://cashflow.capitalone.com/assets/FiExperienceContext-Da0Cmy61.js",
+   "https://cashflow.capitalone.com/assets/FiThemeOwnerContext-COmg4Uhp.js",
+   "https://cashflow.capitalone.com/assets/Link-iRhDQewd.js",
+   "https://cashflow.capitalone.com/assets/Loading-CLWmz1uo.js",
+   "https://cashflow.capitalone.com/assets/LoadingIndicator-Ckw-z-DI.js",
+   "https://cashflow.capitalone.com/assets/Modal-Bfd_llnW.js",
+   "https://cashflow.capitalone.com/assets/MonitThemeScope-BUYzHPok.js",
+   "https://cashflow.capitalone.com/assets/NetSuiteRoleNotice-Ct9ZBD1J.js",
+   "https://cashflow.capitalone.com/assets/PopoverPopup-C7lY-34O.js",
+   "https://cashflow.capitalone.com/assets/PopoverPositioner-CX8dfqd5.js",
+   "https://cashflow.capitalone.com/assets/Products-BdgvGatb.js",
+   "https://cashflow.capitalone.com/assets/RecoveryBackLink-BvJdF99q.js",
+   "https://cashflow.capitalone.com/assets/Reflexbox-C6dIRPS9.js",
+   "https://cashflow.capitalone.com/assets/RendererSelect-BwM2erN6.js",
+   "https://cashflow.capitalone.com/assets/RouteDrawer-BHxeedQf.js",
+   "https://cashflow.capitalone.com/assets/ScopedButton-CS3aV3lX.js",
+   "https://cashflow.capitalone.com/assets/ScopedSelect-CtjGRYel.js",
+   "https://cashflow.capitalone.com/assets/TectonContext-C4CKiqG_.js",
+   "https://cashflow.capitalone.com/assets/TenantSettings-Dp_VDriM.js",
+   "https://cashflow.capitalone.com/assets/TextReplace-D08h1zle.js",
+   "https://cashflow.capitalone.com/assets/ToolbarRootContext-ClbBG7Ta.js",
+   "https://cashflow.capitalone.com/assets/Type-DGv7vXa1.js",
+   "https://cashflow.capitalone.com/assets/UserService-_o3iffb0.js"
+  ],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-09 00:46:18 UTC"
+ },
+ "cams-cde-east-traffic.aws-cof-card-core-pub-cde-waf-ue1.capitalonegslbex.com": {
+  "url": "https://cams-cde-east-traffic.aws-cof-card-core-pub-cde-waf-ue1.capitalonegslbex.com/",
+  "http_status": 503,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-09 00:46:18 UTC"
+ },
+ "badger.capitalone.com": {
+  "url": "https://badger.capitalone.com/",
+  "http_status": 200,
+  "title": "Badger",
+  "redirect": "",
+  "scripts": [
+   "https://badger.capitalone.com/chunk-3VQRZMBN.js",
+   "https://badger.capitalone.com/main-Z4IGVDAU.js"
+  ],
+  "catchall": true,
+  "interesting": false,
+  "last_checked": "2026-12-09 00:46:18 UTC"
+ },
+ "web-servicing.1304ea8a88.capitalonegslbex.com": {
+  "url": "https://web-servicing.1304ea8a88.capitalonegslbex.com/",
+  "http_status": 503,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-09 00:46:18 UTC"
+ },
+ "creditkeeper.capitalone.com": {
+  "url": "https://creditkeeper.capitalone.com/",
+  "http_status": 302,
+  "title": "",
+  "redirect": "https://www.capitalone.ca/creditkeeper",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-09 00:46:18 UTC"
+ },
+ "help.capitaloneshopping.com": {
+  "url": "https://help.capitaloneshopping.com/",
+  "http_status": 301,
+  "title": "301 Moved Permanently",
+  "redirect": "https://help.wikibuy.com/",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-09 00:46:18 UTC"
+ },
+ "tripletree.a8c92eff6a.capitalonegslbex.com": {
+  "url": "http://tripletree.a8c92eff6a.capitalonegslbex.com/",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-09 00:46:18 UTC"
+ },
+ "ane-mobile-shape-fqdn.aws-fs1.capitalonegslbex.com": {
+  "url": "https://ane-mobile-shape-fqdn.aws-fs1.capitalonegslbex.com/",
+  "http_status": 502,
+  "title": "502",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-09 00:46:18 UTC"
+ },
+ "dxo-cdn-prod.55549949e6.capitalonegslbex.com": {
+  "url": "http://dxo-cdn-prod.55549949e6.capitalonegslbex.com/",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-09 00:46:18 UTC"
+ },
+ "dining.capitalone.com": {
+  "url": "https://dining.capitalone.com/",
+  "http_status": 200,
+  "title": "Capital One Dining",
+  "redirect": "",
+  "scripts": [
+   "https://dining.capitalone.com/newRelic.js",
+   "https://dining.capitalone.com/newRelicEnv.js",
+   "https://dining.capitalone.com/static/js/main.ace2ee85.js"
+  ],
+  "catchall": true,
+  "interesting": false,
+  "last_checked": "2026-12-09 00:46:18 UTC"
+ },
+ "teamsters.capitalone.com": {
+  "url": "https://teamsters.capitalone.com/",
+  "http_status": 200,
+  "title": "Teamster Privilege Capital One Credit Card Login",
+  "redirect": "",
+  "scripts": [
+   "https://teamsters.capitalone.com/_next/static/EOKdeZKU0-2EMvlVFM21n/_buildManifest.js",
+   "https://teamsters.capitalone.com/_next/static/EOKdeZKU0-2EMvlVFM21n/_clientMiddlewareManifest.js",
+   "https://teamsters.capitalone.com/_next/static/EOKdeZKU0-2EMvlVFM21n/_ssgManifest.js",
+   "https://teamsters.capitalone.com/_next/static/chunks/0irg741vbtfy0.js",
+   "https://teamsters.capitalone.com/_next/static/chunks/0lrji6wp7s6d0.js",
+   "https://teamsters.capitalone.com/_next/static/chunks/11xy1n1mwowi4.js",
+   "https://teamsters.capitalone.com/_next/static/chunks/1ei_9ndl0rsm2.js",
+   "https://teamsters.capitalone.com/_next/static/chunks/1jb9kww45m04z.js",
+   "https://teamsters.capitalone.com/_next/static/chunks/2uztypykwii_e.js",
+   "https://teamsters.capitalone.com/_next/static/chunks/turbopack-2c3mg3r-05n1w.js"
+  ],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-09 00:46:18 UTC"
  }
 }
