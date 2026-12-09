@@ -14,15 +14,15 @@
    "/api/v1/skills/{skillId}/tasks/{taskName}/versions/{taskVersion}/save"
   ],
   "graphql_ops": [],
-  "updated": "2026-12-08 18:15:21 UTC",
+  "updated": "2026-12-08 23:50:47 UTC",
   "v28_swept": true
  },
  "https://atoz-login.integ.amazon.com/main.HASH.js": {
   "last_url": "https://atoz-login.integ.amazon.com/main.d0af2ac6.js",
-  "sha256": "1d384c9a86e34e315842",
+  "sha256": "3f321a9fcc67f99427a4",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-08 18:15:17 UTC"
+  "updated": "2026-12-08 23:50:45 UTC"
  },
  "https://panel.amazon.de/tobii/tobii.min.js": {
   "last_url": "https://panel.amazon.de/tobii/tobii.min.js",
@@ -107,32 +107,64 @@
  },
  "https://beta-us-east-1.musicmaker.kids-play.amazon.ca/main.js": {
   "last_url": "https://beta-us-east-1.musicmaker.kids-play.amazon.ca/main.js",
-  "sha256": "5fc47903d6d8c56f11f4",
+  "sha256": "4d22136b78ef0b2c7087",
   "routes": [],
   "graphql_ops": [
    "Price"
   ],
-  "updated": "2026-12-08 18:15:04 UTC"
+  "updated": "2026-12-08 23:50:43 UTC"
  },
  "https://iot-expresslink.aws.amazon.com/static/js/runtime-main.HASH.js": {
   "last_url": "https://iot-expresslink.aws.amazon.com/static/js/runtime-main.abde8f28.js",
   "sha256": "36b50f0450a50d34c3f3",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-08 18:15:05 UTC"
+  "updated": "2026-12-08 23:50:41 UTC"
  },
  "https://iot-expresslink.aws.amazon.com/static/js/2.HASH.chunk.js": {
   "last_url": "https://iot-expresslink.aws.amazon.com/static/js/2.ec1fec55.chunk.js",
-  "sha256": "f502ab600c762361a45f",
+  "sha256": "3b9d82d4e0302ed76534",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-08 18:15:06 UTC"
+  "updated": "2026-12-08 23:50:42 UTC"
  },
  "https://iot-expresslink.aws.amazon.com/static/js/main.HASH.chunk.js": {
   "last_url": "https://iot-expresslink.aws.amazon.com/static/js/main.c7ff39b0.chunk.js",
   "sha256": "3813259b8c20881e023d",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-08 18:15:07 UTC"
+  "updated": "2026-12-08 23:50:42 UTC"
+ },
+ "https://pre-prod.music.amazon.de/js/cfs-handler.js": {
+  "last_url": "https://pre-prod.music.amazon.de/js/cfs-handler.js",
+  "sha256": "48dc7dea551ccb843e2f",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-08 23:50:13 UTC"
+ },
+ "https://app.social.amazon.ca/main.HASH.js": {
+  "last_url": "https://app.social.amazon.ca/main.621b61eb.js",
+  "sha256": "884aed6deef7ab5474a3",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-08 23:50:13 UTC"
+ },
+ "https://alexa-skills-beta-eu.amazon.com.br/main.HASH.min.js": {
+  "last_url": "https://alexa-skills-beta-eu.amazon.com.br/main.75a86167249d888c5f49.min.js",
+  "sha256": "aa45579f6be9024c635c",
+  "routes": [
+   "/api/v1/csrf",
+   "/api/v1/graphql",
+   "/api/v1/skills/experiences/{api}/{skillId}/{task}",
+   "/api/v1/skills/experiences/{api}/{skillId}/{task}/{version}",
+   "/api/v1/skills/{skillId}/launch",
+   "/api/v1/skills/{skillId}/save",
+   "/api/v1/skills/{skillId}/tasks/{taskName}/versions/{taskVersion}/batch",
+   "/api/v1/skills/{skillId}/tasks/{taskName}/versions/{taskVersion}/launch",
+   "/api/v1/skills/{skillId}/tasks/{taskName}/versions/{taskVersion}/save"
+  ],
+  "graphql_ops": [],
+  "updated": "2026-12-08 23:50:20 UTC",
+  "v28_swept": true
  }
 }
