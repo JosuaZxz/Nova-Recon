@@ -2,6 +2,49 @@
  "_last_passive_date": "2026-12-08",
  "_seeded": true,
  "_last_wayback_date": "2026-12-09",
+ "buy-test.elastic.co": {
+  "url": "https://buy-test.elastic.co/",
+  "http_status": 200,
+  "title": "Shopping",
+  "redirect": "",
+  "scripts": [
+   "https://buy-test.elastic.co/sca-dev-kilimanjaro/javascript/html5shiv.min.js",
+   "https://buy-test.elastic.co/sca-dev-kilimanjaro/javascript/respond.min.js",
+   "https://buy-test.elastic.co/sca-dev-kilimanjaro/javascript/shopping.js?t=1643128272068",
+   "https://buy-test.elastic.co/sca-dev-kilimanjaro/languages/shopping_en_US.js?t=1643128272068",
+   "https://buy-test.elastic.co/sca-dev-kilimanjaro/shopping-templates.js?t=1643128272068"
+  ],
+  "catchall": true,
+  "interesting": true,
+  "last_checked": "2026-12-09 12:05:47 UTC"
+ },
+ "vault-ci-dev-dr.elastic.dev": {
+  "url": "https://vault-ci-dev-dr.elastic.dev/ui/",
+  "http_status": 200,
+  "title": "Vault",
+  "redirect": "https://vault-ci-dev-dr.elastic.dev/ui/",
+  "scripts": [
+   "https://vault-ci-dev-dr.elastic.dev/ui/assets/chunk.20.71cdac13a75808800c97.js",
+   "https://vault-ci-dev-dr.elastic.dev/ui/assets/chunk.524.9bdd4505495aaef2b809.js",
+   "https://vault-ci-dev-dr.elastic.dev/ui/assets/chunk.823.21985f558d5baaae8f8b.js",
+   "https://vault-ci-dev-dr.elastic.dev/ui/assets/vault-dd4f746ee23b1a56273fa603f041d916.js",
+   "https://vault-ci-dev-dr.elastic.dev/ui/assets/vendor-1eacf4f497c30e72ffaa239ccbb26e18.js",
+   "https://vault-ci-dev-dr.elastic.dev/ui/sw-registration-f3a9767d1ce8c36b5965a44aa57b3149.js"
+  ],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-09 12:05:47 UTC"
+ },
+ "go-staging.elastic.co": {
+  "url": "https://go-staging.elastic.co/",
+  "http_status": 200,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-09 12:05:47 UTC"
+ },
  "partnercredentials.elastic.co": {
   "url": "https://partnercredentials.elastic.co/",
   "http_status": 200,
@@ -14,7 +57,7 @@
   ],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-09 03:55:53 UTC"
+  "last_checked": "2026-12-09 12:05:47 UTC"
  },
  "watch-staging.app.elastic.dev": {
   "url": "https://watch-staging.app.elastic.dev/",
@@ -26,7 +69,7 @@
   ],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-09 03:55:53 UTC"
+  "last_checked": "2026-12-09 12:05:47 UTC"
  },
  "staging.support-hub.elastic.dev": {
   "url": "https://staging.support-hub.elastic.dev/",
@@ -56,7 +99,7 @@
   ],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-09 03:55:53 UTC"
+  "last_checked": "2026-12-09 12:05:47 UTC"
  },
  "relevance-workbench.staging.demo.elastic.co": {
   "url": "https://relevance-workbench.staging.demo.elastic.co/",
@@ -74,7 +117,7 @@
   ],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-09 03:55:53 UTC"
+  "last_checked": "2026-12-09 12:05:47 UTC"
  },
  "vector-staging.maps.elastic.co": {
   "url": "https://vector-staging.maps.elastic.co/",
@@ -84,7 +127,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-09 03:55:53 UTC"
+  "last_checked": "2026-12-09 12:05:47 UTC"
  },
  "app.auto-ops.cloud.elastic.co": {
   "url": "https://app.auto-ops.cloud.elastic.co/",
@@ -97,7 +140,7 @@
   ],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-09 03:55:53 UTC"
+  "last_checked": "2026-12-09 12:05:47 UTC"
  },
  "cloud-api.elastic.co": {
   "url": "https://cloud-api.elastic.co/",
@@ -105,11 +148,11 @@
   "title": "...",
   "redirect": "",
   "scripts": [
-   "https://console.estccdn.com/user/public/init.app.edb1a5a6f2d07691c5f4.js"
+   "https://console.estccdn.com/user/public/init.app.c1c9da70d8a204a99d9f.js"
   ],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-09 03:55:53 UTC"
+  "last_checked": "2026-12-09 12:05:47 UTC"
  },
  "elasticsearch-benchmark-analytics.elastic.co": {
   "url": "https://elasticsearch-benchmark-analytics.elastic.co/app/home",
@@ -119,7 +162,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-09 03:55:53 UTC"
+  "last_checked": "2026-12-09 12:05:47 UTC"
  },
  "argocd-staging.protections.elastic.dev": {
   "url": "https://argocd-staging.protections.elastic.dev/",
@@ -132,7 +175,7 @@
   ],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-09 03:55:53 UTC"
+  "last_checked": "2026-12-09 12:05:47 UTC"
  },
  "dev.octolizer.elastic.dev": {
   "url": "https://dev.octolizer.elastic.dev/",
@@ -142,7 +185,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-09 03:55:53 UTC"
+  "last_checked": "2026-12-09 12:05:47 UTC"
  },
  "partner-charts.elastic.co": {
   "url": "https://partner-charts.elastic.co/",
@@ -154,7 +197,7 @@
   ],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-09 03:55:53 UTC"
+  "last_checked": "2026-12-09 12:05:47 UTC"
  },
  "docker-auth.elastic.co": {
   "url": "https://docker-auth.elastic.co/github_auth",
@@ -164,7 +207,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-09 03:55:53 UTC"
+  "last_checked": "2026-12-09 12:05:47 UTC"
  },
  "auth-sandbox.elastic.co": {
   "url": "https://auth-sandbox.elastic.co/app/UserHome?iss=https%3A%2F%2Fauth-sandbox.elastic.co&session_hint=AUTHENTICATED",
@@ -174,7 +217,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-09 03:55:53 UTC"
+  "last_checked": "2026-12-09 12:05:47 UTC"
  },
  "vault-ci.dev.elastic.dev": {
   "url": "https://vault-ci.dev.elastic.dev/ui/",
@@ -191,7 +234,7 @@
   ],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-09 03:55:53 UTC"
+  "last_checked": "2026-12-09 12:05:47 UTC"
  },
  "maps-staging.elastic.co": {
   "url": "https://maps-staging.elastic.co/",
@@ -199,14 +242,14 @@
   "title": "Elastic Maps Service",
   "redirect": "",
   "scripts": [
-   "https://maps-staging.elastic.co/assets/eui-B_eXz6yH.js",
-   "https://maps-staging.elastic.co/assets/main-C6MpNRDN.js",
+   "https://maps-staging.elastic.co/assets/eui-DY3_fePv.js",
+   "https://maps-staging.elastic.co/assets/main-aYVdyTC1.js",
    "https://maps-staging.elastic.co/assets/maplibre-BttvEg0Q.js",
    "https://maps-staging.elastic.co/assets/rolldown-runtime-BCiCTKAo.js"
   ],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-09 03:55:53 UTC"
+  "last_checked": "2026-12-09 12:05:47 UTC"
  },
  "docker-auth.elastic.dev": {
   "url": "https://docker-auth.elastic.dev/github_auth",
@@ -216,7 +259,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-09 03:55:53 UTC"
+  "last_checked": "2026-12-09 12:05:47 UTC"
  },
  "artifactory-staging.ea-web.elastic.dev": {
   "url": "https://artifactory-staging.ea-web.elastic.dev/",
@@ -234,7 +277,7 @@
   ],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-09 03:55:53 UTC"
+  "last_checked": "2026-12-09 12:05:47 UTC"
  },
  "api.vendor-review.elastic.co": {
   "url": "https://api.vendor-review.elastic.co/",
@@ -244,7 +287,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-09 03:55:53 UTC"
+  "last_checked": "2026-12-09 12:05:47 UTC"
  },
  "partners.elastic.co": {
   "url": "https://partners.elastic.co/",
@@ -254,7 +297,7 @@
   "scripts": [],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-09 03:55:53 UTC"
+  "last_checked": "2026-12-09 12:05:47 UTC"
  },
  "epr-staging.elastic.co": {
   "url": "https://epr-staging.elastic.co/",
@@ -264,7 +307,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-09 03:55:53 UTC"
+  "last_checked": "2026-12-09 12:05:47 UTC"
  },
  "registry.ea-registry-dev.elastic.dev": {
   "url": "https://registry.ea-registry-dev.elastic.dev/",
@@ -274,7 +317,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-09 03:55:53 UTC"
+  "last_checked": "2026-12-09 12:05:47 UTC"
  },
  "esql.staging.demo.elastic.co": {
   "url": "https://esql.staging.demo.elastic.co/cookie/index.html?goto=%2F",
@@ -284,7 +327,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-09 03:55:53 UTC"
+  "last_checked": "2026-12-09 12:05:47 UTC"
  },
  "helm-dev.elastic.co": {
   "url": "https://helm-dev.elastic.co/",
@@ -294,7 +337,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-09 03:55:53 UTC"
+  "last_checked": "2026-12-09 12:05:47 UTC"
  },
  "oss-dependencies-dev.elastic.co": {
   "url": "https://oss-dependencies-dev.elastic.co/",
@@ -307,7 +350,7 @@
   ],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-09 03:55:53 UTC"
+  "last_checked": "2026-12-09 12:05:47 UTC"
  },
  "auth.elastic.co": {
   "url": "https://auth.elastic.co/app/UserHome?iss=https%3A%2F%2Fauth.elastic.co&session_hint=AUTHENTICATED",
@@ -317,7 +360,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-09 03:55:53 UTC"
+  "last_checked": "2026-12-09 12:05:47 UTC"
  },
  "artifactory-staging.elastic.dev": {
   "url": "https://artifactory-staging.elastic.dev/",
@@ -335,7 +378,7 @@
   ],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-09 03:55:53 UTC"
+  "last_checked": "2026-12-09 12:05:47 UTC"
  },
  "docker-auth.ea-registry-staging.elastic.dev": {
   "url": "https://docker-auth.ea-registry-staging.elastic.dev/github_auth",
@@ -345,7 +388,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-09 03:55:53 UTC"
+  "last_checked": "2026-12-09 12:05:47 UTC"
  },
  "staging.dream-machine.elastic.dev": {
   "url": "https://staging.dream-machine.elastic.dev/",
@@ -375,7 +418,7 @@
   ],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-09 03:55:53 UTC"
+  "last_checked": "2026-12-09 12:05:47 UTC"
  },
  "kibana-knowledge-base-artifacts.elastic.co": {
   "url": "https://kibana-knowledge-base-artifacts.elastic.co/",
@@ -385,7 +428,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-09 03:55:53 UTC"
+  "last_checked": "2026-12-09 12:05:47 UTC"
  },
  "container-registry-test.elastic.co": {
   "url": "https://container-registry-test.elastic.co/",
@@ -395,7 +438,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-09 03:55:53 UTC"
+  "last_checked": "2026-12-09 12:05:47 UTC"
  },
  "container-registry-test-ui.elastic.co": {
   "url": "https://container-registry-test-ui.elastic.co/",
@@ -407,7 +450,7 @@
   ],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-09 03:55:53 UTC"
+  "last_checked": "2026-12-09 12:05:47 UTC"
  },
  "artifacts-api.elastic.co": {
   "url": "https://artifacts-api.elastic.co/v1",
@@ -417,7 +460,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-09 03:55:53 UTC"
+  "last_checked": "2026-12-09 12:05:47 UTC"
  },
  "epr-v2-staging.ea-web.elastic.dev": {
   "url": "https://epr-v2-staging.ea-web.elastic.dev/",
@@ -427,7 +470,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-09 03:55:53 UTC"
+  "last_checked": "2026-12-09 12:05:47 UTC"
  },
  "botelastic.app.elastic.dev": {
   "url": "https://botelastic.app.elastic.dev/probot",
@@ -437,7 +480,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-09 03:55:53 UTC"
+  "last_checked": "2026-12-09 12:05:47 UTC"
  },
  "found-api.elastic.co": {
   "url": "https://found-api.elastic.co/",
@@ -445,11 +488,11 @@
   "title": "...",
   "redirect": "",
   "scripts": [
-   "https://console.estccdn.com/user/public/init.app.edb1a5a6f2d07691c5f4.js"
+   "https://console.estccdn.com/user/public/init.app.c1c9da70d8a204a99d9f.js"
   ],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-09 03:55:53 UTC"
+  "last_checked": "2026-12-09 12:05:47 UTC"
  },
  "container-registry-dev.elastic.dev": {
   "url": "https://container-registry-dev.elastic.dev/",
@@ -459,7 +502,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-09 03:55:53 UTC"
+  "last_checked": "2026-12-09 12:05:47 UTC"
  },
  "otel.staging.demo.elastic.co": {
   "url": "https://otel.staging.demo.elastic.co/cookie/index.html?goto=%2F",
@@ -469,7 +512,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-09 03:55:53 UTC"
+  "last_checked": "2026-12-09 12:05:47 UTC"
  },
  "found-staging.elastic.co": {
   "url": "https://found-staging.elastic.co/",
@@ -479,7 +522,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-09 03:55:53 UTC"
+  "last_checked": "2026-12-09 12:05:47 UTC"
  },
  "registry.ea-registry-staging.elastic.dev": {
   "url": "https://registry.ea-registry-staging.elastic.dev/",
@@ -489,7 +532,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-09 03:55:53 UTC"
+  "last_checked": "2026-12-09 12:05:47 UTC"
  },
  "elasticsearch-benchmarks.elastic.co": {
   "url": "https://elasticsearch-benchmarks.elastic.co/",
@@ -579,49 +622,6 @@
   "catchall": false,
   "interesting": true,
   "last_checked": "2026-12-09 03:55:53 UTC"
- },
- "buy-test.elastic.co": {
-  "url": "https://buy-test.elastic.co/",
-  "http_status": 200,
-  "title": "Shopping",
-  "redirect": "",
-  "scripts": [
-   "https://buy-test.elastic.co/sca-dev-kilimanjaro/javascript/html5shiv.min.js",
-   "https://buy-test.elastic.co/sca-dev-kilimanjaro/javascript/respond.min.js",
-   "https://buy-test.elastic.co/sca-dev-kilimanjaro/javascript/shopping.js?t=1643128272068",
-   "https://buy-test.elastic.co/sca-dev-kilimanjaro/languages/shopping_en_US.js?t=1643128272068",
-   "https://buy-test.elastic.co/sca-dev-kilimanjaro/shopping-templates.js?t=1643128272068"
-  ],
-  "catchall": true,
-  "interesting": true,
-  "last_checked": "2026-12-09 00:34:59 UTC"
- },
- "vault-ci-dev-dr.elastic.dev": {
-  "url": "https://vault-ci-dev-dr.elastic.dev/ui/",
-  "http_status": 200,
-  "title": "Vault",
-  "redirect": "https://vault-ci-dev-dr.elastic.dev/ui/",
-  "scripts": [
-   "https://vault-ci-dev-dr.elastic.dev/ui/assets/chunk.20.71cdac13a75808800c97.js",
-   "https://vault-ci-dev-dr.elastic.dev/ui/assets/chunk.524.9bdd4505495aaef2b809.js",
-   "https://vault-ci-dev-dr.elastic.dev/ui/assets/chunk.823.21985f558d5baaae8f8b.js",
-   "https://vault-ci-dev-dr.elastic.dev/ui/assets/vault-dd4f746ee23b1a56273fa603f041d916.js",
-   "https://vault-ci-dev-dr.elastic.dev/ui/assets/vendor-1eacf4f497c30e72ffaa239ccbb26e18.js",
-   "https://vault-ci-dev-dr.elastic.dev/ui/sw-registration-f3a9767d1ce8c36b5965a44aa57b3149.js"
-  ],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-09 00:34:59 UTC"
- },
- "go-staging.elastic.co": {
-  "url": "https://go-staging.elastic.co/",
-  "http_status": 200,
-  "title": "",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-09 00:34:59 UTC"
  },
  "nginx-ingress-test-99357.ea-support-ops.elastic.dev": {
   "url": "http://nginx-ingress-test-99357.ea-support-ops.elastic.dev/",
@@ -10333,66 +10333,6 @@
   "interesting": true,
   "last_checked": "2026-12-08 23:50:33 UTC"
  },
- "api.dev.backstage.elastic.dev": {
-  "url": "https://api.dev.backstage.elastic.dev/",
-  "http_status": 403,
-  "title": "",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-09 03:55:53 UTC"
- },
- "api.staging.sde.elastic.dev": {
-  "url": "https://api.staging.sde.elastic.dev/",
-  "http_status": 403,
-  "title": "",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-09 03:55:53 UTC"
- },
- "hooper-staging.app.elastic.dev": {
-  "url": "https://hooper-staging.app.elastic.dev/",
-  "http_status": 403,
-  "title": "",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-09 03:55:53 UTC"
- },
- "repo-scan-api.dev.inf.elasticnet.co": {
-  "url": "https://repo-scan-api.dev.inf.elasticnet.co/",
-  "http_status": 403,
-  "title": "403",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-09 03:55:53 UTC"
- },
- "spoke.hub-staging.elastic.dev": {
-  "url": "https://spoke.hub-staging.elastic.dev/",
-  "http_status": 401,
-  "title": "",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-09 03:55:53 UTC"
- },
- "orr-dev.elastic.dev": {
-  "url": "https://orr-dev.elastic.dev/",
-  "http_status": 403,
-  "title": "403 Forbidden",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-09 03:55:53 UTC"
- },
  "nginx-ingress-test-73037.ea-ci-systems-dev.elastic.dev": {
   "url": "http://nginx-ingress-test-73037.ea-ci-systems-dev.elastic.dev/",
   "http_status": 404,
@@ -10563,16 +10503,6 @@
   "interesting": true,
   "last_checked": "2026-12-09 00:33:10 UTC"
  },
- "linksauth-staging.app.elastic.dev": {
-  "url": "https://linksauth-staging.app.elastic.dev/",
-  "http_status": 401,
-  "title": "",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-09 03:55:53 UTC"
- },
  "nginx-ingress-test-04182.ea-telemetry.elastic.dev": {
   "url": "http://nginx-ingress-test-04182.ea-telemetry.elastic.dev/",
   "http_status": 404,
@@ -10582,16 +10512,6 @@
   "catchall": false,
   "interesting": true,
   "last_checked": "2026-12-09 00:33:10 UTC"
- },
- "ip-test.ea-pelash.elastic.dev": {
-  "url": "https://ip-test.ea-pelash.elastic.dev/",
-  "http_status": 403,
-  "title": "403 Forbidden",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-09 03:55:53 UTC"
  },
  "nginx-ingress-test-24400.ea-support-ops.elastic.dev": {
   "url": "http://nginx-ingress-test-24400.ea-support-ops.elastic.dev/",
@@ -11403,16 +11323,6 @@
   "interesting": true,
   "last_checked": "2026-12-09 00:33:10 UTC"
  },
- "api.auto-ops.us-east4.gcp.cloud.elastic.co": {
-  "url": "https://api.auto-ops.us-east4.gcp.cloud.elastic.co/",
-  "http_status": 401,
-  "title": "",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-09 03:55:53 UTC"
- },
  "nginx-ingress-test-56120.ea-web.elastic.dev": {
   "url": "http://nginx-ingress-test-56120.ea-web.elastic.dev/",
   "http_status": 404,
@@ -11432,16 +11342,6 @@
   "catchall": false,
   "interesting": true,
   "last_checked": "2026-12-09 00:33:10 UTC"
- },
- "stag-www.elastic.co": {
-  "url": "https://stag-www.elastic.co/",
-  "http_status": 401,
-  "title": "Error",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-09 03:55:53 UTC"
  },
  "nginx-ingress-test-19916q.ea-support-ops.elastic.dev": {
   "url": "http://nginx-ingress-test-19916q.ea-support-ops.elastic.dev/",
@@ -11613,16 +11513,6 @@
   "interesting": true,
   "last_checked": "2026-12-09 00:33:10 UTC"
  },
- "netbox-staging.app.elastic.dev": {
-  "url": "https://netbox-staging.app.elastic.dev/",
-  "http_status": 403,
-  "title": "403 Forbidden",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-09 03:55:53 UTC"
- },
  "nginx-ingress-test-46889.ea-eden-3-staging.elastic.dev": {
   "url": "http://nginx-ingress-test-46889.ea-eden-3-staging.elastic.dev/",
   "http_status": 404,
@@ -11702,16 +11592,6 @@
   "catchall": false,
   "interesting": true,
   "last_checked": "2026-12-09 00:33:10 UTC"
- },
- "analyzer-v2.elastic.dev": {
-  "url": "https://analyzer-v2.elastic.dev/",
-  "http_status": 401,
-  "title": "",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-09 03:55:53 UTC"
  },
  "nginx-ingress-test-12181.ea-eden-partners.elastic.dev": {
   "url": "http://nginx-ingress-test-12181.ea-eden-partners.elastic.dev/",
@@ -11893,16 +11773,6 @@
   "interesting": true,
   "last_checked": "2026-12-09 00:33:10 UTC"
  },
- "api.auto-ops.europe-west3.gcp.cloud.elastic.co": {
-  "url": "https://api.auto-ops.europe-west3.gcp.cloud.elastic.co/",
-  "http_status": 401,
-  "title": "",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-09 03:55:53 UTC"
- },
  "nginx-ingress-test-13796.ea-ems-prod.elastic.dev": {
   "url": "http://nginx-ingress-test-13796.ea-ems-prod.elastic.dev/",
   "http_status": 404,
@@ -11951,7 +11821,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-09 00:34:59 UTC"
+  "last_checked": "2026-12-09 12:05:47 UTC"
  },
  "orr-system-dev.ea-web.elastic.dev": {
   "url": "https://orr-system-dev.ea-web.elastic.dev/",
@@ -11961,7 +11831,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-09 00:34:59 UTC"
+  "last_checked": "2026-12-09 12:05:47 UTC"
  },
  "qa-www.elastic.co": {
   "url": "https://qa-www.elastic.co/",
@@ -11971,7 +11841,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-09 00:34:59 UTC"
+  "last_checked": "2026-12-09 12:05:47 UTC"
  },
  "otelcol-github-actions.elastic.dev": {
   "url": "https://otelcol-github-actions.elastic.dev/",
@@ -11981,7 +11851,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-09 00:34:59 UTC"
+  "last_checked": "2026-12-09 12:05:47 UTC"
  },
  "api.auto-ops.us-east1.gcp.cloud.elastic.co": {
   "url": "https://api.auto-ops.us-east1.gcp.cloud.elastic.co/",
@@ -11991,7 +11861,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-09 00:34:59 UTC"
+  "last_checked": "2026-12-09 12:05:47 UTC"
  },
  "api.auto-ops.asia-southeast1.gcp.cloud.elastic.co": {
   "url": "https://api.auto-ops.asia-southeast1.gcp.cloud.elastic.co/",
@@ -12001,7 +11871,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-09 00:34:59 UTC"
+  "last_checked": "2026-12-09 12:05:47 UTC"
  },
  "api.backstage.elastic.dev": {
   "url": "https://api.backstage.elastic.dev/",
@@ -12011,7 +11881,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-09 00:34:59 UTC"
+  "last_checked": "2026-12-09 12:05:47 UTC"
  },
  "clachecker-auth.ea-web.elastic.dev": {
   "url": "https://clachecker-auth.ea-web.elastic.dev/",
@@ -12021,7 +11891,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-09 00:34:59 UTC"
+  "last_checked": "2026-12-09 12:05:47 UTC"
  },
  "alpha.staging.sde.elastic.dev": {
   "url": "https://alpha.staging.sde.elastic.dev/",
@@ -12031,7 +11901,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-09 00:34:59 UTC"
+  "last_checked": "2026-12-09 12:05:47 UTC"
  },
  "api.auto-ops.us-west1.gcp.cloud.elastic.co": {
   "url": "https://api.auto-ops.us-west1.gcp.cloud.elastic.co/",
@@ -12041,7 +11911,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-09 00:34:59 UTC"
+  "last_checked": "2026-12-09 12:05:47 UTC"
  },
  "es.whitesector-qa.inf.elasticnet.co": {
   "url": "https://es.whitesector-qa.inf.elasticnet.co/",
@@ -12051,7 +11921,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-09 00:34:59 UTC"
+  "last_checked": "2026-12-09 12:05:47 UTC"
  },
  "oauth-proxy-staging-status.app.elastic.dev": {
   "url": "https://oauth-proxy-staging-status.app.elastic.dev/",
@@ -12061,7 +11931,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-09 00:34:59 UTC"
+  "last_checked": "2026-12-09 12:05:47 UTC"
  },
  "api.sde.elastic.dev": {
   "url": "https://api.sde.elastic.dev/",
@@ -12071,7 +11941,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-09 00:34:59 UTC"
+  "last_checked": "2026-12-09 12:05:47 UTC"
  },
  "linksauth.app.elastic.dev": {
   "url": "https://linksauth.app.elastic.dev/",
@@ -12081,7 +11951,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-09 00:34:59 UTC"
+  "last_checked": "2026-12-09 12:05:47 UTC"
  },
  "api.staging.backstage.elastic.dev": {
   "url": "https://api.staging.backstage.elastic.dev/",
@@ -12091,7 +11961,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-09 00:34:59 UTC"
+  "last_checked": "2026-12-09 12:05:47 UTC"
  },
  "download-stats-staging.app.elastic.dev": {
   "url": "https://download-stats-staging.app.elastic.dev/",
@@ -12101,7 +11971,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-09 00:34:59 UTC"
+  "last_checked": "2026-12-09 12:05:47 UTC"
  },
  "telemetry-staging.elastic.co": {
   "url": "https://telemetry-staging.elastic.co/",
@@ -12111,7 +11981,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-09 00:34:59 UTC"
+  "last_checked": "2026-12-09 12:05:47 UTC"
  },
  "oauth-proxy-prod-status.app.elastic.dev": {
   "url": "https://oauth-proxy-prod-status.app.elastic.dev/",
@@ -12121,6 +11991,136 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-09 00:34:59 UTC"
+  "last_checked": "2026-12-09 12:05:47 UTC"
+ },
+ "api.dev.backstage.elastic.dev": {
+  "url": "https://api.dev.backstage.elastic.dev/",
+  "http_status": 403,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-09 03:55:53 UTC"
+ },
+ "api.staging.sde.elastic.dev": {
+  "url": "https://api.staging.sde.elastic.dev/",
+  "http_status": 403,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-09 03:55:53 UTC"
+ },
+ "hooper-staging.app.elastic.dev": {
+  "url": "https://hooper-staging.app.elastic.dev/",
+  "http_status": 403,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-09 03:55:53 UTC"
+ },
+ "repo-scan-api.dev.inf.elasticnet.co": {
+  "url": "https://repo-scan-api.dev.inf.elasticnet.co/",
+  "http_status": 403,
+  "title": "403",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-09 03:55:53 UTC"
+ },
+ "spoke.hub-staging.elastic.dev": {
+  "url": "https://spoke.hub-staging.elastic.dev/",
+  "http_status": 401,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-09 03:55:53 UTC"
+ },
+ "orr-dev.elastic.dev": {
+  "url": "https://orr-dev.elastic.dev/",
+  "http_status": 403,
+  "title": "403 Forbidden",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-09 03:55:53 UTC"
+ },
+ "linksauth-staging.app.elastic.dev": {
+  "url": "https://linksauth-staging.app.elastic.dev/",
+  "http_status": 401,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-09 03:55:53 UTC"
+ },
+ "ip-test.ea-pelash.elastic.dev": {
+  "url": "https://ip-test.ea-pelash.elastic.dev/",
+  "http_status": 403,
+  "title": "403 Forbidden",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-09 03:55:53 UTC"
+ },
+ "api.auto-ops.us-east4.gcp.cloud.elastic.co": {
+  "url": "https://api.auto-ops.us-east4.gcp.cloud.elastic.co/",
+  "http_status": 401,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-09 03:55:53 UTC"
+ },
+ "stag-www.elastic.co": {
+  "url": "https://stag-www.elastic.co/",
+  "http_status": 401,
+  "title": "Error",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-09 03:55:53 UTC"
+ },
+ "netbox-staging.app.elastic.dev": {
+  "url": "https://netbox-staging.app.elastic.dev/",
+  "http_status": 403,
+  "title": "403 Forbidden",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-09 03:55:53 UTC"
+ },
+ "analyzer-v2.elastic.dev": {
+  "url": "https://analyzer-v2.elastic.dev/",
+  "http_status": 401,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-09 03:55:53 UTC"
+ },
+ "api.auto-ops.europe-west3.gcp.cloud.elastic.co": {
+  "url": "https://api.auto-ops.europe-west3.gcp.cloud.elastic.co/",
+  "http_status": 401,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-09 03:55:53 UTC"
  }
 }
