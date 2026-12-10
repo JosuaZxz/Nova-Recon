@@ -311,6 +311,15 @@ PUBLIC_CLIENT_SDK_MARKERS = (
     "algolia",
 )
 BACKEND_SECRET_PREFIXES = ("phx_", "phs_", "sk_live_", "rk_live_", "private_key", "service_account")
+_X_PUBLIC_BEARER_RE = re.compile(r"A{10,}[A-Za-z0-9%+/=_\-]{16,}")
+_X_WEB_CLIENT_HINTS = (
+    "twimg.com",
+    "x.com",
+    "twitter.com",
+    "/1.1/guest/activate",
+    "guest_token",
+    "xcms:",
+)
 
 
 def is_public_client_key(name: str, value: str, context: str = "") -> bool:
@@ -322,6 +331,10 @@ def is_public_client_key(name: str, value: str, context: str = "") -> bool:
     if val_l and any(val_l.startswith(pfx) for pfx in PUBLIC_CLIENT_KEY_PREFIXES):
         return True
     if any(pfx in combined for pfx in ("phc_", "pk_live_", "pk_test_")):
+        return True
+    if (_X_PUBLIC_BEARER_RE.search(value or "") or "bearer aaaaa" in combined) and any(
+        hint in combined for hint in _X_WEB_CLIENT_HINTS
+    ):
         return True
     return any(marker in combined for marker in PUBLIC_CLIENT_SDK_MARKERS)
 
@@ -355,11 +368,12 @@ def scan_js_secrets(js_text: str, js_url: str, verify_live: bool = False) -> lis
         start = max(0, m.start() - 120)
         end = min(len(js_text), m.end() + 120)
         raw_ctx = js_text[start:end]
+        wide_ctx = js_text[max(0, m.start() - 300) : min(len(js_text), m.end() + 1200)] + " " + js_url
         ctx = raw_ctx.lower()
         if any(hint in ctx for hint in FP_CONTEXT_HINTS):
             continue
         token = m.group(1) if m.groups() else m.group(0)
-        if is_public_client_key(name, token, raw_ctx):
+        if is_public_client_key(name, token, wide_ctx):
             continue
         if name != "Google Service Account" and not _has_real_entropy(token):
             continue

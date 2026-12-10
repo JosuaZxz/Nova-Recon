@@ -2150,7 +2150,8 @@ def _build_ai_secret_finding(js_url: str, js_body: str, sec_name: str, val: str)
         return None
     idx = js_body.find(val)
     raw_ctx = js_body[max(0, idx - 100) : idx + len(val) + 100]
-    if is_public_client_key(sec_name, val, raw_ctx) or any(hint in raw_ctx.lower() for hint in FP_CONTEXT_HINTS):
+    wide_ctx = js_body[max(0, idx - 300) : idx + len(val) + 1200] + " " + js_url
+    if is_public_client_key(sec_name, val, wide_ctx) or any(hint in raw_ctx.lower() for hint in FP_CONTEXT_HINTS):
         return None
     cred_status, cred_proof = verify_credential_status(sec_name, val)
     if cred_status == "revoked":

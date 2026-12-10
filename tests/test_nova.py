@@ -2143,6 +2143,45 @@ class TestNovaV22(unittest.TestCase):
             self.assertEqual(len(hits), 1)
             self.assertEqual(hits[0]["type"], "unauth-api")
 
+    def test_twitter_public_web_client_bearer_token_is_filtered(self):
+        fake_bearer = ("A" * 24) + "DemoWebClient987654321"
+        js_chunk = (
+            f'new Headers({{Authorization:"Bearer {fake_bearer}",Accept:"application/json"}}); '
+            + ("x" * 200)
+            + ' fetch("/1.1/guest/activate.json",{method:"POST"});'
+        )
+        self.assertTrue(
+            js_intel.is_public_client_key(
+                "Twitter Bearer Token",
+                fake_bearer,
+                "https://ton.twimg.com/xcms/releases/1/_next/static/chunks/a.js",
+            )
+        )
+        self.assertTrue(
+            js_intel.is_public_client_key(
+                "Twitter Bearer Token",
+                fake_bearer,
+                js_chunk,
+            )
+        )
+        self.assertIsNone(
+            nova._build_ai_secret_finding(
+                "https://ton.twimg.com/xcms/releases/1/_next/static/chunks/a.js",
+                js_chunk,
+                "Twitter Bearer Token",
+                fake_bearer,
+            )
+        )
+        is_fp, _ = ai_brief.deterministic_fp_check(
+            {
+                "type": "js-secret",
+                "url": "https://ton.twimg.com/xcms/releases/1/_next/static/chunks/a.js",
+                "evidence": "Twitter Bearer Token (AI-hunter): AAAAA...4321",
+                "response_evidence": 'HTTP/1.1 200 OK\n\nnew Headers({Authorization:"Bearer AAAAA...4321"})',
+            }
+        )
+        self.assertTrue(is_fp)
+
 
 if __name__ == "__main__":
     unittest.main()

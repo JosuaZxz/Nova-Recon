@@ -124,7 +124,11 @@ def deterministic_fp_check(finding: dict) -> tuple[bool, str]:
         return True, "WAF block or challenge page detected in response evidence"
 
     if ftype == "js-secret":
-        if is_public_client_key(finding.get("evidence", ""), "", finding.get("response_evidence", "")) or any(
+        if is_public_client_key(
+            finding.get("evidence", ""),
+            "",
+            f"{finding.get('response_evidence', '')} {finding.get('url', '')}",
+        ) or any(
             m in res_ev or m in ev_txt
             for m in (
                 "phc_",
@@ -138,6 +142,13 @@ def deterministic_fp_check(finding: dict) -> tuple[bool, str]:
             )
         ):
             return True, "Public client-side analytics/telemetry key"
+        if (
+            "bearer aaaaa" in res_ev or "aaaaa..." in ev_txt or "twitter bearer" in ev_txt
+        ) and any(
+            h in f"{url_l} {res_ev}"
+            for h in ("twimg.com", "x.com", "twitter.com", "guest/activate", "xcms")
+        ):
+            return True, "Public X/Twitter web-client Bearer token (used for anonymous /1.1/guest/activate.json)"
 
     if ftype == "unauth-api":
         if any(p in url_l for p in ("/authmethods", "/auth-methods", "/auth/providers", "/login-config", "/actions/users/session-info")):
@@ -546,7 +557,7 @@ def validate_and_draft_report(finding: dict) -> dict | None:
         "STRICT VALIDATION RULES:\n"
         "1. REJECT AS FALSE_POSITIVE if:\n"
         "   - The response is a generic HTML page, SPA catch-all, login redirect, or 403/401 WAF block.\n"
-        "   - A secret/key is a public client-side placeholder, dummy/example key, sourcemap node_modules package/filesystem hash string resembling a token prefix, or intentional frontend telemetry/analytics key (PostHog phc_, Raygun rg4js, Dreamdata writeKey, Amplitude apiKey/experimentKey, Segment, Mixpanel, Sentry DSN, GTM, third-party UI library artifact).\n"
+        "   - A secret/key is a public client-side placeholder, dummy/example key, sourcemap node_modules package/filesystem hash string resembling a token prefix, public X/Twitter web-client Bearer token (Bearer AAAAA... on twimg.com/x.com/twitter.com or for /1.1/guest/activate.json), or intentional frontend telemetry/analytics key (PostHog phc_, Raygun rg4js, Dreamdata writeKey, Amplitude apiKey/experimentKey, Segment, Mixpanel, Sentry DSN, GTM, third-party UI library artifact).\n"
         "   - An unauth-api endpoint is merely pre-login UI discovery (such as /authmethods returning enabled providers like password: {enabled: true} or Craft CMS /actions/users/session-info guest CSRF tokens), a public/anonymous guest JWT (e.g. scope: [\"*-public\"], client_id: \"*.public\"), a public social user profile list lacking email/phone/tokens, or public config.\n"
         "   - A subdomain takeover points to a non-claimable CDN/ELB, private *.map.fastly.net enterprise map, Freshdesk load balancer, Azure asuid TXT-locked/regional-hash hostname, or apex domain without a claimable resource name, or an exposure is generic Go runtime /metrics without internal IPs or secrets.\n"
         "   - The finding is only informational/low-impact without meaningful Medium/High/Critical security impact (classify trivial/informational findings as 'low' or 'FALSE_POSITIVE').\n"
