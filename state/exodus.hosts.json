@@ -4,23 +4,23 @@
  "_last_wayback_date": "2026-12-10",
  "grafana.exodus.io": {
   "url": "https://grafana.exodus.io/",
-  "http_status": 302,
-  "title": "302 Found",
-  "redirect": "https://exodus.cloudflareaccess.com/cdn-cgi/access/login/grafana.exodus.io?kid=c9a869fefddd1c1ce0328a0bb6460a5ca3b333ae7e504ab6b3258a802204b9f7&meta=eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiIsImtpZCI6ImQ2NmE",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-10 08:02:47 UTC"
- },
- "pay.exodus.io": {
-  "url": "https://pay.exodus.io/",
-  "http_status": 404,
-  "title": "",
+  "http_status": 403,
+  "title": "Exodus - Firewall Triggered",
   "redirect": "",
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-10 08:02:47 UTC"
+  "last_checked": "2026-12-10 19:13:50 UTC"
+ },
+ "pay.exodus.io": {
+  "url": "https://pay.exodus.io/",
+  "http_status": 403,
+  "title": "Exodus - Firewall Triggered",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-10 19:13:50 UTC"
  },
  "remote-config-dev.exodus.io": {
   "url": "https://remote-config-dev.exodus.io/",
@@ -30,7 +30,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-10 08:02:47 UTC"
+  "last_checked": "2026-12-10 19:13:50 UTC"
  },
  "admin.ai.exodus.com": {
   "url": "https://admin.ai.exodus.com/",
@@ -40,17 +40,17 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-10 08:02:47 UTC"
+  "last_checked": "2026-12-10 19:13:50 UTC"
  },
  "pay-admin-d.exodus.io": {
   "url": "https://pay-admin-d.exodus.io/",
-  "http_status": 302,
-  "title": "",
-  "redirect": "https://vercel.com/sso-api?url=https%3A%2F%2Fpay-admin-d.exodus.io%2F&nonce=d79455800ff6bba1fd49f14519bc2cfcd0bd42ea3ed1fceaeaa843f6c1c4d665",
+  "http_status": 403,
+  "title": "Exodus - Firewall Triggered",
+  "redirect": "",
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-10 08:02:47 UTC"
+  "last_checked": "2026-12-10 19:13:50 UTC"
  },
  "substrate-api-sidecar.a.exodus.io": {
   "url": "https://substrate-api-sidecar.a.exodus.io/",
@@ -60,7 +60,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-10 08:02:47 UTC"
+  "last_checked": "2026-12-10 19:13:50 UTC"
  },
  "dash.a.exodus.io": {
   "url": "https://dash.a.exodus.io/",
@@ -70,7 +70,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-10 08:02:47 UTC"
+  "last_checked": "2026-12-10 19:13:50 UTC"
  },
  "solana-fee-payer.a.exodus.io": {
   "url": "https://solana-fee-payer.a.exodus.io/",
@@ -80,7 +80,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-10 08:02:47 UTC"
+  "last_checked": "2026-12-10 19:13:50 UTC"
  },
  "algo-api.a.exodus.io": {
   "url": "https://algo-api.a.exodus.io/",
@@ -90,7 +90,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-10 08:02:47 UTC"
+  "last_checked": "2026-12-10 19:13:50 UTC"
  },
  "assets-gateway-clarity-api.a.exodus.io": {
   "url": "https://assets-gateway-clarity-api.a.exodus.io/",
@@ -100,7 +100,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-10 08:02:47 UTC"
+  "last_checked": "2026-12-10 19:13:50 UTC"
  },
  "xqa.ai.exodus.com": {
   "url": "https://xqa.ai.exodus.com/",
@@ -110,17 +110,17 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-10 08:02:47 UTC"
+  "last_checked": "2026-12-10 19:13:50 UTC"
  },
  "pay-admin.exodus.io": {
   "url": "https://pay-admin.exodus.io/",
-  "http_status": 302,
-  "title": "302 Found",
-  "redirect": "https://exodus.cloudflareaccess.com/cdn-cgi/access/login/pay-admin.exodus.io?kid=c7b22c4cb684180f3190931781442508852d22c91549d6ed318f8b867c1ce5c4&meta=eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiIsImtpZCI6ImQ2N",
+  "http_status": 403,
+  "title": "Exodus - Firewall Triggered",
+  "redirect": "",
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-10 08:02:47 UTC"
+  "last_checked": "2026-12-10 19:13:50 UTC"
  },
  "xqa-artifacts.ai.exodus.com": {
   "url": "https://xqa-artifacts.ai.exodus.com/",
@@ -130,7 +130,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-10 08:02:47 UTC"
+  "last_checked": "2026-12-10 19:13:50 UTC"
  },
  "xqa-public.ai.exodus.com": {
   "url": "https://xqa-public.ai.exodus.com/",
@@ -140,27 +140,27 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-10 08:02:47 UTC"
+  "last_checked": "2026-12-10 19:13:50 UTC"
  },
  "api-mainnet-magiceden.exodus.io": {
   "url": "https://api-mainnet-magiceden.exodus.io/",
-  "http_status": 400,
-  "title": "",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-10 08:02:47 UTC"
- },
- "oauth-d.exodus.io": {
-  "url": "https://oauth-d.exodus.io/",
-  "http_status": 530,
+  "http_status": 403,
   "title": "Exodus - Firewall Triggered",
   "redirect": "",
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-10 08:02:47 UTC"
+  "last_checked": "2026-12-10 19:13:50 UTC"
+ },
+ "oauth-d.exodus.io": {
+  "url": "https://oauth-d.exodus.io/",
+  "http_status": 403,
+  "title": "Exodus - Firewall Triggered",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-10 19:13:50 UTC"
  },
  "login.exodus.com": {
   "url": "https://login.exodus.com/",
@@ -170,7 +170,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-10 08:02:47 UTC"
+  "last_checked": "2026-12-10 19:13:50 UTC"
  },
  "data.ai.exodus.com": {
   "url": "https://data.ai.exodus.com/",
@@ -180,7 +180,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-10 08:02:47 UTC"
+  "last_checked": "2026-12-10 19:13:50 UTC"
  },
  "checkout-admin.exodus.com": {
   "url": "https://checkout-admin.exodus.com/",
@@ -190,17 +190,17 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-10 08:02:47 UTC"
+  "last_checked": "2026-12-10 19:13:50 UTC"
  },
  "pay-d.exodus.io": {
   "url": "https://pay-d.exodus.io/",
-  "http_status": 302,
-  "title": "",
-  "redirect": "https://vercel.com/sso-api?url=https%3A%2F%2Fpay-d.exodus.io%2F&nonce=1ffe131f461a352c2fa89d5b317a79900fa548aaad69fe57252d654e71c55aab",
+  "http_status": 403,
+  "title": "Exodus - Firewall Triggered",
+  "redirect": "",
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-10 08:02:47 UTC"
+  "last_checked": "2026-12-10 19:13:50 UTC"
  },
  "dogecoin.a.exodus.io": {
   "url": "https://dogecoin.a.exodus.io/",
@@ -234,15 +234,13 @@
  },
  "turing-d.exodus.io": {
   "url": "https://turing-d.exodus.io/",
-  "http_status": 200,
-  "title": "Exodus Pay Safe Input",
+  "http_status": 403,
+  "title": "Exodus - Firewall Triggered",
   "redirect": "",
-  "scripts": [
-   "https://turing-d.exodus.io/v1/assets/index-Bw-GLP1Z.js"
-  ],
+  "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-10 08:02:47 UTC"
+  "last_checked": "2026-12-10 19:13:50 UTC"
  },
  "xqa-next.ai.exodus.com": {
   "url": "https://xqa-next.ai.exodus.com/",
@@ -270,7 +268,7 @@
   ],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-10 08:02:47 UTC"
+  "last_checked": "2026-12-10 19:13:50 UTC"
  },
  "checkout-dashboard.exodus.com": {
   "url": "https://checkout-dashboard.exodus.com/sign-in",
@@ -294,7 +292,7 @@
   ],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-10 08:02:47 UTC"
+  "last_checked": "2026-12-10 19:13:50 UTC"
  },
  "checkout-api.exodus.com": {
   "url": "https://checkout-api.exodus.com/",
@@ -313,7 +311,7 @@
   ],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-10 08:02:47 UTC"
+  "last_checked": "2026-12-10 19:13:50 UTC"
  },
  "vgs.fiat.a.exodus.io": {
   "url": "https://vgs.fiat.a.exodus.io/",
@@ -354,7 +352,7 @@
   ],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-10 08:02:47 UTC"
+  "last_checked": "2026-12-10 19:13:50 UTC"
  },
  "metadata.exodus.io": {
   "url": "https://metadata.exodus.io/",
@@ -364,7 +362,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-10 08:02:47 UTC"
+  "last_checked": "2026-12-10 19:13:50 UTC"
  },
  "polkadot-subscan.a.exodus.io": {
   "url": "https://polkadot-subscan.a.exodus.io/",
@@ -414,7 +412,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-10 08:02:47 UTC"
+  "last_checked": "2026-12-10 19:13:50 UTC"
  },
  "downloads.exodus.com": {
   "url": "https://downloads.exodus.com/",
@@ -444,7 +442,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-10 08:02:47 UTC"
+  "last_checked": "2026-12-10 19:13:50 UTC"
  },
  "fiat-prod-fallback.a.exodus.io": {
   "url": "https://fiat-prod-fallback.a.exodus.io/",
@@ -511,7 +509,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-10 08:02:47 UTC"
+  "last_checked": "2026-12-10 19:13:50 UTC"
  },
  "blog.exodus.com": {
   "url": "https://blog.exodus.com/",
@@ -541,7 +539,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-10 08:02:47 UTC"
+  "last_checked": "2026-12-10 19:13:50 UTC"
  },
  "extension.exodus.com": {
   "url": "https://extension.exodus.com/",
@@ -561,17 +559,17 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-10 08:02:47 UTC"
+  "last_checked": "2026-12-10 19:13:50 UTC"
  },
  "inference-d.ot.exodus.com": {
   "url": "https://inference-d.ot.exodus.com/",
-  "http_status": 200,
-  "title": "Exodus AI Gateway",
+  "http_status": 403,
+  "title": "Attention Required! | Cloudflare",
   "redirect": "",
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-10 08:02:47 UTC"
+  "last_checked": "2026-12-10 19:13:50 UTC"
  },
  "base-qn.a.exodus.io": {
   "url": "https://base-qn.a.exodus.io/",
@@ -609,7 +607,7 @@
   ],
   "catchall": true,
   "interesting": false,
-  "last_checked": "2026-12-10 08:02:47 UTC"
+  "last_checked": "2026-12-10 19:13:50 UTC"
  },
  "pm-bounces.exodus.com": {
   "url": "http://pm-bounces.exodus.com/",
@@ -621,7 +619,7 @@
   ],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-10 08:02:47 UTC"
+  "last_checked": "2026-12-10 19:13:50 UTC"
  },
  "inference-cloudflare-d.ot.exodus.com": {
   "url": "https://inference-cloudflare-d.ot.exodus.com/",
@@ -755,54 +753,23 @@
  },
  "nexotrack.exodus.io": {
   "url": "https://nexotrack.exodus.io/",
-  "http_status": 200,
-  "title": "Nexotrack",
-  "redirect": "",
-  "scripts": [
-   "https://nexotrack.exodus.io/assets/IdValue.3813908409f8a93359bdd.js",
-   "https://nexotrack.exodus.io/assets/NexoSelect.10e01dc6d4d519a3b0239.js",
-   "https://nexotrack.exodus.io/assets/NexoSnackbar.e05d652f7985ff4e99ca1.js",
-   "https://nexotrack.exodus.io/assets/_baseClone.b19d6c7f8dd217431cb88.js",
-   "https://nexotrack.exodus.io/assets/asset.service.50f35842cc8fa29fe1f17.js",
-   "https://nexotrack.exodus.io/assets/button.9eebbaa56170bf703f6e1.js",
-   "https://nexotrack.exodus.io/assets/check.f8533ad01da3dc8610a56.js",
-   "https://nexotrack.exodus.io/assets/client-error-reporter.89557871a55549cc6bd28.js",
-   "https://nexotrack.exodus.io/assets/config.34918a6c6435825045310.js",
-   "https://nexotrack.exodus.io/assets/copy.205da62e831e2fa32e2ff.js",
-   "https://nexotrack.exodus.io/assets/dialog.fa08977e0037e1b94d0de.js",
-   "https://nexotrack.exodus.io/assets/dist.61c5938330adeab576dd0.js",
-   "https://nexotrack.exodus.io/assets/dist.831b4723abf03ae91415e.js",
-   "https://nexotrack.exodus.io/assets/dist.c55b0cb79dafda8bebe2b.js",
-   "https://nexotrack.exodus.io/assets/dist.f7b03f1ca70cfc4ca7237.js",
-   "https://nexotrack.exodus.io/assets/es2015.cd5b178e9ac093313af18.js",
-   "https://nexotrack.exodus.io/assets/fuse.e60ed9445af9238dc7b15.js",
-   "https://nexotrack.exodus.io/assets/generated.5c9a54a6e788ea4fdfa09.js",
-   "https://nexotrack.exodus.io/assets/graphql.88c91a02e2baf4674ccfa.js",
-   "https://nexotrack.exodus.io/assets/index.3feed105ed0db1964e00f.js",
-   "https://nexotrack.exodus.io/assets/isBefore.8d88f3e5c47fce3751623.js",
-   "https://nexotrack.exodus.io/assets/jsx-runtime.744ba24a1db5e5419e759.js",
-   "https://nexotrack.exodus.io/assets/loader-circle.b875d3584b75d7c851096.js",
-   "https://nexotrack.exodus.io/assets/plus.99bf9ad90052ca6513f65.js",
-   "https://nexotrack.exodus.io/assets/refresh-cw.f52e1334bd84e9b574602.js",
-   "https://nexotrack.exodus.io/assets/rolldown-runtime.7467d20d835cfffeaa004.js",
-   "https://nexotrack.exodus.io/assets/search.fbf16e095cb144d5948c0.js",
-   "https://nexotrack.exodus.io/assets/skeleton.7511198cae9f2f843ce0a.js",
-   "https://nexotrack.exodus.io/assets/startOfDay.53dde2af209bf7ec223a5.js",
-   "https://nexotrack.exodus.io/assets/string-formats.851e09c0d26fe78fc72b0.js"
-  ],
-  "catchall": true,
-  "interesting": false,
-  "last_checked": "2026-12-10 08:02:47 UTC"
- },
- "backup.exodus.io": {
-  "url": "https://backup.exodus.io/",
   "http_status": 403,
-  "title": "",
+  "title": "Exodus - Firewall Triggered",
   "redirect": "",
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-10 08:02:47 UTC"
+  "last_checked": "2026-12-10 19:13:50 UTC"
+ },
+ "backup.exodus.io": {
+  "url": "https://backup.exodus.io/",
+  "http_status": 403,
+  "title": "Exodus - Firewall Triggered",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-10 19:13:50 UTC"
  },
  "arbitrum-one-clarity.a.exodus.io": {
   "url": "https://arbitrum-one-clarity.a.exodus.io/",
@@ -831,7 +798,7 @@
   ],
   "catchall": true,
   "interesting": false,
-  "last_checked": "2026-12-10 08:02:47 UTC"
+  "last_checked": "2026-12-10 19:13:50 UTC"
  },
  "atom4-tendermint-proxy-s.a.exodus.io": {
   "url": "https://atom4-tendermint-proxy-s.a.exodus.io/",
@@ -896,12 +863,12 @@
  "watermelon-p.exodus.io": {
   "url": "https://watermelon-p.exodus.io/",
   "http_status": 403,
-  "title": "",
+  "title": "Exodus - Firewall Triggered",
   "redirect": "",
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-10 08:02:47 UTC"
+  "last_checked": "2026-12-10 19:13:50 UTC"
  },
  "exchange-d.exodus.io": {
   "url": "https://exchange-d.exodus.io/",
@@ -911,7 +878,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-10 08:02:47 UTC"
+  "last_checked": "2026-12-10 19:13:50 UTC"
  },
  "uk-support.exodus.com": {
   "url": "https://uk-support.exodus.com/",
@@ -941,7 +908,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-10 08:02:47 UTC"
+  "last_checked": "2026-12-10 19:13:50 UTC"
  },
  "hilva.ai.exodus.com": {
   "url": "https://hilva.ai.exodus.com/",
@@ -1021,7 +988,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-10 08:02:47 UTC"
+  "last_checked": "2026-12-10 19:13:50 UTC"
  },
  "www.exodus.io": {
   "url": "https://www.exodus.io/",
@@ -1051,7 +1018,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-10 08:02:47 UTC"
+  "last_checked": "2026-12-10 19:13:50 UTC"
  },
  "email.exodus.io": {
   "url": "http://email.exodus.io/",
@@ -1089,7 +1056,7 @@
   ],
   "catchall": true,
   "interesting": false,
-  "last_checked": "2026-12-10 08:02:47 UTC"
+  "last_checked": "2026-12-10 19:13:50 UTC"
  },
  "fiat-p.a.exodus.io": {
   "url": "https://fiat-p.a.exodus.io/",
@@ -1130,7 +1097,7 @@
   ],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-10 08:02:47 UTC"
+  "last_checked": "2026-12-10 19:13:50 UTC"
  },
  "vgs.fiat-d.a.exodus.io": {
   "url": "https://vgs.fiat-d.a.exodus.io/",
@@ -1171,7 +1138,7 @@
   ],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-10 08:02:47 UTC"
+  "last_checked": "2026-12-10 19:13:50 UTC"
  },
  "downloads.exodus.io": {
   "url": "https://downloads.exodus.io/",
@@ -1191,7 +1158,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-10 08:02:47 UTC"
+  "last_checked": "2026-12-10 19:13:50 UTC"
  },
  "uk.exodus.com": {
   "url": "https://uk.exodus.com/",
@@ -1674,7 +1641,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-10 07:23:01 UTC"
+  "last_checked": "2026-12-10 19:13:50 UTC"
  },
  "atom4-tendermint-proxy.a.exodus.io": {
   "url": "https://atom4-tendermint-proxy.a.exodus.io/",
@@ -1734,7 +1701,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-10 07:23:01 UTC"
+  "last_checked": "2026-12-10 19:13:50 UTC"
  },
  "bitcoincash.a.exodus.io": {
   "url": "https://bitcoincash.a.exodus.io/",
@@ -1754,7 +1721,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-10 07:23:01 UTC"
+  "last_checked": "2026-12-10 19:13:50 UTC"
  },
  "support-lt.exodus.io": {
   "url": "https://support-lt.exodus.io/",
@@ -1804,7 +1771,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-10 07:23:01 UTC"
+  "last_checked": "2026-12-10 19:13:50 UTC"
  },
  "scam-hitlist.ot.exodus.com": {
   "url": "https://scam-hitlist.ot.exodus.com/",
@@ -1865,7 +1832,7 @@
   ],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-10 07:23:01 UTC"
+  "last_checked": "2026-12-10 19:13:50 UTC"
  },
  "investors.exodus.com": {
   "url": "https://investors.exodus.com/investors",
@@ -1875,7 +1842,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-10 07:23:01 UTC"
+  "last_checked": "2026-12-10 19:13:50 UTC"
  },
  "horizon.ai.exodus.com": {
   "url": "https://horizon.ai.exodus.com/",
@@ -1887,7 +1854,7 @@
   ],
   "catchall": true,
   "interesting": false,
-  "last_checked": "2026-12-10 07:23:01 UTC"
+  "last_checked": "2026-12-10 19:13:50 UTC"
  },
  "ctr-ui.a.exodus.io": {
   "url": "https://ctr-ui.a.exodus.io/",
@@ -1899,7 +1866,7 @@
   ],
   "catchall": true,
   "interesting": false,
-  "last_checked": "2026-12-10 07:23:01 UTC"
+  "last_checked": "2026-12-10 19:13:50 UTC"
  },
  "fiat.a.exodus.io": {
   "url": "https://fiat.a.exodus.io/",
@@ -1940,7 +1907,7 @@
   ],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-10 07:23:01 UTC"
+  "last_checked": "2026-12-10 19:13:50 UTC"
  },
  "docs.exodus.com": {
   "url": "https://docs.exodus.com/",
@@ -1970,7 +1937,7 @@
   ],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-10 07:23:01 UTC"
+  "last_checked": "2026-12-10 19:13:50 UTC"
  },
  "checkout.exodus.com": {
   "url": "https://checkout.exodus.com/pay/not-found",
@@ -2008,7 +1975,7 @@
   ],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-10 07:23:01 UTC"
+  "last_checked": "2026-12-10 19:13:50 UTC"
  },
  "server.exodus.io": {
   "url": "https://server.exodus.io/",
@@ -2022,13 +1989,13 @@
  },
  "exotrack-api-d.exodus.io": {
   "url": "https://exotrack-api-d.exodus.io/",
-  "http_status": 404,
-  "title": "",
+  "http_status": 403,
+  "title": "Exodus - Firewall Triggered",
   "redirect": "",
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-10 08:02:47 UTC"
+  "last_checked": "2026-12-10 19:13:50 UTC"
  },
  "accounts.exodus.com": {
   "url": "https://accounts.exodus.com/",
@@ -2036,14 +2003,14 @@
   "title": "404: This page could not be found.",
   "redirect": "",
   "scripts": [
-   "https://accounts.exodus.com/_next/static/chunks/18-bc3bd3714a1d4594.js?dpl=dpl_G56Q5McV9C3R7PtCqjz1QAp3FtHU",
-   "https://accounts.exodus.com/_next/static/chunks/87c73c54-9a76f457d7501e30.js?dpl=dpl_G56Q5McV9C3R7PtCqjz1QAp3FtHU",
-   "https://accounts.exodus.com/_next/static/chunks/main-app-bd463217eafb0e70.js?dpl=dpl_G56Q5McV9C3R7PtCqjz1QAp3FtHU",
-   "https://accounts.exodus.com/_next/static/chunks/webpack-62a51fe0995b1417.js?dpl=dpl_G56Q5McV9C3R7PtCqjz1QAp3FtHU"
+   "https://accounts.exodus.com/_next/static/chunks/18-039133f443d7500f.js?dpl=dpl_5keKH8c6mEVNPhRHKFcQQSZipocW",
+   "https://accounts.exodus.com/_next/static/chunks/87c73c54-9a76f457d7501e30.js?dpl=dpl_5keKH8c6mEVNPhRHKFcQQSZipocW",
+   "https://accounts.exodus.com/_next/static/chunks/main-app-bd463217eafb0e70.js?dpl=dpl_5keKH8c6mEVNPhRHKFcQQSZipocW",
+   "https://accounts.exodus.com/_next/static/chunks/webpack-62a51fe0995b1417.js?dpl=dpl_5keKH8c6mEVNPhRHKFcQQSZipocW"
   ],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-10 08:02:47 UTC"
+  "last_checked": "2026-12-10 19:13:50 UTC"
  },
  "ctr-api.a.exodus.io": {
   "url": "https://ctr-api.a.exodus.io/",
@@ -2053,7 +2020,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-10 08:02:47 UTC"
+  "last_checked": "2026-12-10 19:13:50 UTC"
  },
  "mcp.exodus.io": {
   "url": "https://mcp.exodus.io/",
