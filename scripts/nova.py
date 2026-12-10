@@ -774,9 +774,6 @@ def cmd_monitor(args) -> None:
     new = {h for h in (discovered - known) if policy.in_scope(h)}
     all_known = known | new
     save_state(program, all_known)
-    hot_new_hosts = [h for h in sorted(new) if is_interesting_host(h, policy)]
-    if hot_new_hosts:
-        _record_hot_surface(program, new_hosts=hot_new_hosts)
 
     # Backlog Seeder: bangunkan subdomain lama di subs.txt yang belum pernah diprobe v2.2
     if not old_queue and not hosts_state.get("_seeded") and all_known:
@@ -1006,6 +1003,25 @@ def cmd_probe(args) -> None:
                 f.write(res["url"] + "\n")
 
     hosts_state = load_hosts_state(program)
+    live_hot_hosts: list[str] = []
+    for res in results:
+        h = res.get("host", "")
+        st = res.get("http_status")
+        url_val = res.get("url")
+        if (
+            h
+            and url_val
+            and h not in hosts_state
+            and st in (200, 301, 302, 307, 308, 401, 403)
+            and not res.get("catchall")
+            and is_interesting_host(h, policy)
+        ):
+            title_clean = " ".join((res.get("title") or "").split())[:50]
+            label = f"{url_val} [{st} | {title_clean}]" if title_clean else f"{url_val} [{st}]"
+            if label not in live_hot_hosts:
+                live_hot_hosts.append(label)
+    if live_hot_hosts:
+        _record_hot_surface(program, new_hosts=live_hot_hosts)
     _merge_hosts_snapshot(hosts_state, results, policy=policy)
     save_hosts_state(program, hosts_state)
     print(f"[=] {program}: probe selesai. live={live}/{len(hosts)} | tracked={len(hosts_state)}")
@@ -2142,6 +2158,14 @@ def check_openapi_routes(base_url: str, policy: ProgramPolicy) -> list[dict]:
 
 
 MAX_AI_JS_HUNTS = 8
+_VERIFIED_BACKEND_SECRET_RE = re.compile(
+    r"(?:AKIA[0-9A-Z]{16}|gh[pousr]_[A-Za-z0-9]{20,}|github_pat_[A-Za-z0-9_]{20,}|"
+    r"glpat-[A-Za-z0-9\-_]{20,}|xox[bp]-[A-Za-z0-9\-]{16,}|[sr]k_live_[A-Za-z0-9]{16,}|"
+    r"SG\.[A-Za-z0-9_\-]{12,}\.[A-Za-z0-9_\-]{16,}|"
+    r"(?:sk-proj-|sk-ant-api03-|gsk_|hf_|npm_|shpat_|shpss_|lin_api_)[A-Za-z0-9_\-]{12,}|"
+    r"-----BEGIN [A-Z0-9 ]*PRIVATE KEY-----|"
+    r"(?i:postgres(?:ql)?|mongodb(?:\+srv)?|redis|mysql)://[^:\s'\"]+:[^@\s'\"]{4,}@[^\s'\"]+)"
+)
 
 
 def _build_ai_secret_finding(js_url: str, js_body: str, sec_name: str, val: str) -> dict | None:
@@ -2155,6 +2179,8 @@ def _build_ai_secret_finding(js_url: str, js_body: str, sec_name: str, val: str)
         return None
     cred_status, cred_proof = verify_credential_status(sec_name, val)
     if cred_status == "revoked":
+        return None
+    if cred_status != "active" and not _VERIFIED_BACKEND_SECRET_RE.search(val):
         return None
     confidence = "verified-live" if cred_status == "active" else "strong"
     ev_suffix = f" [VERIFIED ACTIVE: {cred_proof}]" if cred_status == "active" else ""
@@ -2822,9 +2848,9 @@ def build_hot_surface_digest(date: str | None = None) -> str:
     if not rows:
         return ""
     header = [
-        f"NOVA v4.0 HOT-SURFACE DIGEST ({day})",
+        f"NOVA v4.1 LIVE HOT-SURFACE DIGEST ({day})",
         "=" * 44,
-        "Aset/route baru terdeteksi hari ini (untuk cek manual cepat HTTP/auth/IDOR):",
+        "Aset live & route JS baru terdeteksi hari ini (untuk cek manual cepat HTTP/auth/IDOR):",
         "",
     ]
     return "\n".join(header + rows)
@@ -2856,7 +2882,7 @@ def build_briefing(date: str | None = None, include_ai: bool = True) -> str:
     """Build daily Markdown briefing of AI-validated findings."""
     findings = collect_findings(date)
     lines = [
-        f"NOVA v4.0 VALIDATED BRIEFING - {date or today_str()}",
+        f"NOVA v4.1 VALIDATED BRIEFING - {date or today_str()}",
         "=" * 48,
     ]
     if not findings:

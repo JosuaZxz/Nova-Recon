@@ -2182,6 +2182,75 @@ class TestNovaV22(unittest.TestCase):
         )
         self.assertTrue(is_fp)
 
+    def test_v41_strict_ai_secret_gate_and_live_only_hot_surface(self):
+        generic_tok = "RandomFrontendHeader9876543210XyZ"
+        self.assertIsNone(
+            nova._build_ai_secret_finding(
+                "https://app.demo.org/main.js",
+                f'const hdr = "Bearer {generic_tok}";',
+                "Bearer Token",
+                generic_tok,
+            )
+        )
+        db_dsn = "postgres://svc_admin:Str0ngPass9981!@db.internal.demo:5432/prod"
+        with patch.object(nova, "verify_credential_status", return_value=("unverified", "")):
+            hit_db = nova._build_ai_secret_finding(
+                "https://app.demo.org/main.js",
+                f'const dsn = "{db_dsn}";',
+                "Database URI",
+                db_dsn,
+            )
+            self.assertIsNotNone(hit_db)
+            self.assertEqual(hit_db["type"], "js-secret")
+
+        with patch.object(nova, "verify_credential_status", return_value=("active", "API 200 OK")):
+            hit_live = nova._build_ai_secret_finding(
+                "https://app.demo.org/main.js",
+                f'const tok = "{generic_tok}";',
+                "Custom Backend Token",
+                generic_tok,
+            )
+            self.assertIsNotNone(hit_live)
+            self.assertEqual(hit_live["confidence"], "verified-live")
+
+        with tempfile.TemporaryDirectory() as tmp:
+            tpath = Path(tmp)
+            tdir, sdir, ddir, fdir = tpath / "targets", tpath / "state", tpath / "data", tpath / "findings"
+            tdir.mkdir()
+            sdir.mkdir()
+            ddir.mkdir()
+            fdir.mkdir()
+            (tdir / "demo.txt").write_text("*.demo.org\n", encoding="utf-8")
+
+            def fake_passive(root, holder):
+                holder.add("dead-admin.demo.org")
+                holder.add("admin.demo.org")
+                holder.add("spa-dev.demo.org")
+
+            def fake_probe_host(host, policy, deadline=None):
+                if host == "dead-admin.demo.org":
+                    return {"host": host, "status": "dead-dns", "url": None, "ips": []}
+                if host == "spa-dev.demo.org":
+                    return {"host": host, "url": f"https://{host}/", "http_status": 200, "title": "SPA", "catchall": True, "scripts": []}
+                return {"host": host, "url": f"https://{host}/", "http_status": 200, "title": "Ops Admin Portal", "catchall": False, "scripts": []}
+
+            with (
+                patch.object(nova, "TARGETS_DIR", tdir),
+                patch.object(nova, "STATE_DIR", sdir),
+                patch.object(nova, "DATA_DIR", ddir),
+                patch.object(nova, "FINDINGS_DIR", fdir),
+                patch.object(nova, "PASSIVE_SOURCES", [fake_passive]),
+                patch.object(nova, "probe_host", side_effect=fake_probe_host),
+            ):
+                nova.cmd_monitor(argparse.Namespace(program="demo", merge_file=None))
+                hs_file = fdir / nova.today_str() / "_hot_surface" / "demo.json"
+                self.assertFalse(hs_file.exists())
+
+                nova.cmd_probe(argparse.Namespace(program="demo", batch_file=None))
+                self.assertTrue(hs_file.exists())
+                hs_data = json.loads(hs_file.read_text(encoding="utf-8"))
+                self.assertEqual(hs_data["hosts"], ["https://admin.demo.org/ [200 | Ops Admin Portal]"])
+
 
 if __name__ == "__main__":
     unittest.main()
