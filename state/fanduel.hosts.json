@@ -3201,7 +3201,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-07 23:32:20 UTC"
+  "last_checked": "2026-12-10 04:28:12 UTC"
  },
  "ablink.info.gcp-dev.tvg.com": {
   "url": "https://ablink.info.gcp-dev.tvg.com/",
@@ -3211,7 +3211,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-07 23:32:20 UTC"
+  "last_checked": "2026-12-10 04:28:12 UTC"
  },
  "cf-new-fcqsportsbook.fanduel.com": {
   "url": "http://cf-new-fcqsportsbook.fanduel.com/",
@@ -3221,7 +3221,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-07 23:32:20 UTC"
+  "last_checked": "2026-12-10 04:28:12 UTC"
  },
  "test.fanduel.com": {
   "url": "http://test.fanduel.com/",
@@ -3231,7 +3231,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-07 23:32:20 UTC"
+  "last_checked": "2026-12-10 04:28:12 UTC"
  },
  "sportsbostagingmm.fanduel.com": {
   "url": "http://sportsbostagingmm.fanduel.com/",
@@ -3241,7 +3241,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-07 23:32:20 UTC"
+  "last_checked": "2026-12-10 04:28:12 UTC"
  },
  "8.nicolelapin.pornarium.api.fanduel.com": {
   "url": "http://8.nicolelapin.pornarium.api.fanduel.com/",
@@ -3251,57 +3251,79 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-08 00:16:20 UTC"
+  "last_checked": "2026-12-10 04:28:12 UTC"
  },
  "account.wv.sportsbook.fanduel.com": {
   "url": "https://account.wv.sportsbook.fanduel.com/",
-  "http_status": 403,
-  "title": "ERROR: The request could not be satisfied",
+  "http_status": 200,
+  "title": "Log In | FanDuel Sportsbook",
   "redirect": "",
   "scripts": [],
-  "catchall": false,
+  "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-08 00:17:55 UTC"
+  "last_checked": "2026-12-10 04:28:12 UTC"
  },
  "partnerships.fanduel.com": {
   "url": "https://partnerships.fanduel.com/",
-  "http_status": 403,
-  "title": "ERROR: The request could not be satisfied",
+  "http_status": 200,
+  "title": "FanDuel Partnership API Portal",
   "redirect": "",
-  "scripts": [],
+  "scripts": [
+   "https://partnerships.fanduel.com/_next/static/chunks/1255-1e70eba6f9194f59.js",
+   "https://partnerships.fanduel.com/_next/static/chunks/1356-d8333935d2491e65.js",
+   "https://partnerships.fanduel.com/_next/static/chunks/2560-754e36ef906af722.js",
+   "https://partnerships.fanduel.com/_next/static/chunks/2619-2513e7c69c182d93.js",
+   "https://partnerships.fanduel.com/_next/static/chunks/4bd1b696-100b9d70ed4e49c1.js",
+   "https://partnerships.fanduel.com/_next/static/chunks/5376-04a3d57f5f04927f.js",
+   "https://partnerships.fanduel.com/_next/static/chunks/5727-b7ed9a8e1966b51b.js",
+   "https://partnerships.fanduel.com/_next/static/chunks/6199-e95b1d70d790eea9.js",
+   "https://partnerships.fanduel.com/_next/static/chunks/6743-ed5197e6d6e9dced.js",
+   "https://partnerships.fanduel.com/_next/static/chunks/6764-4fe47c1448221c6a.js",
+   "https://partnerships.fanduel.com/_next/static/chunks/7661-171222586fe1c905.js",
+   "https://partnerships.fanduel.com/_next/static/chunks/955-c73a71fcb3c8aaa6.js",
+   "https://partnerships.fanduel.com/_next/static/chunks/977-f1111973379d597d.js",
+   "https://partnerships.fanduel.com/_next/static/chunks/9922-9c74baf7e4451dec.js",
+   "https://partnerships.fanduel.com/_next/static/chunks/a8d3e8c2-8a921185124f032a.js",
+   "https://partnerships.fanduel.com/_next/static/chunks/app/(content)/layout-18ae7b89aff05b24.js",
+   "https://partnerships.fanduel.com/_next/static/chunks/app/layout-20072244099efb41.js",
+   "https://partnerships.fanduel.com/_next/static/chunks/app/not-found-3abce0c85d697d2b.js",
+   "https://partnerships.fanduel.com/_next/static/chunks/app/page-f41825f5f8d3b5d9.js",
+   "https://partnerships.fanduel.com/_next/static/chunks/main-app-f3336e172256d2ab.js",
+   "https://partnerships.fanduel.com/_next/static/chunks/webpack-98a2819cb4d8b442.js"
+  ],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-08 00:17:55 UTC"
+  "last_checked": "2026-12-10 04:28:12 UTC"
  },
  "account.mo.sportsbook.fanduel.com": {
   "url": "https://account.mo.sportsbook.fanduel.com/",
-  "http_status": 403,
-  "title": "ERROR: The request could not be satisfied",
+  "http_status": 200,
+  "title": "Log In | FanDuel Sportsbook",
   "redirect": "",
   "scripts": [],
-  "catchall": false,
+  "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-08 00:17:55 UTC"
+  "last_checked": "2026-12-10 04:28:12 UTC"
  },
  "account.wy.sportsbook.fanduel.com": {
   "url": "https://account.wy.sportsbook.fanduel.com/",
-  "http_status": 403,
-  "title": "ERROR: The request could not be satisfied",
+  "http_status": 200,
+  "title": "Log In | FanDuel Sportsbook",
   "redirect": "",
   "scripts": [],
-  "catchall": false,
+  "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-08 00:17:55 UTC"
+  "last_checked": "2026-12-10 04:28:12 UTC"
  },
  "account.mi.poker.fanduel.com": {
   "url": "https://account.mi.poker.fanduel.com/",
-  "http_status": 403,
-  "title": "ERROR: The request could not be satisfied",
+  "http_status": 200,
+  "title": "Online Poker – Play Poker Games at PokerStars™",
   "redirect": "",
   "scripts": [],
-  "catchall": false,
+  "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-08 00:17:55 UTC"
+  "last_checked": "2026-12-10 04:28:12 UTC"
  },
  "login-pabets.tvg.com": {
   "url": "https://login-pabets.tvg.com/",
@@ -3321,7 +3343,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-08 00:17:55 UTC"
+  "last_checked": "2026-12-10 04:28:12 UTC"
  },
  "video.fdresearch-api.fanduel.com": {
   "url": "http://video.fdresearch-api.fanduel.com/",
@@ -3331,7 +3353,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-08 00:17:55 UTC"
+  "last_checked": "2026-12-10 04:28:12 UTC"
  },
  "apitbd.fanduel.com": {
   "url": "http://apitbd.fanduel.com/",
@@ -3341,7 +3363,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-08 00:17:55 UTC"
+  "last_checked": "2026-12-10 04:28:12 UTC"
  },
  "k8s.accountca.fanduel.com": {
   "url": "http://k8s.accountca.fanduel.com/",
@@ -3351,7 +3373,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-08 00:17:55 UTC"
+  "last_checked": "2026-12-10 04:28:12 UTC"
  },
  "www.veridocsuat.fanduel.com": {
   "url": "http://www.veridocsuat.fanduel.com/",
@@ -3361,7 +3383,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-08 00:17:55 UTC"
+  "last_checked": "2026-12-10 04:28:12 UTC"
  },
  "www.racing-staging.fanduel.com": {
   "url": "http://www.racing-staging.fanduel.com/",
@@ -3371,7 +3393,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-08 00:17:55 UTC"
+  "last_checked": "2026-12-10 04:28:12 UTC"
  },
  "admino.sportsboreports-internal.fanduel.com": {
   "url": "http://admino.sportsboreports-internal.fanduel.com/",
@@ -3381,7 +3403,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-08 00:17:55 UTC"
+  "last_checked": "2026-12-10 04:28:12 UTC"
  },
  "stage2.fanduel.com": {
   "url": "http://stage2.fanduel.com/",
@@ -3391,7 +3413,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-08 00:17:55 UTC"
+  "last_checked": "2026-12-10 04:28:12 UTC"
  },
  "git.account.fanduel.com": {
   "url": "http://git.account.fanduel.com/",
@@ -3401,7 +3423,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-08 00:17:55 UTC"
+  "last_checked": "2026-12-10 04:28:12 UTC"
  },
  "www.cms-marketing-staging.fanduel.com": {
   "url": "http://www.cms-marketing-staging.fanduel.com/",
@@ -3411,7 +3433,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-08 00:17:55 UTC"
+  "last_checked": "2026-12-10 04:28:12 UTC"
  },
  "sportsbook.staging.assets.fanduel.com": {
   "url": "http://sportsbook.staging.assets.fanduel.com/",
@@ -3421,7 +3443,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-08 00:17:55 UTC"
+  "last_checked": "2026-12-10 04:28:12 UTC"
  },
  "darkbdsmtext.api.fanduel.com": {
   "url": "http://darkbdsmtext.api.fanduel.com/",
@@ -3431,7 +3453,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-08 00:17:55 UTC"
+  "last_checked": "2026-12-10 04:28:12 UTC"
  },
  "carletongarden.abourbonforsilvia.hahalai666.api.fanduel.com": {
   "url": "http://carletongarden.abourbonforsilvia.hahalai666.api.fanduel.com/",
@@ -3441,7 +3463,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-08 00:17:55 UTC"
+  "last_checked": "2026-12-10 04:28:12 UTC"
  },
  "compumac.elseireitei.potsandtea.api.fanduel.com": {
   "url": "http://compumac.elseireitei.potsandtea.api.fanduel.com/",
@@ -3451,7 +3473,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-08 00:17:55 UTC"
+  "last_checked": "2026-12-10 04:28:12 UTC"
  },
  "bnksbo.madonapicture.regonn.cirapelekais.mi.fanduel.com": {
   "url": "http://bnksbo.madonapicture.regonn.cirapelekais.mi.fanduel.com/",
@@ -3461,7 +3483,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-08 00:17:55 UTC"
+  "last_checked": "2026-12-10 04:28:12 UTC"
  },
  "stagingviruscomixsportsbook.fanduel.com": {
   "url": "http://stagingviruscomixsportsbook.fanduel.com/",
@@ -3471,7 +3493,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-08 00:17:55 UTC"
+  "last_checked": "2026-12-10 04:28:12 UTC"
  },
  "daily-news-updationse.myedol.partners.fanduel.com": {
   "url": "http://daily-news-updationse.myedol.partners.fanduel.com/",
@@ -3481,7 +3503,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-08 00:17:55 UTC"
+  "last_checked": "2026-12-10 04:28:12 UTC"
  },
  "b2b-api-sportsbook.fanduel.com": {
   "url": "http://b2b-api-sportsbook.fanduel.com/",
@@ -3491,7 +3513,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-08 00:17:55 UTC"
+  "last_checked": "2026-12-10 04:28:12 UTC"
  },
  "iav1sportsbook.fanduel.com": {
   "url": "http://iav1sportsbook.fanduel.com/",
@@ -3501,7 +3523,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-08 00:17:55 UTC"
+  "last_checked": "2026-12-10 04:28:12 UTC"
  },
  "sportnjv1ook.fanduel.com": {
   "url": "http://sportnjv1ook.fanduel.com/",
@@ -3511,7 +3533,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-08 00:17:55 UTC"
+  "last_checked": "2026-12-10 04:28:12 UTC"
  },
  "ie2-pcmsbf.fanduel.com": {
   "url": "http://ie2-pcmsbf.fanduel.com/",
@@ -3521,7 +3543,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-08 00:17:55 UTC"
+  "last_checked": "2026-12-10 04:28:12 UTC"
  },
  "backlinkfloodk.super-emails.api.fanduel.com": {
   "url": "http://backlinkfloodk.super-emails.api.fanduel.com/",
@@ -3531,7 +3553,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-08 00:17:55 UTC"
+  "last_checked": "2026-12-10 04:28:12 UTC"
  },
  "sportsbook-staging.fanduel.com": {
   "url": "http://sportsbook-staging.fanduel.com/",
@@ -3541,7 +3563,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-08 00:17:55 UTC"
+  "last_checked": "2026-12-10 04:28:12 UTC"
  },
  "gendonentong.api.fanduel.com": {
   "url": "http://gendonentong.api.fanduel.com/",
@@ -3551,7 +3573,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-08 00:17:55 UTC"
+  "last_checked": "2026-12-10 04:28:12 UTC"
  },
  "admin5.gp.fanduel.com": {
   "url": "http://admin5.gp.fanduel.com/",
@@ -3561,7 +3583,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-08 00:17:55 UTC"
+  "last_checked": "2026-12-10 04:28:12 UTC"
  },
  "sporuswv2sbook.fanduel.com": {
   "url": "http://sporuswv2sbook.fanduel.com/",
@@ -3571,7 +3593,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-08 00:17:55 UTC"
+  "last_checked": "2026-12-10 04:28:12 UTC"
  },
  "database.e7tyaty11.racing.fanduel.com": {
   "url": "http://database.e7tyaty11.racing.fanduel.com/",
@@ -3581,7 +3603,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-08 00:17:55 UTC"
+  "last_checked": "2026-12-10 04:28:12 UTC"
  },
  "backstagew.fanduel.com": {
   "url": "http://backstagew.fanduel.com/",
@@ -3591,7 +3613,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-08 00:17:55 UTC"
+  "last_checked": "2026-12-10 04:28:12 UTC"
  },
  "expresiguey.fba-problems.my-selen-dar.mi.fanduel.com": {
   "url": "http://expresiguey.fba-problems.my-selen-dar.mi.fanduel.com/",
@@ -3601,7 +3623,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-08 00:17:55 UTC"
+  "last_checked": "2026-12-10 04:28:12 UTC"
  },
  "acelifeindonesiau.radiocontempo.ky.testing.fanduel.com": {
   "url": "http://acelifeindonesiau.radiocontempo.ky.testing.fanduel.com/",
@@ -3611,7 +3633,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-08 00:17:55 UTC"
+  "last_checked": "2026-12-10 04:28:12 UTC"
  },
  "andover-m19staging.assets.fanduel.com": {
   "url": "http://andover-m19staging.assets.fanduel.com/",
@@ -3621,7 +3643,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-08 00:17:55 UTC"
+  "last_checked": "2026-12-10 04:28:12 UTC"
  },
  "celebrationsoflearning.admin.fanduel.com": {
   "url": "http://celebrationsoflearning.admin.fanduel.com/",
@@ -3631,7 +3653,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-08 00:17:55 UTC"
+  "last_checked": "2026-12-10 04:28:12 UTC"
  },
  "g2-elastic-2.fanduel.com": {
   "url": "http://g2-elastic-2.fanduel.com/",
@@ -3641,7 +3663,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-08 00:17:55 UTC"
+  "last_checked": "2026-12-10 04:28:12 UTC"
  },
  "thegirlnextdoor.ww-project.europeanfootballweekends.api.fanduel.com": {
   "url": "http://thegirlnextdoor.ww-project.europeanfootballweekends.api.fanduel.com/",
@@ -3651,7 +3673,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-08 00:17:55 UTC"
+  "last_checked": "2026-12-10 04:28:12 UTC"
  },
  "hub.int.account.fanduel.com": {
   "url": "http://hub.int.account.fanduel.com/",
@@ -3661,7 +3683,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-08 00:17:55 UTC"
+  "last_checked": "2026-12-10 04:28:12 UTC"
  },
  "wwnorton.api.fanduel.com": {
   "url": "http://wwnorton.api.fanduel.com/",
@@ -3671,7 +3693,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-08 00:17:55 UTC"
+  "last_checked": "2026-12-10 04:28:12 UTC"
  },
  "entrepreneurmalin.souljournaler.ae-madetolast.fuckyeahtobitobsen.www.fanduel.com": {
   "url": "http://entrepreneurmalin.souljournaler.ae-madetolast.fuckyeahtobitobsen.www.fanduel.com/",
@@ -3681,7 +3703,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-08 00:17:55 UTC"
+  "last_checked": "2026-12-10 04:28:12 UTC"
  },
  "radmin-sportsbook.fanduel.com": {
   "url": "http://radmin-sportsbook.fanduel.com/",
@@ -3691,7 +3713,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-08 00:17:55 UTC"
+  "last_checked": "2026-12-10 04:28:12 UTC"
  },
  "hollywoodromalimousine.pacquiao-vs-mosley-live-stream-fight.newssaudi-today.admin.fanduel.com": {
   "url": "http://hollywoodromalimousine.pacquiao-vs-mosley-live-stream-fight.newssaudi-today.admin.fanduel.com/",
@@ -3701,7 +3723,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-08 00:17:55 UTC"
+  "last_checked": "2026-12-10 04:28:12 UTC"
  },
  "m19staging.fanduel.com": {
   "url": "http://m19staging.fanduel.com/",
@@ -3711,7 +3733,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-08 00:17:55 UTC"
+  "last_checked": "2026-12-10 04:28:12 UTC"
  },
  "weide-dev.int.fanduel.com": {
   "url": "http://weide-dev.int.fanduel.com/",
@@ -3721,7 +3743,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-08 00:17:55 UTC"
+  "last_checked": "2026-12-10 04:28:12 UTC"
  },
  "aikotobahai.khachikyan.partners.fanduel.com": {
   "url": "http://aikotobahai.khachikyan.partners.fanduel.com/",
@@ -3731,7 +3753,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-08 00:17:55 UTC"
+  "last_checked": "2026-12-10 04:28:12 UTC"
  },
  "1099prodevy.fanduel.com": {
   "url": "http://1099prodevy.fanduel.com/",
@@ -3741,7 +3763,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-08 00:17:55 UTC"
+  "last_checked": "2026-12-10 04:28:12 UTC"
  },
  "ct-consula.int.account.fanduel.com": {
   "url": "http://ct-consula.int.account.fanduel.com/",
@@ -3751,7 +3773,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-08 00:17:55 UTC"
+  "last_checked": "2026-12-10 04:28:12 UTC"
  },
  "sporm19stagingsbook.fanduel.com": {
   "url": "http://sporm19stagingsbook.fanduel.com/",
@@ -3761,7 +3783,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-08 00:17:55 UTC"
+  "last_checked": "2026-12-10 04:28:12 UTC"
  },
  "sportsbookphpadmin-elb.fanduel.com": {
   "url": "http://sportsbookphpadmin-elb.fanduel.com/",
@@ -3771,7 +3793,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-08 00:17:55 UTC"
+  "last_checked": "2026-12-10 04:28:12 UTC"
  },
  "apidocs-sportsbook.fanduel.com": {
   "url": "http://apidocs-sportsbook.fanduel.com/",
@@ -3781,7 +3803,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-08 00:17:55 UTC"
+  "last_checked": "2026-12-10 04:28:12 UTC"
  },
  "cf-new-scansportsbook.fanduel.com": {
   "url": "http://cf-new-scansportsbook.fanduel.com/",
@@ -3791,7 +3813,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-08 00:17:55 UTC"
+  "last_checked": "2026-12-10 04:28:12 UTC"
  },
  "furjacked.sexysubmittedselfshots.windwalkersreaditlater.partners.fanduel.com": {
   "url": "http://furjacked.sexysubmittedselfshots.windwalkersreaditlater.partners.fanduel.com/",
@@ -3801,7 +3823,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-08 00:17:55 UTC"
+  "last_checked": "2026-12-10 04:28:12 UTC"
  },
  "admin-gateway.fanduel.com": {
   "url": "http://admin-gateway.fanduel.com/",
