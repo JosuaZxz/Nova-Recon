@@ -1,16 +1,18 @@
 {
  "https://assets-staging.wealthsimple.com/app-HASH.js": {
-  "last_url": "https://assets-staging.wealthsimple.com/app-b3f3806cf802be96.js",
-  "sha256": "8ee79b13961009f8e820",
+  "last_url": "https://assets-staging.wealthsimple.com/app-c0beb4385ded9b93.js",
+  "sha256": "a01310485d61bb717d55",
   "routes": [
+   "/api/sessions",
    "/api/v2/",
    "/oauth/authorize",
+   "/oauth/v2/revoke",
    "/oauth/v2/token",
    "/oauth/v2/token/info",
    "/v1/dpop/nonces"
   ],
   "graphql_ops": [],
-  "updated": "2026-12-10 20:23:42 UTC"
+  "updated": "2026-12-11 01:32:11 UTC"
  },
  "https://start.pro.wealthsimple.com/p/_next/static/chunks/webpack-HASH.js": {
   "last_url": "https://start.pro.wealthsimple.com/p/_next/static/chunks/webpack-a525b095f508dae3.js",
@@ -403,5 +405,16 @@
   "routes": [],
   "graphql_ops": [],
   "updated": "2026-12-04 07:00:46 UTC"
+ },
+ "https://assets-staging.wealthsimple.com/vendor-initial-HASH.js": {
+  "last_url": "https://assets-staging.wealthsimple.com/vendor-initial-26675a34dcd8a3a8.js",
+  "sha256": "cf0d18f00e558a72601f",
+  "routes": [
+   "/oauth/v2/revoke",
+   "/oauth/v2/token",
+   "/oauth/v2/token/info"
+  ],
+  "graphql_ops": [],
+  "updated": "2026-12-11 01:32:10 UTC"
  }
 }
