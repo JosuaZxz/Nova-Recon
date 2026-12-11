@@ -20,17 +20,17 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-11 11:12:21 UTC"
+  "last_checked": "2026-12-11 18:32:06 UTC"
  },
  "extranet.s-pankki.fi": {
   "url": "https://extranet.s-pankki.fi/",
-  "http_status": 302,
-  "title": "",
-  "redirect": "https://online.s-pankki.fi/ftn/authorize?scope=openid+ftn_hetu&response_type=code&client_id=CTkG1dRfFIFrlzh_SEAXkE1oMeBBMGEE7881Zlvsx7Q&redirect_uri=https://extranet.s-pankki.fi/extranet/callback&stat",
+  "http_status": 403,
+  "title": "Extranet hetkellisesti pois käytöstä, Extranet tillfälligt ur bruk",
+  "redirect": "",
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-11 11:12:21 UTC"
+  "last_checked": "2026-12-11 18:32:06 UTC"
  },
  "digili.s-cloud.fi": {
   "url": "https://digili.s-cloud.fi/",
@@ -50,31 +50,26 @@
   ],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-11 11:12:21 UTC"
+  "last_checked": "2026-12-11 18:32:06 UTC"
  },
  "online.s-pankki.fi": {
   "url": "https://online.s-pankki.fi/",
-  "http_status": 200,
-  "title": "S-Pankki",
+  "http_status": 403,
+  "title": "Verkkopankki hetkellisesti pois käytöstä, Webbanken tillfälligt ur bruk",
   "redirect": "",
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-11 11:12:21 UTC"
+  "last_checked": "2026-12-11 18:32:06 UTC"
  },
  "www.s-pankki.fi": {
   "url": "https://www.s-pankki.fi/",
-  "http_status": 200,
-  "title": "Tervetuloa S-Pankkiin! | Suomen mutkattomin pankki",
+  "http_status": 403,
+  "title": "Sivustolla tehdään huoltotöivä",
   "redirect": "",
-  "scripts": [
-   "https://www.s-pankki.fi/Assets/js/UserTracking.min.js?v=wsUUQIZ5hfGpB4E8jcQMTEsdlWCUcZLU1XcJLToX5P0",
-   "https://www.s-pankki.fi/Assets/js/knockout.min.js?v=0o-52KYt3qQA75-uJoeWU3aJNsjQrGDXUm2-Gv5rwpk",
-   "https://www.s-pankki.fi/Assets/js/slimmage.min.js?v=QqUK0XaBlDK8dFdZkAvrN_mn7JCEwyANdF64mJJw9IU",
-   "https://www.s-pankki.fi/Assets/js/vendor.min.js?v=qprNp3ujfh8itr3hbfNN95w2iZzCVKWdxaXpN9OB5hE"
-  ],
+  "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-11 11:12:21 UTC"
+  "last_checked": "2026-12-11 18:32:06 UTC"
  }
 }

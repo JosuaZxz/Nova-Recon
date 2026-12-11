@@ -2,6 +2,28 @@
  "_last_passive_date": "2026-12-11",
  "_seeded": true,
  "_last_wayback_date": "2026-12-11",
+ "itv7.itv.com": {
+  "url": "https://itv7.itv.com/",
+  "http_status": 200,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-11 18:07:31 UTC"
+ },
+ "partnerships.betfair.com": {
+  "url": "https://partnerships.betfair.com/",
+  "http_status": 200,
+  "title": "Betfair Affiliates",
+  "redirect": "",
+  "scripts": [
+   "https://partnerships.betfair.com/code.js"
+  ],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-11 18:07:31 UTC"
+ },
  "partnerships.paddypower.com": {
   "url": "https://partnerships.paddypower.com/",
   "http_status": 200,
@@ -21,28 +43,6 @@
   "catchall": false,
   "interesting": true,
   "last_checked": "2026-12-11 11:16:55 UTC"
- },
- "itv7.itv.com": {
-  "url": "https://itv7.itv.com/",
-  "http_status": 200,
-  "title": "",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-11 10:46:23 UTC"
- },
- "partnerships.betfair.com": {
-  "url": "https://partnerships.betfair.com/",
-  "http_status": 200,
-  "title": "Betfair Affiliates",
-  "redirect": "",
-  "scripts": [
-   "https://partnerships.betfair.com/code.js"
-  ],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-11 10:46:23 UTC"
  },
  "test.paddypower.it": {
   "url": "https://test.paddypower.it/",
@@ -1534,6 +1534,926 @@
   "interesting": true,
   "last_checked": "2026-12-10 20:13:10 UTC"
  },
+ "gamesapi.paddypower.com": {
+  "url": "https://gamesapi.paddypower.com/",
+  "http_status": 403,
+  "title": "Paddy Power",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-11 18:07:31 UTC"
+ },
+ "ie2-pcmspp.paddypower.com": {
+  "url": "https://ie2-pcmspp.paddypower.com/",
+  "http_status": 403,
+  "title": "Paddy Power",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-11 18:07:31 UTC"
+ },
+ "identitysso.paddypower.com": {
+  "url": "https://identitysso.paddypower.com/",
+  "http_status": 403,
+  "title": "Paddy Power",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-11 18:07:31 UTC"
+ },
+ "hotshotjackpot-new.paddypower.com": {
+  "url": "https://hotshotjackpot-new.paddypower.com/",
+  "http_status": 403,
+  "title": "Paddy Power",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-11 18:07:31 UTC"
+ },
+ "newbraunfelswaterdamage.comwww.paddypower.com": {
+  "url": "http://newbraunfelswaterdamage.comwww.paddypower.com/",
+  "http_status": 403,
+  "title": "Paddy Power",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-11 18:07:31 UTC"
+ },
+ "ukfirewalladmin.paddypower.com": {
+  "url": "https://ukfirewalladmin.paddypower.com/",
+  "http_status": 403,
+  "title": "Paddy Power",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-11 18:07:31 UTC"
+ },
+ "games.test.paddypower.com": {
+  "url": "http://games.test.paddypower.com/",
+  "http_status": 403,
+  "title": "Paddy Power",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-11 18:07:31 UTC"
+ },
+ "test.paddypower.com": {
+  "url": "https://test.paddypower.com/",
+  "http_status": 403,
+  "title": "Paddy Power",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-11 18:07:31 UTC"
+ },
+ "dev.paddypower.com": {
+  "url": "https://dev.paddypower.com/",
+  "http_status": 403,
+  "title": "Paddy Power",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-11 18:07:31 UTC"
+ },
+ "qa.paddypower.com": {
+  "url": "https://qa.paddypower.com/",
+  "http_status": 403,
+  "title": "Paddy Power",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-11 18:07:31 UTC"
+ },
+ "devrt.paddypower.com": {
+  "url": "https://devrt.paddypower.com/",
+  "http_status": 403,
+  "title": "Paddy Power",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-11 18:07:31 UTC"
+ },
+ "roisslvpn.paddypower.com": {
+  "url": "https://roisslvpn.paddypower.com/",
+  "http_status": 403,
+  "title": "Paddy Power",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-11 18:07:31 UTC"
+ },
+ "auth-dc2.sso.paddypower.com": {
+  "url": "http://auth-dc2.sso.paddypower.com/",
+  "http_status": 403,
+  "title": "Paddy Power",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-11 18:07:31 UTC"
+ },
+ "accounts.paddypower.com": {
+  "url": "https://accounts.paddypower.com/",
+  "http_status": 403,
+  "title": "Paddy Power",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-11 18:07:31 UTC"
+ },
+ "uksslvpn.paddypower.com": {
+  "url": "https://uksslvpn.paddypower.com/",
+  "http_status": 403,
+  "title": "Paddy Power",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-11 18:07:31 UTC"
+ },
+ "ie1-pcmspp.paddypower.com": {
+  "url": "https://ie1-pcmspp.paddypower.com/",
+  "http_status": 403,
+  "title": "Paddy Power",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-11 18:07:31 UTC"
+ },
+ "sso.paddypower.com": {
+  "url": "https://sso.paddypower.com/",
+  "http_status": 403,
+  "title": "Paddy Power",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-11 18:07:31 UTC"
+ },
+ "mycards.qa.paddypower.com": {
+  "url": "http://mycards.qa.paddypower.com/",
+  "http_status": 403,
+  "title": "Paddy Power",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-11 18:07:31 UTC"
+ },
+ "test.b2b.paddypower.com": {
+  "url": "http://test.b2b.paddypower.com/",
+  "http_status": 403,
+  "title": "Paddy Power",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-11 18:07:31 UTC"
+ },
+ "myaccount.lb.paddypower.com": {
+  "url": "http://myaccount.lb.paddypower.com/",
+  "http_status": 403,
+  "title": "Paddy Power",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-11 18:07:31 UTC"
+ },
+ "b2b.paddypower.com": {
+  "url": "https://b2b.paddypower.com/",
+  "http_status": 403,
+  "title": "Paddy Power",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-11 18:07:31 UTC"
+ },
+ "apidc2.paddypower.com": {
+  "url": "https://apidc2.paddypower.com/",
+  "http_status": 403,
+  "title": "Paddy Power",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-11 18:07:31 UTC"
+ },
+ "auth.sso.paddypower.com": {
+  "url": "http://auth.sso.paddypower.com/",
+  "http_status": 403,
+  "title": "Paddy Power",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-11 18:07:31 UTC"
+ },
+ "news.dcc.paddypower.com": {
+  "url": "http://news.dcc.paddypower.com/",
+  "http_status": 403,
+  "title": "Paddy Power",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-11 18:07:31 UTC"
+ },
+ "pressoffice.paddypower.com": {
+  "url": "https://pressoffice.paddypower.com/",
+  "http_status": 403,
+  "title": "Paddy Power",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-11 18:07:31 UTC"
+ },
+ "pcmspp.lb.paddypower.com": {
+  "url": "http://pcmspp.lb.paddypower.com/",
+  "http_status": 403,
+  "title": "Paddy Power",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-11 18:07:31 UTC"
+ },
+ "vftest-qa.test.paddypower.com": {
+  "url": "http://vftest-qa.test.paddypower.com/",
+  "http_status": 403,
+  "title": "Paddy Power",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-11 18:07:31 UTC"
+ },
+ "hotshotjackpot-new-test.paddypower.com": {
+  "url": "https://hotshotjackpot-new-test.paddypower.com/",
+  "http_status": 403,
+  "title": "Paddy Power",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-11 18:07:31 UTC"
+ },
+ "sportsbook-api.paddypower.com": {
+  "url": "https://sportsbook-api.paddypower.com/",
+  "http_status": 403,
+  "title": "Paddy Power",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-11 18:07:31 UTC"
+ },
+ "test_renew.paddypower.com": {
+  "url": "http://test_renew.paddypower.com/",
+  "http_status": 403,
+  "title": "Paddy Power",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-11 18:07:31 UTC"
+ },
+ "content-qa11.test.paddypower.com": {
+  "url": "http://content-qa11.test.paddypower.com/",
+  "http_status": 403,
+  "title": "Paddy Power",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-11 18:07:31 UTC"
+ },
+ "contentadmin.inhouse.paddypower.com": {
+  "url": "http://contentadmin.inhouse.paddypower.com/",
+  "http_status": 403,
+  "title": "Paddy Power",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-11 18:07:31 UTC"
+ },
+ "identitysso.betfair.com": {
+  "url": "https://identitysso.betfair.com/",
+  "http_status": 403,
+  "title": "Betfair",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-11 18:07:31 UTC"
+ },
+ "api-au.betfair.com": {
+  "url": "https://api-au.betfair.com/",
+  "http_status": 403,
+  "title": "Betfair",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-11 18:07:31 UTC"
+ },
+ "apitbd.betfair.com": {
+  "url": "https://apitbd.betfair.com/",
+  "http_status": 403,
+  "title": "Betfair",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-11 18:07:31 UTC"
+ },
+ "myaccount.betfair.es": {
+  "url": "https://myaccount.betfair.es/",
+  "http_status": 403,
+  "title": "Betfair",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-11 18:07:31 UTC"
+ },
+ "apiems.betfair.ro": {
+  "url": "https://apiems.betfair.ro/",
+  "http_status": 403,
+  "title": "Betfair",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-11 18:07:31 UTC"
+ },
+ "soccer.abelson.partners.betfair.com": {
+  "url": "https://soccer.abelson.partners.betfair.com/",
+  "http_status": 403,
+  "title": "Betfair",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-11 18:07:31 UTC"
+ },
+ "apiems.betfair.com": {
+  "url": "https://apiems.betfair.com/",
+  "http_status": 403,
+  "title": "Betfair",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-11 18:07:31 UTC"
+ },
+ "identitysso.betfair.es": {
+  "url": "https://identitysso.betfair.es/",
+  "http_status": 403,
+  "title": "Betfair",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-11 18:07:31 UTC"
+ },
+ "vqa.betfair.ro": {
+  "url": "https://vqa.betfair.ro/",
+  "http_status": 403,
+  "title": "Betfair",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-11 18:07:31 UTC"
+ },
+ "historicdata.betfair.com": {
+  "url": "https://historicdata.betfair.com/",
+  "http_status": 403,
+  "title": "Betfair",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-11 18:07:31 UTC"
+ },
+ "partnerships.betfair.it": {
+  "url": "https://partnerships.betfair.it/",
+  "http_status": 403,
+  "title": "Betfair",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-11 18:07:31 UTC"
+ },
+ "account-messaging.betfair.ro": {
+  "url": "https://account-messaging.betfair.ro/",
+  "http_status": 403,
+  "title": "Betfair",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-11 18:07:31 UTC"
+ },
+ "identitysso.betfair.ro": {
+  "url": "https://identitysso.betfair.ro/",
+  "http_status": 403,
+  "title": "Betfair",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-11 18:07:31 UTC"
+ },
+ "api.betfair.es": {
+  "url": "https://api.betfair.es/",
+  "http_status": 403,
+  "title": "Betfair",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-11 18:07:31 UTC"
+ },
+ "partnerships.betfair.es": {
+  "url": "https://partnerships.betfair.es/",
+  "http_status": 403,
+  "title": "Betfair",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-11 18:07:31 UTC"
+ },
+ "api.betfair.it": {
+  "url": "https://api.betfair.it/",
+  "http_status": 403,
+  "title": "Betfair",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-11 18:07:31 UTC"
+ },
+ "api.betfair.com": {
+  "url": "https://api.betfair.com/",
+  "http_status": 403,
+  "title": "Attention Required! | Cloudflare",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-11 18:07:31 UTC"
+ },
+ "api.games.betfair.com": {
+  "url": "https://api.games.betfair.com/",
+  "http_status": 403,
+  "title": "Betfair",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-11 18:07:31 UTC"
+ },
+ "vqa.betfair.es": {
+  "url": "https://vqa.betfair.es/",
+  "http_status": 403,
+  "title": "Betfair",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-11 18:07:31 UTC"
+ },
+ "status.developer.betfair.com.qa.ppbdev.com": {
+  "url": "https://status.developer.betfair.com.qa.ppbdev.com/",
+  "http_status": 403,
+  "title": "Attention Required! | Cloudflare",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-11 18:07:31 UTC"
+ },
+ "mycards.betfair.bet.br.qa.ppbdev.com": {
+  "url": "https://mycards.betfair.bet.br.qa.ppbdev.com/",
+  "http_status": 403,
+  "title": "Attention Required! | Cloudflare",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-11 18:07:31 UTC"
+ },
+ "betfair.com.qa.ppbdev.com": {
+  "url": "https://www.betfair.com.qa.ppbdev.com/",
+  "http_status": 403,
+  "title": "Attention Required! | Cloudflare",
+  "redirect": "https://www.betfair.com.qa.ppbdev.com/",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-11 18:07:31 UTC"
+ },
+ "ie2-ssosbg.sbgcdn.com": {
+  "url": "https://ie2-ssosbg.sbgcdn.com/",
+  "http_status": 403,
+  "title": "Attention Required! | Cloudflare",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-11 18:07:31 UTC"
+ },
+ "mycards.betfair.es.qa.ppbdev.com": {
+  "url": "https://mycards.betfair.es.qa.ppbdev.com/",
+  "http_status": 403,
+  "title": "Attention Required! | Cloudflare",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-11 18:07:31 UTC"
+ },
+ "mycards.skybet.com.qa.ppbdev.com": {
+  "url": "https://mycards.skybet.com.qa.ppbdev.com/",
+  "http_status": 403,
+  "title": "Attention Required! | Cloudflare",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-11 18:07:31 UTC"
+ },
+ "betfair.bet.br.qa.ppbdev.com": {
+  "url": "http://betfair.bet.br.qa.ppbdev.com/",
+  "http_status": 403,
+  "title": "Attention Required! | Cloudflare",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-11 18:07:31 UTC"
+ },
+ "www.betfair.ro.qa.ppbdev.com": {
+  "url": "https://www.betfair.ro.qa.ppbdev.com/",
+  "http_status": 403,
+  "title": "Attention Required! | Cloudflare",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-11 10:46:23 UTC"
+ },
+ "gap.flutterb2b.com.nxt.ppbdev.com": {
+  "url": "https://gap.flutterb2b.com.nxt.ppbdev.com/",
+  "http_status": 403,
+  "title": "Attention Required! | Cloudflare",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-11 10:46:23 UTC"
+ },
+ "betfair.ro.qa.ppbdev.com": {
+  "url": "https://www.betfair.ro.qa.ppbdev.com/",
+  "http_status": 403,
+  "title": "Attention Required! | Cloudflare",
+  "redirect": "https://www.betfair.ro.qa.ppbdev.com/",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-11 10:46:23 UTC"
+ },
+ "mycards.skypoker.com.qa.ppbdev.com": {
+  "url": "https://mycards.skypoker.com.qa.ppbdev.com/",
+  "http_status": 403,
+  "title": "Attention Required! | Cloudflare",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-11 10:46:23 UTC"
+ },
+ "betfair.it.qa.ppbdev.com": {
+  "url": "https://www.betfair.it.qa.ppbdev.com/",
+  "http_status": 403,
+  "title": "Attention Required! | Cloudflare",
+  "redirect": "https://www.betfair.it.qa.ppbdev.com/",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-11 10:46:23 UTC"
+ },
+ "flint.flutteruki.com.qa.ppbdev.com": {
+  "url": "https://flint.flutteruki.com.qa.ppbdev.com/",
+  "http_status": 403,
+  "title": "Attention Required! | Cloudflare",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-11 10:46:23 UTC"
+ },
+ "mycards.skycasino.com.qa.ppbdev.com": {
+  "url": "https://mycards.skycasino.com.qa.ppbdev.com/",
+  "http_status": 403,
+  "title": "Attention Required! | Cloudflare",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-11 10:46:23 UTC"
+ },
+ "betfair.es.qa.ppbdev.com": {
+  "url": "https://www.betfair.es.qa.ppbdev.com/",
+  "http_status": 403,
+  "title": "Attention Required! | Cloudflare",
+  "redirect": "https://www.betfair.es.qa.ppbdev.com/",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-11 10:46:23 UTC"
+ },
+ "paddypower.com.qacms.ppbdev.com": {
+  "url": "https://paddypower.com.qacms.ppbdev.com/",
+  "http_status": 403,
+  "title": "Attention Required! | Cloudflare",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-11 10:46:23 UTC"
+ },
+ "paddypower.com.qa.ppbdev.com": {
+  "url": "https://www.paddypower.com.qa.ppbdev.com/",
+  "http_status": 403,
+  "title": "Attention Required! | Cloudflare",
+  "redirect": "https://www.paddypower.com.qa.ppbdev.com/",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-11 10:46:23 UTC"
+ },
+ "skybet.com.qa.ppbdev.com": {
+  "url": "https://www.skybet.com.qa.ppbdev.com/",
+  "http_status": 403,
+  "title": "Attention Required! | Cloudflare",
+  "redirect": "https://www.skybet.com.qa.ppbdev.com/",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-11 10:46:23 UTC"
+ },
+ "ie1-ssosbg.sbgcdn.com": {
+  "url": "https://ie1-ssosbg.sbgcdn.com/",
+  "http_status": 403,
+  "title": "Attention Required! | Cloudflare",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-11 10:46:23 UTC"
+ },
+ "livedata.betfair.com": {
+  "url": "https://livedata.betfair.com/",
+  "http_status": 403,
+  "title": "Betfair",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-11 10:46:23 UTC"
+ },
+ "myaccount.betfair.it": {
+  "url": "https://myaccount.betfair.it/",
+  "http_status": 403,
+  "title": "Betfair",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-11 10:46:23 UTC"
+ },
+ "identitysso.betfair.it": {
+  "url": "https://identitysso.betfair.it/",
+  "http_status": 403,
+  "title": "Betfair",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-11 10:46:23 UTC"
+ },
+ "partnerships.betfair.ro": {
+  "url": "https://partnerships.betfair.ro/",
+  "http_status": 403,
+  "title": "Betfair",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-11 10:46:23 UTC"
+ },
+ "tennis.abelson.partners.betfair.com": {
+  "url": "https://tennis.abelson.partners.betfair.com/",
+  "http_status": 403,
+  "title": "Betfair",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-11 10:46:23 UTC"
+ },
+ "predicts.betfair.com": {
+  "url": "https://predicts.betfair.com/",
+  "http_status": 403,
+  "title": "Betfair",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-11 10:46:23 UTC"
+ },
+ "accountservices.betfair.es": {
+  "url": "https://accountservices.betfair.es/",
+  "http_status": 403,
+  "title": "Betfair",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-11 10:46:23 UTC"
+ },
+ "apitbdn.betfair.es": {
+  "url": "https://apitbdn.betfair.es/",
+  "http_status": 403,
+  "title": "Betfair",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-11 10:46:23 UTC"
+ },
+ "accountservices.betfair.com": {
+  "url": "https://accountservices.betfair.com/",
+  "http_status": 403,
+  "title": "Betfair",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-11 10:46:23 UTC"
+ },
+ "docs.developer.betfair.com": {
+  "url": "https://docs.developer.betfair.com/",
+  "http_status": 403,
+  "title": "Betfair",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-11 10:46:23 UTC"
+ },
+ "developer.betfair.com": {
+  "url": "https://developer.betfair.com/",
+  "http_status": 403,
+  "title": "Betfair",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-11 10:46:23 UTC"
+ },
+ "apieds.betfair.ro": {
+  "url": "https://apieds.betfair.ro/",
+  "http_status": 403,
+  "title": "Betfair",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-11 10:46:23 UTC"
+ },
+ "apiems.betfair.it": {
+  "url": "https://apiems.betfair.it/",
+  "http_status": 403,
+  "title": "Betfair",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-11 10:46:23 UTC"
+ },
+ "vqa.betfair.it": {
+  "url": "https://vqa.betfair.it/",
+  "http_status": 403,
+  "title": "Betfair",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-11 10:46:23 UTC"
+ },
+ "accountservices.betfair.it": {
+  "url": "https://accountservices.betfair.it/",
+  "http_status": 403,
+  "title": "Betfair",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-11 10:46:23 UTC"
+ },
+ "account-messaging.betfair.it": {
+  "url": "https://account-messaging.betfair.it/",
+  "http_status": 403,
+  "title": "Betfair",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-11 10:46:23 UTC"
+ },
+ "developers.betfair.com": {
+  "url": "https://developers.betfair.com/",
+  "http_status": 403,
+  "title": "Betfair",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-11 10:46:23 UTC"
+ },
+ "status.developer.betfair.com": {
+  "url": "https://status.developer.betfair.com/",
+  "http_status": 403,
+  "title": "Betfair",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-11 10:46:23 UTC"
+ },
+ "forum.developer.betfair.com": {
+  "url": "https://forum.developer.betfair.com/",
+  "http_status": 403,
+  "title": "Betfair",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-11 10:46:23 UTC"
+ },
+ "apieds.betfair.it": {
+  "url": "https://apieds.betfair.it/",
+  "http_status": 403,
+  "title": "Betfair",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-11 10:46:23 UTC"
+ },
+ "apitbdn.betfair.ro": {
+  "url": "https://apitbdn.betfair.ro/",
+  "http_status": 403,
+  "title": "Betfair",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-11 11:15:59 UTC"
+ },
+ "apiega.betfair.com": {
+  "url": "https://apiega.betfair.com/",
+  "http_status": 403,
+  "title": "Betfair",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-11 11:15:59 UTC"
+ },
  "apitbd.betfair.es": {
   "url": "https://apitbd.betfair.es/",
   "http_status": 403,
@@ -2113,926 +3033,6 @@
   "catchall": false,
   "interesting": true,
   "last_checked": "2026-12-11 11:16:55 UTC"
- },
- "gamesapi.paddypower.com": {
-  "url": "https://gamesapi.paddypower.com/",
-  "http_status": 403,
-  "title": "Paddy Power",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-11 10:45:05 UTC"
- },
- "ie2-pcmspp.paddypower.com": {
-  "url": "https://ie2-pcmspp.paddypower.com/",
-  "http_status": 403,
-  "title": "Paddy Power",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-11 10:45:05 UTC"
- },
- "identitysso.paddypower.com": {
-  "url": "https://identitysso.paddypower.com/",
-  "http_status": 403,
-  "title": "Paddy Power",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-11 10:45:05 UTC"
- },
- "hotshotjackpot-new.paddypower.com": {
-  "url": "https://hotshotjackpot-new.paddypower.com/",
-  "http_status": 403,
-  "title": "Paddy Power",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-11 10:45:05 UTC"
- },
- "newbraunfelswaterdamage.comwww.paddypower.com": {
-  "url": "http://newbraunfelswaterdamage.comwww.paddypower.com/",
-  "http_status": 403,
-  "title": "Paddy Power",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-11 10:45:05 UTC"
- },
- "ukfirewalladmin.paddypower.com": {
-  "url": "https://ukfirewalladmin.paddypower.com/",
-  "http_status": 403,
-  "title": "Paddy Power",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-11 10:45:05 UTC"
- },
- "games.test.paddypower.com": {
-  "url": "http://games.test.paddypower.com/",
-  "http_status": 403,
-  "title": "Paddy Power",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-11 10:45:05 UTC"
- },
- "test.paddypower.com": {
-  "url": "https://test.paddypower.com/",
-  "http_status": 403,
-  "title": "Paddy Power",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-11 10:45:05 UTC"
- },
- "dev.paddypower.com": {
-  "url": "https://dev.paddypower.com/",
-  "http_status": 403,
-  "title": "Paddy Power",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-11 10:45:05 UTC"
- },
- "qa.paddypower.com": {
-  "url": "https://qa.paddypower.com/",
-  "http_status": 403,
-  "title": "Paddy Power",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-11 10:45:05 UTC"
- },
- "devrt.paddypower.com": {
-  "url": "https://devrt.paddypower.com/",
-  "http_status": 403,
-  "title": "Paddy Power",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-11 10:45:05 UTC"
- },
- "roisslvpn.paddypower.com": {
-  "url": "https://roisslvpn.paddypower.com/",
-  "http_status": 403,
-  "title": "Paddy Power",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-11 10:45:05 UTC"
- },
- "auth-dc2.sso.paddypower.com": {
-  "url": "http://auth-dc2.sso.paddypower.com/",
-  "http_status": 403,
-  "title": "Paddy Power",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-11 10:45:05 UTC"
- },
- "accounts.paddypower.com": {
-  "url": "https://accounts.paddypower.com/",
-  "http_status": 403,
-  "title": "Paddy Power",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-11 10:45:05 UTC"
- },
- "uksslvpn.paddypower.com": {
-  "url": "https://uksslvpn.paddypower.com/",
-  "http_status": 403,
-  "title": "Paddy Power",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-11 10:45:05 UTC"
- },
- "ie1-pcmspp.paddypower.com": {
-  "url": "https://ie1-pcmspp.paddypower.com/",
-  "http_status": 403,
-  "title": "Paddy Power",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-11 10:45:05 UTC"
- },
- "sso.paddypower.com": {
-  "url": "https://sso.paddypower.com/",
-  "http_status": 403,
-  "title": "Paddy Power",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-11 10:45:05 UTC"
- },
- "mycards.qa.paddypower.com": {
-  "url": "http://mycards.qa.paddypower.com/",
-  "http_status": 403,
-  "title": "Paddy Power",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-11 10:45:05 UTC"
- },
- "test.b2b.paddypower.com": {
-  "url": "http://test.b2b.paddypower.com/",
-  "http_status": 403,
-  "title": "Paddy Power",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-11 10:45:05 UTC"
- },
- "myaccount.lb.paddypower.com": {
-  "url": "http://myaccount.lb.paddypower.com/",
-  "http_status": 403,
-  "title": "Paddy Power",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-11 10:45:05 UTC"
- },
- "b2b.paddypower.com": {
-  "url": "https://b2b.paddypower.com/",
-  "http_status": 403,
-  "title": "Paddy Power",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-11 10:45:05 UTC"
- },
- "apidc2.paddypower.com": {
-  "url": "https://apidc2.paddypower.com/",
-  "http_status": 403,
-  "title": "Paddy Power",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-11 10:45:05 UTC"
- },
- "auth.sso.paddypower.com": {
-  "url": "http://auth.sso.paddypower.com/",
-  "http_status": 403,
-  "title": "Paddy Power",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-11 10:45:05 UTC"
- },
- "news.dcc.paddypower.com": {
-  "url": "http://news.dcc.paddypower.com/",
-  "http_status": 403,
-  "title": "Paddy Power",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-11 10:45:05 UTC"
- },
- "pressoffice.paddypower.com": {
-  "url": "https://pressoffice.paddypower.com/",
-  "http_status": 403,
-  "title": "Paddy Power",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-11 10:45:05 UTC"
- },
- "pcmspp.lb.paddypower.com": {
-  "url": "http://pcmspp.lb.paddypower.com/",
-  "http_status": 403,
-  "title": "Paddy Power",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-11 10:45:05 UTC"
- },
- "vftest-qa.test.paddypower.com": {
-  "url": "http://vftest-qa.test.paddypower.com/",
-  "http_status": 403,
-  "title": "Paddy Power",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-11 10:45:05 UTC"
- },
- "hotshotjackpot-new-test.paddypower.com": {
-  "url": "https://hotshotjackpot-new-test.paddypower.com/",
-  "http_status": 403,
-  "title": "Paddy Power",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-11 10:45:05 UTC"
- },
- "sportsbook-api.paddypower.com": {
-  "url": "https://sportsbook-api.paddypower.com/",
-  "http_status": 403,
-  "title": "Paddy Power",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-11 10:45:05 UTC"
- },
- "test_renew.paddypower.com": {
-  "url": "http://test_renew.paddypower.com/",
-  "http_status": 403,
-  "title": "Paddy Power",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-11 10:45:05 UTC"
- },
- "content-qa11.test.paddypower.com": {
-  "url": "http://content-qa11.test.paddypower.com/",
-  "http_status": 403,
-  "title": "Paddy Power",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-11 10:45:05 UTC"
- },
- "contentadmin.inhouse.paddypower.com": {
-  "url": "http://contentadmin.inhouse.paddypower.com/",
-  "http_status": 403,
-  "title": "Paddy Power",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-11 10:45:05 UTC"
- },
- "identitysso.betfair.com": {
-  "url": "https://identitysso.betfair.com/",
-  "http_status": 403,
-  "title": "Betfair",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-11 10:46:23 UTC"
- },
- "api-au.betfair.com": {
-  "url": "https://api-au.betfair.com/",
-  "http_status": 403,
-  "title": "Betfair",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-11 10:46:23 UTC"
- },
- "apitbd.betfair.com": {
-  "url": "https://apitbd.betfair.com/",
-  "http_status": 403,
-  "title": "Betfair",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-11 10:46:23 UTC"
- },
- "myaccount.betfair.es": {
-  "url": "https://myaccount.betfair.es/",
-  "http_status": 403,
-  "title": "Betfair",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-11 10:46:23 UTC"
- },
- "apiems.betfair.ro": {
-  "url": "https://apiems.betfair.ro/",
-  "http_status": 403,
-  "title": "Betfair",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-11 10:46:23 UTC"
- },
- "soccer.abelson.partners.betfair.com": {
-  "url": "https://soccer.abelson.partners.betfair.com/",
-  "http_status": 403,
-  "title": "Betfair",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-11 10:46:23 UTC"
- },
- "apiems.betfair.com": {
-  "url": "https://apiems.betfair.com/",
-  "http_status": 403,
-  "title": "Betfair",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-11 10:46:23 UTC"
- },
- "identitysso.betfair.es": {
-  "url": "https://identitysso.betfair.es/",
-  "http_status": 403,
-  "title": "Betfair",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-11 10:46:23 UTC"
- },
- "vqa.betfair.ro": {
-  "url": "https://vqa.betfair.ro/",
-  "http_status": 403,
-  "title": "Betfair",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-11 10:46:23 UTC"
- },
- "historicdata.betfair.com": {
-  "url": "https://historicdata.betfair.com/",
-  "http_status": 403,
-  "title": "Betfair",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-11 10:46:23 UTC"
- },
- "partnerships.betfair.it": {
-  "url": "https://partnerships.betfair.it/",
-  "http_status": 403,
-  "title": "Betfair",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-11 10:46:23 UTC"
- },
- "account-messaging.betfair.ro": {
-  "url": "https://account-messaging.betfair.ro/",
-  "http_status": 403,
-  "title": "Betfair",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-11 10:46:23 UTC"
- },
- "identitysso.betfair.ro": {
-  "url": "https://identitysso.betfair.ro/",
-  "http_status": 403,
-  "title": "Betfair",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-11 10:46:23 UTC"
- },
- "api.betfair.es": {
-  "url": "https://api.betfair.es/",
-  "http_status": 403,
-  "title": "Betfair",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-11 10:46:23 UTC"
- },
- "partnerships.betfair.es": {
-  "url": "https://partnerships.betfair.es/",
-  "http_status": 403,
-  "title": "Betfair",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-11 10:46:23 UTC"
- },
- "api.betfair.it": {
-  "url": "https://api.betfair.it/",
-  "http_status": 403,
-  "title": "Betfair",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-11 10:46:23 UTC"
- },
- "api.betfair.com": {
-  "url": "https://api.betfair.com/",
-  "http_status": 403,
-  "title": "Attention Required! | Cloudflare",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-11 10:46:23 UTC"
- },
- "api.games.betfair.com": {
-  "url": "https://api.games.betfair.com/",
-  "http_status": 403,
-  "title": "Betfair",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-11 10:46:23 UTC"
- },
- "vqa.betfair.es": {
-  "url": "https://vqa.betfair.es/",
-  "http_status": 403,
-  "title": "Betfair",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-11 10:46:23 UTC"
- },
- "status.developer.betfair.com.qa.ppbdev.com": {
-  "url": "https://status.developer.betfair.com.qa.ppbdev.com/",
-  "http_status": 403,
-  "title": "Attention Required! | Cloudflare",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-11 10:46:23 UTC"
- },
- "mycards.betfair.bet.br.qa.ppbdev.com": {
-  "url": "https://mycards.betfair.bet.br.qa.ppbdev.com/",
-  "http_status": 403,
-  "title": "Attention Required! | Cloudflare",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-11 10:46:23 UTC"
- },
- "betfair.com.qa.ppbdev.com": {
-  "url": "https://www.betfair.com.qa.ppbdev.com/",
-  "http_status": 403,
-  "title": "Attention Required! | Cloudflare",
-  "redirect": "https://www.betfair.com.qa.ppbdev.com/",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-11 10:46:23 UTC"
- },
- "ie2-ssosbg.sbgcdn.com": {
-  "url": "https://ie2-ssosbg.sbgcdn.com/",
-  "http_status": 403,
-  "title": "Attention Required! | Cloudflare",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-11 10:46:23 UTC"
- },
- "mycards.betfair.es.qa.ppbdev.com": {
-  "url": "https://mycards.betfair.es.qa.ppbdev.com/",
-  "http_status": 403,
-  "title": "Attention Required! | Cloudflare",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-11 10:46:23 UTC"
- },
- "mycards.skybet.com.qa.ppbdev.com": {
-  "url": "https://mycards.skybet.com.qa.ppbdev.com/",
-  "http_status": 403,
-  "title": "Attention Required! | Cloudflare",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-11 10:46:23 UTC"
- },
- "betfair.bet.br.qa.ppbdev.com": {
-  "url": "http://betfair.bet.br.qa.ppbdev.com/",
-  "http_status": 403,
-  "title": "Attention Required! | Cloudflare",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-11 10:46:23 UTC"
- },
- "www.betfair.ro.qa.ppbdev.com": {
-  "url": "https://www.betfair.ro.qa.ppbdev.com/",
-  "http_status": 403,
-  "title": "Attention Required! | Cloudflare",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-11 10:46:23 UTC"
- },
- "gap.flutterb2b.com.nxt.ppbdev.com": {
-  "url": "https://gap.flutterb2b.com.nxt.ppbdev.com/",
-  "http_status": 403,
-  "title": "Attention Required! | Cloudflare",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-11 10:46:23 UTC"
- },
- "betfair.ro.qa.ppbdev.com": {
-  "url": "https://www.betfair.ro.qa.ppbdev.com/",
-  "http_status": 403,
-  "title": "Attention Required! | Cloudflare",
-  "redirect": "https://www.betfair.ro.qa.ppbdev.com/",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-11 10:46:23 UTC"
- },
- "mycards.skypoker.com.qa.ppbdev.com": {
-  "url": "https://mycards.skypoker.com.qa.ppbdev.com/",
-  "http_status": 403,
-  "title": "Attention Required! | Cloudflare",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-11 10:46:23 UTC"
- },
- "betfair.it.qa.ppbdev.com": {
-  "url": "https://www.betfair.it.qa.ppbdev.com/",
-  "http_status": 403,
-  "title": "Attention Required! | Cloudflare",
-  "redirect": "https://www.betfair.it.qa.ppbdev.com/",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-11 10:46:23 UTC"
- },
- "flint.flutteruki.com.qa.ppbdev.com": {
-  "url": "https://flint.flutteruki.com.qa.ppbdev.com/",
-  "http_status": 403,
-  "title": "Attention Required! | Cloudflare",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-11 10:46:23 UTC"
- },
- "mycards.skycasino.com.qa.ppbdev.com": {
-  "url": "https://mycards.skycasino.com.qa.ppbdev.com/",
-  "http_status": 403,
-  "title": "Attention Required! | Cloudflare",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-11 10:46:23 UTC"
- },
- "betfair.es.qa.ppbdev.com": {
-  "url": "https://www.betfair.es.qa.ppbdev.com/",
-  "http_status": 403,
-  "title": "Attention Required! | Cloudflare",
-  "redirect": "https://www.betfair.es.qa.ppbdev.com/",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-11 10:46:23 UTC"
- },
- "paddypower.com.qacms.ppbdev.com": {
-  "url": "https://paddypower.com.qacms.ppbdev.com/",
-  "http_status": 403,
-  "title": "Attention Required! | Cloudflare",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-11 10:46:23 UTC"
- },
- "paddypower.com.qa.ppbdev.com": {
-  "url": "https://www.paddypower.com.qa.ppbdev.com/",
-  "http_status": 403,
-  "title": "Attention Required! | Cloudflare",
-  "redirect": "https://www.paddypower.com.qa.ppbdev.com/",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-11 10:46:23 UTC"
- },
- "skybet.com.qa.ppbdev.com": {
-  "url": "https://www.skybet.com.qa.ppbdev.com/",
-  "http_status": 403,
-  "title": "Attention Required! | Cloudflare",
-  "redirect": "https://www.skybet.com.qa.ppbdev.com/",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-11 10:46:23 UTC"
- },
- "ie1-ssosbg.sbgcdn.com": {
-  "url": "https://ie1-ssosbg.sbgcdn.com/",
-  "http_status": 403,
-  "title": "Attention Required! | Cloudflare",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-11 10:46:23 UTC"
- },
- "livedata.betfair.com": {
-  "url": "https://livedata.betfair.com/",
-  "http_status": 403,
-  "title": "Betfair",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-11 10:46:23 UTC"
- },
- "myaccount.betfair.it": {
-  "url": "https://myaccount.betfair.it/",
-  "http_status": 403,
-  "title": "Betfair",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-11 10:46:23 UTC"
- },
- "identitysso.betfair.it": {
-  "url": "https://identitysso.betfair.it/",
-  "http_status": 403,
-  "title": "Betfair",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-11 10:46:23 UTC"
- },
- "partnerships.betfair.ro": {
-  "url": "https://partnerships.betfair.ro/",
-  "http_status": 403,
-  "title": "Betfair",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-11 10:46:23 UTC"
- },
- "tennis.abelson.partners.betfair.com": {
-  "url": "https://tennis.abelson.partners.betfair.com/",
-  "http_status": 403,
-  "title": "Betfair",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-11 10:46:23 UTC"
- },
- "predicts.betfair.com": {
-  "url": "https://predicts.betfair.com/",
-  "http_status": 403,
-  "title": "Betfair",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-11 10:46:23 UTC"
- },
- "accountservices.betfair.es": {
-  "url": "https://accountservices.betfair.es/",
-  "http_status": 403,
-  "title": "Betfair",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-11 10:46:23 UTC"
- },
- "apitbdn.betfair.es": {
-  "url": "https://apitbdn.betfair.es/",
-  "http_status": 403,
-  "title": "Betfair",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-11 10:46:23 UTC"
- },
- "accountservices.betfair.com": {
-  "url": "https://accountservices.betfair.com/",
-  "http_status": 403,
-  "title": "Betfair",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-11 10:46:23 UTC"
- },
- "docs.developer.betfair.com": {
-  "url": "https://docs.developer.betfair.com/",
-  "http_status": 403,
-  "title": "Betfair",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-11 10:46:23 UTC"
- },
- "developer.betfair.com": {
-  "url": "https://developer.betfair.com/",
-  "http_status": 403,
-  "title": "Betfair",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-11 10:46:23 UTC"
- },
- "apieds.betfair.ro": {
-  "url": "https://apieds.betfair.ro/",
-  "http_status": 403,
-  "title": "Betfair",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-11 10:46:23 UTC"
- },
- "apiems.betfair.it": {
-  "url": "https://apiems.betfair.it/",
-  "http_status": 403,
-  "title": "Betfair",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-11 10:46:23 UTC"
- },
- "vqa.betfair.it": {
-  "url": "https://vqa.betfair.it/",
-  "http_status": 403,
-  "title": "Betfair",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-11 10:46:23 UTC"
- },
- "accountservices.betfair.it": {
-  "url": "https://accountservices.betfair.it/",
-  "http_status": 403,
-  "title": "Betfair",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-11 10:46:23 UTC"
- },
- "account-messaging.betfair.it": {
-  "url": "https://account-messaging.betfair.it/",
-  "http_status": 403,
-  "title": "Betfair",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-11 10:46:23 UTC"
- },
- "developers.betfair.com": {
-  "url": "https://developers.betfair.com/",
-  "http_status": 403,
-  "title": "Betfair",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-11 10:46:23 UTC"
- },
- "status.developer.betfair.com": {
-  "url": "https://status.developer.betfair.com/",
-  "http_status": 403,
-  "title": "Betfair",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-11 10:46:23 UTC"
- },
- "forum.developer.betfair.com": {
-  "url": "https://forum.developer.betfair.com/",
-  "http_status": 403,
-  "title": "Betfair",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-11 10:46:23 UTC"
- },
- "apieds.betfair.it": {
-  "url": "https://apieds.betfair.it/",
-  "http_status": 403,
-  "title": "Betfair",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-11 10:46:23 UTC"
- },
- "apitbdn.betfair.ro": {
-  "url": "https://apitbdn.betfair.ro/",
-  "http_status": 403,
-  "title": "Betfair",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-11 11:15:59 UTC"
- },
- "apiega.betfair.com": {
-  "url": "https://apiega.betfair.com/",
-  "http_status": 403,
-  "title": "Betfair",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-11 11:15:59 UTC"
  },
  "metrocompetitions.com": {
   "url": "https://metrocompetitions.com/",
