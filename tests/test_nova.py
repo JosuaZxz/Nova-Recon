@@ -2251,6 +2251,74 @@ class TestNovaV22(unittest.TestCase):
                 hs_data = json.loads(hs_file.read_text(encoding="utf-8"))
                 self.assertEqual(hs_data["hosts"], ["https://admin.demo.org/ [200 | Ops Admin Portal]"])
 
+    def test_unauth_api_filters_vault_sys_health_and_generic_health_endpoints(self):
+        vault_health = json.dumps({
+            "initialized": True,
+            "sealed": False,
+            "standby": False,
+            "version": "1.20.0",
+            "cluster_name": "infra-vault-production",
+            "cluster_id": "94bfd3fa-a2dc-eb0d-21ab-5a1306563fb7",
+        })
+        generic_health = json.dumps({"status": "ok", "version": "2.4.1", "internal_ip": "10.0.1.5"})
+        real_healthcare_pii = json.dumps({
+            "patients": [{"id": 1, "email": "patient1@demo.org", "phone": "555-0199"}]
+        })
+
+        fp_vault, _ = ai_brief.deterministic_fp_check({
+            "type": "unauth-api",
+            "url": "https://secrets.demo.org/v1/sys/health",
+            "response_evidence": vault_health,
+        })
+        self.assertTrue(fp_vault)
+        fp_hz, _ = ai_brief.deterministic_fp_check({
+            "type": "unauth-api",
+            "url": "https://api.demo.org/api/healthz",
+            "response_evidence": generic_health,
+        })
+        self.assertTrue(fp_hz)
+        fp_real, _ = ai_brief.deterministic_fp_check({
+            "type": "unauth-api",
+            "url": "https://api.demo.org/api/v1/healthcare/patients",
+            "response_evidence": real_healthcare_pii,
+        })
+        self.assertFalse(fp_real)
+
+        policy = scope_guard.ProgramPolicy(program="demo", includes=["*.demo.org"])
+
+        def fake_http(url, **kwargs):
+            r = MagicMock()
+            r.headers = {"Content-Type": "application/json"}
+            if "nova-canary" in url:
+                r.status_code = 404
+                r._nova_body = b"Not Found"
+                return r, None
+            if url.endswith("/v1/sys/health"):
+                r.status_code = 200
+                r._nova_body = vault_health.encode()
+                return r, None
+            if url.endswith("/api/healthz"):
+                r.status_code = 200
+                r._nova_body = generic_health.encode()
+                return r, None
+            if url.endswith("/api/v1/healthcare/patients"):
+                r.status_code = 200
+                r._nova_body = real_healthcare_pii.encode()
+                return r, None
+            r.status_code = 404
+            r._nova_body = b""
+            return r, None
+
+        with (
+            patch.object(nova, "http_get", side_effect=fake_http),
+            patch.object(nova, "ai_classify_json_response", return_value=(True, "cluster metadata")),
+        ):
+            self.assertEqual(nova.verify_extracted_routes("https://secrets.demo.org/app.js", ["/v1/sys/health"], policy), [])
+            self.assertEqual(nova.verify_extracted_routes("https://api.demo.org/app.js", ["/api/healthz"], policy), [])
+            hits = nova.verify_extracted_routes("https://api.demo.org/app.js", ["/api/v1/healthcare/patients"], policy)
+            self.assertEqual(len(hits), 1)
+            self.assertEqual(hits[0]["type"], "unauth-api")
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -6,6 +6,7 @@ import base64
 import json
 import os
 import re
+from urllib.parse import urlparse
 import requests
 
 from js_intel import is_public_client_key
@@ -153,7 +154,28 @@ def deterministic_fp_check(finding: dict) -> tuple[bool, str]:
     if ftype == "unauth-api":
         if any(p in url_l for p in ("/authmethods", "/auth-methods", "/auth/providers", "/login-config", "/actions/users/session-info")):
             return True, "Pre-login authentication/CSRF provider discovery endpoint (intentional public UI config)"
+        url_path = (urlparse(finding.get("url") or "").path or "").rstrip("/").lower()
+        health_suffixes = (
+            "/sys/health",
+            "/sys/seal-status",
+            "/health",
+            "/healthz",
+            "/readyz",
+            "/livez",
+            "/healthcheck",
+            "/health-check",
+        )
+        if url_path.endswith(health_suffixes):
+            return True, "Standard unauthenticated health-check/status endpoint (intentional service metadata)"
         compact_res = re.sub(r"\s+", "", res_ev)
+        vault_secret_kw = ('"email":', '"password":', '"secret":', '"token":', '"private_key":', '"api_key":', '"access_token":')
+        if (
+            '"initialized":' in compact_res
+            and '"sealed":' in compact_res
+            and '"standby":' in compact_res
+            and not any(k in compact_res for k in vault_secret_kw)
+        ):
+            return True, "HashiCorp Vault public /sys/health status payload without credentials or secrets"
         if '"csrftokenvalue"' in compact_res or '"password":{"enabled":' in compact_res or ('"password":{"' in compact_res and '"oidc":{' in compact_res):
             return True, "Pre-login guest CSRF or auth method boolean config, not credential exposure"
         raw_res_ev = finding.get("response_evidence") or ""
@@ -558,7 +580,7 @@ def validate_and_draft_report(finding: dict) -> dict | None:
         "1. REJECT AS FALSE_POSITIVE if:\n"
         "   - The response is a generic HTML page, SPA catch-all, login redirect, or 403/401 WAF block.\n"
         "   - A secret/key is a public client-side placeholder, dummy/example key, sourcemap node_modules package/filesystem hash string resembling a token prefix, public X/Twitter web-client Bearer token (Bearer AAAAA... on twimg.com/x.com/twitter.com or for /1.1/guest/activate.json), or intentional frontend telemetry/analytics key (PostHog phc_, Raygun rg4js, Dreamdata writeKey, Amplitude apiKey/experimentKey, Segment, Mixpanel, Sentry DSN, GTM, third-party UI library artifact).\n"
-        "   - An unauth-api endpoint is merely pre-login UI discovery (such as /authmethods returning enabled providers like password: {enabled: true} or Craft CMS /actions/users/session-info guest CSRF tokens), a public/anonymous guest JWT (e.g. scope: [\"*-public\"], client_id: \"*.public\"), a public social user profile list lacking email/phone/tokens, or public config.\n"
+        "   - An unauth-api endpoint is merely pre-login UI discovery (such as /authmethods returning enabled providers like password: {enabled: true} or Craft CMS /actions/users/session-info guest CSRF tokens), standard unauthenticated health-check/status endpoints (e.g. HashiCorp Vault /v1/sys/health, /healthz, /readyz, version/cluster metadata without leaked secrets), a public/anonymous guest JWT (e.g. scope: [\"*-public\"], client_id: \"*.public\"), a public social user profile list lacking email/phone/tokens, or public config.\n"
         "   - A subdomain takeover points to a non-claimable CDN/ELB, private *.map.fastly.net enterprise map, Freshdesk load balancer, Azure asuid TXT-locked/regional-hash hostname, or apex domain without a claimable resource name, or an exposure is generic Go runtime /metrics without internal IPs or secrets.\n"
         "   - The finding is only informational/low-impact without meaningful Medium/High/Critical security impact (classify trivial/informational findings as 'low' or 'FALSE_POSITIVE').\n"
         "   - The finding has no plausible security impact or verifiable evidence.\n"

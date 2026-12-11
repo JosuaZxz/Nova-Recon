@@ -1701,6 +1701,22 @@ PUBLIC_PRELOGIN_PATHS = (
     "/remote_config",
     "/feature-flags",
     "/actions/users/session-info",
+    "/sys/health",
+    "/sys/seal-status",
+    "/healthz",
+    "/readyz",
+    "/livez",
+)
+_HEALTH_ENDPOINT_SUFFIXES = (
+    "/sys/health",
+    "/sys/seal-status",
+    "/health",
+    "/health-check",
+    "/healthcheck",
+    "/healthz",
+    "/readyz",
+    "/livez",
+    "/ping",
 )
 SENSITIVE_JSON_FIELD_NAMES = {
     "email", "phone", "phone_number", "ssn", "iban", "credit_card",
@@ -1774,6 +1790,8 @@ def verify_extracted_routes(
         parsed_target = urlparse(target_url)
         target_origin = f"{parsed_target.scheme}://{parsed_target.netloc}"
         target_path = parsed_target.path or "/"
+        if target_path.rstrip("/").lower().endswith(_HEALTH_ENDPOINT_SUFFIXES):
+            continue
 
         r, _ = http_get(target_url, extra_headers={"Accept": "application/json"}, max_bytes=30_000)
         if r is None or r.status_code != 200:
