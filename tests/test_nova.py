@@ -2319,6 +2319,113 @@ class TestNovaV22(unittest.TestCase):
             self.assertEqual(len(hits), 1)
             self.assertEqual(hits[0]["type"], "unauth-api")
 
+    def test_probe_alt_ports_batch_runs_concurrently_and_caps_three_ports(self):
+        policy = scope_guard.ProgramPolicy(program="demo", includes=["*.demo.org"])
+
+        class _DummyConn:
+            def __enter__(self):
+                return self
+
+            def __exit__(self, *exc):
+                return False
+
+        open_ports = {8080, 8443, 8000, 9090, 3000}
+
+        def fake_create_connection(addr, timeout=None):
+            host, port = addr
+            if host == "grafana.demo.org" and port in open_ports:
+                return _DummyConn()
+            raise OSError("closed")
+
+        with patch.object(nova.socket, "create_connection", side_effect=fake_create_connection):
+            out = nova.probe_alt_ports_batch(
+                ["grafana.demo.org", "empty.demo.org", "evil.outside.org", "grafana.demo.org"],
+                policy,
+            )
+
+        self.assertEqual(
+            out,
+            {
+                "grafana.demo.org": [
+                    "http://grafana.demo.org:8080",
+                    "https://grafana.demo.org:8443",
+                    "http://grafana.demo.org:8000",
+                ]
+            },
+        )
+
+    def test_diff_retroactively_audits_unaudited_hosts_and_marks_v42_audited(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            tdir, sdir, ddir, fdir = root / "targets", root / "state", root / "data", root / "findings"
+            tdir.mkdir()
+            sdir.mkdir()
+            ddir.mkdir()
+            fdir.mkdir()
+            (tdir / "demo.txt").write_text("*.demo.org\n", encoding="utf-8")
+            initial_hosts = {
+                "audited.demo.org": {
+                    "url": "https://audited.demo.org/",
+                    "http_status": 200,
+                    "title": "OK",
+                    "redirect": "",
+                    "scripts": [],
+                    "catchall": False,
+                    "interesting": True,
+                    "last_checked": "2026-01-01T00:00:00Z",
+                    "v42_audited": True,
+                },
+                "legacy-api.demo.org": {
+                    "url": "https://legacy-api.demo.org/",
+                    "http_status": 200,
+                    "title": "OK",
+                    "redirect": "",
+                    "scripts": [],
+                    "catchall": False,
+                    "interesting": True,
+                    "last_checked": "2026-01-02T00:00:00Z",
+                },
+            }
+            (sdir / "demo.hosts.json").write_text(json.dumps(initial_hosts), encoding="utf-8")
+
+            def fake_probe_host(host, policy, deadline=None):
+                return {
+                    "host": host,
+                    "url": f"https://{host}/",
+                    "http_status": 200,
+                    "title": "OK",
+                    "redirect": "",
+                    "scripts": [],
+                    "catchall": False,
+                    "body": "",
+                    "inline_state": "",
+                }
+
+            with (
+                patch.object(nova, "TARGETS_DIR", tdir),
+                patch.object(nova, "STATE_DIR", sdir),
+                patch.object(nova, "DATA_DIR", ddir),
+                patch.object(nova, "FINDINGS_DIR", fdir),
+                patch.object(nova, "probe_host", side_effect=fake_probe_host),
+                patch.object(nova, "check_exposures", return_value=[]) as m_exp,
+                patch.object(nova, "check_exposed_services", return_value=[]) as m_svc,
+                patch.object(nova, "check_openapi_routes", return_value=[]) as m_api,
+                patch.object(nova, "check_graphql", return_value=None) as m_gql,
+                patch.object(nova, "probe_alt_ports_batch", return_value={"legacy-api.demo.org": ["http://legacy-api.demo.org:9090"]}) as m_alt,
+            ):
+                nova.cmd_diff(argparse.Namespace(program="demo", budget=1))
+
+            self.assertEqual([c.args[0] for c in m_exp.call_args_list], ["https://legacy-api.demo.org", "http://legacy-api.demo.org:9090"])
+            self.assertEqual([c.args[0] for c in m_api.call_args_list], ["https://legacy-api.demo.org", "http://legacy-api.demo.org:9090"])
+            m_gql.assert_called_once_with("https://legacy-api.demo.org", program="demo")
+            self.assertEqual(len(m_svc.call_args_list), 2)
+            m_alt.assert_called_once()
+            self.assertEqual(m_alt.call_args.args[0], ["legacy-api.demo.org"])
+
+            saved_hosts = json.loads((sdir / "demo.hosts.json").read_text(encoding="utf-8"))
+            self.assertTrue(saved_hosts["legacy-api.demo.org"].get("v42_audited"))
+            self.assertTrue(saved_hosts["audited.demo.org"].get("v42_audited"))
+
 
 if __name__ == "__main__":
     unittest.main()

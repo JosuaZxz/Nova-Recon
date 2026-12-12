@@ -1,4 +1,4 @@
-name: NOVA v4.0 - High-Severity HackerOne 6-Shard Recon, Service Audit & Reporting Pipeline
+name: NOVA v4.2 - High-Severity HackerOne 6-Shard Recon, Service Audit & Reporting Pipeline
 
 on:
   schedule:
@@ -74,7 +74,7 @@ jobs:
             --programs "$INPUT_PROGRAMS" \
             --github-output "$GITHUB_OUTPUT"
           {
-            echo "### NOVA v4.0 run #${{ github.run_number }} (High-Severity HackerOne 6-Shard Matrix)"
+            echo "### NOVA v4.2 run #${{ github.run_number }} (High-Severity HackerOne 6-Shard Matrix)"
             echo "- Target per shard: **$PER_SHARD**"
           } >> "$GITHUB_STEP_SUMMARY"
 

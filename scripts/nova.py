@@ -123,7 +123,7 @@ DIFF_BUDGET = int(os.environ.get("NOVA_DIFF_BUDGET", "60"))
 JS_SWEEP_CAP = int(os.environ.get("NOVA_JS_SWEEP_CAP", "30"))
 PROBE_BUDGET = int(os.environ.get("NOVA_PROBE_BUDGET", "110"))
 VERIFY_BUDGET = int(os.environ.get("NOVA_VERIFY_BUDGET", "175"))
-MAX_TRACKED_HOSTS = int(os.environ.get("NOVA_MAX_TRACKED_HOSTS", "1200"))
+MAX_TRACKED_HOSTS = int(os.environ.get("NOVA_MAX_TRACKED_HOSTS", "2500"))
 SEED_CAP = int(os.environ.get("NOVA_SEED_CAP", "1000"))
 ALT_PORT_CAP = int(os.environ.get("NOVA_ALT_PORT_CAP", "25"))
 ALT_WEB_PORTS = (
@@ -922,7 +922,8 @@ def _merge_hosts_snapshot(
         if not res.get("url") or not res.get("http_status"):
             continue
         host = res["host"]
-        hosts_state[host] = {
+        prev = hosts_state.get(host)
+        entry = {
             "url": res["url"],
             "http_status": res["http_status"],
             "title": res.get("title") or "",
@@ -932,6 +933,9 @@ def _merge_hosts_snapshot(
             "interesting": is_interesting_host(host, policy),
             "last_checked": stamp,
         }
+        if isinstance(prev, dict) and prev.get("v42_audited"):
+            entry["v42_audited"] = True
+        hosts_state[host] = entry
 
 
 def cmd_probe(args) -> None:
@@ -1562,11 +1566,74 @@ def probe_alt_ports(host: str, policy: ProgramPolicy, deadline: float | None = N
         if len(open_urls) >= 3:
             break
         try:
-            with socket.create_connection((host, port), timeout=1.2):
+            with socket.create_connection((host, port), timeout=0.8):
                 open_urls.append(f"{scheme}://{host}:{port}")
         except Exception:
             continue
     return open_urls
+
+
+def probe_alt_ports_batch(
+    hosts: list[str],
+    policy: ProgramPolicy,
+    deadline: float | None = None,
+    max_workers: int = 24,
+) -> dict[str, list[str]]:
+    """Concurrently check high-value internal service ports across in-scope hosts (capped at 3 open ports per host)."""
+    valid_hosts: list[str] = []
+    seen_hosts: set[str] = set()
+    for h in hosts:
+        if not h or h in seen_hosts or not policy.in_scope(h):
+            continue
+        seen_hosts.add(h)
+        valid_hosts.append(h)
+    if not valid_hosts or (deadline and time.monotonic() > deadline):
+        return {}
+
+    port_rank = {port: idx for idx, (port, _) in enumerate(ALT_WEB_PORTS)}
+    found_by_host: dict[str, list[tuple[int, int, str]]] = {}
+
+    def _probe_one(host: str, port: int, scheme: str) -> tuple[str, int, str] | None:
+        if deadline and time.monotonic() > deadline:
+            return None
+        try:
+            with socket.create_connection((host, port), timeout=0.8):
+                return (host, port, scheme)
+        except Exception:
+            return None
+
+    workers = max(1, min(max_workers, len(valid_hosts) * len(ALT_WEB_PORTS)))
+    ex = concurrent.futures.ThreadPoolExecutor(max_workers=workers)
+    try:
+        futures = [
+            ex.submit(_probe_one, h, port, scheme)
+            for h in valid_hosts
+            for port, scheme in ALT_WEB_PORTS
+        ]
+        wait_timeout = max(1.0, deadline - time.monotonic()) if deadline else None
+        try:
+            for fut in concurrent.futures.as_completed(futures, timeout=wait_timeout):
+                try:
+                    hit = fut.result()
+                except Exception:
+                    hit = None
+                if not hit:
+                    continue
+                h, port, scheme = hit
+                found_by_host.setdefault(h, []).append((port_rank.get(port, 99), port, scheme))
+        except concurrent.futures.TimeoutError:
+            pass
+    finally:
+        ex.shutdown(wait=False, cancel_futures=True)
+
+    results: dict[str, list[str]] = {}
+    for h in valid_hosts:
+        hits = found_by_host.get(h)
+        if not hits:
+            continue
+        hits.sort(key=lambda item: item[0])
+        results[h] = [f"{scheme}://{h}:{port}" for _, port, scheme in hits[:3]]
+    return results
 
 
 def check_exposed_services(
@@ -2373,9 +2440,10 @@ def cmd_verify(args) -> None:
 
     LIMITER.reset_hosts()
     verify_start = time.monotonic()
-    host_stage_deadline = verify_start + min(65.0, VERIFY_BUDGET * 0.4)
+    host_stage_deadline = verify_start + min(75.0, VERIFY_BUDGET * 0.45)
     verify_deadline = verify_start + VERIFY_BUDGET
     findings: list[dict] = []
+    verified_hosts: set[str] = set()
     js_targets: list[tuple[str, bool]] = []
     ai_host_candidates: list[dict] = []
     host_urls: dict[str, str] = {}
@@ -2410,7 +2478,7 @@ def cmd_verify(args) -> None:
         prioritized_probes.append((rank, res))
 
     prioritized_probes.sort(key=lambda kv: kv[0])
-    probe_results_capped = [res for _, res in prioritized_probes[:80]]
+    probe_results_capped = [res for _, res in prioritized_probes[:200]]
 
     def _verify_single_host(res: dict):
         host = res.get("host", "")
@@ -2463,10 +2531,11 @@ def cmd_verify(args) -> None:
             if f:
                 local_findings.append(f)
             local_findings.extend(check_openapi_routes(base, policy))
+        verified_hosts.add(host)
         return local_findings
 
     if probe_results_capped:
-        ex = concurrent.futures.ThreadPoolExecutor(max_workers=max(1, min(MAX_CONC, 10)))
+        ex = concurrent.futures.ThreadPoolExecutor(max_workers=max(1, min(MAX_CONC, 16)))
         try:
             futs = [ex.submit(_verify_single_host, res) for res in probe_results_capped]
             rem_host_wait = max(2.0, host_stage_deadline - time.monotonic())
@@ -2496,10 +2565,11 @@ def cmd_verify(args) -> None:
             elif is_interesting_host(ah, policy):
                 alt_interesting.append(ah)
         alt_hosts = (alt_interesting + alt_nohttp)[:ALT_PORT_CAP]
+        alt_port_map = probe_alt_ports_batch(alt_hosts, policy, deadline=host_stage_deadline)
         for ah in alt_hosts:
             if time.monotonic() > host_stage_deadline:
                 break
-            for alt_url in probe_alt_ports(ah, policy, host_stage_deadline):
+            for alt_url in alt_port_map.get(ah, []):
                 if time.monotonic() > host_stage_deadline:
                     break
                 alt_port = urlparse(alt_url).port
@@ -2520,6 +2590,11 @@ def cmd_verify(args) -> None:
     # Recover any scripts recorded in hosts.json that were skipped by earlier per-host caps.
     js_state = load_js_state(STATE_DIR, program)
     hosts_snapshot = load_hosts_state(program)
+    hosts_snapshot_dirty = False
+    for vh in verified_hosts:
+        if vh in hosts_snapshot and isinstance(hosts_snapshot[vh], dict) and not hosts_snapshot[vh].get("v42_audited"):
+            hosts_snapshot[vh]["v42_audited"] = True
+            hosts_snapshot_dirty = True
     for h_name, h_info in hosts_snapshot.items():
         if h_name.startswith("_") or not isinstance(h_info, dict):
             continue
@@ -2532,11 +2607,13 @@ def cmd_verify(args) -> None:
     if hosts_snapshot.get("_last_wayback_date") != today and time.monotonic() <= verify_deadline - 15:
         wb_js, wb_apis = fetch_wayback_high_signal_urls(_query_root_roots(policy), policy)
         hosts_snapshot["_last_wayback_date"] = today
-        save_hosts_state(program, hosts_snapshot)
+        hosts_snapshot_dirty = True
         for ju in wb_js:
             js_targets.append((ju, True))
         if wb_apis and time.monotonic() <= verify_deadline:
             findings.extend(verify_extracted_routes(wb_apis[0], wb_apis, policy))
+    if hosts_snapshot_dirty:
+        save_hosts_state(program, hosts_snapshot)
 
     js_discovered_subs: set[str] = set()
     js_state_dirty = False
@@ -2606,14 +2683,16 @@ def cmd_verify(args) -> None:
         }
     known_all = sorted(load_state(program))
     if known_all:
-        day_idx = datetime.now(timezone.utc).timetuple().tm_yday
-        rot_offset = (day_idx * 150) % len(known_all)
-        rot_slice = (known_all + known_all)[rot_offset : rot_offset + min(150, len(known_all))]
+        slot_idx = int(time.time() // 3600)
+        rot_size = int(os.environ.get("NOVA_TAKEOVER_ROT_SIZE", "600"))
+        step = min(rot_size, len(known_all))
+        rot_offset = (slot_idx * step) % len(known_all)
+        rot_slice = (known_all + known_all)[rot_offset : rot_offset + step]
         takeover_pool.update(h for h in rot_slice if policy.in_scope(h))
     cap = int(os.environ.get("NOVA_TAKEOVER_CAP", "2000"))
     sweep = prioritize_hosts(takeover_pool, policy=policy)[:cap] if takeover_pool else []
     print(f"[*] {program}: takeover check (dual-DoH claimable) pada {len(sweep)} host...")
-    with concurrent.futures.ThreadPoolExecutor(max_workers=24) as ex:
+    with concurrent.futures.ThreadPoolExecutor(max_workers=32) as ex:
         for f in ex.map(lambda h: check_takeover(h, policy), sweep):
             if f:
                 findings.append(f)
@@ -2694,6 +2773,7 @@ def cmd_diff(args) -> None:
     ]
     candidates.sort(
         key=lambda item: (
+            0 if not item[1].get("v42_audited") else 1,
             0 if item[1].get("interesting") else 1,
             0 if item[1].get("http_status") in (200, 401, 403) else 2,
             item[1].get("last_checked", ""),
@@ -2728,6 +2808,8 @@ def cmd_diff(args) -> None:
     js_targets: list[tuple[str, bool]] = []
     stamp = now_utc()
     svc_checks_done = 0
+    retro_audited = 0
+    retro_alt_hosts: list[str] = []
 
     WAF_PREV_TITLES = (
         "vercel security checkpoint",
@@ -2767,7 +2849,28 @@ def cmd_diff(args) -> None:
                     findings.extend(scan_js_secrets(inline_state, res["url"], verify_live=True))
                     findings.extend(verify_cloud_assets(res["url"], inline_state, program=program, policy=policy))
 
+            audited_now = bool(prev.get("v42_audited"))
             if (
+                not genuine_transition
+                and not audited_now
+                and status in (200, 401, 403)
+                and not is_catchall
+                and retro_audited < 15
+                and time.monotonic() <= diff_deadline - 20.0
+            ):
+                retro_audited += 1
+                audited_now = True
+                findings.extend(check_exposures(base, False))
+                findings.extend(
+                    check_exposed_services(base, host, res.get("title") or "", html_body, False, interesting)
+                )
+                findings.extend(check_openapi_routes(base, policy))
+                gql_f = check_graphql(base, program=program)
+                if gql_f:
+                    findings.append(gql_f)
+                if interesting:
+                    retro_alt_hosts.append(host)
+            elif (
                 (genuine_transition or (interesting and status in (200, 301, 302, 307, 308, 401, 403, 404)))
                 and not is_catchall
                 and svc_checks_done < 20
@@ -2778,7 +2881,7 @@ def cmd_diff(args) -> None:
                     check_exposed_services(base, host, res.get("title") or "", html_body, False, interesting)
                 )
 
-            hosts_state[host] = {
+            entry = {
                 "url": res["url"],
                 "http_status": status,
                 "title": res.get("title") or "",
@@ -2788,10 +2891,25 @@ def cmd_diff(args) -> None:
                 "interesting": interesting,
                 "last_checked": stamp,
             }
+            if audited_now:
+                entry["v42_audited"] = True
+            hosts_state[host] = entry
             for js_url in res.get("scripts", []):
                 js_targets.append((js_url, interesting))
         elif host in hosts_state:
             hosts_state[host]["last_checked"] = stamp
+
+    if retro_alt_hosts and time.monotonic() <= diff_deadline - 15.0:
+        retro_alt_map = probe_alt_ports_batch(retro_alt_hosts, policy, deadline=diff_deadline - 15.0)
+        for ah in retro_alt_hosts:
+            for alt_url in retro_alt_map.get(ah, []):
+                if time.monotonic() > diff_deadline - 10.0:
+                    break
+                alt_port = urlparse(alt_url).port
+                alt_hint = _ALT_PORT_SERVICE_HINTS.get(alt_port, "internal metrics")
+                findings.extend(check_exposed_services(alt_url, ah, "", alt_hint, False, True))
+                findings.extend(check_exposures(alt_url, False))
+                findings.extend(check_openapi_routes(alt_url, policy))
 
     if js_targets and time.monotonic() <= diff_deadline:
         js_state = load_js_state(STATE_DIR, program)
@@ -2866,7 +2984,7 @@ def build_hot_surface_digest(date: str | None = None) -> str:
     if not rows:
         return ""
     header = [
-        f"NOVA v4.1 LIVE HOT-SURFACE DIGEST ({day})",
+        f"NOVA v4.2 LIVE HOT-SURFACE DIGEST ({day})",
         "=" * 44,
         "Aset live & route JS baru terdeteksi hari ini (untuk cek manual cepat HTTP/auth/IDOR):",
         "",
@@ -2900,7 +3018,7 @@ def build_briefing(date: str | None = None, include_ai: bool = True) -> str:
     """Build daily Markdown briefing of AI-validated findings."""
     findings = collect_findings(date)
     lines = [
-        f"NOVA v4.1 VALIDATED BRIEFING - {date or today_str()}",
+        f"NOVA v4.2 VALIDATED BRIEFING - {date or today_str()}",
         "=" * 48,
     ]
     if not findings:
