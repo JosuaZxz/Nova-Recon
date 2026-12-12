@@ -2599,13 +2599,112 @@ class TestNovaV22(unittest.TestCase):
                 nova._record_hot_surface("mid_admin", new_hosts=["admin-api.mid.org"], new_routes=["/api/v1/users/{id}"])
                 digest = nova.build_hot_surface_digest(day)
 
-            self.assertIn("NOVA v4.3 LIVE HOT-SURFACE DIGEST", digest)
+            self.assertIn("NOVA v4.4 LIVE HOT-SURFACE DIGEST", digest)
             self.assertIn("NEW-SCOPE: *.zeta.io", digest)
             rows = [ln for ln in digest.splitlines() if ln.startswith("- ")]
             self.assertEqual(len(rows), 3)
             self.assertTrue(rows[0].startswith("- zeta_new ->"))
             self.assertTrue(rows[1].startswith("- mid_admin ->"))
             self.assertTrue(rows[2].startswith("- aaa_generic ->"))
+
+    def test_github_pages_takeover_filters_domain_verification_lock_and_private_pages_tls(self):
+        policy = scope_guard.ProgramPolicy(program="playtika", includes=["*.playticorp.com"])
+
+        def fake_dns(host, resolver_url=""):
+            if host == "it-services.playticorp.com":
+                return ["playtika-sandbox.github.io"], ["185.199.108.153"]
+            return [], ["185.199.108.153"]
+
+        def fake_http(url, **kwargs):
+            r = MagicMock()
+            r.status_code = 404
+            r.headers = {"Server": "GitHub.com"}
+            r._nova_body = b"<title>Site not found</title>There isn't a GitHub Pages site here."
+            return r, None
+
+        def fake_txt_locked(name, rtype, endpoint):
+            if rtype == "TXT" and name == "_github-pages-challenge-playtika-sandbox.playticorp.com":
+                return ["f6953f1db02c5b4a1351bb9d8eaae0"], 0
+            return [], 3
+
+        # Case A: Domain verification TXT lock blocks takeover -> None
+        with (
+            patch.object(nova, "dns_lookup", side_effect=fake_dns),
+            patch.object(nova, "http_get", side_effect=fake_http),
+            patch.object(nova, "dns_lookup_record", side_effect=fake_txt_locked),
+            patch.object(nova, "_has_active_host_tls_cert", return_value=False),
+        ):
+            self.assertIsNone(nova.check_takeover("it-services.playticorp.com", policy))
+
+        # Case B: No TXT lock, but active TLS cert matching host (Enterprise Private Pages) -> None
+        with (
+            patch.object(nova, "dns_lookup", side_effect=fake_dns),
+            patch.object(nova, "http_get", side_effect=fake_http),
+            patch.object(nova, "dns_lookup_record", return_value=([], 3)),
+            patch.object(nova, "_has_active_host_tls_cert", return_value=True),
+        ):
+            self.assertIsNone(nova.check_takeover("it-services.playticorp.com", policy))
+
+        # Case C: No TXT lock AND no active host-matching TLS cert -> valid high takeover
+        with (
+            patch.object(nova, "dns_lookup", side_effect=fake_dns),
+            patch.object(nova, "http_get", side_effect=fake_http),
+            patch.object(nova, "dns_lookup_record", return_value=([], 3)),
+            patch.object(nova, "_has_active_host_tls_cert", return_value=False),
+        ):
+            hit = nova.check_takeover("it-services.playticorp.com", policy)
+            self.assertIsNotNone(hit)
+            self.assertEqual(hit["type"], "takeover")
+            self.assertEqual(hit["severity_hint"], "high")
+
+    def test_takeover_body_signatures_enforce_provider_binding_and_vercel_txt_lock(self):
+        policy = scope_guard.ProgramPolicy(program="demo", includes=["*.demo.org"])
+
+        def fake_dns_shopify(host, resolver_url=""):
+            if host == "shop.demo.org":
+                return ["mystore.myshopify.com"], ["23.227.38.65"]
+            return [], ["23.227.38.65"]
+
+        def fake_http_generic_404(url, **kwargs):
+            r = MagicMock()
+            r.status_code = 404
+            r.headers = {"Server": "cloudflare"}
+            r._nova_body = b"project not found - Repository not found"
+            return r, None
+
+        # Case A: Shopify CNAME with GitLab/Surge signature body must NOT cross-match
+        with (
+            patch.object(nova, "dns_lookup", side_effect=fake_dns_shopify),
+            patch.object(nova, "http_get", side_effect=fake_http_generic_404),
+            patch.object(nova, "_has_active_host_tls_cert", return_value=False),
+        ):
+            self.assertIsNone(nova.check_takeover("shop.demo.org", policy))
+
+        def fake_dns_vercel(host, resolver_url=""):
+            if host == "app.demo.org":
+                return ["old-preview.vercel.app"], ["76.76.21.21"]
+            return [], ["76.76.21.21"]
+
+        def fake_http_vercel(url, **kwargs):
+            r = MagicMock()
+            r.status_code = 404
+            r.headers = {"Server": "Vercel"}
+            r._nova_body = b"404: NOT_FOUND Code: DEPLOYMENT_NOT_FOUND"
+            return r, None
+
+        def fake_vercel_txt(name, rtype, endpoint):
+            if rtype == "TXT" and name == "_vercel.demo.org":
+                return ["vc-domain-verify=app.demo.org,abc123"], 0
+            return [], 3
+
+        # Case B: Vercel CNAME locked via _vercel.demo.org TXT -> None
+        with (
+            patch.object(nova, "dns_lookup", side_effect=fake_dns_vercel),
+            patch.object(nova, "http_get", side_effect=fake_http_vercel),
+            patch.object(nova, "dns_lookup_record", side_effect=fake_vercel_txt),
+            patch.object(nova, "_has_active_host_tls_cert", return_value=False),
+        ):
+            self.assertIsNone(nova.check_takeover("app.demo.org", policy))
 
 
 if __name__ == "__main__":

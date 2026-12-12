@@ -1136,27 +1136,27 @@ SERVICE_APEXES = (
     "web.app", "firebaseapp.com", "surge.sh", "readthedocs.io", "myshopify.com",
 )
 TAKEOVER_BODY_SIGS = [
-    ("NoSuchBucket", "high"),
-    ("There isn't a GitHub Pages site here", "high"),
-    ("fastly error: unknown domain", "high"),
-    ("The specified bucket does not exist", "high"),
-    ("No such app", "high"),
-    ("DEPLOYMENT_NOT_FOUND", "high"),
-    ("Not Found - Request ID:", "high"),
-    ("Sorry, this shop is currently unavailable", "high"),
-    ("project not found", "high"),
-    ("The thing you were looking for is no longer here", "high"),
-    ("Project doesnt exist... yet!", "high"),
-    ("404 error unknown site!", "high"),
-    ("404 error unknown site", "high"),
-    ("the requested content does not exist", "high"),
-    ("unknown to read the docs", "high"),
-    ("this help center no longer exists", "high"),
-    ("help center closed", "high"),
-    ("there is no app configured at that hostname", "high"),
-    ("Do you want to register", "medium"),
-    ("Repository not found", "medium"),
-    ("no longer available", "medium"),
+    ("NoSuchBucket", "high", ("amazonaws.com", "s3-website", "s3-accelerate")),
+    ("The specified bucket does not exist", "high", ("amazonaws.com", "s3-website", "s3-accelerate", "storage.googleapis.com")),
+    ("There isn't a GitHub Pages site here", "high", ("github.io",)),
+    ("fastly error: unknown domain", "high", ("fastly.net",)),
+    ("No such app", "high", ("herokuapp.com", "herokussl.com")),
+    ("there is no app configured at that hostname", "high", ("herokuapp.com", "herokussl.com")),
+    ("DEPLOYMENT_NOT_FOUND", "high", ("vercel.app", "vercel-dns.com")),
+    ("Not Found - Request ID:", "high", ("netlify.app", "netlify.com")),
+    ("Sorry, this shop is currently unavailable", "high", ("myshopify.com",)),
+    ("project not found", "high", ("surge.sh", "gitlab.io", "bitbucket.io", "readthedocs.io", "readme.io", "pages.dev")),
+    ("The thing you were looking for is no longer here", "high", ("ghost.io", "webflow.io", "pantheonsite.io", "pantheon.io")),
+    ("Project doesnt exist... yet!", "high", ("readme.io",)),
+    ("404 error unknown site!", "high", ("pantheonsite.io", "pantheon.io")),
+    ("404 error unknown site", "high", ("pantheonsite.io", "pantheon.io")),
+    ("the requested content does not exist", "high", ("web.core.windows.net", "blob.core.windows.net", "azurewebsites.net")),
+    ("The specified resource does not exist", "high", ("blob.core.windows.net", "web.core.windows.net")),
+    ("unknown to read the docs", "high", ("readthedocs.io",)),
+    ("this help center no longer exists", "high", ("zendesk.com", "helpscout.net", "helpjuice.com", "freshdesk.com")),
+    ("help center closed", "high", ("zendesk.com", "helpscout.net", "helpjuice.com", "freshdesk.com")),
+    ("Do you want to register", "medium", ("wordpress.com", "tumblr.com", "cargo.site", "unbouncepages.com")),
+    ("Repository not found", "medium", ("bitbucket.io", "gitlab.io")),
 ]
 
 
@@ -1201,12 +1201,65 @@ def check_ns_takeover(host: str, policy: ProgramPolicy) -> dict | None:
 
 AZURE_REGIONAL_HASH_RE = re.compile(r"-[a-z0-9]{12,}\.[a-z0-9\-]+-\d+\.azurewebsites\.net$", re.IGNORECASE)
 FRESHDESK_LB_RE = re.compile(r"fd[a-z0-9]+-lb\d+\.freshdesk\.com$", re.IGNORECASE)
+_AZURE_LOCK_SUFFIXES = (
+    ".azurewebsites.net",
+    ".cloudapp.azure.com",
+    ".blob.core.windows.net",
+    ".web.core.windows.net",
+    ".trafficmanager.net",
+)
+_ACTIVE_TLS_LOCK_PROVIDERS = (
+    "fastly.net",
+    "github.io",
+    "gitlab.io",
+    "vercel.app",
+    "netlify.app",
+    "pages.dev",
+    "herokuapp.com",
+    "herokussl.com",
+)
+
+
+def _domain_ancestors(host: str) -> list[str]:
+    """Return host and ancestor domains down to the 2-label apex (capped at 4 levels)."""
+    parts = [p for p in host.lower().strip(".").split(".") if p]
+    if len(parts) < 2:
+        return []
+    return [".".join(parts[i:]) for i in range(len(parts) - 1)][:4]
 
 
 def _has_azure_asuid_lock(host: str) -> bool:
     """Return True if an Azure asuid.<host> TXT verification record blocks cross-tenant takeover."""
     vals, st = dns_lookup_record(f"asuid.{host}", "TXT", DOH_ENDPOINTS[0][1])
     return st == 0 and bool(vals)
+
+
+def _has_github_pages_lock(host: str, cname: str) -> bool:
+    """Return True if a GitHub Pages domain-verification TXT lock blocks external custom-domain claims."""
+    owner = cname.lower().rstrip(".").removesuffix(".github.io").split(".")[-1]
+    if not owner:
+        return False
+    owners = [owner]
+    if "-" in owner:
+        prefix = owner.split("-", 1)[0]
+        if prefix and prefix not in owners:
+            owners.append(prefix)
+    for dom in _domain_ancestors(host):
+        for own in owners:
+            for pfx in ("_github-pages-challenge-", "_github-challenge-"):
+                vals, st = dns_lookup_record(f"{pfx}{own}.{dom}", "TXT", DOH_ENDPOINTS[0][1])
+                if st == 0 and vals:
+                    return True
+    return False
+
+
+def _has_vercel_txt_lock(host: str) -> bool:
+    """Return True if a _vercel.<domain> TXT verification record blocks external domain claims."""
+    for dom in _domain_ancestors(host):
+        vals, st = dns_lookup_record(f"_vercel.{dom}", "TXT", DOH_ENDPOINTS[0][1])
+        if st == 0 and vals:
+            return True
+    return False
 
 
 def _has_active_host_tls_cert(host: str, timeout: float = 5.0) -> bool:
@@ -1255,10 +1308,11 @@ def check_takeover(host: str, policy: ProgramPolicy) -> dict | None:
             return check_ns_takeover(host, policy)
         return None
     cname = cns_cf[-1]
-    if cname.endswith(".map.fastly.net") or AZURE_REGIONAL_HASH_RE.search(cname) or FRESHDESK_LB_RE.search(cname):
+    cname_l = cname.lower().strip(".")
+    if cname_l.endswith(".map.fastly.net") or AZURE_REGIONAL_HASH_RE.search(cname_l) or FRESHDESK_LB_RE.search(cname_l):
         return None
-    claimable = any(cname.endswith(sfx) or sfx in cname for sfx in HIGH_CLAIMABLE_SUFFIXES)
-    if not claimable or cname in SERVICE_APEXES:
+    claimable = any(cname_l.endswith(sfx) or sfx in cname_l for sfx in HIGH_CLAIMABLE_SUFFIXES)
+    if not claimable or cname_l in SERVICE_APEXES:
         return None
 
     _, ips_cf = dns_lookup(cname, DOH_ENDPOINTS[0][1])
@@ -1267,11 +1321,11 @@ def check_takeover(host: str, policy: ProgramPolicy) -> dict | None:
         cns_gg, _ = dns_lookup(host, DOH_ENDPOINTS[1][1])
         _, ips_gg = dns_lookup(cname, DOH_ENDPOINTS[1][1])
         if not ips_gg and (not cns_gg or cns_gg[-1] == cname):
-            if cname.endswith(".freshdesk.com"):
+            if cname_l.endswith(".freshdesk.com"):
                 _, fd_st = dns_lookup_record(cname, "A", DOH_ENDPOINTS[0][1])
                 if fd_st == 0:
                     return None
-            if cname.endswith(".azurewebsites.net") and _has_azure_asuid_lock(host):
+            if any(cname_l.endswith(s) for s in _AZURE_LOCK_SUFFIXES) and _has_azure_asuid_lock(host):
                 return None
             return {
                 "type": "takeover",
@@ -1292,9 +1346,18 @@ def check_takeover(host: str, policy: ProgramPolicy) -> dict | None:
     r, _ = http_get(f"https://{host}/")
     if r is not None and r.status_code in (400, 403, 404, 410, 500, 502):
         body = getattr(r, "_nova_body", b"")[:4000].decode("utf-8", "ignore")
-        for sig, sev in TAKEOVER_BODY_SIGS:
-            if sig.lower() in body.lower():
-                if "fastly" in cname.lower() and sig.lower().startswith("fastly error:") and _has_active_host_tls_cert(host):
+        body_l = body.lower()
+        for sig, sev, req_suffixes in TAKEOVER_BODY_SIGS:
+            if not any(s in cname_l for s in req_suffixes):
+                continue
+            if sig.lower() in body_l:
+                if cname_l.endswith(".github.io") and _has_github_pages_lock(host, cname_l):
+                    return None
+                if ("vercel.app" in cname_l or "vercel-dns.com" in cname_l) and _has_vercel_txt_lock(host):
+                    return None
+                if any(cname_l.endswith(s) for s in _AZURE_LOCK_SUFFIXES) and _has_azure_asuid_lock(host):
+                    return None
+                if any(p in cname_l for p in _ACTIVE_TLS_LOCK_PROVIDERS) and _has_active_host_tls_cert(host):
                     return None
                 return {
                     "type": "takeover",
@@ -3048,7 +3111,7 @@ def build_hot_surface_digest(date: str | None = None) -> str:
     if not rows:
         return ""
     header = [
-        f"NOVA v4.3 LIVE HOT-SURFACE DIGEST ({day})",
+        f"NOVA v4.4 LIVE HOT-SURFACE DIGEST ({day})",
         "=" * 44,
         "Scope baru & aset/route JS prioritas hari ini (diurutkan berdasarkan sinyal tertinggi):",
         "",
@@ -3082,7 +3145,7 @@ def build_briefing(date: str | None = None, include_ai: bool = True) -> str:
     """Build daily Markdown briefing of AI-validated findings."""
     findings = collect_findings(date)
     lines = [
-        f"NOVA v4.3 VALIDATED BRIEFING - {date or today_str()}",
+        f"NOVA v4.4 VALIDATED BRIEFING - {date or today_str()}",
         "=" * 48,
     ]
     if not findings:
