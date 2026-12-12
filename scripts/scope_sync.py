@@ -4,9 +4,11 @@
 from __future__ import annotations
 
 import argparse
+from datetime import datetime, timezone
 import json
 from pathlib import Path
 import re
+import time
 from urllib.parse import urlparse
 
 import requests
@@ -148,6 +150,59 @@ OVERSATURATED_HANDLES = {
 
 SLUG_CLEAN_RE = re.compile(r"[^a-z0-9_-]+")
 HOST_TOKEN_RE = re.compile(r"(\*\.[a-z0-9][a-z0-9.-]+\.[a-z]{2,63}|[a-z0-9][a-z0-9.-]+\.[a-z]{2,63})", re.IGNORECASE)
+NEW_SCOPES_TTL_SECONDS = 48 * 3600
+
+
+def _read_scope_entries(path: Path) -> set[str]:
+    """Read non-exclusion asset lines from an existing target scope file."""
+    entries: set[str] = set()
+    for line in path.read_text(encoding="utf-8", errors="ignore").splitlines():
+        ln = line.strip()
+        if not ln or ln.startswith("#") or ln.startswith("!"):
+            continue
+        entries.add(ln)
+    return entries
+
+
+def _update_new_scopes_manifest(
+    targets_dir: Path,
+    newly_added: dict[str, list[str]],
+    now_ts: float | None = None,
+) -> dict:
+    """Persist a 48h TTL manifest of newly added programs or wildcard/exact assets."""
+    now = float(now_ts if now_ts is not None else time.time())
+    manifest_path = targets_dir / "_new_scopes.json"
+    programs: dict[str, dict] = {}
+    if manifest_path.exists():
+        try:
+            loaded = json.loads(manifest_path.read_text(encoding="utf-8"))
+            if isinstance(loaded, dict) and isinstance(loaded.get("programs"), dict):
+                for slug, entry in loaded["programs"].items():
+                    if not isinstance(entry, dict):
+                        continue
+                    added_at = float(entry.get("added_at") or 0)
+                    if (now - added_at) <= NEW_SCOPES_TTL_SECONDS and entry.get("assets"):
+                        programs[slug] = entry
+        except Exception:
+            programs = {}
+
+    day = datetime.fromtimestamp(now, timezone.utc).strftime("%Y-%m-%d")
+    for slug, assets in newly_added.items():
+        clean_assets = sorted({str(a).strip() for a in assets if str(a).strip()})
+        if not clean_assets:
+            continue
+        prev_assets = list((programs.get(slug) or {}).get("assets") or [])
+        merged = sorted(set(prev_assets) | set(clean_assets))[:25]
+        programs[slug] = {
+            "added_at": int(now),
+            "date": day,
+            "assets": merged,
+        }
+
+    manifest = {"updated_at": int(now), "programs": programs}
+    if programs or manifest_path.exists():
+        manifest_path.write_text(json.dumps(manifest, ensure_ascii=False, indent=1), encoding="utf-8")
+    return manifest
 
 
 def _slugify(raw: str) -> str:
@@ -462,10 +517,19 @@ def sync_paid_scopes(
             ]
         return []
 
+    had_existing_targets = any(
+        p.stem != "test_target" and not p.stem.startswith("_") for p in targets_dir.glob("*.txt")
+    )
+    newly_added: dict[str, list[str]] = {}
     written_slugs: list[str] = []
     for c in selected:
         slug = c["slug"]
         target_path = targets_dir / f"{slug}.txt"
+        prev_entries = _read_scope_entries(target_path) if target_path.exists() else set()
+        if had_existing_targets:
+            added_assets = sorted(set(c["wildcards"]) - prev_entries)
+            if added_assets:
+                newly_added[slug] = added_assets
         lines = [
             f"# Auto-synced paid bounty scope ({c['platform']}): {c['url']}",
             *c["wildcards"],
@@ -474,6 +538,8 @@ def sync_paid_scopes(
         target_path.write_text("\n".join(lines) + "\n", encoding="utf-8")
         audit_target_file(target_path)
         written_slugs.append(slug)
+
+    _update_new_scopes_manifest(targets_dir, newly_added)
 
     focus_list: list[str] = []
     for p in preserve_focus or []:
@@ -490,7 +556,7 @@ def sync_paid_scopes(
             focus_list.append(slug)
 
     focus_lines = [
-        "# Active Paid HackerOne Bug Bounty Focus List (NOVA v4.0)",
+        "# Active Paid HackerOne Bug Bounty Focus List (NOVA v4.3)",
         "# Filtered strictly for HackerOne offers_bounties=true scopes and official !exclude rules.",
         "",
         *focus_list[:limit],

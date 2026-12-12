@@ -1,4 +1,4 @@
-name: NOVA v4.2 - High-Severity HackerOne 6-Shard Recon, Service Audit & Reporting Pipeline
+name: NOVA v4.3 - High-Severity HackerOne 6-Shard Recon, Service Audit & Reporting Pipeline
 
 on:
   schedule:
@@ -55,9 +55,9 @@ jobs:
       - name: Run unit tests
         run: python3 -m unittest discover -s tests -v
 
-      - name: Sync daftar target harian (if stale > 20h)
+      - name: Sync daftar target berkala (if stale > 4h)
         continue-on-error: true
-        run: python3 scripts/nova.py sync-scopes --limit 240 --if-stale-hours 20
+        run: python3 scripts/nova.py sync-scopes --limit 240 --if-stale-hours 4
 
       - name: Pick 6 balanced shards
         id: pick
@@ -74,7 +74,7 @@ jobs:
             --programs "$INPUT_PROGRAMS" \
             --github-output "$GITHUB_OUTPUT"
           {
-            echo "### NOVA v4.2 run #${{ github.run_number }} (High-Severity HackerOne 6-Shard Matrix)"
+            echo "### NOVA v4.3 run #${{ github.run_number }} (High-Severity HackerOne 6-Shard Matrix)"
             echo "- Target per shard: **$PER_SHARD**"
           } >> "$GITHUB_STEP_SUMMARY"
 

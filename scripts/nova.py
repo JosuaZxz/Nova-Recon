@@ -701,6 +701,9 @@ def cmd_monitor(args) -> None:
     hosts_state = load_hosts_state(program)
     discovered: set[str] = set()
     today = today_str()
+    scope_sig = sha("|".join(sorted(set(policy.includes) | set(policy.exact_includes))))
+    prev_scope_hash = str(hosts_state.get("_last_scope_hash") or "")
+    scope_changed = bool(prev_scope_hash and prev_scope_hash != scope_sig)
 
     for exact in sorted(policy.exact_includes):
         if policy.in_scope(exact) and exact not in known:
@@ -712,8 +715,14 @@ def cmd_monitor(args) -> None:
 
     passive_roots = [r.lstrip("*.") for r in policy.includes]
 
-    run_passive = bool(PASSIVE_SOURCES) and bool(passive_roots) and len(old_queue) < MAX_NEW_PROBE and hosts_state.get("_last_passive_date") != today
+    run_passive = (
+        bool(PASSIVE_SOURCES)
+        and bool(passive_roots)
+        and ((len(old_queue) < MAX_NEW_PROBE and hosts_state.get("_last_passive_date") != today) or scope_changed)
+    )
     if run_passive:
+        if scope_changed:
+            print(f"[*] {program}: scope baru terdeteksi -> refresh passive discovery segera.")
         budget = int(os.environ.get("NOVA_MONITOR_BUDGET", "75"))
         start = time.monotonic()
         tasks = [(root, src) for root in passive_roots for src in PASSIVE_SOURCES]
@@ -753,8 +762,12 @@ def cmd_monitor(args) -> None:
             discovered |= good
 
         hosts_state["_last_passive_date"] = today
+        hosts_state["_last_scope_hash"] = scope_sig
         save_hosts_state(program, hosts_state)
     else:
+        if hosts_state.get("_last_scope_hash") != scope_sig:
+            hosts_state["_last_scope_hash"] = scope_sig
+            save_hosts_state(program, hosts_state)
         if not passive_roots and policy.exact_includes:
             print(
                 f"[*] {program}: exact-scope mode ({len(policy.exact_includes)} host eksplisit) -> lewati passive discovery."
@@ -2957,36 +2970,87 @@ def _record_hot_surface(
 
 
 def build_hot_surface_digest(date: str | None = None) -> str:
-    """Build a compact daily digest of newly discovered interesting hosts and frontend routes."""
+    """Build a compact daily signal-ranked digest of newly added scopes, interesting hosts, and frontend routes."""
     day = date or today_str()
     hs_dir = FINDINGS_DIR / day / "_hot_surface"
-    if not hs_dir.exists():
-        return ""
-    rows: list[str] = []
-    for p in sorted(hs_dir.glob("*.json")):
+    prog_entries: dict[str, dict[str, list[str]]] = {}
+
+    if hs_dir.exists():
+        for p in sorted(hs_dir.glob("*.json")):
+            try:
+                item = json.loads(p.read_text(encoding="utf-8"))
+            except Exception:
+                continue
+            if not isinstance(item, dict):
+                continue
+            hosts = [str(h).strip() for h in (item.get("hosts") or []) if str(h).strip()]
+            routes = [str(r).strip() for r in (item.get("routes") or []) if str(r).strip()]
+            if hosts or routes:
+                prog_entries[p.stem] = {"hosts": hosts, "routes": routes}
+
+    new_scopes_file = TARGETS_DIR / "_new_scopes.json"
+    if new_scopes_file.exists():
         try:
-            item = json.loads(p.read_text(encoding="utf-8"))
+            ns_data = json.loads(new_scopes_file.read_text(encoding="utf-8"))
+            for slug, entry in (ns_data.get("programs") or {}).items():
+                if not isinstance(entry, dict) or entry.get("date") != day:
+                    continue
+                assets = [f"NEW-SCOPE: {str(a).strip()}" for a in (entry.get("assets") or [])[:5] if str(a).strip()]
+                if not assets:
+                    continue
+                bucket = prog_entries.setdefault(slug, {"hosts": [], "routes": []})
+                merged_hosts = list(dict.fromkeys(assets + bucket["hosts"]))
+                bucket["hosts"] = merged_hosts
         except Exception:
-            continue
-        hosts = (item.get("hosts") or [])[:5]
-        routes = (item.get("routes") or [])[:5]
-        if not hosts and not routes:
-            continue
-        prog = p.stem
+            pass
+
+    if not prog_entries:
+        return ""
+
+    _digest_host_kw = (
+        "admin", "api", "graphql", "oauth", "sso", "staging", "dev", "internal", "ops", "portal", "dashboard"
+    )
+
+    def _signal_score(entry: dict[str, list[str]]) -> int:
+        score = 0
+        for h in entry["hosts"]:
+            hl = h.lower()
+            if h.startswith("NEW-SCOPE:"):
+                score += 50
+            elif any(kw in hl for kw in _digest_host_kw):
+                score += 15
+            else:
+                score += 2
+        for r in entry["routes"]:
+            rl = r.lower()
+            if ":" in r or "{" in r or any(kw in rl for kw in HIGH_SIGNAL_ROUTE_KW):
+                score += 10
+            else:
+                score += 2
+        return score
+
+    ranked = sorted(
+        prog_entries.items(),
+        key=lambda kv: (-_signal_score(kv[1]), kv[0]),
+    )
+
+    rows: list[str] = []
+    for prog, entry in ranked[:25]:
+        hosts = entry["hosts"][:5]
+        routes = entry["routes"][:5]
         parts = []
         if hosts:
             parts.append("hosts: " + ", ".join(hosts))
         if routes:
             parts.append("routes: " + ", ".join(routes))
-        rows.append(f"- {prog} -> " + " | ".join(parts))
-        if len(rows) >= 25:
-            break
+        if parts:
+            rows.append(f"- {prog} -> " + " | ".join(parts))
     if not rows:
         return ""
     header = [
-        f"NOVA v4.2 LIVE HOT-SURFACE DIGEST ({day})",
+        f"NOVA v4.3 LIVE HOT-SURFACE DIGEST ({day})",
         "=" * 44,
-        "Aset live & route JS baru terdeteksi hari ini (untuk cek manual cepat HTTP/auth/IDOR):",
+        "Scope baru & aset/route JS prioritas hari ini (diurutkan berdasarkan sinyal tertinggi):",
         "",
     ]
     return "\n".join(header + rows)
@@ -3018,7 +3082,7 @@ def build_briefing(date: str | None = None, include_ai: bool = True) -> str:
     """Build daily Markdown briefing of AI-validated findings."""
     findings = collect_findings(date)
     lines = [
-        f"NOVA v4.2 VALIDATED BRIEFING - {date or today_str()}",
+        f"NOVA v4.3 VALIDATED BRIEFING - {date or today_str()}",
         "=" * 48,
     ]
     if not findings:
@@ -3363,13 +3427,49 @@ def cmd_scope(args) -> None:
 
 # -------------------------------------------------------------------- run
 
+def load_priority_programs(targets_dir: Path, ttl_seconds: int = 48 * 3600) -> list[str]:
+    """Load Priority-0 programs from _private_focus.txt and active 48h entries in _new_scopes.json."""
+    ordered: list[str] = []
+    seen: set[str] = set()
+
+    priv_file = targets_dir / "_private_focus.txt"
+    if priv_file.exists():
+        for line in priv_file.read_text(encoding="utf-8", errors="ignore").splitlines():
+            ln = line.strip()
+            if ln and not ln.startswith("#") and ln not in seen:
+                ordered.append(ln)
+                seen.add(ln)
+
+    ns_file = targets_dir / "_new_scopes.json"
+    if ns_file.exists():
+        now = time.time()
+        try:
+            data = json.loads(ns_file.read_text(encoding="utf-8"))
+            fresh_items: list[tuple[float, str]] = []
+            for slug, entry in (data.get("programs") or {}).items():
+                if not isinstance(entry, dict):
+                    continue
+                added_at = float(entry.get("added_at") or 0)
+                if (now - added_at) <= ttl_seconds:
+                    fresh_items.append((added_at, slug))
+            fresh_items.sort(key=lambda kv: (-kv[0], kv[1]))
+            for _, slug in fresh_items:
+                if slug not in seen:
+                    ordered.append(slug)
+                    seen.add(slug)
+        except Exception:
+            pass
+
+    return ordered
+
+
 def pick_batch_programs(
     count: int = 16,
     run_number: int = 1,
     targets_dir: Path | None = None,
     state_dir: Path | None = None,
 ) -> list[str]:
-    """Select a hybrid batch mixing round-robin coverage with top queued backlog programs."""
+    """Select a hybrid batch placing priority-0 new/private scopes ahead of round-robin and backlog."""
     tdir = targets_dir or TARGETS_DIR
     sdir = state_dir or STATE_DIR
     focus = load_focus_programs(tdir)
@@ -3380,6 +3480,8 @@ def pick_batch_programs(
         return []
 
     n = len(all_progs)
+    all_set = set(all_progs)
+    priority_progs = [p for p in load_priority_programs(tdir) if p in all_set]
     has_existing_state = any(sdir.glob("*.subs.txt")) or any(sdir.glob("*.hosts.json"))
     fresh_progs: list[str] = []
     if has_existing_state:
@@ -3390,9 +3492,10 @@ def pick_batch_programs(
             and not (sdir / f"{p}.hosts.json").exists()
             and not (sdir / f"{p}.queue.txt").exists()
         ]
+    front_progs = list(dict.fromkeys([*priority_progs, *fresh_progs]))
 
     if n <= count:
-        ordered = list(fresh_progs)
+        ordered = list(front_progs)
         seen_full = set(ordered)
         rot_off = (run_number * max(1, n // 4)) % n
         for step in range(n):
@@ -3403,12 +3506,12 @@ def pick_batch_programs(
         return ordered
 
     backlog_slots = max(2, count * 3 // 8)
-    fresh_slots = min(len(fresh_progs), max(2, count // 4)) if fresh_progs else 0
+    fresh_slots = min(len(front_progs), max(4, count // 3)) if front_progs else 0
     rr_slots = max(1, count - backlog_slots - fresh_slots)
 
     selected: list[str] = []
     seen: set[str] = set()
-    for p in fresh_progs[:fresh_slots]:
+    for p in front_progs[:fresh_slots]:
         if p not in seen:
             selected.append(p)
             seen.add(p)

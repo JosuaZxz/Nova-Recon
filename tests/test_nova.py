@@ -2426,6 +2426,187 @@ class TestNovaV22(unittest.TestCase):
             self.assertTrue(saved_hosts["legacy-api.demo.org"].get("v42_audited"))
             self.assertTrue(saved_hosts["audited.demo.org"].get("v42_audited"))
 
+    def test_scope_sync_records_new_scopes_manifest_and_priority_scheduling(self):
+        import scope_sync
+
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            tdir = root / "targets"
+            sdir = root / "state"
+            tdir.mkdir()
+            sdir.mkdir()
+
+            existing_items = []
+            for i in range(10):
+                slug = f"prog_{i:02d}"
+                domain = f"prog{i:02d}.org"
+                (tdir / f"{slug}.txt").write_text(
+                    f"# Auto-synced paid bounty scope (hackerone): https://hackerone.com/{slug}\n*.{domain}\n",
+                    encoding="utf-8",
+                )
+                (sdir / f"{slug}.hosts.json").write_text("{}", encoding="utf-8")
+                existing_items.append(
+                    {
+                        "handle": slug,
+                        "url": f"https://hackerone.com/{slug}",
+                        "submission_state": "open",
+                        "offers_bounties": True,
+                        "response_efficiency_percentage": 90,
+                        "targets": {
+                            "in_scope": [
+                                {
+                                    "asset_identifier": f"*.newcloud.{domain}" if i == 5 else f"*.{domain}",
+                                    "asset_type": "WILDCARD",
+                                    "eligible_for_submission": True,
+                                    "eligible_for_bounty": True,
+                                    "max_severity": "critical",
+                                },
+                                *(
+                                    [
+                                        {
+                                            "asset_identifier": f"*.{domain}",
+                                            "asset_type": "WILDCARD",
+                                            "eligible_for_submission": True,
+                                            "eligible_for_bounty": True,
+                                            "max_severity": "critical",
+                                        }
+                                    ]
+                                    if i == 5
+                                    else []
+                                ),
+                            ],
+                            "out_of_scope": [],
+                        },
+                    }
+                )
+            existing_items.append(
+                {
+                    "handle": "freshco",
+                    "url": "https://hackerone.com/freshco",
+                    "submission_state": "open",
+                    "offers_bounties": True,
+                    "response_efficiency_percentage": 95,
+                    "targets": {
+                        "in_scope": [
+                            {
+                                "asset_identifier": "*.freshco.com",
+                                "asset_type": "WILDCARD",
+                                "eligible_for_submission": True,
+                                "eligible_for_bounty": True,
+                                "max_severity": "critical",
+                            }
+                        ],
+                        "out_of_scope": [],
+                    },
+                }
+            )
+            (tdir / "_focus.txt").write_text(
+                "\n".join(f"prog_{i:02d}" for i in range(10)) + "\n", encoding="utf-8"
+            )
+
+            resp = MagicMock()
+            resp.status_code = 200
+            resp.json.return_value = existing_items
+
+            with patch.object(scope_sync.requests, "get", return_value=resp):
+                synced = scope_sync.sync_paid_scopes(tdir, limit=20, platforms=("hackerone",))
+
+            self.assertIn("freshco", synced)
+            manifest = json.loads((tdir / "_new_scopes.json").read_text(encoding="utf-8"))
+            progs = manifest["programs"]
+            self.assertIn("prog_05", progs)
+            self.assertEqual(progs["prog_05"]["assets"], ["*.newcloud.prog05.org"])
+            self.assertIn("freshco", progs)
+            self.assertEqual(progs["freshco"]["assets"], ["*.freshco.com"])
+            self.assertNotIn("prog_00", progs)
+
+            batch = nova.pick_batch_programs(count=6, run_number=3, targets_dir=tdir, state_dir=sdir)
+            self.assertEqual(set(batch[:2]), {"freshco", "prog_05"})
+
+    def test_monitor_forces_passive_refresh_when_scope_hash_changes(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            tdir, sdir, ddir, fdir = root / "targets", root / "state", root / "data", root / "findings"
+            tdir.mkdir()
+            sdir.mkdir()
+            ddir.mkdir()
+            fdir.mkdir()
+            (tdir / "demo.txt").write_text("*.demo.org\n", encoding="utf-8")
+
+            calls: list[str] = []
+
+            def fake_passive(root_dom, holder):
+                calls.append(root_dom)
+                holder.add(f"sub.{root_dom}")
+
+            with (
+                patch.object(nova, "TARGETS_DIR", tdir),
+                patch.object(nova, "STATE_DIR", sdir),
+                patch.object(nova, "DATA_DIR", ddir),
+                patch.object(nova, "FINDINGS_DIR", fdir),
+                patch.object(nova, "PASSIVE_SOURCES", [fake_passive]),
+                patch.object(nova, "today_str", return_value="2026-12-12"),
+            ):
+                nova.cmd_monitor(argparse.Namespace(program="demo", merge_file=None))
+                self.assertEqual(calls, ["demo.org"])
+                hs1 = json.loads((sdir / "demo.hosts.json").read_text(encoding="utf-8"))
+                self.assertEqual(hs1["_last_passive_date"], "2026-12-12")
+                first_hash = hs1["_last_scope_hash"]
+                self.assertTrue(first_hash)
+
+                # Adding a new wildcard must bypass the same-day passive cache.
+                (tdir / "demo.txt").write_text("*.demo.org\n*.newapp.demo.org\n", encoding="utf-8")
+                nova.cmd_monitor(argparse.Namespace(program="demo", merge_file=None))
+                self.assertEqual(calls, ["demo.org", "demo.org", "newapp.demo.org"])
+                hs2 = json.loads((sdir / "demo.hosts.json").read_text(encoding="utf-8"))
+                self.assertNotEqual(hs2["_last_scope_hash"], first_hash)
+                known = (sdir / "demo.subs.txt").read_text(encoding="utf-8")
+                self.assertIn("sub.newapp.demo.org", known)
+
+                # Unchanged scope on the same day must respect passive cache.
+                nova.cmd_monitor(argparse.Namespace(program="demo", merge_file=None))
+                self.assertEqual(len(calls), 3)
+
+    def test_hot_surface_digest_ranks_new_scopes_and_high_signal_surfaces_first(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            tdir, fdir = root / "targets", root / "findings"
+            tdir.mkdir()
+            fdir.mkdir()
+            day = "2026-12-12"
+            (tdir / "_new_scopes.json").write_text(
+                json.dumps(
+                    {
+                        "updated_at": 1797000000,
+                        "programs": {
+                            "zeta_new": {
+                                "added_at": 1797000000,
+                                "date": day,
+                                "assets": ["*.zeta.io"],
+                            }
+                        },
+                    }
+                ),
+                encoding="utf-8",
+            )
+
+            with (
+                patch.object(nova, "TARGETS_DIR", tdir),
+                patch.object(nova, "FINDINGS_DIR", fdir),
+                patch.object(nova, "today_str", return_value=day),
+            ):
+                nova._record_hot_surface("aaa_generic", new_hosts=["cdn1.aaa.org"], new_routes=["/assets/main.js"])
+                nova._record_hot_surface("mid_admin", new_hosts=["admin-api.mid.org"], new_routes=["/api/v1/users/{id}"])
+                digest = nova.build_hot_surface_digest(day)
+
+            self.assertIn("NOVA v4.3 LIVE HOT-SURFACE DIGEST", digest)
+            self.assertIn("NEW-SCOPE: *.zeta.io", digest)
+            rows = [ln for ln in digest.splitlines() if ln.startswith("- ")]
+            self.assertEqual(len(rows), 3)
+            self.assertTrue(rows[0].startswith("- zeta_new ->"))
+            self.assertTrue(rows[1].startswith("- mid_admin ->"))
+            self.assertTrue(rows[2].startswith("- aaa_generic ->"))
+
 
 if __name__ == "__main__":
     unittest.main()
