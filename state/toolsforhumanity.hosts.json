@@ -10,7 +10,8 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 06:14:03 UTC"
+  "last_checked": "2026-12-12 07:46:44 UTC",
+  "v42_audited": true
  },
  "pulse-admin.toolsforhumanity.com": {
   "url": "https://pulse-admin.toolsforhumanity.com/",
@@ -64,13 +65,14 @@
  },
  "staging.orbapp.worldcoin.org": {
   "url": "https://staging.orbapp.worldcoin.org/",
-  "http_status": 401,
-  "title": "",
+  "http_status": 403,
+  "title": "Access Denied",
   "redirect": "",
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 06:14:03 UTC"
+  "last_checked": "2026-12-12 07:46:44 UTC",
+  "v42_audited": true
  },
  "bober-github.worldcoin.dev": {
   "url": "https://bober-github.worldcoin.dev/",
@@ -80,7 +82,8 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 06:14:03 UTC"
+  "last_checked": "2026-12-12 07:46:44 UTC",
+  "v42_audited": true
  },
  "static.marble.app-backend.sandbox.toolsforhumanity.com": {
   "url": "https://static.marble.app-backend.sandbox.toolsforhumanity.com/",
@@ -100,58 +103,30 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 06:14:03 UTC"
+  "last_checked": "2026-12-12 07:46:44 UTC",
+  "v42_audited": true
  },
  "test.orbapp.worldcoin.org": {
   "url": "https://test.orbapp.worldcoin.org/",
-  "http_status": 401,
-  "title": "",
+  "http_status": 403,
+  "title": "Access Denied",
   "redirect": "",
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 06:14:03 UTC"
+  "last_checked": "2026-12-12 07:46:44 UTC",
+  "v42_audited": true
  },
  "beta.orbapp.worldcoin.org": {
-  "url": "https://beta.orbapp.worldcoin.org/auth?callbackUrl=%2Fdashboard",
-  "http_status": 200,
-  "title": "Orb App",
-  "redirect": "https://beta.orbapp.worldcoin.org/auth?callbackUrl=%2Fdashboard",
-  "scripts": [
-   "https://beta.orbapp.worldcoin.org/_next/static/chunks/17556-6041a0eb6544603f.js",
-   "https://beta.orbapp.worldcoin.org/_next/static/chunks/20885-d317683c1301453f.js",
-   "https://beta.orbapp.worldcoin.org/_next/static/chunks/23440-26c5ed86ffd0a175.js",
-   "https://beta.orbapp.worldcoin.org/_next/static/chunks/2559-0565dc688a76cb4c.js",
-   "https://beta.orbapp.worldcoin.org/_next/static/chunks/27081-0b6a78469cff916d.js",
-   "https://beta.orbapp.worldcoin.org/_next/static/chunks/30804-95bfb5b09343366e.js",
-   "https://beta.orbapp.worldcoin.org/_next/static/chunks/31231-6cd857925fd7fd61.js",
-   "https://beta.orbapp.worldcoin.org/_next/static/chunks/31962-98dcead8ab32ce65.js",
-   "https://beta.orbapp.worldcoin.org/_next/static/chunks/33145-b8ea052fd38cd054.js",
-   "https://beta.orbapp.worldcoin.org/_next/static/chunks/3365-42c508468ca22284.js",
-   "https://beta.orbapp.worldcoin.org/_next/static/chunks/34831-9f3542bb4b1079e5.js",
-   "https://beta.orbapp.worldcoin.org/_next/static/chunks/35031-bc5e7645c950966a.js",
-   "https://beta.orbapp.worldcoin.org/_next/static/chunks/35734-e23f2cf7ef375fb1.js",
-   "https://beta.orbapp.worldcoin.org/_next/static/chunks/3691-6de5c6a5087bc202.js",
-   "https://beta.orbapp.worldcoin.org/_next/static/chunks/4125-b5b8e26eb92982a1.js",
-   "https://beta.orbapp.worldcoin.org/_next/static/chunks/43681-745623865c9f9805.js",
-   "https://beta.orbapp.worldcoin.org/_next/static/chunks/56233-d8c9c00fb42a4a97.js",
-   "https://beta.orbapp.worldcoin.org/_next/static/chunks/60926-2dc26896c5afecd4.js",
-   "https://beta.orbapp.worldcoin.org/_next/static/chunks/63356-7e4de22e9776104d.js",
-   "https://beta.orbapp.worldcoin.org/_next/static/chunks/63959-b6d36b7b553e890c.js",
-   "https://beta.orbapp.worldcoin.org/_next/static/chunks/75500-275f56957c46446b.js",
-   "https://beta.orbapp.worldcoin.org/_next/static/chunks/79054-0e123d07431f1e4a.js",
-   "https://beta.orbapp.worldcoin.org/_next/static/chunks/80437-852b3a06f74c1005.js",
-   "https://beta.orbapp.worldcoin.org/_next/static/chunks/80605-33df7d30d93b227d.js",
-   "https://beta.orbapp.worldcoin.org/_next/static/chunks/81411-d9f07804e6ee7027.js",
-   "https://beta.orbapp.worldcoin.org/_next/static/chunks/83841-8c224e6202de5004.js",
-   "https://beta.orbapp.worldcoin.org/_next/static/chunks/85323-af93b893ff2b5a5f.js",
-   "https://beta.orbapp.worldcoin.org/_next/static/chunks/89638-23fe11d01af071fd.js",
-   "https://beta.orbapp.worldcoin.org/_next/static/chunks/96053-d8cf7f25b3b39a39.js",
-   "https://beta.orbapp.worldcoin.org/_next/static/chunks/97061-775f6bdd879ec36a.js"
-  ],
+  "url": "https://beta.orbapp.worldcoin.org/",
+  "http_status": 403,
+  "title": "Access Denied",
+  "redirect": "",
+  "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 06:14:03 UTC"
+  "last_checked": "2026-12-12 07:46:44 UTC",
+  "v42_audited": true
  },
  "pgadmin.sandbox.toolsforhumanity.com": {
   "url": "https://pgadmin.sandbox.toolsforhumanity.com/",
@@ -174,7 +149,7 @@
   ],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 06:14:03 UTC"
+  "last_checked": "2026-12-12 07:46:44 UTC"
  },
  "config.api.staging.consumer.worldcoin.org": {
   "url": "https://config.api.staging.consumer.worldcoin.org/",
@@ -184,7 +159,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 06:14:03 UTC"
+  "last_checked": "2026-12-12 07:46:44 UTC"
  },
  "attestation.sandbox.worldcoin.org": {
   "url": "https://attestation.sandbox.worldcoin.org/",
@@ -198,13 +173,13 @@
  },
  "beta.staging.orbapp.worldcoin.org": {
   "url": "https://beta.staging.orbapp.worldcoin.org/",
-  "http_status": 401,
-  "title": "",
+  "http_status": 403,
+  "title": "Access Denied",
   "redirect": "",
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 06:14:03 UTC"
+  "last_checked": "2026-12-12 07:46:44 UTC"
  },
  "temporal.sandbox.worldcoin.org": {
   "url": "https://temporal.sandbox.worldcoin.org/",
@@ -227,7 +202,7 @@
   ],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-12 06:14:03 UTC"
+  "last_checked": "2026-12-12 07:46:44 UTC"
  },
  "deep-face-zoom-staging.toolsforhumanity.com": {
   "url": "https://deep-face-zoom-staging.toolsforhumanity.com/",
@@ -253,7 +228,8 @@
   ],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 06:14:03 UTC"
+  "last_checked": "2026-12-12 07:46:44 UTC",
+  "v42_audited": true
  },
  "temporalapi.worldcoin.dev": {
   "url": "https://temporalapi.worldcoin.dev/",
@@ -303,7 +279,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 06:14:03 UTC"
+  "last_checked": "2026-12-12 07:46:44 UTC"
  },
  "developer-dashboard.toolsforhumanity.com": {
   "url": "https://developer-dashboard.toolsforhumanity.com/",
@@ -323,7 +299,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 06:14:03 UTC"
+  "last_checked": "2026-12-12 07:46:44 UTC"
  },
  "jenkins.worldcoin.dev": {
   "url": "https://jenkins.worldcoin.dev/",
@@ -363,7 +339,8 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 06:14:03 UTC"
+  "last_checked": "2026-12-12 07:46:44 UTC",
+  "v42_audited": true
  },
  "staging.coreapp.worldcoin.org": {
   "url": "https://staging.coreapp.worldcoin.org/",
@@ -376,7 +353,7 @@
   ],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-12 06:14:03 UTC"
+  "last_checked": "2026-12-12 07:46:44 UTC"
  },
  "stage.trading.toolsforhumanity.com": {
   "url": "https://stage.trading.toolsforhumanity.com/",
@@ -389,7 +366,7 @@
   ],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-12 06:14:03 UTC"
+  "last_checked": "2026-12-12 07:46:44 UTC"
  },
  "staging.enterprise.toolsforhumanity.com": {
   "url": "https://staging.enterprise.toolsforhumanity.com/",
@@ -469,7 +446,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 06:14:03 UTC"
+  "last_checked": "2026-12-12 07:46:44 UTC"
  },
  "paveldev.dev.orbapp.worldcoin.org": {
   "url": "https://paveldev.dev.orbapp.worldcoin.org/",
@@ -479,7 +456,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 06:14:03 UTC"
+  "last_checked": "2026-12-12 07:46:44 UTC"
  },
  "mcp-portal.stage-analytics.worldcoin.dev": {
   "url": "https://mcp-portal.stage-analytics.worldcoin.dev/",
@@ -509,7 +486,8 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 06:14:03 UTC"
+  "last_checked": "2026-12-12 07:46:44 UTC",
+  "v42_audited": true
  },
  "usernames.sandbox.worldcoin.org": {
   "url": "https://usernames.sandbox.worldcoin.org/",
@@ -519,7 +497,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 06:14:03 UTC"
+  "last_checked": "2026-12-12 07:46:44 UTC"
  },
  "auth.staging-developer.worldcoin.org": {
   "url": "https://auth.staging-developer.worldcoin.org/",
@@ -539,7 +517,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 06:14:03 UTC"
+  "last_checked": "2026-12-12 07:46:44 UTC"
  },
  "api.test.orbapp.worldcoin.org": {
   "url": "https://api.test.orbapp.worldcoin.org/console",
@@ -549,7 +527,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 06:14:03 UTC"
+  "last_checked": "2026-12-12 07:46:44 UTC"
  },
  "deep-face-zoom-ep-api.toolsforhumanity.com": {
   "url": "https://deep-face-zoom-ep-api.toolsforhumanity.com/",
@@ -559,7 +537,8 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 06:14:03 UTC"
+  "last_checked": "2026-12-12 07:46:44 UTC",
+  "v42_audited": true
  },
  "api.operator.worldcoin.org": {
   "url": "https://api.operator.worldcoin.org/",
@@ -609,7 +588,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 06:14:03 UTC"
+  "last_checked": "2026-12-12 07:46:44 UTC"
  },
  "data.orb.worldcoin.org": {
   "url": "https://data.orb.worldcoin.org/",
@@ -629,7 +608,8 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 06:14:03 UTC"
+  "last_checked": "2026-12-12 07:46:44 UTC",
+  "v42_audited": true
  },
  "botpreventionaws.toolsforhumanity.com": {
   "url": "https://botpreventionaws.toolsforhumanity.com/",
@@ -659,7 +639,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 06:14:03 UTC"
+  "last_checked": "2026-12-12 07:46:44 UTC"
  },
  "auth.stage.orb.worldcoin.org": {
   "url": "https://auth.stage.orb.worldcoin.org/",
@@ -679,7 +659,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 06:14:03 UTC"
+  "last_checked": "2026-12-12 07:46:44 UTC"
  },
  "hasura-pipeline.developer.worldcoin.org": {
   "url": "https://hasura-pipeline.developer.worldcoin.org/",
@@ -709,7 +689,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 06:14:03 UTC"
+  "last_checked": "2026-12-12 07:46:44 UTC"
  },
  "pgadmin.app-backend.worldcoin.dev": {
   "url": "http://pgadmin.app-backend.worldcoin.dev/",
@@ -759,7 +739,8 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 06:14:03 UTC"
+  "last_checked": "2026-12-12 07:46:44 UTC",
+  "v42_audited": true
  },
  "assets.usernames.sandbox.worldcoin.org": {
   "url": "https://assets.usernames.sandbox.worldcoin.org/",
@@ -769,7 +750,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 06:14:03 UTC"
+  "last_checked": "2026-12-12 07:46:44 UTC"
  },
  "dashboard-miniprojects.ml-stage.worldcoin.org": {
   "url": "https://dashboard-miniprojects.ml-stage.worldcoin.org/",
@@ -810,7 +791,7 @@
   ],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-12 06:14:03 UTC"
+  "last_checked": "2026-12-12 07:46:44 UTC"
  },
  "login.staging.enterprise.toolsforhumanity.com": {
   "url": "https://login.staging.enterprise.toolsforhumanity.com/",
@@ -840,7 +821,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 06:14:03 UTC"
+  "last_checked": "2026-12-12 07:46:44 UTC"
  },
  "pgadmin.app-backend.toolsforhumanity.com": {
   "url": "http://pgadmin.app-backend.toolsforhumanity.com/",
@@ -860,7 +841,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 06:14:03 UTC"
+  "last_checked": "2026-12-12 07:46:44 UTC"
  },
  "api.dev.enterprise.toolsforhumanity.com": {
   "url": "https://api.dev.enterprise.toolsforhumanity.com/",
@@ -883,7 +864,7 @@
   ],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-12 06:14:03 UTC"
+  "last_checked": "2026-12-12 07:46:44 UTC"
  },
  "jwks.staging.coreapp.worldcoin.org": {
   "url": "https://jwks.staging.coreapp.worldcoin.org/",
@@ -893,7 +874,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 06:14:03 UTC"
+  "last_checked": "2026-12-12 07:46:44 UTC"
  },
  "auth.staging.enterprise.toolsforhumanity.com": {
   "url": "https://auth.staging.enterprise.toolsforhumanity.com/",
@@ -963,7 +944,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 06:14:03 UTC"
+  "last_checked": "2026-12-12 07:46:44 UTC"
  },
  "staging-developer.worldcoin.org": {
   "url": "https://staging-developer.worldcoin.org/",
@@ -993,7 +974,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 06:14:03 UTC"
+  "last_checked": "2026-12-12 07:46:44 UTC"
  },
  "selfie-enrollment-stage.worldcoin.dev": {
   "url": "https://selfie-enrollment-stage.worldcoin.dev/",
@@ -1015,7 +996,7 @@
   ],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-12 06:14:03 UTC"
+  "last_checked": "2026-12-12 07:46:44 UTC"
  },
  "flamingo-verifier-dev.worldcoin.dev": {
   "url": "https://flamingo-verifier-dev.worldcoin.dev/",
@@ -1025,7 +1006,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 06:14:03 UTC"
+  "last_checked": "2026-12-12 07:46:44 UTC"
  },
  "deep-face-zoom-internal.toolsforhumanity.com": {
   "url": "https://deep-face-zoom-internal.toolsforhumanity.com/",
@@ -1051,7 +1032,7 @@
   ],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 06:14:03 UTC"
+  "last_checked": "2026-12-12 07:46:44 UTC"
  },
  "jssandbox.staging.coreapp.worldcoin.org": {
   "url": "https://jssandbox.staging.coreapp.worldcoin.org/",
@@ -1064,7 +1045,7 @@
   ],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-12 06:14:03 UTC"
+  "last_checked": "2026-12-12 07:46:44 UTC"
  },
  "api.max.dev.orbapp.worldcoin.org": {
   "url": "https://api.max.dev.orbapp.worldcoin.org/console",
@@ -1074,7 +1055,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 06:14:03 UTC"
+  "last_checked": "2026-12-12 07:46:44 UTC"
  },
  "api.michael.dev.orbapp.worldcoin.org": {
   "url": "https://api.michael.dev.orbapp.worldcoin.org/console",
@@ -1084,7 +1065,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 06:14:03 UTC"
+  "last_checked": "2026-12-12 07:46:44 UTC"
  },
  "hasura-pipeline.staging-developer.worldcoin.org": {
   "url": "https://hasura-pipeline.staging-developer.worldcoin.org/console",
@@ -1094,7 +1075,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 06:14:03 UTC"
+  "last_checked": "2026-12-12 07:46:44 UTC"
  },
  "dev-us.id-infra.worldcoin.dev": {
   "url": "https://dev-us.id-infra.worldcoin.dev/",
@@ -1144,7 +1125,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 06:14:03 UTC"
+  "last_checked": "2026-12-12 07:46:44 UTC"
  },
  "codecserver.sandbox.worldcoin.org": {
   "url": "https://codecserver.sandbox.worldcoin.org/",
@@ -1158,13 +1139,13 @@
  },
  "uat.orbapp.worldcoin.org": {
   "url": "https://uat.orbapp.worldcoin.org/",
-  "http_status": 401,
-  "title": "",
+  "http_status": 403,
+  "title": "Access Denied",
   "redirect": "",
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 06:14:03 UTC"
+  "last_checked": "2026-12-12 07:46:44 UTC"
  },
  "mobile-remote-assets-stage.worldcoin.dev": {
   "url": "https://mobile-remote-assets-stage.worldcoin.dev/",
@@ -1174,7 +1155,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 06:14:03 UTC"
+  "last_checked": "2026-12-12 07:46:44 UTC"
  },
  "tfe-dev.worldcoin.dev": {
   "url": "https://tfe-dev.worldcoin.dev/",
@@ -1194,7 +1175,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 06:14:03 UTC"
+  "last_checked": "2026-12-12 07:46:44 UTC"
  },
  "blockchain-fleet-manager-dev.worldcoin.dev": {
   "url": "https://blockchain-fleet-manager-dev.worldcoin.dev/",
@@ -1224,7 +1205,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 06:14:03 UTC"
+  "last_checked": "2026-12-12 07:46:44 UTC"
  },
  "pgadmin.toolsforhumanity.com": {
   "url": "https://pgadmin.toolsforhumanity.com/",
@@ -1264,7 +1245,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 06:14:03 UTC"
+  "last_checked": "2026-12-12 07:46:44 UTC"
  },
  "mcp-portal.worldcoin.dev": {
   "url": "https://mcp-portal.worldcoin.dev/",
@@ -1317,7 +1298,7 @@
   ],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-12 06:14:03 UTC"
+  "last_checked": "2026-12-12 07:46:44 UTC"
  },
  "certauth.worldcoin.dev": {
   "url": "https://certauth.worldcoin.dev/",
@@ -1327,7 +1308,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 06:14:03 UTC"
+  "last_checked": "2026-12-12 07:46:44 UTC"
  },
  "id.staging.enterprise.toolsforhumanity.com": {
   "url": "https://id.staging.enterprise.toolsforhumanity.com/",
@@ -1357,7 +1338,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 06:14:03 UTC"
+  "last_checked": "2026-12-12 07:46:44 UTC"
  },
  "login.enterprise.toolsforhumanity.com": {
   "url": "https://login.enterprise.toolsforhumanity.com/",
@@ -1377,7 +1358,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 06:14:03 UTC"
+  "last_checked": "2026-12-12 07:46:44 UTC"
  },
  "assets.dev.enterprise.toolsforhumanity.com": {
   "url": "https://assets.dev.enterprise.toolsforhumanity.com/",
@@ -1417,7 +1398,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 04:02:39 UTC"
+  "last_checked": "2026-12-12 07:46:44 UTC"
  },
  "pgadmin.app-backend.sandbox.toolsforhumanity.com": {
   "url": "http://pgadmin.app-backend.sandbox.toolsforhumanity.com/",
@@ -1437,7 +1418,8 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 04:02:39 UTC"
+  "last_checked": "2026-12-12 07:46:44 UTC",
+  "v42_audited": true
  },
  "stage.metrics.worldcoin.org": {
   "url": "https://stage.metrics.worldcoin.org/",
@@ -1447,7 +1429,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 04:02:39 UTC"
+  "last_checked": "2026-12-12 07:46:44 UTC"
  },
  "oauth-playground.toolsforhumanity.com": {
   "url": "https://oauth-playground.toolsforhumanity.com/",
@@ -1459,7 +1441,7 @@
   ],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-12 04:02:39 UTC"
+  "last_checked": "2026-12-12 07:46:44 UTC"
  },
  "drizzle.dev.enterprise.toolsforhumanity.com": {
   "url": "https://drizzle.dev.enterprise.toolsforhumanity.com/",
@@ -1602,7 +1584,8 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 04:02:39 UTC"
+  "last_checked": "2026-12-12 07:46:44 UTC",
+  "v42_audited": true
  },
  "auth.dev.enterprise.toolsforhumanity.com": {
   "url": "https://auth.dev.enterprise.toolsforhumanity.com/",
@@ -2162,7 +2145,8 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 04:02:39 UTC"
+  "last_checked": "2026-12-12 07:46:44 UTC",
+  "v42_audited": true
  },
  "preferences.worldcoin.dev": {
   "url": "https://preferences.worldcoin.dev/",
@@ -2254,5 +2238,16 @@
   "catchall": false,
   "interesting": true,
   "last_checked": "2026-12-10 06:50:00 UTC"
+ },
+ "blockchain-fleet-manager-ethereum-sepolia.worldcoin.dev": {
+  "url": "https://blockchain-fleet-manager-ethereum-sepolia.worldcoin.dev/",
+  "http_status": 302,
+  "title": "302 Found",
+  "redirect": "https://toolsforhumanity.cloudflareaccess.com/cdn-cgi/access/login/blockchain-fleet-manager-ethereum-sepolia.worldcoin.dev?kid=80a66735319dceccfe08a86f71ed87413b41c7a3d743fd0f8344baf07c3fa7d3&meta=eyJ",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-12 07:45:56 UTC",
+  "v42_audited": true
  }
 }

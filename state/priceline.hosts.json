@@ -320,7 +320,8 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-12 06:12:58 UTC"
+  "last_checked": "2026-12-12 07:43:32 UTC",
+  "v42_audited": true
  },
  "www.getaroom.com": {
   "url": "https://www.getaroom.com/sunset",
@@ -330,7 +331,8 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-12 06:12:58 UTC"
+  "last_checked": "2026-12-12 07:43:32 UTC",
+  "v42_audited": true
  },
  "www.priceline.com": {
   "url": "https://www.priceline.com/",
@@ -340,7 +342,8 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-12 06:12:58 UTC"
+  "last_checked": "2026-12-12 07:43:32 UTC",
+  "v42_audited": true
  },
  "flyiin.com": {
   "url": "https://flyiin.com/",
@@ -350,7 +353,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-12 06:12:58 UTC"
+  "last_checked": "2026-12-12 07:43:32 UTC"
  },
  "priceline.com": {
   "url": "https://www.priceline.com/",
@@ -360,7 +363,8 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-12 06:12:58 UTC"
+  "last_checked": "2026-12-12 07:43:32 UTC",
+  "v42_audited": true
  },
  "ir.bookingholdings.com": {
   "url": "https://ir.bookingholdings.com/overview/default.aspx",
@@ -382,17 +386,26 @@
   ],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-12 06:12:58 UTC"
+  "last_checked": "2026-12-12 07:43:32 UTC",
+  "v42_audited": true
  },
  "cruises.priceline.com": {
   "url": "https://cruises.priceline.com/",
   "http_status": 200,
-  "title": "",
+  "title": "Home Page | Priceline Cruises",
   "redirect": "",
-  "scripts": [],
-  "catchall": true,
+  "scripts": [
+   "https://cruises.priceline.com/lib/javascript/desktop/custom_c.js",
+   "https://cruises.priceline.com/lib/javascript/desktop/megamenu.js",
+   "https://cruises.priceline.com/lib/javascript/desktop/wcag-dropdown.js?version=1.0.1",
+   "https://cruises.priceline.com/lib/javascript/error/logerror.js",
+   "https://cruises.priceline.com/lib/javascript/general/datalayer.js",
+   "https://cruises.priceline.com/lib/javascript/general/timer-promo.js"
+  ],
+  "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-12 06:12:58 UTC"
+  "last_checked": "2026-12-12 07:43:32 UTC",
+  "v42_audited": true
  },
  "press.priceline.com": {
   "url": "https://press.priceline.com/",
@@ -404,6 +417,7 @@
   ],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 06:12:58 UTC"
+  "last_checked": "2026-12-12 07:43:32 UTC",
+  "v42_audited": true
  }
 }
