@@ -263,14 +263,14 @@
   "sha256": "03942cf1359962f829dc",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-12 06:21:50 UTC"
+  "updated": "2026-12-12 22:59:29 UTC"
  },
  "https://www.panel.amazon.com.br/what-input/what-input.min.js": {
   "last_url": "https://www.panel.amazon.com.br/what-input/what-input.min.js",
   "sha256": "64b8d2ced564cf9ab794",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-12 06:21:50 UTC"
+  "updated": "2026-12-12 22:59:29 UTC"
  },
  "https://dev.music.amazon.co.uk/js/cfs-handler.js": {
   "last_url": "https://dev.music.amazon.co.uk/js/cfs-handler.js",
@@ -921,28 +921,28 @@
   "sha256": "03942cf1359962f829dc",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-12 04:17:40 UTC"
+  "updated": "2026-12-12 22:59:28 UTC"
  },
  "https://panel.amazon.co.jp/what-input/what-input.min.js": {
   "last_url": "https://panel.amazon.co.jp/what-input/what-input.min.js",
   "sha256": "64b8d2ced564cf9ab794",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-12 04:17:40 UTC"
+  "updated": "2026-12-12 22:59:28 UTC"
  },
  "https://panel.amazon.com.au/tobii/tobii.min.js": {
   "last_url": "https://panel.amazon.com.au/tobii/tobii.min.js",
   "sha256": "03942cf1359962f829dc",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-12 04:17:42 UTC"
+  "updated": "2026-12-12 22:59:28 UTC"
  },
  "https://panel.amazon.com.au/what-input/what-input.min.js": {
   "last_url": "https://panel.amazon.com.au/what-input/what-input.min.js",
   "sha256": "64b8d2ced564cf9ab794",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-12 04:17:42 UTC"
+  "updated": "2026-12-12 22:59:29 UTC"
  },
  "https://beta-eu-west-1.musicmaker.kids-play.amazon.co.uk/main.js": {
   "last_url": "https://beta-eu-west-1.musicmaker.kids-play.amazon.co.uk/main.js",
@@ -1108,7 +1108,7 @@
    "/api/v1/skills/{skillId}/tasks/{taskName}/versions/{taskVersion}/save"
   ],
   "graphql_ops": [],
-  "updated": "2026-12-12 04:17:44 UTC",
+  "updated": "2026-12-12 22:59:29 UTC",
   "v28_swept": true
  },
  "https://pre-prod.music.amazon.com.au/js/cfs-handler.js": {
@@ -1292,14 +1292,14 @@
   "sha256": "03942cf1359962f829dc",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-12 06:21:12 UTC"
+  "updated": "2026-12-12 22:59:29 UTC"
  },
  "https://panel.amazon.com.mx/what-input/what-input.min.js": {
   "last_url": "https://panel.amazon.com.mx/what-input/what-input.min.js",
   "sha256": "64b8d2ced564cf9ab794",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-12 06:21:12 UTC"
+  "updated": "2026-12-12 22:59:29 UTC"
  },
  "https://ap-northeast-2.codebuild.aws.amazon.com/877.HASH.js": {
   "last_url": "https://ap-northeast-2.codebuild.aws.amazon.com/877.4998a55e5cd7ee9614d0.js",
@@ -1826,5 +1826,121 @@
   "routes": [],
   "graphql_ops": [],
   "updated": "2026-12-12 20:16:17 UTC"
+ },
+ "https://appstream2.us-gov-east-1.aws.amazon.com/v2/appstream/appstream-app.min.js": {
+  "last_url": "https://appstream2.us-gov-east-1.aws.amazon.com/v2/appstream/appstream-app.min.js",
+  "sha256": "7bcbfa3b7991917bd416",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-12 22:57:55 UTC"
+ },
+ "https://billing-p2k.amazon.ca/vendor.bundle.js": {
+  "last_url": "https://billing-p2k.amazon.ca/vendor.bundle.js",
+  "sha256": "c0a14d3a9df37fb361a8",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-12 22:57:56 UTC"
+ },
+ "https://alexa-skills.amazon.ca/main.HASH.min.js": {
+  "last_url": "https://alexa-skills.amazon.ca/main.75a86167249d888c5f49.min.js",
+  "sha256": "aa45579f6be9024c635c",
+  "routes": [
+   "/api/v1/csrf",
+   "/api/v1/graphql",
+   "/api/v1/skills/experiences/{api}/{skillId}/{task}",
+   "/api/v1/skills/experiences/{api}/{skillId}/{task}/{version}",
+   "/api/v1/skills/{skillId}/launch",
+   "/api/v1/skills/{skillId}/save",
+   "/api/v1/skills/{skillId}/tasks/{taskName}/versions/{taskVersion}/batch",
+   "/api/v1/skills/{skillId}/tasks/{taskName}/versions/{taskVersion}/launch",
+   "/api/v1/skills/{skillId}/tasks/{taskName}/versions/{taskVersion}/save"
+  ],
+  "graphql_ops": [],
+  "updated": "2026-12-12 22:57:56 UTC",
+  "v28_swept": true
+ },
+ "https://alexa-skills-eu.amazon.co.uk/main.HASH.min.js": {
+  "last_url": "https://alexa-skills-eu.amazon.co.uk/main.75a86167249d888c5f49.min.js",
+  "sha256": "aa45579f6be9024c635c",
+  "routes": [
+   "/api/v1/csrf",
+   "/api/v1/graphql",
+   "/api/v1/skills/experiences/{api}/{skillId}/{task}",
+   "/api/v1/skills/experiences/{api}/{skillId}/{task}/{version}",
+   "/api/v1/skills/{skillId}/launch",
+   "/api/v1/skills/{skillId}/save",
+   "/api/v1/skills/{skillId}/tasks/{taskName}/versions/{taskVersion}/batch",
+   "/api/v1/skills/{skillId}/tasks/{taskName}/versions/{taskVersion}/launch",
+   "/api/v1/skills/{skillId}/tasks/{taskName}/versions/{taskVersion}/save"
+  ],
+  "graphql_ops": [],
+  "updated": "2026-12-12 22:57:57 UTC",
+  "v28_swept": true
+ },
+ "https://eu-central-1.codebuild.aws.amazon.com/877.HASH.js": {
+  "last_url": "https://eu-central-1.codebuild.aws.amazon.com/877.4998a55e5cd7ee9614d0.js",
+  "sha256": "78ca7cd0ae0c27333f58",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-12 22:57:57 UTC"
+ },
+ "https://eu-central-1.codebuild.aws.amazon.com/main.HASH.js": {
+  "last_url": "https://eu-central-1.codebuild.aws.amazon.com/main.f513d8244434cdbe89f8.js",
+  "sha256": "896af36e8a40cbf5d194",
+  "routes": [
+   "/v1/repos/"
+  ],
+  "graphql_ops": [],
+  "updated": "2026-12-12 22:57:58 UTC",
+  "v28_swept": true
+ },
+ "https://eu-central-1.codebuild.aws.amazon.com/runtime.HASH.js": {
+  "last_url": "https://eu-central-1.codebuild.aws.amazon.com/runtime.af23bc33335fa18fa718.js",
+  "sha256": "c0a9b62d04782b455039",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-12 22:57:58 UTC"
+ },
+ "https://eu-central-1.codebuild.aws.amazon.com/aceeditor.HASH.js": {
+  "last_url": "https://eu-central-1.codebuild.aws.amazon.com/aceeditor.de17ca81c0dacaf990cf.js",
+  "sha256": "2982e4d73059d703e134",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-12 22:57:58 UTC"
+ },
+ "https://eu-central-1.codebuild.aws.amazon.com/awssdk.HASH.js": {
+  "last_url": "https://eu-central-1.codebuild.aws.amazon.com/awssdk.6d45431de4fef3e28c2d.js",
+  "sha256": "d795867c2a6dda162ffd",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-12 22:57:58 UTC"
+ },
+ "https://eu-central-1.codebuild.aws.amazon.com/reactvendors.HASH.js": {
+  "last_url": "https://eu-central-1.codebuild.aws.amazon.com/reactvendors.b385ff07d503ee2e6705.js",
+  "sha256": "3e00d175f373d05ccb73",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-12 22:57:58 UTC"
+ },
+ "https://eu-central-1.codebuild.aws.amazon.com/moment.HASH.js": {
+  "last_url": "https://eu-central-1.codebuild.aws.amazon.com/moment.2b720500338990602832.js",
+  "sha256": "9c7e66d73361c5bbecd2",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-12 22:57:59 UTC"
+ },
+ "https://solutions.amazon.co.jp/_next/static/oVWiZXj9ZYXQJbMhXLi4w/_buildManifest.js": {
+  "last_url": "https://solutions.amazon.co.jp/_next/static/oVWiZXj9ZYXQJbMhXLi4w/_buildManifest.js",
+  "sha256": "f9ffabe419a0413e0bd8",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-12 22:57:59 UTC"
+ },
+ "https://solutions.amazon.co.jp/_next/static/oVWiZXj9ZYXQJbMhXLi4w/_ssgManifest.js": {
+  "last_url": "https://solutions.amazon.co.jp/_next/static/oVWiZXj9ZYXQJbMhXLi4w/_ssgManifest.js",
+  "sha256": "8c325f50c67d65d53905",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-12 22:58:00 UTC"
  }
 }
