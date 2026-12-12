@@ -21,7 +21,7 @@
   "scripts": [],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-12 08:07:01 UTC"
+  "last_checked": "2026-12-12 09:47:41 UTC"
  },
  "sso.eero.com": {
   "url": "https://sso.eero.com/",
@@ -31,7 +31,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 08:07:01 UTC"
+  "last_checked": "2026-12-12 09:47:41 UTC"
  },
  "api-user.e2ro.com": {
   "url": "https://api-user.e2ro.com/",
@@ -41,7 +41,8 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 08:07:01 UTC"
+  "last_checked": "2026-12-12 09:47:41 UTC",
+  "v42_audited": true
  },
  "conn-quality-agent.dcs.loadtest-stage.e2ro.com": {
   "url": "https://conn-quality-agent.dcs.loadtest-stage.e2ro.com/",
@@ -51,7 +52,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 08:07:01 UTC"
+  "last_checked": "2026-12-12 09:47:41 UTC"
  },
  "conn-quality-agent.debug.dev.e2ro.com": {
   "url": "https://conn-quality-agent.debug.dev.e2ro.com/",
@@ -61,17 +62,18 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 08:07:01 UTC"
+  "last_checked": "2026-12-12 09:47:41 UTC",
+  "v42_audited": true
  },
  "account.eero.com": {
   "url": "https://account.eero.com/",
-  "http_status": 302,
-  "title": "",
-  "redirect": "https://account.eero.com/login",
+  "http_status": 403,
+  "title": "403 Forbidden",
+  "redirect": "",
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 06:26:05 UTC"
+  "last_checked": "2026-12-12 09:47:41 UTC"
  },
  "api.dev.insight.e2ro.com": {
   "url": "https://api.dev.insight.e2ro.com/",
@@ -92,7 +94,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 08:07:01 UTC"
+  "last_checked": "2026-12-12 09:47:41 UTC"
  },
  "conn-quality-agent.agent.dev.e2ro.com": {
   "url": "https://conn-quality-agent.agent.dev.e2ro.com/",
@@ -102,7 +104,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 08:07:01 UTC"
+  "last_checked": "2026-12-12 09:47:41 UTC"
  },
  "zapier.bizops.staging.eero.com": {
   "url": "https://zapier.bizops.staging.eero.com/",
@@ -123,7 +125,8 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 08:07:01 UTC"
+  "last_checked": "2026-12-12 09:47:41 UTC",
+  "v42_audited": true
  },
  "conn-quality-agent.dcs.dev.e2ro.com": {
   "url": "https://conn-quality-agent.dcs.dev.e2ro.com/",
@@ -133,7 +136,8 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 08:07:01 UTC"
+  "last_checked": "2026-12-12 09:47:41 UTC",
+  "v42_audited": true
  },
  "dsar-stage.eero.com": {
   "url": "https://dsar-stage.eero.com/",
@@ -143,7 +147,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 08:07:01 UTC"
+  "last_checked": "2026-12-12 09:47:41 UTC"
  },
  "bizops.staging.eero.com": {
   "url": "https://bizops.staging.eero.com/",
@@ -164,7 +168,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 06:26:05 UTC"
+  "last_checked": "2026-12-12 09:47:41 UTC"
  },
  "contentful.marketing-test.eero.com": {
   "url": "https://contentful.marketing-test.eero.com/",
@@ -185,7 +189,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 06:26:05 UTC"
+  "last_checked": "2026-12-12 09:47:41 UTC"
  },
  "netsuite.arvato.bizops.staging.eero.com": {
   "url": "https://netsuite.arvato.bizops.staging.eero.com/",
@@ -228,7 +232,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 08:07:01 UTC"
+  "last_checked": "2026-12-12 09:47:41 UTC"
  },
  "assets.beta.insight.eero.com": {
   "url": "https://assets.beta.insight.eero.com/",
@@ -238,7 +242,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-11 18:18:43 UTC"
+  "last_checked": "2026-12-12 09:47:41 UTC"
  },
  "netsuite.3pl.bizops.staging.eero.com": {
   "url": "https://netsuite.3pl.bizops.staging.eero.com/",
@@ -259,7 +263,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 08:07:01 UTC"
+  "last_checked": "2026-12-12 09:47:41 UTC"
  },
  "netsuite.bizops.staging.eero.com": {
   "url": "https://netsuite.bizops.staging.eero.com/",
@@ -291,7 +295,8 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 08:07:01 UTC"
+  "last_checked": "2026-12-12 09:47:41 UTC",
+  "v42_audited": true
  },
  "assets.marketing-beta.eero.com": {
   "url": "https://assets.marketing-beta.eero.com/",
@@ -301,7 +306,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 03:49:43 UTC"
+  "last_checked": "2026-12-12 09:47:41 UTC"
  },
  "netsuite.dhl.bizops.staging.eero.com": {
   "url": "https://netsuite.dhl.bizops.staging.eero.com/",
@@ -322,7 +327,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 03:49:43 UTC"
+  "last_checked": "2026-12-12 09:47:41 UTC"
  },
  "api.preprod.insight.e2ro.com": {
   "url": "https://api.preprod.insight.e2ro.com/",
@@ -332,7 +337,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 08:07:01 UTC"
+  "last_checked": "2026-12-12 09:47:41 UTC"
  },
  "webhooks.bizops.staging.eero.com": {
   "url": "https://webhooks.bizops.staging.eero.com/",
@@ -364,7 +369,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 08:07:01 UTC"
+  "last_checked": "2026-12-12 09:47:41 UTC"
  },
  "oauth-assets.e2ro.com": {
   "url": "https://oauth-assets.e2ro.com/",
@@ -374,17 +379,17 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 03:49:43 UTC"
+  "last_checked": "2026-12-12 09:47:41 UTC"
  },
  "accounts.eero.com": {
   "url": "https://accounts.eero.com/",
-  "http_status": 301,
-  "title": "301 Moved Permanently",
-  "redirect": "https://account.eero.com:443/",
+  "http_status": 403,
+  "title": "403 Forbidden",
+  "redirect": "",
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 06:26:05 UTC"
+  "last_checked": "2026-12-12 09:47:41 UTC"
  },
  "conn-quality-agent.debug.loadtest-stage.e2ro.com": {
   "url": "https://conn-quality-agent.debug.loadtest-stage.e2ro.com/",
@@ -394,7 +399,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 08:07:01 UTC"
+  "last_checked": "2026-12-12 09:47:41 UTC"
  },
  "assets.dev.insight.e2ro.com": {
   "url": "https://assets.dev.insight.e2ro.com/",
@@ -404,7 +409,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-11 18:18:43 UTC"
+  "last_checked": "2026-12-12 09:47:41 UTC"
  },
  "conn-quality-agent.ttc.loadtest-dev.e2ro.com": {
   "url": "https://conn-quality-agent.ttc.loadtest-dev.e2ro.com/",
@@ -414,7 +419,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 08:07:01 UTC"
+  "last_checked": "2026-12-12 09:47:41 UTC"
  },
  "preprod.insight.e2ro.com": {
   "url": "https://preprod.insight.e2ro.com/",
@@ -455,7 +460,7 @@
   ],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-12 08:07:01 UTC"
+  "last_checked": "2026-12-12 09:47:41 UTC"
  },
  "conn-quality-agent.ttc.dev.e2ro.com": {
   "url": "https://conn-quality-agent.ttc.dev.e2ro.com/",
@@ -465,7 +470,8 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 08:07:01 UTC"
+  "last_checked": "2026-12-12 09:47:41 UTC",
+  "v42_audited": true
  },
  "dashboard-mobile.eero.com": {
   "url": "https://dashboard-mobile.eero.com/",
@@ -506,7 +512,7 @@
   ],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-12 08:07:01 UTC"
+  "last_checked": "2026-12-12 09:47:41 UTC"
  },
  "beta.eds.e2ro.com": {
   "url": "https://beta.eds.e2ro.com/",
@@ -516,7 +522,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 06:26:05 UTC"
+  "last_checked": "2026-12-12 09:47:41 UTC"
  },
  "beta.static-assets.insight.e2ro.com": {
   "url": "https://beta.static-assets.insight.e2ro.com/",
@@ -526,7 +532,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 08:07:01 UTC"
+  "last_checked": "2026-12-12 09:47:41 UTC"
  },
  "netsuite.cm.bizops.staging.eero.com": {
   "url": "https://netsuite.cm.bizops.staging.eero.com/",
@@ -547,7 +553,8 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 08:07:01 UTC"
+  "last_checked": "2026-12-12 09:47:41 UTC",
+  "v42_audited": true
  },
  "api-external.e2ro.com": {
   "url": "https://api-external.e2ro.com/",
@@ -557,7 +564,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 08:07:01 UTC"
+  "last_checked": "2026-12-12 09:47:41 UTC"
  },
  "conn-quality-agent.bootstrap.stage.e2ro.com": {
   "url": "https://conn-quality-agent.bootstrap.stage.e2ro.com/",
@@ -567,7 +574,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 08:07:01 UTC"
+  "last_checked": "2026-12-12 09:47:41 UTC"
  },
  "api.insight.eero.com": {
   "url": "https://api.insight.eero.com/",
@@ -577,7 +584,8 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 08:07:01 UTC"
+  "last_checked": "2026-12-12 09:47:41 UTC",
+  "v42_audited": true
  },
  "internal-api-gateway.dsar-stage.eero.com": {
   "url": "https://internal-api-gateway.dsar-stage.eero.com/",
@@ -587,7 +595,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 08:07:01 UTC"
+  "last_checked": "2026-12-12 09:47:41 UTC"
  },
  "pause-stage.eero.com": {
   "url": "https://pause-stage.eero.com/",
@@ -597,7 +605,7 @@
   "scripts": [],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-12 08:07:01 UTC"
+  "last_checked": "2026-12-12 09:47:41 UTC"
  },
  "distributorasn.staging.eero.com": {
   "url": "https://distributorasn.staging.eero.com/",
@@ -607,7 +615,8 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 08:07:01 UTC"
+  "last_checked": "2026-12-12 09:47:41 UTC",
+  "v42_audited": true
  },
  "zapier.bizops.eero.com": {
   "url": "https://zapier.bizops.eero.com/",
@@ -617,7 +626,8 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 08:07:01 UTC"
+  "last_checked": "2026-12-12 09:47:41 UTC",
+  "v42_audited": true
  },
  "conn-quality-agent.agent.loadtest-stage.e2ro.com": {
   "url": "https://conn-quality-agent.agent.loadtest-stage.e2ro.com/",
@@ -627,7 +637,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 08:07:01 UTC"
+  "last_checked": "2026-12-12 09:47:41 UTC"
  },
  "shopify.bizops.staging.eero.com": {
   "url": "https://shopify.bizops.staging.eero.com/",
@@ -637,7 +647,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 08:07:01 UTC"
+  "last_checked": "2026-12-12 09:47:41 UTC"
  },
  "ap.stage.insight.e2ro.com": {
   "url": "https://ap.stage.insight.e2ro.com/",
@@ -647,7 +657,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 08:07:01 UTC"
+  "last_checked": "2026-12-12 09:47:41 UTC"
  },
  "beta.insight.eero.com": {
   "url": "https://beta.insight.eero.com/",
@@ -688,7 +698,7 @@
   ],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-12 08:07:01 UTC"
+  "last_checked": "2026-12-12 09:47:41 UTC"
  },
  "conn-quality-agent.ttc.stage.e2ro.com": {
   "url": "https://conn-quality-agent.ttc.stage.e2ro.com/",
@@ -698,7 +708,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 08:07:01 UTC"
+  "last_checked": "2026-12-12 09:47:41 UTC"
  },
  "ap.test-accounts.eero.com": {
   "url": "https://ap.test-accounts.eero.com/",
@@ -708,7 +718,7 @@
   "scripts": [],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-12 08:07:01 UTC"
+  "last_checked": "2026-12-12 09:47:41 UTC"
  },
  "conn-quality-agent.agent.loadtest-dev.e2ro.com": {
   "url": "https://conn-quality-agent.agent.loadtest-dev.e2ro.com/",
@@ -718,7 +728,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 08:07:01 UTC"
+  "last_checked": "2026-12-12 09:47:41 UTC"
  },
  "internal-api-gateway.dsar.eero.com": {
   "url": "https://internal-api-gateway.dsar.eero.com/",
@@ -728,7 +738,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 08:07:01 UTC"
+  "last_checked": "2026-12-12 09:47:41 UTC"
  },
  "conn-quality-agent.bootstrap.loadtest-dev.e2ro.com": {
   "url": "https://conn-quality-agent.bootstrap.loadtest-dev.e2ro.com/",
@@ -738,7 +748,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 08:07:01 UTC"
+  "last_checked": "2026-12-12 09:47:41 UTC"
  },
  "ap.stage.payments.e2ro.com": {
   "url": "https://ap.stage.payments.e2ro.com/",
@@ -748,7 +758,7 @@
   "scripts": [],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-12 08:07:01 UTC"
+  "last_checked": "2026-12-12 09:47:41 UTC"
  },
  "ap.insight.stage.e2ro.com": {
   "url": "https://ap.insight.stage.e2ro.com/",
@@ -758,7 +768,7 @@
   "scripts": [],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-12 08:07:01 UTC"
+  "last_checked": "2026-12-12 09:47:41 UTC"
  },
  "conn-quality-agent.dcs.loadtest-dev.e2ro.com": {
   "url": "https://conn-quality-agent.dcs.loadtest-dev.e2ro.com/",
@@ -768,7 +778,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 08:07:01 UTC"
+  "last_checked": "2026-12-12 09:47:41 UTC"
  },
  "ewr.prod.1pst.e2ro.com": {
   "url": "http://ewr.prod.1pst.e2ro.com/",
@@ -778,7 +788,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-06 15:05:19 UTC"
+  "last_checked": "2026-12-12 09:47:41 UTC"
  },
  "assets.marketing-alpha.eero.com": {
   "url": "https://assets.marketing-alpha.eero.com/",
@@ -798,7 +808,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-07 04:37:03 UTC"
+  "last_checked": "2026-12-12 09:47:41 UTC"
  },
  "webhooks.bizops.eero.com": {
   "url": "https://webhooks.bizops.eero.com/",
@@ -808,7 +818,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-07 04:37:03 UTC"
+  "last_checked": "2026-12-12 09:47:41 UTC"
  },
  "assets.celta.marketing.eero.com": {
   "url": "https://assets.celta.marketing.eero.com/",
@@ -828,7 +838,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-07 04:37:03 UTC"
+  "last_checked": "2026-12-12 09:47:41 UTC"
  },
  "assets.eta.marketing.eero.com": {
   "url": "https://assets.eta.marketing.eero.com/",
@@ -848,7 +858,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-07 04:37:03 UTC"
+  "last_checked": "2026-12-12 09:47:41 UTC"
  },
  "ord.prod.1pst.e2ro.com": {
   "url": "http://ord.prod.1pst.e2ro.com/",
@@ -1839,7 +1849,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 08:07:01 UTC"
+  "last_checked": "2026-12-12 09:47:41 UTC"
  },
  "api-user-dev.stage.e2ro.com": {
   "url": "https://api-user-dev.stage.e2ro.com/",
@@ -1849,7 +1859,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 08:07:01 UTC"
+  "last_checked": "2026-12-12 09:47:41 UTC"
  },
  "api-user.stage.e2ro.com": {
   "url": "https://api-user.stage.e2ro.com/",
@@ -1859,7 +1869,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 08:07:01 UTC"
+  "last_checked": "2026-12-12 09:47:41 UTC"
  },
  "verify.eero.com": {
   "url": "https://verify.eero.com/",
@@ -1889,7 +1899,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 08:07:01 UTC"
+  "last_checked": "2026-12-12 09:47:41 UTC"
  },
  "edge-check.eero.com": {
   "url": "https://edge-check.eero.com/",
