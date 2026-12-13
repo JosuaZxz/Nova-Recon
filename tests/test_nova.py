@@ -2607,7 +2607,7 @@ class TestNovaV22(unittest.TestCase):
                 nova._record_hot_surface("mid_admin", new_hosts=["admin-api.mid.org"], new_routes=["/api/v1/users/{id}"])
                 digest = nova.build_hot_surface_digest(day)
 
-            self.assertIn("NOVA v4.5 LIVE HOT-SURFACE DIGEST", digest)
+            self.assertIn("NOVA v4.6 LIVE HOT-SURFACE DIGEST", digest)
             self.assertIn("NEW-SCOPE: *.zeta.io", digest)
             rows = [ln for ln in digest.splitlines() if ln.startswith("- ")]
             self.assertEqual(len(rows), 3)
@@ -2934,6 +2934,169 @@ class TestNovaV22(unittest.TestCase):
             )
             self.assertEqual(hits, [])
             m_http.assert_not_called()
+
+    def test_first_party_sourcemap_decompiler_strips_node_modules_and_extracts_internal_assets(self):
+        sm_payload = json.dumps(
+            {
+                "version": 3,
+                "sources": [
+                    "webpack:///node_modules/vendor/index.js",
+                    "webpack:///src/api/internalClient.ts",
+                ],
+                "sourcesContent": [
+                    'const vendorNoise = "https://vendor.example.com"; const bad = "/api/v1/widget";',
+                    'const host = "https://internal-billing.demo.org"; export const getBills = () => fetch("/api/v2/billing/export");',
+                ],
+                "mappings": "AAAA",
+            }
+        )
+        decompiled = js_intel.extract_first_party_sourcemap_code(sm_payload)
+        self.assertNotIn("vendorNoise", decompiled)
+        self.assertIn("src/api/internalClient.ts", decompiled)
+        self.assertIn("internal-billing.demo.org", decompiled)
+
+        policy = scope_guard.ProgramPolicy(program="demo", includes=["*.demo.org"])
+
+        def fake_http(url, **kwargs):
+            r = MagicMock()
+            if url == "https://app.demo.org/app.js":
+                r.status_code = 200
+                r.headers = {"Content-Type": "application/javascript"}
+                r._nova_body = b'console.log("app");\n//# sourceMappingURL=app.js.map'
+                return r, None
+            if url == "https://app.demo.org/app.js.map":
+                r.status_code = 200
+                r.headers = {"Content-Type": "application/json"}
+                r._nova_body = sm_payload.encode()
+                return r, None
+            if url == "https://app.demo.org/api/v2/billing/export":
+                r.status_code = 200
+                r.headers = {"Content-Type": "application/json"}
+                r._nova_body = b'{"invoices":[{"email":"finance@demo.org","total":9000}]}'
+                return r, None
+            r.status_code = 404
+            r.headers = {"Content-Type": "application/json"}
+            r._nova_body = b'{"error":"not found"}'
+            return r, None
+
+        found_subs: set[str] = set()
+        js_state: dict = {}
+        with (
+            patch.object(nova, "http_get", side_effect=fake_http),
+            patch.dict("os.environ", {"NVIDIA_API_KEY": ""}),
+        ):
+            hits = nova._fetch_and_analyze_js(
+                [("https://app.demo.org/app.js", True)],
+                policy,
+                js_state,
+                run_diff=True,
+                program="demo",
+                out_subs=found_subs,
+            )
+
+        self.assertIn("internal-billing.demo.org", found_subs)
+        unauth_urls = [h["url"] for h in hits if h["type"] == "unauth-api"]
+        self.assertIn("https://app.demo.org/api/v2/billing/export", unauth_urls)
+
+    def test_supabase_service_role_jwt_detected_while_anon_jwt_ignored(self):
+        import base64
+
+        def _make_supa_jwt(role: str) -> str:
+            hdr = base64.urlsafe_b64encode(b'{"alg":"HS256","typ":"JWT"}').decode().rstrip("=")
+            pl = base64.urlsafe_b64encode(
+                json.dumps({"iss": "supabase", "ref": "abcdefghijklmnop", "role": role, "iat": 1700000000}).encode()
+            ).decode().rstrip("=")
+            return f"{hdr}.{pl}.sigsupabase1234567890"
+
+        anon_jwt = _make_supa_jwt("anon")
+        srv_jwt = _make_supa_jwt("service_role")
+
+        self.assertEqual(js_intel.scan_js_secrets(f'const k = "{anon_jwt}";', "https://app.demo.org/main.js"), [])
+        hits = js_intel.scan_js_secrets(f'const k = "{srv_jwt}";', "https://app.demo.org/main.js")
+        self.assertEqual(len(hits), 1)
+        self.assertEqual(hits[0]["type"], "js-secret")
+        self.assertEqual(hits[0]["severity_hint"], "critical")
+        self.assertIn("Supabase service_role JWT", hits[0]["evidence"])
+
+    def test_cors_detects_prefix_regex_bypass_and_metabase_setup_token_probe(self):
+        def fake_cors_prefix(url, extra_headers=None, **kwargs):
+            origin = (extra_headers or {}).get("Origin", "")
+            r = MagicMock()
+            if origin == "https://api.demo.org.nova-cors.example":
+                r.status_code = 200
+                r.headers = {
+                    "Content-Type": "application/json",
+                    "Access-Control-Allow-Origin": origin,
+                    "Access-Control-Allow-Credentials": "true",
+                    "Vary": "Origin",
+                }
+                r._nova_body = b'{"email":"alice@demo.org","account_id":"acc-12345"}'
+                return r, None
+            r.status_code = 403
+            r.headers = {"Content-Type": "application/json"}
+            r._nova_body = b'{"error":"forbidden"}'
+            return r, None
+
+        with patch.object(nova, "http_get", side_effect=fake_cors_prefix):
+            hit = nova.check_cors("https://api.demo.org/v1/account")
+            self.assertIsNotNone(hit)
+            self.assertEqual(hit["type"], "cors")
+            self.assertIn("https://api.demo.org.nova-cors.example", hit["evidence"])
+
+        def fake_cors_html(url, extra_headers=None, **kwargs):
+            origin = (extra_headers or {}).get("Origin", "")
+            r = MagicMock()
+            r.status_code = 200
+            r.headers = {
+                "Content-Type": "text/html; charset=utf-8",
+                "Access-Control-Allow-Origin": origin,
+                "Access-Control-Allow-Credentials": "true",
+            }
+            r._nova_body = b'<html><body>{"email":"noise"}</body></html>'
+            return r, None
+
+        with patch.object(nova, "http_get", side_effect=fake_cors_html):
+            self.assertIsNone(nova.check_cors("https://www.demo.org/"))
+
+        def fake_metabase_open(url, **kwargs):
+            r = MagicMock()
+            if url.endswith("/api/session/properties"):
+                r.status_code = 200
+                r.headers = {"Content-Type": "application/json"}
+                r._nova_body = b'{"setup-token":"a1b2c3d4-e5f6-4789-9012-abcdef123456","version":{"tag":"v0.50.1"}}'
+                return r, None
+            r.status_code = 404
+            r.headers = {"Content-Type": "text/plain"}
+            r._nova_body = b"not found"
+            return r, None
+
+        with patch.object(nova, "http_get", side_effect=fake_metabase_open):
+            mb_hits = nova.check_exposed_services(
+                "https://bi.demo.org", "bi.demo.org", "Metabase", "<html>Metabase</html>", False, True
+            )
+            self.assertEqual(len(mb_hits), 1)
+            self.assertEqual(mb_hits[0]["type"], "service-exposure")
+            self.assertIn("Metabase", mb_hits[0]["evidence"])
+
+        def fake_metabase_configured(url, **kwargs):
+            r = MagicMock()
+            if url.endswith("/api/session/properties"):
+                r.status_code = 200
+                r.headers = {"Content-Type": "application/json"}
+                r._nova_body = b'{"setup-token":null,"version":{"tag":"v0.50.1"}}'
+                return r, None
+            r.status_code = 404
+            r.headers = {"Content-Type": "text/plain"}
+            r._nova_body = b"not found"
+            return r, None
+
+        with patch.object(nova, "http_get", side_effect=fake_metabase_configured):
+            self.assertEqual(
+                nova.check_exposed_services(
+                    "https://bi.demo.org", "bi.demo.org", "Metabase", "<html>Metabase</html>", False, True
+                ),
+                [],
+            )
 
 
 if __name__ == "__main__":

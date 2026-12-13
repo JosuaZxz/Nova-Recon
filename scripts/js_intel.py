@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 from datetime import datetime, timezone
+import base64
 import hashlib
 import json
 from pathlib import Path
@@ -132,6 +133,10 @@ SECRET_PATTERNS = (
     ("NPM access token", re.compile(r"\b(npm_[A-Za-z0-9]{36})\b")),
     ("Doppler service token", re.compile(r"\b(dp\.(?:pt|st|ct)\.[A-Za-z0-9_]{36,60})\b")),
     ("Linear API key", re.compile(r"\b(lin_api_[A-Za-z0-9]{40})\b")),
+    ("HashiCorp Vault token", re.compile(r"\b(hvs\.[A-Za-z0-9_\-]{24,90})\b")),
+    ("Databricks PAT", re.compile(r"\b(dapi[a-f0-9]{32})\b")),
+    ("PlanetScale token", re.compile(r"\b(pscale_tkn_[A-Za-z0-9_\-]{32,80})\b")),
+    ("Vercel access token", re.compile(r"\b(vcp_[A-Za-z0-9]{24,70})\b")),
     ("Mapbox secret token", re.compile(r"\b(sk\.eyJ[A-Za-z0-9_\-]{20,}\.[A-Za-z0-9_\-]{10,})\b")),
     (
         "Database credentials URI",
@@ -343,7 +348,8 @@ def _has_real_entropy(token: str) -> bool:
     """Reject low-entropy or repeated dummy strings."""
     core = re.sub(
         r"^(AKIA|gh[pousr]_|github_pat_|glpat-|[sr]k_live_|xox[baprs]-|SG\.|re_|xkeysib-|"
-        r"key-|sk-proj-|sk-ant-api03-|gsk_|hf_|shp(?:at|ca|ss|pa)_|npm_|dp\.[a-z]{2}\.|lin_api_|sk\.|eyJ)",
+        r"key-|sk-proj-|sk-ant-api03-|gsk_|hf_|shp(?:at|ca|ss|pa)_|npm_|dp\.[a-z]{2}\.|lin_api_|"
+        r"hvs\.|dapi|pscale_tkn_|vcp_|sk\.|eyJ)",
         "",
         token,
     )
@@ -354,6 +360,31 @@ def _has_real_entropy(token: str) -> bool:
     return True
 
 
+_RAW_JWT_RE = re.compile(r"eyJ[A-Za-z0-9_\-]{10,}\.eyJ[A-Za-z0-9_\-]{10,}\.[A-Za-z0-9_\-]{16,}")
+
+
+def _find_supabase_service_role_jwt(js_text: str) -> tuple[str, int, int] | None:
+    """Detect Supabase JWTs whose decoded claims hold role=service_role while ignoring anon JWTs."""
+    for m in _RAW_JWT_RE.finditer(js_text):
+        tok = m.group(0)
+        parts = tok.split(".")
+        if len(parts) < 3:
+            continue
+        seg = parts[1]
+        try:
+            padded = seg + ("=" * (-len(seg) % 4))
+            claims = json.loads(base64.urlsafe_b64decode(padded).decode("utf-8", "ignore"))
+        except Exception:
+            continue
+        if not isinstance(claims, dict):
+            continue
+        role = str(claims.get("role") or "").strip()
+        iss = str(claims.get("iss") or "").lower()
+        if role == "service_role" and ("supabase" in iss or bool(claims.get("ref"))):
+            return tok, m.start(), m.end()
+    return None
+
+
 def scan_js_secrets(js_text: str, js_url: str, verify_live: bool = False) -> list[dict]:
     """Scan JS or HTML text for high-confidence leaked secrets while suppressing known FPs."""
     if is_vendor_js(js_url, js_text):
@@ -361,21 +392,30 @@ def scan_js_secrets(js_text: str, js_url: str, verify_live: bool = False) -> lis
 
     parsed = urlparse(js_url)
     findings = []
+    matched_items: list[tuple[str, str, int, int]] = []
     for name, rx in SECRET_PATTERNS:
         m = rx.search(js_text)
-        if not m:
-            continue
-        start = max(0, m.start() - 120)
-        end = min(len(js_text), m.end() + 120)
+        if m:
+            token = m.group(1) if m.groups() else m.group(0)
+            matched_items.append((name, token, m.start(), m.end()))
+            break
+
+    if not matched_items:
+        supa = _find_supabase_service_role_jwt(js_text)
+        if supa:
+            matched_items.append(("Supabase service_role JWT", supa[0], supa[1], supa[2]))
+
+    for name, token, m_start, m_end in matched_items:
+        start = max(0, m_start - 120)
+        end = min(len(js_text), m_end + 120)
         raw_ctx = js_text[start:end]
-        wide_ctx = js_text[max(0, m.start() - 300) : min(len(js_text), m.end() + 1200)] + " " + js_url
+        wide_ctx = js_text[max(0, m_start - 300) : min(len(js_text), m_end + 1200)] + " " + js_url
         ctx = raw_ctx.lower()
         if any(hint in ctx for hint in FP_CONTEXT_HINTS):
             continue
-        token = m.group(1) if m.groups() else m.group(0)
         if is_public_client_key(name, token, wide_ctx):
             continue
-        if name != "Google Service Account" and not _has_real_entropy(token):
+        if name not in ("Google Service Account", "Supabase service_role JWT") and not _has_real_entropy(token):
             continue
 
         confidence = "strong"
@@ -759,3 +799,43 @@ def extract_manifest_and_chunk_urls(text: str, base_url: str) -> tuple[list[str]
     )
     routes.sort(key=lambda r: (0 if any(k in r.lower() for k in _CHUNK_PRIORITY_WORDS[:6]) else 1, len(r)))
     return chunk_urls[:12], routes[:20]
+
+
+_SM_VENDOR_PATH_PARTS = ("node_modules/", "webpack/", "vite/", ".pnpm/", "polyfills", "commonjs")
+
+
+def extract_first_party_sourcemap_code(sm_body: str, max_chars: int = 1_200_000) -> str:
+    """Decompile a JS sourcemap's first-party sourcesContent while stripping third-party vendor code."""
+    if not sm_body:
+        return ""
+    try:
+        data = json.loads(sm_body)
+    except Exception:
+        return sm_body[:max_chars]
+    if not isinstance(data, dict):
+        return sm_body[:max_chars]
+
+    sources = data.get("sources") or []
+    contents = data.get("sourcesContent") or []
+    if not isinstance(contents, list) or not contents:
+        return sm_body[:max_chars]
+
+    parts: list[str] = []
+    total_len = 0
+    for idx, code in enumerate(contents):
+        if not isinstance(code, str) or not code.strip():
+            continue
+        src_name = str(sources[idx]) if idx < len(sources) else f"chunk_{idx}.js"
+        src_l = src_name.lower()
+        if any(vp in src_l for vp in _SM_VENDOR_PATH_PARTS):
+            continue
+        piece = f"// SOURCE: {src_name}\n{code}\n"
+        if total_len + len(piece) > max_chars:
+            rem = max_chars - total_len
+            if rem > 128:
+                parts.append(piece[:rem])
+            break
+        parts.append(piece)
+        total_len += len(piece)
+
+    return "".join(parts) if parts else sm_body[:max_chars]

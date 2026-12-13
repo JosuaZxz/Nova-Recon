@@ -61,6 +61,7 @@ from js_intel import (  # noqa: E402
     canonical_js_key,
     diff_js_bundle,
     extract_cloud_urls,
+    extract_first_party_sourcemap_code,
     extract_high_signal_snippets,
     extract_in_scope_hosts_and_urls,
     extract_inline_state,
@@ -1375,35 +1376,47 @@ def check_takeover(host: str, policy: ProgramPolicy) -> dict | None:
 
 
 def check_cors(url: str) -> dict | None:
-    """Check arbitrary Origin reflection WITH Credentials: true and non-empty sensitive/stateful body."""
-    canary = "https://nova-cors-canary.example.com"
-    r, _ = http_get(url, extra_headers={"Origin": canary})
-    if r is None or r.status_code != 200:
-        return None
-    acao = r.headers.get("Access-Control-Allow-Origin", "")
-    acac = r.headers.get("Access-Control-Allow-Credentials", "")
-    if acao == canary and acac.lower() == "true":
-        body = getattr(r, "_nova_body", b"")[:2000].decode("utf-8", "ignore").strip()
-        # Empty 0-byte root pings or generic OK healthchecks (e.g. Algolia DSN nodes) leak no session data.
-        if len(body) < 30 or body.lower() in ('{}', '[]', '{"status":"ok"}', 'ok'):
-            return None
-        vary = r.headers.get("Vary", "").lower()
-        set_cookie = r.headers.get("Set-Cookie", "")
-        has_sensitive_data = any(m in body.lower() for m in API_SENSITIVE_MARKERS)
-        if not has_sensitive_data and not set_cookie and "cookie" not in vary:
-            return None
-        parsed = urlparse(url)
-        return {
-            "type": "cors",
-            "url": url,
-            "host": parsed.netloc.lower(),
-            "severity_hint": "high",
-            "confidence": "strong",
-            "evidence": "ACAO reflects arbitrary Origin + Credentials: true on stateful/sensitive response",
-            "request_evidence": f"GET {parsed.path or '/'} HTTP/1.1\nHost: {parsed.netloc}\nOrigin: {canary}",
-            "response_evidence": _format_resp_evidence(r, body[:500]),
-            "next": "Uji pada endpoint terautentikasi untuk memastikan respons membawa data sensitif user.",
-        }
+    """Check arbitrary and prefix/suffix regex-bypass Origin reflection WITH Credentials: true on sensitive responses."""
+    parsed = urlparse(url)
+    host_l = (parsed.hostname or "").lower().strip(".")
+    origins = ["https://nova-cors-canary.example.com"]
+    parts = host_l.split(".")
+    if len(parts) >= 2:
+        origins.append(f"https://{host_l}.nova-cors.example")
+        origins.append(f"https://novacors{'.'.join(parts[-2:])}")
+
+    for origin in origins:
+        r, _ = http_get(url, extra_headers={"Origin": origin})
+        if r is None or r.status_code != 200:
+            continue
+        acao = r.headers.get("Access-Control-Allow-Origin", "")
+        acac = r.headers.get("Access-Control-Allow-Credentials", "")
+        if acao == origin and acac.lower() == "true":
+            ct = r.headers.get("Content-Type", "").lower()
+            body = getattr(r, "_nova_body", b"")[:2000].decode("utf-8", "ignore").strip()
+            if "text/html" in ct or body.lstrip()[:1] == "<":
+                return None
+            # Empty 0-byte root pings or generic OK healthchecks (e.g. Algolia DSN nodes) leak no session data.
+            if len(body) < 30 or body.lower() in ('{}', '[]', '{"status":"ok"}', 'ok'):
+                return None
+            if is_public_blockchain_or_ticker_json(body, url):
+                return None
+            vary = r.headers.get("Vary", "").lower()
+            set_cookie = r.headers.get("Set-Cookie", "")
+            has_sensitive_data = any(m in body.lower() for m in API_SENSITIVE_MARKERS)
+            if not has_sensitive_data and not set_cookie and "cookie" not in vary:
+                return None
+            return {
+                "type": "cors",
+                "url": url,
+                "host": parsed.netloc.lower(),
+                "severity_hint": "high",
+                "confidence": "strong",
+                "evidence": f"ACAO reflects untrusted Origin ({origin}) + Credentials: true on stateful/sensitive response",
+                "request_evidence": f"GET {parsed.path or '/'} HTTP/1.1\nHost: {parsed.netloc}\nOrigin: {origin}",
+                "response_evidence": _format_resp_evidence(r, body[:500]),
+                "next": "Uji pada endpoint terautentikasi untuk memastikan respons membawa data sensitif user.",
+            }
     return None
 
 
@@ -1615,6 +1628,12 @@ SERVICE_PROBES = (
     ("/_profiler/latest", "Symfony Profiler Exposed", ("symfony", "_profiler"), lambda b: ("sf-toolbar" in b.lower() or '"token"' in b.lower()) and "method" in b.lower()),
     ("/actuator/gateway/routes", "Spring Cloud Gateway Routes", ("actuator", "spring", "gateway", "swagger"), lambda b: '"route_id"' in b and '"uri"' in b),
     ("/actuator/sessions", "Spring Actuator Sessions", ("actuator", "spring", "session"), lambda b: '"sessions"' in b and b.lstrip().startswith("{")),
+    ("/api/cluster_status", "Ray Distributed AI Cluster API", ("ray", "ml", "ai", "compute", "gpu"), lambda b: '"result"' in b and ('"cluster_status"' in b or '"autoscaler_report"' in b)),
+    ("/api/http/routers", "Traefik Reverse-Proxy Routers API", ("traefik", "proxy", "ingress", "edge", "gateway"), lambda b: b.lstrip().startswith("[") and '"entryPoints"' in b and '"rule"' in b and '"service"' in b),
+    ("/api/v1/applications", "Argo CD Applications API", ("argocd", "argo", "gitops", "deploy", "cd"), lambda b: '"items"' in b and '"repoURL"' in b and '"destination"' in b),
+    ("/api/v1/workflows", "Argo Workflows Server API", ("argo", "workflow", "ci", "pipeline"), lambda b: '"items"' in b and '"entrypoint"' in b and '"templates"' in b),
+    ("/collections", "Qdrant Vector Database API", ("qdrant", "vector", "rag", "embed", "ai"), lambda b: b.lstrip().startswith("{") and '"collections"' in b and '"result"' in b and '"time"' in b),
+    ("/api/session/properties", "Metabase Unfinished Setup Token Leak", ("metabase", "bi", "analytics", "data"), lambda b: b.lstrip().startswith("{") and bool(re.search(r'"setup-token"\s*:\s*"[0-9a-f\-]{20,}"', b))),
 )
 _INFRA_HOST_MARKERS = ("ops", "admin", "internal", "monitor", "metrics", "infra", "ci", "data", "ml", "staging", "dev")
 _TOP_INFRA_PATHS = ("/_cat/indices?v", "/api/v1/targets", "/api/datasources", "/v2/_catalog", "/api/status", "/api/overview")
@@ -2282,6 +2301,10 @@ OPENAPI_SPEC_PATHS = (
     "/openapi.json",
     "/api/swagger.json",
     "/api-docs",
+    "/api/openapi.json",
+    "/api/v1/openapi.json",
+    "/docs/openapi.json",
+    "/swagger/doc.json",
 )
 ROBOTS_SIGNAL_KW = (
     "api", "admin", "internal", "config", "debug", "swagger", "graphql",
@@ -2388,7 +2411,7 @@ _VERIFIED_BACKEND_SECRET_RE = re.compile(
     r"(?:AKIA[0-9A-Z]{16}|gh[pousr]_[A-Za-z0-9]{20,}|github_pat_[A-Za-z0-9_]{20,}|"
     r"glpat-[A-Za-z0-9\-_]{20,}|xox[bp]-[A-Za-z0-9\-]{16,}|[sr]k_live_[A-Za-z0-9]{16,}|"
     r"SG\.[A-Za-z0-9_\-]{12,}\.[A-Za-z0-9_\-]{16,}|"
-    r"(?:sk-proj-|sk-ant-api03-|gsk_|hf_|npm_|shpat_|shpss_|lin_api_)[A-Za-z0-9_\-]{12,}|"
+    r"(?:sk-proj-|sk-ant-api03-|gsk_|hf_|npm_|shpat_|shpss_|lin_api_|hvs\.|dapi|pscale_tkn_|vcp_)[A-Za-z0-9_\-]{12,}|"
     r"-----BEGIN [A-Z0-9 ]*PRIVATE KEY-----|"
     r"(?i:postgres(?:ql)?|mongodb(?:\+srv)?|redis|mysql)://[^:\s'\"]+:[^@\s'\"]{4,}@[^\s'\"]+)"
 )
@@ -2543,15 +2566,48 @@ def _fetch_and_analyze_js(
                         hidden_maps_checked += 1
 
                 if sm_url and policy.in_scope(sm_url):
-                    sm_resp, _ = http_get(sm_url, max_bytes=2_000_000)
+                    sm_resp, _ = http_get(sm_url, max_bytes=6_000_000)
                     if sm_resp is not None and sm_resp.status_code == 200:
                         sm_body = getattr(sm_resp, "_nova_body", b"").decode("utf-8", "ignore")
                         if ('"mappings"' in sm_body or '"sources"' in sm_body) and not sm_body.lstrip().startswith("<"):
-                            findings.extend(scan_js_secrets(sm_body, sm_url, verify_live=True))
-                            findings.extend(verify_cloud_assets(sm_url, sm_body, program=program, policy=policy))
-                            sm_intel = extract_js_intel(sm_body, sm_url)
-                            if sm_intel["routes"]:
-                                findings.extend(verify_extracted_routes(js_url, sm_intel["routes"][:12], policy))
+                            sm_code = extract_first_party_sourcemap_code(sm_body)
+                            findings.extend(scan_js_secrets(sm_code, sm_url, verify_live=True))
+                            findings.extend(verify_cloud_assets(sm_url, sm_code, program=program, policy=policy))
+                            sm_subs, sm_urls = extract_in_scope_hosts_and_urls(sm_code, scope_roots)
+                            if out_subs is not None:
+                                for sub in sm_subs:
+                                    if policy.in_scope(sub):
+                                        out_subs.add(sub)
+                            sm_intel = extract_js_intel(sm_code, sm_url)
+                            sm_routes = list(sm_intel["routes"])
+                            for su in sm_urls:
+                                if su not in sm_routes:
+                                    sm_routes.append(su)
+                            if ai_hunts_done < MAX_AI_JS_HUNTS:
+                                sm_snippets = extract_high_signal_snippets(sm_code)
+                                if sm_snippets:
+                                    ai_hunts_done += 1
+                                    sm_hunt = ai_hunt_js_bundle(
+                                        sm_url,
+                                        sm_snippets,
+                                        program=program,
+                                        scope_roots=scope_roots,
+                                    )
+                                    for ep in sm_hunt.get("endpoints", []):
+                                        if ep not in sm_routes:
+                                            sm_routes.append(ep)
+                                    if out_subs is not None:
+                                        for sub in sm_hunt.get("subdomains", []):
+                                            if policy.in_scope(sub):
+                                                out_subs.add(sub)
+                                    for sec in sm_hunt.get("secrets", []):
+                                        sec_hit = _build_ai_secret_finding(
+                                            sm_url, sm_code, sec.get("name", "AI Secret"), sec.get("value", "")
+                                        )
+                                        if sec_hit:
+                                            findings.append(sec_hit)
+                            if sm_routes:
+                                findings.extend(verify_extracted_routes(js_url, sm_routes[:16], policy))
     return findings
 
 
@@ -3176,7 +3232,7 @@ def build_hot_surface_digest(date: str | None = None) -> str:
     if not rows:
         return ""
     header = [
-        f"NOVA v4.5 LIVE HOT-SURFACE DIGEST ({day})",
+        f"NOVA v4.6 LIVE HOT-SURFACE DIGEST ({day})",
         "=" * 44,
         "Scope baru & aset/route JS prioritas hari ini (diurutkan berdasarkan sinyal tertinggi):",
         "",
@@ -3210,7 +3266,7 @@ def build_briefing(date: str | None = None, include_ai: bool = True) -> str:
     """Build daily Markdown briefing of AI-validated findings."""
     findings = collect_findings(date)
     lines = [
-        f"NOVA v4.5 VALIDATED BRIEFING - {date or today_str()}",
+        f"NOVA v4.6 VALIDATED BRIEFING - {date or today_str()}",
         "=" * 48,
     ]
     if not findings:

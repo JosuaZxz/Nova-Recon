@@ -2,6 +2,10 @@
 
 from __future__ import annotations
 
+import base64
+import json
+import re
+
 try:
     import requests
 except ImportError:
@@ -125,6 +129,38 @@ def verify_credential_status(
                 return "revoked", f"Mapbox token status={code or 'invalid'}"
             if r.status_code in (401, 403):
                 return "revoked", f"Mapbox HTTP {r.status_code}"
+            return "unverified", ""
+
+        # Vercel Access Token
+        if val.startswith("vcp_") or ("vercel" in name_l and val.startswith("vcp_")):
+            r = requests.get(
+                "https://api.vercel.com/v2/user",
+                headers={"Authorization": f"Bearer {val}"},
+                timeout=timeout,
+            )
+            if r.status_code == 200:
+                uname = str(((r.json() or {}).get("user") or {}).get("username") or "user")[:40]
+                return "active", f"Vercel GET /v2/user 200 (username={uname})"
+            if r.status_code in (401, 403):
+                return "revoked", f"Vercel HTTP {r.status_code}"
+            return "unverified", ""
+
+        # Supabase service_role JWT
+        if "supabase" in name_l and val.startswith("eyJ") and val.count(".") == 2:
+            seg = val.split(".")[1]
+            padded = seg + ("=" * (-len(seg) % 4))
+            claims = json.loads(base64.urlsafe_b64decode(padded).decode("utf-8", "ignore"))
+            ref = str(claims.get("ref") or "").strip().lower()
+            if ref and re.fullmatch(r"[a-z0-9]{12,32}", ref):
+                r = requests.get(
+                    f"https://{ref}.supabase.co/rest/v1/",
+                    headers={"apikey": val, "Authorization": f"Bearer {val}"},
+                    timeout=timeout,
+                )
+                if r.status_code == 200:
+                    return "active", f"Supabase REST /rest/v1/ 200 (ref={ref}, role=service_role)"
+                if r.status_code == 401:
+                    return "revoked", f"Supabase HTTP 401 Unauthorized (ref={ref})"
             return "unverified", ""
     except Exception:
         return "unverified", ""
