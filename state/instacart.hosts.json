@@ -1,7 +1,7 @@
 {
- "_last_passive_date": "2026-12-12",
+ "_last_passive_date": "2026-12-13",
  "_seeded": true,
- "_last_wayback_date": "2026-12-12",
+ "_last_wayback_date": "2026-12-13",
  "_last_scope_hash": "b7b9f12c1ce2246b",
  "cscdn.stg.instacart.com": {
   "url": "https://cscdn.stg.instacart.com/",
@@ -10223,5 +10223,57 @@
   "catchall": false,
   "interesting": false,
   "last_checked": "2026-12-12 23:48:37 UTC"
+ },
+ "cecdn.instacart.com": {
+  "url": "https://cecdn.instacart.com/",
+  "http_status": 403,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-13 02:04:44 UTC",
+  "v42_audited": true
+ },
+ "amundsen-redirect.instacart.com": {
+  "url": "https://amundsen-redirect.instacart.com/",
+  "http_status": 302,
+  "title": "302 Found",
+  "redirect": "https://instacart.okta.com/oauth2/v1/authorize?client_id=0oa1sex4q0wIj1Jca358&redirect_uri=https%3A%2F%2Famundsen-redirect.instacart.com%2Foauth2%2Fidpresponse&response_type=code&scope=openid%20email%",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-13 02:04:44 UTC"
+ },
+ "bots.instacart.com": {
+  "url": "https://bots.instacart.com/",
+  "http_status": 404,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-13 02:04:44 UTC"
+ },
+ "foodlion.instacart.com": {
+  "url": "https://foodlion.instacart.com/",
+  "http_status": 400,
+  "title": "Instacart - Server error",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-13 02:04:44 UTC"
+ },
+ "pricechopperny-whitelabel.instacart.com": {
+  "url": "https://pricechopperny-whitelabel.instacart.com/store/price-chopper-ny/storefront",
+  "http_status": 200,
+  "title": "Market 32 and Price Chopper Delivery or Pickup Near Me | Price Chopper",
+  "redirect": "https://pricechopperny-whitelabel.instacart.com/store/price-chopper-ny/storefront",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-13 02:04:44 UTC",
+  "v42_audited": true
  }
 }
