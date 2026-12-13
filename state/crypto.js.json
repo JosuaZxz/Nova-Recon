@@ -255,16 +255,16 @@
   "sha256": "c9943bbb165298b44d07",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-13 06:41:59 UTC"
+  "updated": "2026-12-13 07:56:14 UTC"
  },
  "https://exchange-developer.crypto.com/exchange/v1/assets/js/main.HASH.js": {
   "last_url": "https://exchange-developer.crypto.com/exchange/v1/assets/js/main.fe4a2853.js",
-  "sha256": "e25127ac815061ff5aaf",
+  "sha256": "9f81769dd8ecaa5b0119",
   "routes": [
    "/api/fix/"
   ],
   "graphql_ops": [],
-  "updated": "2026-12-13 06:41:59 UTC"
+  "updated": "2026-12-13 07:56:15 UTC"
  },
  "https://www.cql.crypto.com/hub/_next/static/chunks/0_7jue9fzeka9.js": {
   "last_url": "https://www.cql.crypto.com/hub/_next/static/chunks/0_7jue9fzeka9.js",
@@ -1892,7 +1892,8 @@
    "/v2/sdk/currencies"
   ],
   "graphql_ops": [],
-  "updated": "2026-12-13 06:42:03 UTC"
+  "updated": "2026-12-13 07:56:14 UTC",
+  "v28_swept": true
  },
  "https://accounts-static.crypto.com/_next/static/chunks/3399-HASH.js": {
   "last_url": "https://accounts-static.crypto.com/_next/static/chunks/3399-ebf3131812c788e4.js",
@@ -2006,5 +2007,28 @@
   "routes": [],
   "graphql_ops": [],
   "updated": "2026-12-12 11:28:38 UTC"
+ },
+ "https://webview.titan.crypto.com/assets/index-D583T04K.js": {
+  "last_url": "https://webview.titan.crypto.com/assets/index-D583T04K.js",
+  "sha256": "152d324f1803a5416ae2",
+  "routes": [
+   "/v1/private/advance-order/get-open-orders",
+   "/v1/private/advance-order/get-order-detail",
+   "/v1/private/advance-order/get-order-list-detail",
+   "/v1/private/history/advanced-orders",
+   "/v1/private/history/all-orders",
+   "/v1/private/history/orders",
+   "/v1/private/history/settled-contracts",
+   "/v1/private/history/trades",
+   "/v1/private/order/get-open-orders",
+   "/v1/private/order/get-order-detail",
+   "/v1/private/position/get-positions",
+   "/v1/public/predictions/categories",
+   "/v1/public/predictions/events",
+   "/v1/public/predictions/instrument/lookup",
+   "/v3/feature-control"
+  ],
+  "graphql_ops": [],
+  "updated": "2026-12-13 07:56:10 UTC"
  }
 }
