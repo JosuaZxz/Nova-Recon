@@ -2706,6 +2706,75 @@ class TestNovaV22(unittest.TestCase):
         ):
             self.assertIsNone(nova.check_takeover("app.demo.org", policy))
 
+    def test_pixel_auth_and_identityless_telemetry_jwt_are_filtered(self):
+        import base64
+        import scope_sync
+
+        def _make_jwt(claims: dict) -> str:
+            hdr = base64.urlsafe_b64encode(b'{"alg":"HS256","typ":"JWT"}').decode().rstrip("=")
+            pl = base64.urlsafe_b64encode(json.dumps(claims).encode()).decode().rstrip("=")
+            return f"{hdr}.{pl}.sigdemo12345"
+
+        telemetry_jwt = _make_jwt({"deployment": "pentest", "tenant": "knox~default", "iat": 1797128053, "exp": 1797142453})
+        real_admin_jwt = _make_jwt({"sub": "user-123", "email": "admin@demo.org", "role": "admin"})
+
+        fp_pixel, _ = ai_brief.deterministic_fp_check(
+            {
+                "type": "unauth-api",
+                "url": "https://knox.beta.blendlabs.com/api/users/self/pixel-auth",
+                "response_evidence": json.dumps({"webToken": telemetry_jwt}),
+            }
+        )
+        self.assertTrue(fp_pixel)
+
+        fp_anon_jwt, _ = ai_brief.deterministic_fp_check(
+            {
+                "type": "unauth-api",
+                "url": "https://api.demo.org/api/token",
+                "response_evidence": json.dumps({"webToken": telemetry_jwt}),
+            }
+        )
+        self.assertTrue(fp_anon_jwt)
+
+        fp_real_jwt, _ = ai_brief.deterministic_fp_check(
+            {
+                "type": "unauth-api",
+                "url": "https://api.demo.org/api/v1/admin/session",
+                "response_evidence": json.dumps({"webToken": real_admin_jwt}),
+            }
+        )
+        self.assertFalse(fp_real_jwt)
+
+        policy = scope_guard.ProgramPolicy(program="demo", includes=["*.demo.org"])
+        with patch.object(nova, "http_get") as m_http:
+            hits = nova.verify_extracted_routes("https://api.demo.org/app.js", ["/api/users/self/pixel-auth"], policy)
+            self.assertEqual(hits, [])
+            m_http.assert_not_called()
+
+        parsed = scope_sync._parse_hackerone(
+            [
+                {
+                    "handle": "blend-labs",
+                    "url": "https://hackerone.com/blend-labs",
+                    "submission_state": "open",
+                    "offers_bounties": True,
+                    "targets": {
+                        "in_scope": [
+                            {
+                                "asset_identifier": "knox.beta.blendlabs.com",
+                                "asset_type": "URL",
+                                "eligible_for_submission": True,
+                                "eligible_for_bounty": True,
+                                "max_severity": "critical",
+                            }
+                        ],
+                        "out_of_scope": [],
+                    },
+                }
+            ]
+        )
+        self.assertEqual(parsed, [])
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -62,8 +62,27 @@ _JWT_PRIV_MARKER_RE = re.compile(
 )
 
 
+_JWT_IDENTITY_OR_AUTH_KEYS = (
+    "sub",
+    "user_id",
+    "userid",
+    "uid",
+    "email",
+    "username",
+    "account_id",
+    "role",
+    "roles",
+    "scope",
+    "scopes",
+    "permissions",
+    "admin",
+    "is_admin",
+    "groups",
+)
+
+
 def is_public_guest_jwt(text: str) -> bool:
-    """Return True if text embeds a JWT whose decoded claims explicitly mark a public/guest/anonymous scope."""
+    """Return True if text embeds an anonymous/public JWT or an identity-less telemetry JWT."""
     if not text:
         return False
     found_public = False
@@ -80,18 +99,20 @@ def is_public_guest_jwt(text: str) -> bool:
         if not isinstance(claims, dict):
             continue
         claim_vals: list[str] = []
-        for ck in ("scope", "scopes", "client_id", "amr", "role", "roles", "aud"):
+        for ck in ("scope", "scopes", "client_id", "amr", "role", "roles", "aud", "permissions"):
             cv = claims.get(ck)
             if isinstance(cv, list):
                 claim_vals.extend(str(x).lower() for x in cv)
             elif cv is not None:
                 claim_vals.append(str(cv).lower())
         joined = " ".join(claim_vals)
-        if not joined:
-            continue
-        if _JWT_PRIV_MARKER_RE.search(joined):
+        if joined and _JWT_PRIV_MARKER_RE.search(joined):
             return False
-        if _JWT_PUBLIC_MARKER_RE.search(joined):
+        if joined and _JWT_PUBLIC_MARKER_RE.search(joined):
+            found_public = True
+            continue
+        present_keys = {str(k).lower() for k, v in claims.items() if v not in (None, "", [], {})}
+        if not any(k in present_keys for k in _JWT_IDENTITY_OR_AUTH_KEYS):
             found_public = True
     return found_public
 
@@ -152,8 +173,8 @@ def deterministic_fp_check(finding: dict) -> tuple[bool, str]:
             return True, "Public X/Twitter web-client Bearer token (used for anonymous /1.1/guest/activate.json)"
 
     if ftype == "unauth-api":
-        if any(p in url_l for p in ("/authmethods", "/auth-methods", "/auth/providers", "/login-config", "/actions/users/session-info")):
-            return True, "Pre-login authentication/CSRF provider discovery endpoint (intentional public UI config)"
+        if any(p in url_l for p in ("/authmethods", "/auth-methods", "/auth/providers", "/login-config", "/actions/users/session-info", "/pixel-auth", "/analytics-auth", "/telemetry-auth")):
+            return True, "Pre-login authentication/CSRF/telemetry provider discovery endpoint (intentional anonymous UI/pixel config)"
         url_path = (urlparse(finding.get("url") or "").path or "").rstrip("/").lower()
         health_suffixes = (
             "/sys/health",
@@ -580,7 +601,7 @@ def validate_and_draft_report(finding: dict) -> dict | None:
         "1. REJECT AS FALSE_POSITIVE if:\n"
         "   - The response is a generic HTML page, SPA catch-all, login redirect, or 403/401 WAF block.\n"
         "   - A secret/key is a public client-side placeholder, dummy/example key, sourcemap node_modules package/filesystem hash string resembling a token prefix, public X/Twitter web-client Bearer token (Bearer AAAAA... on twimg.com/x.com/twitter.com or for /1.1/guest/activate.json), or intentional frontend telemetry/analytics key (PostHog phc_, Raygun rg4js, Dreamdata writeKey, Amplitude apiKey/experimentKey, Segment, Mixpanel, Sentry DSN, GTM, third-party UI library artifact).\n"
-        "   - An unauth-api endpoint is merely pre-login UI discovery (such as /authmethods returning enabled providers like password: {enabled: true} or Craft CMS /actions/users/session-info guest CSRF tokens), standard unauthenticated health-check/status endpoints (e.g. HashiCorp Vault /v1/sys/health, /healthz, /readyz, version/cluster metadata without leaked secrets), a public/anonymous guest JWT (e.g. scope: [\"*-public\"], client_id: \"*.public\"), a public social user profile list lacking email/phone/tokens, or public config.\n"
+        "   - An unauth-api endpoint is merely pre-login UI discovery (such as /authmethods returning enabled providers like password: {enabled: true}, /pixel-auth telemetry tokens, or Craft CMS /actions/users/session-info guest CSRF tokens), standard unauthenticated health-check/status endpoints (e.g. HashiCorp Vault /v1/sys/health, /healthz, /readyz, version/cluster metadata without leaked secrets), a public/anonymous guest JWT or identity-less telemetry JWT lacking sub/user_id/email/role/scope claims, a public social user profile list lacking email/phone/tokens, or public config.\n"
         "   - A subdomain takeover points to a non-claimable CDN/ELB, private *.map.fastly.net enterprise map, Freshdesk load balancer, Azure asuid TXT-locked/regional-hash hostname, GitHub Pages 404 on a domain with _github-pages-challenge-* TXT lock or active host-matching TLS certificate (Enterprise Private Pages), Vercel host with _vercel TXT lock, or apex domain without a claimable resource name, or an exposure is generic Go runtime /metrics without internal IPs or secrets.\n"
         "   - The finding is only informational/low-impact without meaningful Medium/High/Critical security impact (classify trivial/informational findings as 'low' or 'FALSE_POSITIVE').\n"
         "   - The finding has no plausible security impact or verifiable evidence.\n"

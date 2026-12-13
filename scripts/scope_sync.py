@@ -77,6 +77,7 @@ OVERSATURATED_HANDLES = {
     "apple",
     "att",
     "binance",
+    "blend-labs",  # HackerOne program forbids automated scanning
     "bookingcom",
     "bytedance",
     "cisco",
