@@ -854,6 +854,14 @@ class TestNovaV22(unittest.TestCase):
                         "subdomains": ["legacy-tm.demo.org", "evil.otherdomain.com"],
                         "secrets": [],
                     }
+                if "senior hackerone security triager" in prompt.lower():
+                    return {
+                        "is_public_by_design": False,
+                        "relies_on_unproven_speculation": False,
+                        "accept_for_bounty": True,
+                        "triager_confidence": 94,
+                        "na_reason": "",
+                    }
                 if "triage auditor" in prompt.lower():
                     return {
                         "verdict": "VALID",
@@ -2599,7 +2607,7 @@ class TestNovaV22(unittest.TestCase):
                 nova._record_hot_surface("mid_admin", new_hosts=["admin-api.mid.org"], new_routes=["/api/v1/users/{id}"])
                 digest = nova.build_hot_surface_digest(day)
 
-            self.assertIn("NOVA v4.4 LIVE HOT-SURFACE DIGEST", digest)
+            self.assertIn("NOVA v4.5 LIVE HOT-SURFACE DIGEST", digest)
             self.assertIn("NEW-SCOPE: *.zeta.io", digest)
             rows = [ln for ln in digest.splitlines() if ln.startswith("- ")]
             self.assertEqual(len(rows), 3)
@@ -2774,6 +2782,158 @@ class TestNovaV22(unittest.TestCase):
             ]
         )
         self.assertEqual(parsed, [])
+
+    def test_public_blockchain_mirror_node_and_crypto_token_tickers_are_filtered(self):
+        hedera_url = (
+            "https://hedera.a.exodus.io/api/v1/accounts/"
+            "?account.publickey=302a300506032b65700321007cc0c6ab09ed6e2b45c5bf7f1824a02886032800877042d7cc91a72cdeade27c"
+        )
+        hedera_body = json.dumps(
+            {
+                "accounts": [
+                    {
+                        "account": "0.0.4956037",
+                        "balance": {"balance": 0, "tokens": []},
+                        "evm_address": "0x00000000000000000000000000000000004b9f85",
+                        "ethereum_nonce": 0,
+                        "key": {"_type": "ED25519", "key": "7cc0c6ab09ed6e2b45c5bf7f1824a02886032800877042d7cc91a72cdeade27c"},
+                        "staked_node_id": None,
+                        "auto_renew_period": 7776000,
+                    }
+                ]
+            }
+        )
+        fp_hedera, _ = ai_brief.deterministic_fp_check(
+            {"type": "unauth-api", "url": hedera_url, "response_evidence": f"HTTP/1.1 200\n\n{hedera_body}"}
+        )
+        self.assertTrue(fp_hedera)
+
+        policy = scope_guard.ProgramPolicy(program="exodus", includes=["*.a.exodus.io"])
+
+        def fake_http(url, **kwargs):
+            r = MagicMock()
+            r.headers = {"Content-Type": "application/json"}
+            if "nova-canary" in url:
+                r.status_code = 404
+                r._nova_body = b"Not Found"
+                return r, None
+            r.status_code = 200
+            r._nova_body = hedera_body.encode()
+            return r, None
+
+        with patch.object(nova, "http_get", side_effect=fake_http):
+            hits = nova.verify_extracted_routes(
+                "https://hedera.a.exodus.io/api/v1/assets",
+                ["/api/v1/accounts/0.0.4956037"],
+                policy,
+                allow_ai_inspect=False,
+            )
+            self.assertEqual(hits, [])
+
+        self.assertFalse(
+            nova._has_real_sensitive_json_data(
+                json.dumps(
+                    {
+                        "token": "USDC",
+                        "contract": "0x00000000000000000000000000000000004b9f85",
+                        "balance": 250,
+                    }
+                )
+            )
+        )
+        self.assertTrue(
+            nova._has_real_sensitive_json_data(json.dumps({"email": "user@demo.org", "balance": 1450.25}))
+        )
+
+    def test_adversarial_two_pass_skeptic_rejects_speculative_unauth_api_and_approves_proven_leak(self):
+        cand = {
+            "program": "demo",
+            "type": "unauth-api",
+            "url": "https://api.demo.org/api/v1/customers",
+            "host": "api.demo.org",
+            "severity_hint": "high",
+            "confidence": "strong",
+            "evidence": "Unauthenticated 200 OK JSON on /api/v1/customers",
+            "request_evidence": "GET /api/v1/customers HTTP/1.1",
+            "response_evidence": 'HTTP/1.1 200\n\n{"users":[{"id":1,"email":"alice@demo.org"}]}',
+        }
+        pass1_valid_91 = {
+            "public_by_design_check": "private off-chain customer emails exposed",
+            "proven_without_speculation": True,
+            "verdict": "VALID",
+            "confidence_score": 91,
+            "rejection_reason": "",
+            "title": "Unauthenticated Customer Email Exposure",
+            "severity": "high",
+            "summary": "Exposed customer records.",
+            "technical_analysis": "Live HTTP 200 returns emails.",
+            "steps_to_reproduce": ["1. GET /api/v1/customers"],
+            "impact": "PII exposure.",
+            "remediation": "Require authentication.",
+        }
+        pass2_reject = {
+            "is_public_by_design": False,
+            "relies_on_unproven_speculation": True,
+            "accept_for_bounty": False,
+            "triager_confidence": 93,
+            "na_reason": "Speculative impact beyond exposed evidence",
+        }
+        pass2_accept = {
+            "is_public_by_design": False,
+            "relies_on_unproven_speculation": False,
+            "accept_for_bounty": True,
+            "triager_confidence": 92,
+            "na_reason": "",
+        }
+
+        with (
+            patch.dict("os.environ", {"NVIDIA_API_KEY": "nv-test-key"}),
+            patch("ai_brief._query_llm_providers", side_effect=[pass1_valid_91, pass2_reject]) as m_rej,
+        ):
+            c1 = dict(cand)
+            self.assertIsNone(ai_brief.validate_and_draft_report(c1))
+            self.assertIn("Skeptic Triager rejected", c1.get("_rejection_reason", ""))
+            self.assertEqual(m_rej.call_count, 2)
+
+        with (
+            patch.dict("os.environ", {"NVIDIA_API_KEY": "nv-test-key"}),
+            patch("ai_brief._query_llm_providers", side_effect=[pass1_valid_91, pass2_accept]) as m_ok,
+        ):
+            c2 = dict(cand)
+            draft = ai_brief.validate_and_draft_report(c2)
+            self.assertIsNotNone(draft)
+            self.assertEqual(draft["confidence_score"], 91)
+            self.assertEqual(m_ok.call_count, 2)
+
+        pass1_low_78 = dict(pass1_valid_91, confidence_score=78)
+        with (
+            patch.dict("os.environ", {"NVIDIA_API_KEY": "nv-test-key"}),
+            patch("ai_brief._query_llm_providers", return_value=pass1_low_78) as m_low,
+        ):
+            c3 = dict(cand)
+            self.assertIsNone(ai_brief.validate_and_draft_report(c3))
+            self.assertEqual(m_low.call_count, 1)
+
+    def test_wordpress_users_and_oidc_well_known_endpoints_are_filtered(self):
+        for url, body in (
+            ("https://blog.demo.org/.well-known/openid-configuration", '{"issuer":"https://blog.demo.org","jwks_uri":"https://blog.demo.org/.well-known/jwks.json"}'),
+            ("https://auth.demo.org/.well-known/jwks.json", '{"keys":[{"kty":"RSA","kid":"k1","use":"sig"}]}'),
+            ("https://www.demo.org/wp-json/wp/v2/users", '[{"id":1,"name":"Editorial","slug":"editorial","avatar_urls":{}}]'),
+        ):
+            fp, _ = ai_brief.deterministic_fp_check(
+                {"type": "unauth-api", "url": url, "response_evidence": f"HTTP/1.1 200\n\n{body}"}
+            )
+            self.assertTrue(fp, f"Expected FP filter on {url}")
+
+        policy = scope_guard.ProgramPolicy(program="demo", includes=["*.demo.org"])
+        with patch.object(nova, "http_get") as m_http:
+            hits = nova.verify_extracted_routes(
+                "https://www.demo.org/app.js",
+                ["/.well-known/openid-configuration", "/.well-known/jwks.json", "/wp-json/wp/v2/users"],
+                policy,
+            )
+            self.assertEqual(hits, [])
+            m_http.assert_not_called()
 
 
 if __name__ == "__main__":

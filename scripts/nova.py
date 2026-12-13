@@ -48,6 +48,7 @@ from ai_brief import (  # noqa: E402
     ai_classify_json_response,
     ai_hunt_js_bundle,
     ai_suggest_host_paths,
+    is_public_blockchain_or_ticker_json,
     is_public_guest_jwt as _is_public_guest_jwt,
     render_markdown_report,
     summarize_findings,
@@ -1847,6 +1848,17 @@ PUBLIC_PRELOGIN_PATHS = (
     "/pixel-auth",
     "/analytics-auth",
     "/telemetry-auth",
+    "/.well-known/openid-configuration",
+    "/.well-known/oauth-authorization-server",
+    "/.well-known/jwks.json",
+    "/.well-known/assetlinks.json",
+    "/.well-known/apple-app-site-association",
+    "/wp-json/wp/v2/",
+    "/api/v1/assets",
+    "/api/v1/tickers",
+    "/api/v1/markets",
+    "/api/v1/orderbook",
+    "/api/v3/ticker",
     "/sys/health",
     "/sys/seal-status",
     "/healthz",
@@ -1873,12 +1885,46 @@ SENSITIVE_JSON_FIELD_NAMES = {
 _TOKEN_FIELD_NAMES = {"token", "access_token", "jwt", "id_token", "refresh_token", "session_id", "credentials", "accesstoken"}
 
 
+_USER_IDENTITY_KEYS = {
+    "email",
+    "phone",
+    "phone_number",
+    "ssn",
+    "iban",
+    "credit_card",
+    "username",
+    "user_id",
+    "userid",
+    "customer_id",
+    "full_name",
+    "passport",
+}
+
+
+def _collect_json_keys(node, out: set[str], depth: int = 0) -> None:
+    if depth > 6:
+        return
+    if isinstance(node, dict):
+        for k, v in node.items():
+            out.add(str(k).lower())
+            _collect_json_keys(v, out, depth + 1)
+    elif isinstance(node, list):
+        for item in node[:20]:
+            _collect_json_keys(item, out, depth + 1)
+
+
 def _has_real_sensitive_json_data(body: str, ignore_token_keys: bool = False) -> bool:
-    """Confirm JSON holds concrete sensitive values rather than boolean pre-login UI flags or public profiles."""
+    """Confirm JSON holds concrete sensitive values rather than boolean pre-login UI flags or on-chain/public metadata."""
+    if is_public_blockchain_or_ticker_json(body):
+        return False
     try:
         parsed = json.loads(body)
     except Exception:
         return not ignore_token_keys
+
+    all_keys: set[str] = set()
+    _collect_json_keys(parsed, all_keys)
+    has_user_identity = bool(all_keys & _USER_IDENTITY_KEYS)
 
     allowed_fields = (
         SENSITIVE_JSON_FIELD_NAMES - _TOKEN_FIELD_NAMES
@@ -1891,6 +1937,20 @@ def _has_real_sensitive_json_data(body: str, ignore_token_keys: bool = False) ->
             for k, v in node.items():
                 kl = str(k).lower()
                 if kl in allowed_fields:
+                    if kl == "balance" and not has_user_identity:
+                        continue
+                    if kl == "token":
+                        if not isinstance(v, str):
+                            continue
+                        sv = v.strip()
+                        if (
+                            len(sv) < 12
+                            or " " in sv
+                            or sv.lower().startswith(("http://", "https://", "0x"))
+                            or re.fullmatch(r"[A-Z0-9._-]{1,12}", sv)
+                        ):
+                            continue
+                        return True
                     if isinstance(v, str) and len(v.strip()) >= 5 and v.strip().lower() not in ("true", "false", "null", "none", "enabled"):
                         return True
                     if isinstance(v, (int, float)) and not isinstance(v, bool) and kl in ("balance", "ssn", "phone", "phone_number"):
@@ -1963,6 +2023,8 @@ def verify_extracted_routes(
                 continue
 
         if _is_public_guest_jwt(body) and not _has_real_sensitive_json_data(body, ignore_token_keys=True):
+            continue
+        if is_public_blockchain_or_ticker_json(body, target_url):
             continue
 
         ev_note = f"Unauthenticated 200 OK JSON on route {target_path} (from {parsed_js.path or '/'})"
@@ -3114,7 +3176,7 @@ def build_hot_surface_digest(date: str | None = None) -> str:
     if not rows:
         return ""
     header = [
-        f"NOVA v4.4 LIVE HOT-SURFACE DIGEST ({day})",
+        f"NOVA v4.5 LIVE HOT-SURFACE DIGEST ({day})",
         "=" * 44,
         "Scope baru & aset/route JS prioritas hari ini (diurutkan berdasarkan sinyal tertinggi):",
         "",
@@ -3148,7 +3210,7 @@ def build_briefing(date: str | None = None, include_ai: bool = True) -> str:
     """Build daily Markdown briefing of AI-validated findings."""
     findings = collect_findings(date)
     lines = [
-        f"NOVA v4.4 VALIDATED BRIEFING - {date or today_str()}",
+        f"NOVA v4.5 VALIDATED BRIEFING - {date or today_str()}",
         "=" * 48,
     ]
     if not findings:

@@ -79,6 +79,55 @@ _JWT_IDENTITY_OR_AUTH_KEYS = (
     "is_admin",
     "groups",
 )
+_BLOCKCHAIN_LEDGER_MARKERS = (
+    "evm_address",
+    "ethereum_nonce",
+    "staked_node_id",
+    "staked_account_id",
+    "auto_renew_period",
+    "receiver_sig_required",
+    '"_type":"ed25519"',
+    '"_type":"ecdsa',
+    '"jsonrpc":"2.0"',
+    "block_number",
+    "block_hash",
+    "parent_hash",
+    "gas_used",
+    "gas_price",
+    "lamports",
+    "merkle_root",
+    "validator_pubkey",
+    "max_automatic_token_associations",
+)
+_OFFCHAIN_PII_OR_SECRET_MARKERS = (
+    '"email":',
+    '"phone":',
+    '"phone_number":',
+    '"ssn":',
+    '"iban":',
+    '"credit_card":',
+    '"password":',
+    '"private_key":',
+    '"mnemonic":',
+    '"seed_phrase":',
+    '"client_secret":',
+    '"api_secret":',
+    '"session_id":',
+)
+
+
+def is_public_blockchain_or_ticker_json(text: str, url: str = "") -> bool:
+    """Return True when payload/URL represents public on-chain blockchain ledger or mirror-node output without off-chain PII."""
+    if not text:
+        return False
+    compact = re.sub(r"\s+", "", text).lower()
+    if any(m in compact for m in _OFFCHAIN_PII_OR_SECRET_MARKERS):
+        return False
+    url_l = (url or "").lower()
+    if "account.publickey=" in url_l or "/eth/v1/" in url_l or '"jsonrpc":"2.0"' in compact:
+        return True
+    hits = sum(1 for m in _BLOCKCHAIN_LEDGER_MARKERS if m in compact)
+    return hits >= 2
 
 
 def is_public_guest_jwt(text: str) -> bool:
@@ -189,6 +238,28 @@ def deterministic_fp_check(finding: dict) -> tuple[bool, str]:
         if url_path.endswith(health_suffixes):
             return True, "Standard unauthenticated health-check/status endpoint (intentional service metadata)"
         compact_res = re.sub(r"\s+", "", res_ev)
+        raw_res_ev = finding.get("response_evidence") or ""
+        well_known_prefixes = (
+            "/.well-known/openid-configuration",
+            "/.well-known/oauth-authorization-server",
+            "/.well-known/jwks.json",
+            "/.well-known/assetlinks.json",
+            "/.well-known/apple-app-site-association",
+        )
+        if (url_path.startswith(well_known_prefixes) or url_path in well_known_prefixes) and not any(
+            k in compact_res for k in ('"private_key":', '"client_secret":', '"password":')
+        ):
+            return True, "Public-by-design OIDC/JWKS/app-association discovery metadata"
+        if "/wp-json/wp/v2/" in url_path and not any(
+            k in compact_res for k in ('"email":', '"password":', '"private_key":', '"secret":', '"token":')
+        ):
+            return True, "Public WordPress /wp-json/wp/v2/ REST metadata without emails or secrets"
+        if any(m in url_path for m in ("/api/v1/tickers", "/api/v1/orderbook", "/api/v3/ticker", "/api/v1/markets")) and not any(
+            k in compact_res for k in ('"email":', '"password":', '"private_key":', '"ssn":', '"client_secret":')
+        ):
+            return True, "Public market ticker/orderbook endpoint"
+        if is_public_blockchain_or_ticker_json(raw_res_ev, finding.get("url") or ""):
+            return True, "Public on-chain blockchain/mirror-node ledger response without off-chain PII or private keys"
         vault_secret_kw = ('"email":', '"password":', '"secret":', '"token":', '"private_key":', '"api_key":', '"access_token":')
         if (
             '"initialized":' in compact_res
@@ -199,7 +270,6 @@ def deterministic_fp_check(finding: dict) -> tuple[bool, str]:
             return True, "HashiCorp Vault public /sys/health status payload without credentials or secrets"
         if '"csrftokenvalue"' in compact_res or '"password":{"enabled":' in compact_res or ('"password":{"' in compact_res and '"oidc":{' in compact_res):
             return True, "Pre-login guest CSRF or auth method boolean config, not credential exposure"
-        raw_res_ev = finding.get("response_evidence") or ""
         non_token_pii_kw = ('"email":', '"phone":', '"phone_number":', '"ssn":', '"iban":', '"password":', '"client_secret":', '"private_key":')
         if is_public_guest_jwt(raw_res_ev) and not any(k in compact_res for k in non_token_pii_kw):
             return True, "Public/anonymous guest JWT token (non-privileged client scope), not credential exposure"
@@ -558,9 +628,60 @@ def ai_classify_json_response(url: str, body_excerpt: str) -> tuple[bool, str]:
     return False, ""
 
 
+def _adversarial_skeptic_check(finding: dict, draft: dict) -> tuple[bool, str]:
+    """Run an adversarial HackerOne Senior Triager second pass against high-FP categories."""
+    skeptic_ctx = {
+        "type": finding.get("type", ""),
+        "url": finding.get("url", ""),
+        "host": finding.get("host", ""),
+        "evidence": finding.get("evidence", ""),
+        "request_evidence": (finding.get("request_evidence") or "")[:600],
+        "response_evidence": (finding.get("response_evidence") or "")[:1400],
+        "proposed_title": draft.get("title", ""),
+        "proposed_impact": draft.get("impact", ""),
+    }
+    skeptic_prompt = (
+        "You are a notoriously strict Senior HackerOne Security Triager reviewing a draft submission.\n"
+        "Your default stance is N/A or Informative unless the raw HTTP/DNS response proves concrete, unauthenticated, non-public impact.\n\n"
+        "REJECT (accept_for_bounty=false) if EITHER is true:\n"
+        "1. is_public_by_design=true: The exposed data is intentionally public by design (e.g., non-custodial crypto/blockchain mirror-node or RPC on-chain balances/public keys/stakes, public crypto market tickers/assets, WordPress /wp-json/wp/v2/ author slugs without emails, OIDC/JWKS /.well-known/ discovery, pre-login auth discovery, health checks, anonymous telemetry/guest tokens, or public client-side SDK/publishable keys).\n"
+        "2. relies_on_unproven_speculation=true: The proposed impact claims account impersonation, auth bypass, or private data access when the actual response_evidence contains zero off-chain user PII, zero verified private credentials, and zero proven unauthorized action.\n\n"
+        "Return ONLY valid JSON:\n"
+        "{\n"
+        '  "is_public_by_design": true or false,\n'
+        '  "relies_on_unproven_speculation": true or false,\n'
+        '  "accept_for_bounty": true or false,\n'
+        '  "triager_confidence": 0 to 100,\n'
+        '  "na_reason": "concise reason if rejected else empty string"\n'
+        "}\n\n"
+        f"DRAFT REVIEW DATA:\n{json.dumps(skeptic_ctx, ensure_ascii=False)}"
+    )
+    res = _query_llm_providers(
+        skeptic_prompt,
+        max_tokens=500,
+        fast=False,
+        required_key="accept_for_bounty",
+    )
+    if not isinstance(res, dict):
+        return False, "Adversarial skeptic check timed out or returned malformed verdict"
+    try:
+        conf = int(res.get("triager_confidence") or 0)
+    except Exception:
+        conf = 0
+    is_pub = bool(res.get("is_public_by_design"))
+    is_spec = bool(res.get("relies_on_unproven_speculation"))
+    accepted = bool(res.get("accept_for_bounty") is True)
+    if is_pub or is_spec or not accepted or conf < 85:
+        reason = str(res.get("na_reason") or "").strip() or (
+            f"rejected by skeptic check (public={is_pub}, speculative={is_spec}, conf={conf})"
+        )
+        return False, reason
+    return True, ""
+
+
 def validate_and_draft_report(finding: dict) -> dict | None:
     """
-    Validate a candidate finding via deterministic rules + Groq / NVIDIA AI (if configured).
+    Validate a candidate finding via deterministic rules + adversarial dual-pass AI (if configured).
     Returns a report draft dict if VALID, or None if rejected as a FALSE_POSITIVE.
     """
     is_fp, reason = deterministic_fp_check(finding)
@@ -580,13 +701,12 @@ def validate_and_draft_report(finding: dict) -> dict | None:
         finding["_rejection_reason"] = "Fallback rejected non-direct or medium-confidence finding"
         return None
 
+    ftype = finding.get("type", "")
     payload_ctx = {
         "program": finding.get("program", ""),
-        "type": finding.get("type", ""),
+        "type": ftype,
         "url": finding.get("url", ""),
         "host": finding.get("host", ""),
-        "severity_hint": finding.get("severity_hint", ""),
-        "confidence": finding.get("confidence", ""),
         "evidence": finding.get("evidence", ""),
         "request_evidence": (finding.get("request_evidence") or "")[:900],
         "response_evidence": (finding.get("response_evidence") or "")[:1500],
@@ -601,20 +721,22 @@ def validate_and_draft_report(finding: dict) -> dict | None:
         "1. REJECT AS FALSE_POSITIVE if:\n"
         "   - The response is a generic HTML page, SPA catch-all, login redirect, or 403/401 WAF block.\n"
         "   - A secret/key is a public client-side placeholder, dummy/example key, sourcemap node_modules package/filesystem hash string resembling a token prefix, public X/Twitter web-client Bearer token (Bearer AAAAA... on twimg.com/x.com/twitter.com or for /1.1/guest/activate.json), or intentional frontend telemetry/analytics key (PostHog phc_, Raygun rg4js, Dreamdata writeKey, Amplitude apiKey/experimentKey, Segment, Mixpanel, Sentry DSN, GTM, third-party UI library artifact).\n"
-        "   - An unauth-api endpoint is merely pre-login UI discovery (such as /authmethods returning enabled providers like password: {enabled: true}, /pixel-auth telemetry tokens, or Craft CMS /actions/users/session-info guest CSRF tokens), standard unauthenticated health-check/status endpoints (e.g. HashiCorp Vault /v1/sys/health, /healthz, /readyz, version/cluster metadata without leaked secrets), a public/anonymous guest JWT or identity-less telemetry JWT lacking sub/user_id/email/role/scope claims, a public social user profile list lacking email/phone/tokens, or public config.\n"
+        "   - An unauth-api endpoint is merely pre-login UI discovery (such as /authmethods returning enabled providers like password: {enabled: true}, /pixel-auth telemetry tokens, or Craft CMS /actions/users/session-info guest CSRF tokens), standard unauthenticated health-check/status endpoints (e.g. HashiCorp Vault /v1/sys/health, /healthz, /readyz, version/cluster metadata without leaked secrets), public blockchain mirror-node/RPC/explorer APIs (Hedera /api/v1/accounts, EVM evm_address/public keys/on-chain balances, Bitcoin/Solana RPC), public crypto market tickers/orderbooks, WordPress /wp-json/wp/v2/users without private emails, OIDC/JWKS /.well-known/ endpoints, a public/anonymous guest JWT or identity-less telemetry JWT lacking sub/user_id/email/role/scope claims, a public social user profile list lacking email/phone/tokens, or public config.\n"
         "   - A subdomain takeover points to a non-claimable CDN/ELB, private *.map.fastly.net enterprise map, Freshdesk load balancer, Azure asuid TXT-locked/regional-hash hostname, GitHub Pages 404 on a domain with _github-pages-challenge-* TXT lock or active host-matching TLS certificate (Enterprise Private Pages), Vercel host with _vercel TXT lock, or apex domain without a claimable resource name, or an exposure is generic Go runtime /metrics without internal IPs or secrets.\n"
         "   - The finding is only informational/low-impact without meaningful Medium/High/Critical security impact (classify trivial/informational findings as 'low' or 'FALSE_POSITIVE').\n"
-        "   - The finding has no plausible security impact or verifiable evidence.\n"
+        "   - The finding could be intentionally public by design, or impact relies on unproven speculation beyond what the evidence directly proves.\n"
         "2. MARK AS VALID if the evidence shows:\n"
         "   - service-exposure: unauthenticated internal engineering/telemetry/registry services (Elasticsearch, Docker Registry /v2/_catalog, Harbor, Jenkins, Airflow, MLflow, Jupyter, Grafana datasources, Prometheus targets, Consul, Kubernetes API, CouchDB) returning valid non-HTML operational JSON/text.\n"
         "   - Dual-DoH verified claimable dangling CNAME or broken NS delegation (SERVFAIL/REFUSED across independent resolvers with managed DNS provider NS while parent zone resolves).\n"
         "   - Verified structured config/diagnostics exposure (/.env, /.git, /actuator/*, /metrics, /appsettings.json, /docker-compose.yml, /.aws/credentials, /telescope/requests) or unclaimed S3 (NoSuchBucket) / first-party open cloud storage / Firebase DB.\n"
-        "   - unauth-api: unauthenticated 200 OK REST or GraphQL JSON responses returning real sensitive/internal user, tenant, or credential records.\n"
+        "   - unauth-api: unauthenticated 200 OK REST or GraphQL JSON responses returning real sensitive/internal off-chain user, tenant, or credential records.\n"
         "   - Genuine leaked backend secrets (or SSR __NEXT_DATA__ token leaks), or stateful CORS reflection with credentials=true.\n"
         "3. Evaluate strictly from the live HTTP/DNS/JS evidence in CANDIDATE DATA. Never override or dismiss verified live DNS/HTTP observations using assumptions from pretraining memory, and never invent CVEs or facts not present in the input.\n"
         "4. If VALID, write a clear, professional, ready-to-submit Bug Bounty Report (in English for platform submission, with concise Indonesian notes in steps if helpful).\n\n"
         "Return ONLY valid JSON matching this schema:\n"
         "{\n"
+        '  "public_by_design_check": "explicit check whether response could be public by design",\n'
+        '  "proven_without_speculation": true or false,\n'
         '  "verdict": "VALID" or "FALSE_POSITIVE",\n'
         '  "confidence_score": 0 to 100,\n'
         '  "rejection_reason": "reason if FALSE_POSITIVE else empty string",\n'
@@ -631,6 +753,9 @@ def validate_and_draft_report(finding: dict) -> dict | None:
 
     parsed = _query_llm_providers(prompt)
     if parsed is None:
+        if ftype in ("unauth-api", "cloud-exposure", "cors"):
+            finding["_rejection_reason"] = "AI validator unavailable; ambiguous API/cloud/CORS finding requires live AI verification"
+            return None
         if _eligible_for_fallback(finding):
             fb = _fallback_draft(finding)
             if str(fb.get("severity") or "").lower() not in ALLOWED_REPORT_SEVERITIES:
@@ -646,6 +771,9 @@ def validate_and_draft_report(finding: dict) -> dict | None:
         verdict = str(parsed.get("verdict", "")).upper()
         score = int(parsed.get("confidence_score") or 0)
     except Exception:
+        if ftype in ("unauth-api", "cloud-exposure", "cors"):
+            finding["_rejection_reason"] = "AI validator returned malformed output; requires live AI verification"
+            return None
         if _eligible_for_fallback(finding):
             fb = _fallback_draft(finding)
             if str(fb.get("severity") or "").lower() not in ALLOWED_REPORT_SEVERITIES:
@@ -657,8 +785,8 @@ def validate_and_draft_report(finding: dict) -> dict | None:
         finding["_rejection_reason"] = "Fallback rejected malformed AI verdict"
         return None
 
-    if verdict == "FALSE_POSITIVE" or score < 65:
-        finding["_rejection_reason"] = parsed.get("rejection_reason") or f"AI score {score} < 65"
+    if parsed.get("proven_without_speculation") is False or verdict == "FALSE_POSITIVE" or score < 85:
+        finding["_rejection_reason"] = parsed.get("rejection_reason") or f"AI score {score} < 85"
         return None
 
     fallback = _fallback_draft(finding)
@@ -668,7 +796,7 @@ def validate_and_draft_report(finding: dict) -> dict | None:
             f"Severity '{final_sev}' below minimum threshold (medium/high/critical)"
         )
         return None
-    return {
+    draft = {
         "verdict": "VALID",
         "confidence_score": score,
         "title": parsed.get("title") or fallback["title"],
@@ -679,6 +807,14 @@ def validate_and_draft_report(finding: dict) -> dict | None:
         "impact": parsed.get("impact") or fallback["impact"],
         "remediation": parsed.get("remediation") or fallback["remediation"],
     }
+
+    if ftype in ("unauth-api", "js-secret", "cloud-exposure"):
+        ok_skeptic, na_reason = _adversarial_skeptic_check(finding, draft)
+        if not ok_skeptic:
+            finding["_rejection_reason"] = f"Skeptic Triager rejected: {na_reason}"
+            return None
+
+    return draft
 
 
 def render_markdown_report(finding: dict, draft: dict) -> str:
