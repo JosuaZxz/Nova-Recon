@@ -70,6 +70,116 @@
   "last_checked": "2026-12-12 22:51:21 UTC",
   "v42_audited": true
  },
+ "eu.nrapi.mi.com": {
+  "url": "https://eu.nrapi.mi.com/",
+  "http_status": 200,
+  "title": "Welcome to nginx!",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-12 23:30:10 UTC",
+  "v42_audited": true
+ },
+ "pre-bss.tv.mi.com": {
+  "url": "https://pre-bss.tv.mi.com/",
+  "http_status": 200,
+  "title": "Welcome to OpenResty!",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-13 06:31:35 UTC",
+  "v42_audited": true
+ },
+ "dev.mi.com": {
+  "url": "https://dev.mi.com/xiaomihyperos",
+  "http_status": 200,
+  "title": "小米澎湃OS开发者平台",
+  "redirect": "https://dev.mi.com/xiaomihyperos",
+  "scripts": [
+   "https://dev.mi.com/_next/static/Unj_oOPoaMed1zG0uxdUK/_buildManifest.js",
+   "https://dev.mi.com/_next/static/Unj_oOPoaMed1zG0uxdUK/_ssgManifest.js"
+  ],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-13 06:31:35 UTC"
+ },
+ "preview.m.jr.mi.com": {
+  "url": "https://preview.m.jr.mi.com/",
+  "http_status": 200,
+  "title": "Welcome to mife!",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-13 06:31:35 UTC"
+ },
+ "global.developer.mi.com": {
+  "url": "https://global.developer.mi.com/",
+  "http_status": 200,
+  "title": "Mi Developer",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-13 06:31:35 UTC"
+ },
+ "developers.xiaoai.mi.com": {
+  "url": "https://developers.xiaoai.mi.com/",
+  "http_status": 200,
+  "title": "小米小爱开放平台",
+  "redirect": "",
+  "scripts": [],
+  "catchall": true,
+  "interesting": true,
+  "last_checked": "2026-12-13 06:31:35 UTC"
+ },
+ "us-idm.api.io.mi.com": {
+  "url": "https://us-idm.api.io.mi.com/",
+  "http_status": 200,
+  "title": "Welcome to mife!",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-13 06:31:35 UTC"
+ },
+ "sts-idm.api.io.mi.com": {
+  "url": "https://sts-idm.api.io.mi.com/",
+  "http_status": 200,
+  "title": "Welcome to mife!",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-13 06:31:35 UTC"
+ },
+ "sgapp.tv.global.mi.com": {
+  "url": "https://sgapp.tv.global.mi.com/",
+  "http_status": 200,
+  "title": "Welcome to OpenResty!",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-13 06:31:35 UTC"
+ },
+ "global.dev.b.mi.com": {
+  "url": "https://global.dev.b.mi.com/",
+  "http_status": 200,
+  "title": "Mi Enterprise Services Open Platform",
+  "redirect": "",
+  "scripts": [
+   "https://global.dev.b.mi.com/js/chunk-common.7f7a3067.js",
+   "https://global.dev.b.mi.com/js/chunk-vendors.82fb6b85.js",
+   "https://global.dev.b.mi.com/js/index.09e60d8e.js"
+  ],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-13 06:31:35 UTC",
+  "v42_audited": true
+ },
  "ru-pay.buy.mi.com": {
   "url": "https://ru-pay.buy.mi.com/",
   "http_status": 200,
@@ -78,7 +188,7 @@
   "scripts": [],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-13 02:28:46 UTC"
+  "last_checked": "2026-12-13 06:31:35 UTC"
  },
  "in-pay.buy.mi.com": {
   "url": "https://in-pay.buy.mi.com/",
@@ -88,7 +198,7 @@
   "scripts": [],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-13 02:28:46 UTC"
+  "last_checked": "2026-12-13 06:31:35 UTC"
  },
  "sg.nrapi.mi.com": {
   "url": "https://sg.nrapi.mi.com/",
@@ -98,7 +208,8 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-13 02:28:46 UTC"
+  "last_checked": "2026-12-13 06:31:35 UTC",
+  "v42_audited": true
  },
  "api.v.mi.com": {
   "url": "https://api.v.mi.com/",
@@ -108,7 +219,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-13 02:28:46 UTC"
+  "last_checked": "2026-12-13 06:31:35 UTC"
  },
  "idm.api.io.mi.com": {
   "url": "https://idm.api.io.mi.com/",
@@ -118,7 +229,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-13 02:28:46 UTC"
+  "last_checked": "2026-12-13 06:31:35 UTC"
  },
  "partner.10046.mi.com": {
   "url": "https://partner.10046.mi.com/",
@@ -128,7 +239,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-13 02:28:46 UTC"
+  "last_checked": "2026-12-13 06:31:35 UTC"
  },
  "commonapi.be.mi.com": {
   "url": "https://commonapi.be.mi.com/",
@@ -138,7 +249,7 @@
   "scripts": [],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-13 02:28:46 UTC"
+  "last_checked": "2026-12-13 06:31:35 UTC"
  },
  "preview.api.jr.mi.com": {
   "url": "https://preview.api.jr.mi.com/insurance/",
@@ -153,7 +264,7 @@
   ],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-13 02:28:46 UTC"
+  "last_checked": "2026-12-13 06:31:35 UTC"
  },
  "dns-api.g.mi.com": {
   "url": "https://dns-api.g.mi.com/",
@@ -163,7 +274,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-13 02:28:46 UTC"
+  "last_checked": "2026-12-13 06:31:35 UTC"
  },
  "autotest.iot.mi.com": {
   "url": "https://autotest.iot.mi.com/",
@@ -173,7 +284,7 @@
   "scripts": [],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-13 02:28:46 UTC"
+  "last_checked": "2026-12-13 06:31:35 UTC"
  },
  "sg.tc.api.mi.com": {
   "url": "https://sg.tc.api.mi.com/",
@@ -183,7 +294,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-13 02:28:46 UTC"
+  "last_checked": "2026-12-13 06:31:35 UTC"
  },
  "web.ext.10046.mi.com": {
   "url": "https://web.ext.10046.mi.com/",
@@ -193,7 +304,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-13 02:28:46 UTC"
+  "last_checked": "2026-12-13 06:31:35 UTC"
  },
  "app.knights.mi.com": {
   "url": "https://app.knights.mi.com/",
@@ -203,7 +314,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-13 02:28:46 UTC"
+  "last_checked": "2026-12-13 06:31:35 UTC"
  },
  "preview.exapi.10046.mi.com": {
   "url": "https://preview.exapi.10046.mi.com/",
@@ -213,7 +324,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-13 02:28:46 UTC"
+  "last_checked": "2026-12-13 06:31:35 UTC"
  },
  "3rd.api.g.mi.com": {
   "url": "https://3rd.api.g.mi.com/",
@@ -223,7 +334,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-13 02:28:46 UTC"
+  "last_checked": "2026-12-13 06:31:35 UTC"
  },
  "digit.airstar.com": {
   "url": "https://digit.airstar.com/",
@@ -233,7 +344,7 @@
   "scripts": [],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-13 02:28:46 UTC"
+  "last_checked": "2026-12-13 06:31:35 UTC"
  },
  "orig.global.web.b.mi.com": {
   "url": "https://orig.global.web.b.mi.com/",
@@ -246,7 +357,7 @@
   ],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-13 02:28:46 UTC"
+  "last_checked": "2026-12-13 06:31:35 UTC"
  },
  "jd.api.mi.com": {
   "url": "https://jd.api.mi.com/",
@@ -256,7 +367,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-13 02:28:46 UTC"
+  "last_checked": "2026-12-13 06:31:35 UTC"
  },
  "dataact.mi.com": {
   "url": "https://dataact.mi.com/",
@@ -268,18 +379,7 @@
   ],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-13 02:28:46 UTC"
- },
- "eu.nrapi.mi.com": {
-  "url": "https://eu.nrapi.mi.com/",
-  "http_status": 200,
-  "title": "Welcome to nginx!",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-12 23:30:10 UTC",
-  "v42_audited": true
+  "last_checked": "2026-12-13 06:31:35 UTC"
  },
  "upc-pre.nrapi.mi.com": {
   "url": "https://upc-pre.nrapi.mi.com/",
@@ -289,7 +389,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-13 02:28:46 UTC"
+  "last_checked": "2026-12-13 06:31:35 UTC"
  },
  "upc.nrapi.mi.com": {
   "url": "https://upc.nrapi.mi.com/",
@@ -299,7 +399,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-13 02:28:46 UTC"
+  "last_checked": "2026-12-13 06:31:35 UTC"
  },
  "tc.api.mi.com": {
   "url": "https://tc.api.mi.com/",
@@ -309,7 +409,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-13 02:28:46 UTC"
+  "last_checked": "2026-12-13 06:31:35 UTC"
  },
  "opendevice.iot.mi.com": {
   "url": "https://opendevice.iot.mi.com/",
@@ -319,7 +419,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-13 02:28:46 UTC"
+  "last_checked": "2026-12-13 06:31:35 UTC"
  },
  "api.miesim.10046.mi.com": {
   "url": "https://api.miesim.10046.mi.com/",
@@ -329,7 +429,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-13 02:28:46 UTC"
+  "last_checked": "2026-12-13 06:31:35 UTC"
  },
  "app.migc.g.mi.com": {
   "url": "https://app.migc.g.mi.com/",
@@ -339,7 +439,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-13 02:28:46 UTC"
+  "last_checked": "2026-12-13 06:31:35 UTC"
  },
  "in.xmsapi.d.mi.com": {
   "url": "http://in.xmsapi.d.mi.com/error_page_403.jsp",
@@ -349,7 +449,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-13 02:28:46 UTC"
+  "last_checked": "2026-12-13 06:31:35 UTC"
  },
  "api.be.mi.com": {
   "url": "https://api.be.mi.com/",
@@ -361,7 +461,7 @@
   ],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-13 02:28:46 UTC"
+  "last_checked": "2026-12-13 06:31:35 UTC"
  },
  "api.youpin.mi.com": {
   "url": "https://api.youpin.mi.com/",
@@ -371,7 +471,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-13 02:28:46 UTC"
+  "last_checked": "2026-12-13 06:31:35 UTC"
  },
  "pay.notify.10046.mi.com": {
   "url": "https://pay.notify.10046.mi.com/",
@@ -381,7 +481,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-13 02:28:46 UTC"
+  "last_checked": "2026-12-13 06:31:35 UTC"
  },
  "api.jr.mi.com": {
   "url": "https://api.jr.mi.com/insurance/",
@@ -396,7 +496,7 @@
   ],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-13 02:28:46 UTC"
+  "last_checked": "2026-12-13 06:31:35 UTC"
  },
  "storeapi.counter.mi.com": {
   "url": "https://storeapi.counter.mi.com/",
@@ -406,7 +506,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-13 02:28:46 UTC"
+  "last_checked": "2026-12-13 06:31:35 UTC"
  },
  "orig.global.dev.b.mi.com": {
   "url": "https://orig.global.dev.b.mi.com/",
@@ -420,7 +520,7 @@
   ],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-13 02:28:46 UTC"
+  "last_checked": "2026-12-13 06:31:35 UTC"
  },
  "new-ams.c.mi.com": {
   "url": "https://new-ams.c.mi.com/",
@@ -430,7 +530,7 @@
   "scripts": [],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-13 02:28:46 UTC"
+  "last_checked": "2026-12-13 06:31:35 UTC"
  },
  "app.men.mi.com": {
   "url": "https://app.men.mi.com/",
@@ -440,7 +540,7 @@
   "scripts": [],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-13 02:28:46 UTC"
+  "last_checked": "2026-12-13 06:31:35 UTC"
  },
  "pay.buy.mi.com": {
   "url": "https://pay.buy.mi.com/",
@@ -450,7 +550,7 @@
   "scripts": [],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-13 02:28:46 UTC"
+  "last_checked": "2026-12-13 06:31:35 UTC"
  },
  "exapi.10046.mi.com": {
   "url": "https://exapi.10046.mi.com/",
@@ -460,7 +560,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-13 02:28:46 UTC"
+  "last_checked": "2026-12-13 06:31:35 UTC"
  },
  "account.migc.g.mi.com": {
   "url": "https://account.migc.g.mi.com/",
@@ -470,7 +570,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-13 02:28:46 UTC"
+  "last_checked": "2026-12-13 06:31:35 UTC"
  },
  "preview.help.jr.mi.com": {
   "url": "https://preview.help.jr.mi.com/",
@@ -485,7 +585,7 @@
   ],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-13 02:28:46 UTC"
+  "last_checked": "2026-12-13 06:31:35 UTC"
  },
  "dev.b.mi.com": {
   "url": "https://dev.b.mi.com/",
@@ -499,7 +599,7 @@
   ],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-13 02:28:46 UTC"
+  "last_checked": "2026-12-13 06:31:35 UTC"
  },
  "api.h5game.g.mi.com": {
   "url": "https://api.h5game.g.mi.com/",
@@ -509,7 +609,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-13 02:28:46 UTC"
+  "last_checked": "2026-12-13 06:31:35 UTC"
  },
  "api.jr.airstarfinance.net": {
   "url": "https://api.jr.airstarfinance.net/insurance/",
@@ -524,7 +624,7 @@
   ],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-13 02:28:46 UTC"
+  "last_checked": "2026-12-13 06:31:35 UTC"
  },
  "ams-pay.buy.mi.com": {
   "url": "https://ams-pay.buy.mi.com/",
@@ -534,7 +634,7 @@
   "scripts": [],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-13 02:28:46 UTC"
+  "last_checked": "2026-12-13 06:31:35 UTC"
  },
  "i2-idm.api.io.mi.com": {
   "url": "https://i2-idm.api.io.mi.com/",
@@ -544,7 +644,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-13 02:28:46 UTC"
+  "last_checked": "2026-12-13 06:31:35 UTC"
  },
  "api-external.g.mi.com": {
   "url": "https://api-external.g.mi.com/",
@@ -554,7 +654,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-13 02:28:46 UTC"
+  "last_checked": "2026-12-13 06:31:35 UTC"
  },
  "dev.tv.mi.com": {
   "url": "https://dev.tv.mi.com/",
@@ -568,7 +668,7 @@
   ],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-13 02:28:46 UTC"
+  "last_checked": "2026-12-13 06:31:35 UTC"
  },
  "sg-idm.api.io.mi.com": {
   "url": "https://sg-idm.api.io.mi.com/",
@@ -578,7 +678,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-13 02:28:46 UTC"
+  "last_checked": "2026-12-13 06:31:35 UTC"
  },
  "sg.app.men.mi.com": {
   "url": "https://sg.app.men.mi.com/",
@@ -588,7 +688,7 @@
   "scripts": [],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-13 02:28:46 UTC"
+  "last_checked": "2026-12-13 06:31:35 UTC"
  },
  "in.out.api.men.mi.com": {
   "url": "https://in.out.api.men.mi.com/",
@@ -598,7 +698,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-13 02:28:46 UTC"
+  "last_checked": "2026-12-13 06:31:35 UTC"
  },
  "in.app.men.mi.com": {
   "url": "https://in.app.men.mi.com/",
@@ -608,7 +708,7 @@
   "scripts": [],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-13 02:28:46 UTC"
+  "last_checked": "2026-12-13 06:31:35 UTC"
  },
  "pv-idm.api.io.mi.com": {
   "url": "https://pv-idm.api.io.mi.com/",
@@ -690,103 +790,6 @@
   "catchall": false,
   "interesting": true,
   "last_checked": "2026-12-13 02:28:46 UTC"
- },
- "pre-bss.tv.mi.com": {
-  "url": "https://pre-bss.tv.mi.com/",
-  "http_status": 200,
-  "title": "Welcome to OpenResty!",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-12 23:30:10 UTC"
- },
- "dev.mi.com": {
-  "url": "https://dev.mi.com/xiaomihyperos",
-  "http_status": 200,
-  "title": "小米澎湃OS开发者平台",
-  "redirect": "https://dev.mi.com/xiaomihyperos",
-  "scripts": [
-   "https://dev.mi.com/_next/static/Unj_oOPoaMed1zG0uxdUK/_buildManifest.js",
-   "https://dev.mi.com/_next/static/Unj_oOPoaMed1zG0uxdUK/_ssgManifest.js"
-  ],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-12 23:30:10 UTC"
- },
- "preview.m.jr.mi.com": {
-  "url": "https://preview.m.jr.mi.com/",
-  "http_status": 200,
-  "title": "Welcome to mife!",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-12 23:30:10 UTC"
- },
- "global.developer.mi.com": {
-  "url": "https://global.developer.mi.com/",
-  "http_status": 200,
-  "title": "Mi Developer",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-12 23:30:10 UTC"
- },
- "developers.xiaoai.mi.com": {
-  "url": "https://developers.xiaoai.mi.com/",
-  "http_status": 200,
-  "title": "小米小爱开放平台",
-  "redirect": "",
-  "scripts": [],
-  "catchall": true,
-  "interesting": true,
-  "last_checked": "2026-12-12 23:30:10 UTC"
- },
- "us-idm.api.io.mi.com": {
-  "url": "https://us-idm.api.io.mi.com/",
-  "http_status": 200,
-  "title": "Welcome to mife!",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-12 23:30:10 UTC"
- },
- "sts-idm.api.io.mi.com": {
-  "url": "https://sts-idm.api.io.mi.com/",
-  "http_status": 200,
-  "title": "Welcome to mife!",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-12 23:30:10 UTC"
- },
- "sgapp.tv.global.mi.com": {
-  "url": "https://sgapp.tv.global.mi.com/",
-  "http_status": 200,
-  "title": "Welcome to OpenResty!",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-12 23:30:10 UTC"
- },
- "global.dev.b.mi.com": {
-  "url": "https://global.dev.b.mi.com/",
-  "http_status": 200,
-  "title": "Mi Enterprise Services Open Platform",
-  "redirect": "",
-  "scripts": [
-   "https://global.dev.b.mi.com/js/chunk-common.7f7a3067.js",
-   "https://global.dev.b.mi.com/js/chunk-vendors.82fb6b85.js",
-   "https://global.dev.b.mi.com/js/index.09e60d8e.js"
-  ],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-12 23:30:10 UTC"
  },
  "de.api.io.mi.com": {
   "url": "https://de.api.io.mi.com/",
@@ -11694,27 +11697,6 @@
   "last_checked": "2026-12-12 20:12:34 UTC",
   "v42_audited": true
  },
- "api2.mina.mi.com": {
-  "url": "https://api2.mina.mi.com/",
-  "http_status": 403,
-  "title": "403 Forbidden",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-13 02:28:46 UTC",
-  "v42_audited": true
- },
- "login.read.duokan.com": {
-  "url": "https://login.read.duokan.com/",
-  "http_status": 403,
-  "title": "",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-13 02:28:46 UTC"
- },
  "pdd.api.mi.com": {
   "url": "https://pdd.api.mi.com/",
   "http_status": 403,
@@ -11725,27 +11707,6 @@
   "interesting": true,
   "last_checked": "2026-12-12 22:51:21 UTC",
   "v42_audited": true
- },
- "openapi.youpin.mi.com": {
-  "url": "https://openapi.youpin.mi.com/",
-  "http_status": 403,
-  "title": "403 Forbidden",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-13 02:28:46 UTC",
-  "v42_audited": true
- },
- "api-ru.support.mi.com": {
-  "url": "https://api-ru.support.mi.com/",
-  "http_status": 403,
-  "title": "403 - ֹ: ʱܾ",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-13 02:28:46 UTC"
  },
  "admin.misim.10046.pt.mi.com": {
   "url": "https://admin.misim.10046.pt.mi.com/",
@@ -11759,27 +11720,6 @@
   "interesting": true,
   "last_checked": "2026-12-12 22:51:21 UTC",
   "v42_audited": true
- },
- "api.miinsurtech.com": {
-  "url": "https://api.miinsurtech.com/",
-  "http_status": 403,
-  "title": "",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-13 02:28:46 UTC",
-  "v42_audited": true
- },
- "data.cloud.mi.com": {
-  "url": "https://data.cloud.mi.com/index.html",
-  "http_status": 403,
-  "title": "403 Forbidden",
-  "redirect": "https://data.cloud.mi.com/index.html",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-13 02:28:46 UTC"
  },
  "miservicemanager-api.mi.com": {
   "url": "https://miservicemanager-api.mi.com/",
@@ -11800,7 +11740,8 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 23:30:10 UTC"
+  "last_checked": "2026-12-13 06:31:35 UTC",
+  "v42_audited": true
  },
  "shopapi.io.mi.com": {
   "url": "https://shopapi.io.mi.com/",
@@ -11810,7 +11751,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 23:30:10 UTC"
+  "last_checked": "2026-12-13 06:31:35 UTC"
  },
  "tw.api2.mina.mi.com": {
   "url": "https://tw.api2.mina.mi.com/",
@@ -11844,6 +11785,69 @@
   "interesting": true,
   "last_checked": "2026-12-12 23:30:10 UTC",
   "v42_audited": true
+ },
+ "api2.mina.mi.com": {
+  "url": "https://api2.mina.mi.com/",
+  "http_status": 403,
+  "title": "403 Forbidden",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-13 02:28:46 UTC",
+  "v42_audited": true
+ },
+ "login.read.duokan.com": {
+  "url": "https://login.read.duokan.com/",
+  "http_status": 403,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-13 02:28:46 UTC"
+ },
+ "openapi.youpin.mi.com": {
+  "url": "https://openapi.youpin.mi.com/",
+  "http_status": 403,
+  "title": "403 Forbidden",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-13 02:28:46 UTC",
+  "v42_audited": true
+ },
+ "api-ru.support.mi.com": {
+  "url": "https://api-ru.support.mi.com/",
+  "http_status": 403,
+  "title": "403 - ֹ: ʱܾ",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-13 02:28:46 UTC"
+ },
+ "api.miinsurtech.com": {
+  "url": "https://api.miinsurtech.com/",
+  "http_status": 403,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-13 02:28:46 UTC",
+  "v42_audited": true
+ },
+ "data.cloud.mi.com": {
+  "url": "https://data.cloud.mi.com/index.html",
+  "http_status": 403,
+  "title": "403 Forbidden",
+  "redirect": "https://data.cloud.mi.com/index.html",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-13 02:28:46 UTC"
  },
  "controller.tv.mi.com": {
   "url": "https://controller.tv.mi.com/",
@@ -12276,6 +12280,17 @@
   "catchall": false,
   "interesting": false,
   "last_checked": "2026-12-12 23:29:17 UTC",
+  "v42_audited": true
+ },
+ "migc.activity.g.mi.com": {
+  "url": "https://migc.activity.g.mi.com/",
+  "http_status": 200,
+  "title": "Welcome to mife!",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-13 06:30:45 UTC",
   "v42_audited": true
  },
  "lilac.shop.mi.com": {
@@ -25196,16 +25211,6 @@
  },
  "watt.shop.mi.com": {
   "url": "https://watt.shop.mi.com/",
-  "http_status": 308,
-  "title": "308 Permanent Redirect",
-  "redirect": "https://shop.mi.com/",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2026-12-12 11:29:20 UTC"
- },
- "web17066.shop.mi.com": {
-  "url": "https://web17066.shop.mi.com/",
   "http_status": 308,
   "title": "308 Permanent Redirect",
   "redirect": "https://shop.mi.com/",
