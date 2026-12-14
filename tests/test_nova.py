@@ -2607,7 +2607,7 @@ class TestNovaV22(unittest.TestCase):
                 nova._record_hot_surface("mid_admin", new_hosts=["admin-api.mid.org"], new_routes=["/api/v1/users/{id}"])
                 digest = nova.build_hot_surface_digest(day)
 
-            self.assertIn("NOVA v4.6 LIVE HOT-SURFACE DIGEST", digest)
+            self.assertIn("NOVA v4.7 LIVE HOT-SURFACE DIGEST", digest)
             self.assertIn("NEW-SCOPE: *.zeta.io", digest)
             rows = [ln for ln in digest.splitlines() if ln.startswith("- ")]
             self.assertEqual(len(rows), 3)
@@ -3097,6 +3097,185 @@ class TestNovaV22(unittest.TestCase):
                 ),
                 [],
             )
+
+    def test_rolling_backlog_seeder_unlocks_beyond_first_seed_cap_without_looping(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            tdir, sdir, ddir, fdir = root / "targets", root / "state", root / "data", root / "findings"
+            tdir.mkdir()
+            sdir.mkdir()
+            fdir.mkdir()
+            (tdir / "big.txt").write_text("*.big.org\n", encoding="utf-8")
+            (sdir / "big.subs.txt").write_text(
+                "admin.big.org\napi.big.org\ns1.big.org\ns2.big.org\ns3.big.org\n",
+                encoding="utf-8",
+            )
+            (sdir / "big.hosts.json").write_text(json.dumps({"_seeded": True}), encoding="utf-8")
+
+            with (
+                patch.object(nova, "TARGETS_DIR", tdir),
+                patch.object(nova, "STATE_DIR", sdir),
+                patch.object(nova, "DATA_DIR", ddir),
+                patch.object(nova, "FINDINGS_DIR", fdir),
+                patch.object(nova, "PASSIVE_SOURCES", []),
+                patch.object(nova, "SEED_CAP", 2),
+                patch.object(nova, "MAX_NEW_PROBE", 2),
+            ):
+                nova.cmd_monitor(argparse.Namespace(program="big", merge_file=None))
+                b1 = (ddir / "big" / "probe_batch.txt").read_text(encoding="utf-8").splitlines()
+                hs1 = json.loads((sdir / "big.hosts.json").read_text(encoding="utf-8"))
+                self.assertEqual(len(b1), 2)
+                self.assertEqual(hs1["_seed_offset"], 4)
+
+                nova.cmd_monitor(argparse.Namespace(program="big", merge_file=None))
+                b2 = (ddir / "big" / "probe_batch.txt").read_text(encoding="utf-8").splitlines()
+                hs2 = json.loads((sdir / "big.hosts.json").read_text(encoding="utf-8"))
+                self.assertEqual(len(b2), 1)
+                self.assertEqual(hs2["_seed_offset"], 5)
+
+                nova.cmd_monitor(argparse.Namespace(program="big", merge_file=None))
+                b3 = (ddir / "big" / "probe_batch.txt").read_text(encoding="utf-8").splitlines()
+                self.assertEqual(b3, [])
+
+    def test_retroactive_v47_js_audit_sweeps_stored_bundles_for_sourcemaps_and_marks_audited(self):
+        import hashlib
+
+        js_code = "console.log('unchanged bundle');\n//# sourceMappingURL=main.js.map"
+        js_sha = hashlib.sha256(js_code.encode("utf-8")).hexdigest()[:20]
+        sm_body = json.dumps(
+            {
+                "version": 3,
+                "sources": ["src/ops.ts"],
+                "sourcesContent": ['const ep = "https://hidden-ops.demo.org/status";'],
+                "mappings": "AAAA",
+            }
+        )
+
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            tdir, sdir, ddir, fdir = root / "targets", root / "state", root / "data", root / "findings"
+            tdir.mkdir()
+            sdir.mkdir()
+            (ddir / "demo").mkdir(parents=True)
+            fdir.mkdir()
+            (tdir / "demo.txt").write_text("*.demo.org\n", encoding="utf-8")
+            (ddir / "demo" / "probe.jsonl").write_text("", encoding="utf-8")
+            (ddir / "demo" / "new.txt").write_text("", encoding="utf-8")
+            (sdir / "demo.js.json").write_text(
+                json.dumps(
+                    {
+                        "https://app.demo.org/main.js": {
+                            "last_url": "https://app.demo.org/main.js",
+                            "sha256": js_sha,
+                            "routes": [],
+                            "graphql_ops": [],
+                            "v28_swept": True,
+                        }
+                    }
+                ),
+                encoding="utf-8",
+            )
+
+            def fake_http(url, **kwargs):
+                r = MagicMock()
+                if url == "https://app.demo.org/main.js":
+                    r.status_code = 200
+                    r.headers = {"Content-Type": "application/javascript"}
+                    r._nova_body = js_code.encode("utf-8")
+                    return r, None
+                if url == "https://app.demo.org/main.js.map":
+                    r.status_code = 200
+                    r.headers = {"Content-Type": "application/json"}
+                    r._nova_body = sm_body.encode("utf-8")
+                    return r, None
+                r.status_code = 404
+                r.headers = {"Content-Type": "text/plain"}
+                r._nova_body = b""
+                return r, None
+
+            with (
+                patch.object(nova, "TARGETS_DIR", tdir),
+                patch.object(nova, "STATE_DIR", sdir),
+                patch.object(nova, "DATA_DIR", ddir),
+                patch.object(nova, "FINDINGS_DIR", fdir),
+                patch.object(nova, "http_get", side_effect=fake_http),
+                patch.dict("os.environ", {"NVIDIA_API_KEY": ""}),
+            ):
+                nova.cmd_verify(
+                    argparse.Namespace(program="demo", probe_file=None, new_file=None, rebuild=False)
+                )
+
+            saved_js = json.loads((sdir / "demo.js.json").read_text(encoding="utf-8"))
+            self.assertTrue(saved_js["https://app.demo.org/main.js"].get("v47_js_audited"))
+            subs = (sdir / "demo.subs.txt").read_text(encoding="utf-8")
+            self.assertIn("hidden-ops.demo.org", subs)
+
+    def test_diff_v47_re_audits_legacy_v42_hosts_with_cors_and_marks_v47_audited(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            tdir, sdir, ddir, fdir = root / "targets", root / "state", root / "data", root / "findings"
+            tdir.mkdir()
+            sdir.mkdir()
+            ddir.mkdir()
+            fdir.mkdir()
+            (tdir / "demo.txt").write_text("*.demo.org\n", encoding="utf-8")
+            (sdir / "demo.hosts.json").write_text(
+                json.dumps(
+                    {
+                        "api-legacy.demo.org": {
+                            "url": "https://api-legacy.demo.org/",
+                            "http_status": 200,
+                            "title": "OK",
+                            "redirect": "",
+                            "scripts": [],
+                            "catchall": False,
+                            "interesting": True,
+                            "last_checked": "2026-01-01T00:00:00Z",
+                            "v42_audited": True,
+                        }
+                    }
+                ),
+                encoding="utf-8",
+            )
+
+            def fake_probe(host, policy, deadline=None):
+                return {
+                    "host": host,
+                    "url": f"https://{host}/",
+                    "http_status": 200,
+                    "title": "OK",
+                    "redirect": "",
+                    "scripts": [],
+                    "catchall": False,
+                    "body": "",
+                    "inline_state": "",
+                }
+
+            with (
+                patch.object(nova, "TARGETS_DIR", tdir),
+                patch.object(nova, "STATE_DIR", sdir),
+                patch.object(nova, "DATA_DIR", ddir),
+                patch.object(nova, "FINDINGS_DIR", fdir),
+                patch.object(nova, "probe_host", side_effect=fake_probe),
+                patch.object(nova, "check_exposures", return_value=[]) as m_exp,
+                patch.object(nova, "check_cors", return_value=None) as m_cors,
+                patch.object(nova, "check_exposed_services", return_value=[]) as m_svc,
+                patch.object(nova, "check_openapi_routes", return_value=[]) as m_api,
+                patch.object(nova, "check_graphql", return_value=None) as m_gql,
+                patch.object(nova, "probe_alt_ports_batch", return_value={}) as m_alt,
+            ):
+                nova.cmd_diff(argparse.Namespace(program="demo", budget=5))
+
+            m_exp.assert_called_once_with("https://api-legacy.demo.org", False)
+            m_cors.assert_called_once_with("https://api-legacy.demo.org")
+            m_svc.assert_called_once()
+            m_api.assert_called_once()
+            m_gql.assert_called_once_with("https://api-legacy.demo.org", program="demo")
+            m_alt.assert_called_once()
+
+            saved_hosts = json.loads((sdir / "demo.hosts.json").read_text(encoding="utf-8"))
+            self.assertTrue(saved_hosts["api-legacy.demo.org"].get("v42_audited"))
+            self.assertTrue(saved_hosts["api-legacy.demo.org"].get("v47_audited"))
 
 
 if __name__ == "__main__":

@@ -508,7 +508,52 @@ def src_otx(domain: str, out: set[str]) -> bool:
     return False
 
 
-PASSIVE_SOURCES = [src_crt_sh, src_subdomain_center, src_otx]
+def src_urlscan(domain: str, out: set[str]) -> bool:
+    """Query urlscan.io public domain search index for in-scope hostnames."""
+    dom = domain.lower().strip(".")
+    try:
+        r = requests.get(
+            f"https://urlscan.io/api/v1/search/?q=domain:{dom}&size=1000",
+            timeout=20,
+            headers={"User-Agent": UA},
+        )
+        if r.status_code == 200:
+            for rec in (r.json() or {}).get("results", []):
+                for key in ("page", "task"):
+                    sub_obj = rec.get(key) or {}
+                    h = str(sub_obj.get("domain") or "").strip().lstrip("*.").lower().strip(".")
+                    if h and (h == dom or h.endswith("." + dom)):
+                        out.add(h)
+            return True
+    except Exception:
+        pass
+    return False
+
+
+def src_hackertarget(domain: str, out: set[str]) -> bool:
+    """Query HackerTarget hostsearch API for passive hostnames."""
+    dom = domain.lower().strip(".")
+    try:
+        r = requests.get(
+            f"https://api.hackertarget.com/hostsearch/?q={dom}",
+            timeout=20,
+            headers={"User-Agent": UA},
+        )
+        if r.status_code == 200 and r.text:
+            low = r.text.strip().lower()
+            if low.startswith(("error", "api count")):
+                return False
+            for line in r.text.splitlines():
+                host_part = line.split(",", 1)[0].strip().lstrip("*.").lower().strip(".")
+                if host_part and (host_part == dom or host_part.endswith("." + dom)):
+                    out.add(host_part)
+            return True
+    except Exception:
+        pass
+    return False
+
+
+PASSIVE_SOURCES = [src_crt_sh, src_subdomain_center, src_otx, src_urlscan, src_hackertarget]
 
 
 # ------------------------------------------------------------- program I/O
@@ -790,19 +835,33 @@ def cmd_monitor(args) -> None:
     all_known = known | new
     save_state(program, all_known)
 
-    # Backlog Seeder: bangunkan subdomain lama di subs.txt yang belum pernah diprobe v2.2
-    if not old_queue and not hosts_state.get("_seeded") and all_known:
+    # Rolling Backlog Seeder: progressively drain all legacy/unprobed subs across runs without looping dead hosts.
+    if len(old_queue) < MAX_NEW_PROBE and all_known:
         probed_hosts = {k for k in hosts_state if not k.startswith("_")}
-        unprobed = {h for h in all_known if policy.in_scope(h) and h not in probed_hosts}
-        hosts_state["_seeded"] = True
-        save_hosts_state(program, hosts_state)
-        if unprobed:
-            seeded = set(prioritize_hosts(unprobed, policy=policy)[:SEED_CAP])
-            old_queue |= seeded
-            print(
-                f"    [+] Backlog seeder: membangunkan {len(seeded)}/{len(unprobed)} "
-                f"subdomain prioritas dari state lama"
-            )
+        ordered_known = prioritize_hosts({h for h in all_known if policy.in_scope(h)}, policy=policy)
+        if "_seed_offset" in hosts_state:
+            seed_off = int(hosts_state.get("_seed_offset") or 0)
+        elif hosts_state.get("_seeded"):
+            seed_off = min(SEED_CAP, len(ordered_known))
+        else:
+            seed_off = 0
+        if seed_off < len(ordered_known):
+            seeded: set[str] = set()
+            idx = seed_off
+            while idx < len(ordered_known) and len(seeded) < SEED_CAP:
+                cand = ordered_known[idx]
+                idx += 1
+                if cand not in probed_hosts and cand not in old_queue and cand not in new:
+                    seeded.add(cand)
+            hosts_state["_seeded"] = True
+            hosts_state["_seed_offset"] = idx
+            save_hosts_state(program, hosts_state)
+            if seeded:
+                old_queue |= seeded
+                print(
+                    f"    [+] Rolling backlog seeder: membangunkan {len(seeded)} subdomain "
+                    f"(cursor {seed_off}->{idx}/{len(ordered_known)})"
+                )
 
     pending = prioritize_hosts(old_queue | new, policy=policy)
     batch = pending[:MAX_NEW_PROBE]
@@ -948,8 +1007,11 @@ def _merge_hosts_snapshot(
             "interesting": is_interesting_host(host, policy),
             "last_checked": stamp,
         }
-        if isinstance(prev, dict) and prev.get("v42_audited"):
-            entry["v42_audited"] = True
+        if isinstance(prev, dict):
+            if prev.get("v42_audited"):
+                entry["v42_audited"] = True
+            if prev.get("v47_audited"):
+                entry["v47_audited"] = True
         hosts_state[host] = entry
 
 
@@ -2508,6 +2570,8 @@ def _fetch_and_analyze_js(
                     out_subs.add(sub)
 
         if run_diff:
+            ckey = canonical_js_key(js_url)
+            needs_v47_js_audit = not bool((js_state.get(ckey) or {}).get("v47_js_audited"))
             entry, diff_finding = diff_js_bundle(js_url, body, js_state, is_interesting)
             is_unseen = bool(entry and entry.get("_unseen_hash"))
             candidate_routes = list(
@@ -2515,6 +2579,13 @@ def _fetch_and_analyze_js(
                 or (entry.get("_added_routes") if entry else None)
                 or []
             )
+            if needs_v47_js_audit and not candidate_routes and entry:
+                stored_routes = entry.get("routes") or []
+                candidate_routes = [
+                    r
+                    for r in stored_routes
+                    if ":" in r or "{" in r or any(kw in r.lower() for kw in HIGH_SIGNAL_ROUTE_KW)
+                ][:10]
             if program and diff_finding and diff_finding.get("added_routes"):
                 _record_hot_surface(program, new_routes=diff_finding["added_routes"])
             for mr in manifest_routes:
@@ -2529,9 +2600,10 @@ def _fetch_and_analyze_js(
                 or (entry.get("_sourcemap_url") if entry else None)
             )
             if entry is not None:
-                js_state[canonical_js_key(js_url)] = entry
+                entry["v47_js_audited"] = True
+                js_state[ckey] = entry
 
-            if is_unseen or diff_finding is not None:
+            if is_unseen or diff_finding is not None or needs_v47_js_audit:
                 if ai_hunts_done < MAX_AI_JS_HUNTS:
                     snippets = extract_high_signal_snippets(body)
                     if is_interesting or snippets:
@@ -2789,9 +2861,11 @@ def cmd_verify(args) -> None:
     hosts_snapshot = load_hosts_state(program)
     hosts_snapshot_dirty = False
     for vh in verified_hosts:
-        if vh in hosts_snapshot and isinstance(hosts_snapshot[vh], dict) and not hosts_snapshot[vh].get("v42_audited"):
-            hosts_snapshot[vh]["v42_audited"] = True
-            hosts_snapshot_dirty = True
+        if vh in hosts_snapshot and isinstance(hosts_snapshot[vh], dict):
+            if not hosts_snapshot[vh].get("v42_audited") or not hosts_snapshot[vh].get("v47_audited"):
+                hosts_snapshot[vh]["v42_audited"] = True
+                hosts_snapshot[vh]["v47_audited"] = True
+                hosts_snapshot_dirty = True
     for h_name, h_info in hosts_snapshot.items():
         if h_name.startswith("_") or not isinstance(h_info, dict):
             continue
@@ -2811,6 +2885,26 @@ def cmd_verify(args) -> None:
             findings.extend(verify_extracted_routes(wb_apis[0], wb_apis, policy))
     if hosts_snapshot_dirty:
         save_hosts_state(program, hosts_snapshot)
+
+    if js_state and time.monotonic() <= verify_deadline - 10:
+        existing_js_urls = {u for u, _ in js_targets}
+        unaudited_js = [
+            j_entry
+            for j_entry in js_state.values()
+            if isinstance(j_entry, dict)
+            and not j_entry.get("v47_js_audited")
+            and j_entry.get("last_url")
+            and j_entry["last_url"] not in existing_js_urls
+        ]
+        unaudited_js.sort(
+            key=lambda je: (
+                0 if je.get("sourcemap_url") else 1,
+                0 if any(kw in r.lower() for r in je.get("routes", []) for kw in HIGH_SIGNAL_ROUTE_KW) else 1,
+                -len(je.get("routes", [])),
+            )
+        )
+        for j_entry in unaudited_js[:14]:
+            js_targets.append((j_entry["last_url"], True))
 
     js_discovered_subs: set[str] = set()
     js_state_dirty = False
@@ -2970,7 +3064,7 @@ def cmd_diff(args) -> None:
     ]
     candidates.sort(
         key=lambda item: (
-            0 if not item[1].get("v42_audited") else 1,
+            0 if not item[1].get("v42_audited") else (1 if not item[1].get("v47_audited") else 2),
             0 if item[1].get("interesting") else 1,
             0 if item[1].get("http_status") in (200, 401, 403) else 2,
             item[1].get("last_checked", ""),
@@ -3046,18 +3140,23 @@ def cmd_diff(args) -> None:
                     findings.extend(scan_js_secrets(inline_state, res["url"], verify_live=True))
                     findings.extend(verify_cloud_assets(res["url"], inline_state, program=program, policy=policy))
 
-            audited_now = bool(prev.get("v42_audited"))
+            audited_v42_now = bool(prev.get("v42_audited"))
+            audited_v47_now = bool(prev.get("v47_audited"))
             if (
                 not genuine_transition
-                and not audited_now
+                and not audited_v47_now
                 and status in (200, 401, 403)
                 and not is_catchall
-                and retro_audited < 15
-                and time.monotonic() <= diff_deadline - 20.0
+                and retro_audited < 25
+                and time.monotonic() <= diff_deadline - 18.0
             ):
                 retro_audited += 1
-                audited_now = True
+                audited_v42_now = True
+                audited_v47_now = True
                 findings.extend(check_exposures(base, False))
+                cors_hit = check_cors(base)
+                if cors_hit:
+                    findings.append(cors_hit)
                 findings.extend(
                     check_exposed_services(base, host, res.get("title") or "", html_body, False, interesting)
                 )
@@ -3088,8 +3187,10 @@ def cmd_diff(args) -> None:
                 "interesting": interesting,
                 "last_checked": stamp,
             }
-            if audited_now:
+            if audited_v42_now:
                 entry["v42_audited"] = True
+            if audited_v47_now:
+                entry["v47_audited"] = True
             hosts_state[host] = entry
             for js_url in res.get("scripts", []):
                 js_targets.append((js_url, interesting))
@@ -3232,7 +3333,7 @@ def build_hot_surface_digest(date: str | None = None) -> str:
     if not rows:
         return ""
     header = [
-        f"NOVA v4.6 LIVE HOT-SURFACE DIGEST ({day})",
+        f"NOVA v4.7 LIVE HOT-SURFACE DIGEST ({day})",
         "=" * 44,
         "Scope baru & aset/route JS prioritas hari ini (diurutkan berdasarkan sinyal tertinggi):",
         "",
@@ -3266,7 +3367,7 @@ def build_briefing(date: str | None = None, include_ai: bool = True) -> str:
     """Build daily Markdown briefing of AI-validated findings."""
     findings = collect_findings(date)
     lines = [
-        f"NOVA v4.6 VALIDATED BRIEFING - {date or today_str()}",
+        f"NOVA v4.7 VALIDATED BRIEFING - {date or today_str()}",
         "=" * 48,
     ]
     if not findings:
