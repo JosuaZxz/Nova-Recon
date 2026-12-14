@@ -72,12 +72,12 @@
   "redirect": "",
   "scripts": [
    "https://x.klarnacdn.net/klapp/assets/web/checkUnsupportedBrowser-32e3cedd15a63c85.js",
-   "https://x.klarnacdn.net/klapp/assets/web/main-9de67cd4c3b439de.js",
-   "https://x.klarnacdn.net/klapp/assets/web/vendor-2f490a80ccaed64d.js"
+   "https://x.klarnacdn.net/klapp/assets/web/main-82ed20a6030fa903.js",
+   "https://x.klarnacdn.net/klapp/assets/web/vendor-72f36f1503afd1dd.js"
   ],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-14 06:17:54 UTC"
+  "last_checked": "2026-12-14 18:22:46 UTC"
  },
  "cdn-test.klarna.com": {
   "url": "https://cdn-test.klarna.com/",
@@ -98,7 +98,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-14 06:17:54 UTC"
+  "last_checked": "2026-12-14 18:22:46 UTC"
  },
  "card-acquiring-settlement-trigger-us.staging.c2c.klarna.net": {
   "url": "https://card-acquiring-settlement-trigger-us.staging.c2c.klarna.net/",
@@ -119,7 +119,9 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-14 06:17:54 UTC"
+  "last_checked": "2026-12-14 18:22:46 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "staging.eu1.outsourced-agents-frontend.klarna.net": {
   "url": "https://staging.eu1.outsourced-agents-frontend.klarna.net/",
@@ -131,7 +133,7 @@
   ],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-14 06:17:54 UTC"
+  "last_checked": "2026-12-14 18:22:46 UTC"
  },
  "custom-solutions.staging.us1.fd.klarna.net": {
   "url": "https://custom-solutions.staging.us1.fd.klarna.net/",
@@ -141,7 +143,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-14 06:17:54 UTC"
+  "last_checked": "2026-12-14 18:22:46 UTC"
  },
  "login.playground.klarna.com": {
   "url": "https://login.playground.klarna.com/",
@@ -160,20 +162,20 @@
    "https://login.playground.klarna.com/static/js/defaultComponentTokens.D2S_8z6Q.chunk.js",
    "https://login.playground.klarna.com/static/js/defineProperty.CDbW6Ect.chunk.js",
    "https://login.playground.klarna.com/static/js/defineProperty.D36W847_.chunk.js",
-   "https://login.playground.klarna.com/static/js/env.INgVMJOD.chunk.js",
+   "https://login.playground.klarna.com/static/js/env.BQsQ1aX1.chunk.js",
    "https://login.playground.klarna.com/static/js/esm.DkWl7sYT.chunk.js",
-   "https://login.playground.klarna.com/static/js/event-logger.BfKS0Go4.chunk.js",
+   "https://login.playground.klarna.com/static/js/event-logger.swr_Mwzl.chunk.js",
    "https://login.playground.klarna.com/static/js/events.DlEAT5i-.chunk.js",
    "https://login.playground.klarna.com/static/js/exports.RZ43n2QL.chunk.js",
    "https://login.playground.klarna.com/static/js/fontScale.G6otun2P.chunk.js",
-   "https://login.playground.klarna.com/static/js/fullStoryUtils.BjDAfWji.chunk.js",
+   "https://login.playground.klarna.com/static/js/fullStoryUtils.BCzc40C4.chunk.js",
    "https://login.playground.klarna.com/static/js/hoist-non-react-statics.cjs.3oVfVfDM.chunk.js",
    "https://login.playground.klarna.com/static/js/httpcontext.Blei377i.chunk.js",
-   "https://login.playground.klarna.com/static/js/index.BCQLNZSY.js",
    "https://login.playground.klarna.com/static/js/index.esm.HJf6qudu.chunk.js",
+   "https://login.playground.klarna.com/static/js/index.j1hxuG79.js",
    "https://login.playground.klarna.com/static/js/jsx-runtime.Dj8dUOwh.chunk.js",
    "https://login.playground.klarna.com/static/js/preload-helper.B8t82CrF.chunk.js",
-   "https://login.playground.klarna.com/static/js/providers.BAavxjVh.chunk.js",
+   "https://login.playground.klarna.com/static/js/providers.DRO15M51.chunk.js",
    "https://login.playground.klarna.com/static/js/react.Dj8wUgu_.chunk.js",
    "https://login.playground.klarna.com/static/js/rolldown-runtime.DoHqwKmD.chunk.js",
    "https://login.playground.klarna.com/static/js/sdk.BEjrYPE2.chunk.js",
@@ -182,7 +184,7 @@
   ],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-14 06:17:54 UTC"
+  "last_checked": "2026-12-14 18:22:46 UTC"
  },
  "production.eu1.login.klarna.net": {
   "url": "https://production.eu1.login.klarna.net/",
@@ -223,7 +225,7 @@
   ],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-14 06:17:54 UTC"
+  "last_checked": "2026-12-14 18:22:46 UTC"
  },
  "us.search.portal.klarna.com": {
   "url": "https://us.search.portal.klarna.com/merchant/",
@@ -235,7 +237,7 @@
   ],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-14 06:17:54 UTC"
+  "last_checked": "2026-12-14 18:22:46 UTC"
  },
  "login.klarna.com": {
   "url": "https://login.klarna.com/",
@@ -276,7 +278,7 @@
   ],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-14 06:17:54 UTC"
+  "last_checked": "2026-12-14 18:22:46 UTC"
  },
  "app-api.klarna.com": {
   "url": "https://app-api.klarna.com/",
@@ -286,7 +288,7 @@
   "scripts": [],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-14 06:54:11 UTC"
+  "last_checked": "2026-12-14 18:22:46 UTC"
  },
  "chatgpt-mcp-app.production.us1.fd.klarna.net": {
   "url": "https://chatgpt-mcp-app.production.us1.fd.klarna.net/",
@@ -296,7 +298,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-14 06:54:11 UTC"
+  "last_checked": "2026-12-14 18:22:46 UTC"
  },
  "portal.playground.klarna.com": {
   "url": "https://portal.playground.klarna.com/",
@@ -305,7 +307,7 @@
   "redirect": "",
   "scripts": [
    "https://x.klarnacdn.net/meta/merchant-portal/apps/home-fe/assets/39.e689ce2ab4ac7e119ce2.js",
-   "https://x.klarnacdn.net/meta/merchant-portal/apps/home-fe/assets/main.665c8b0fcdddd051e5ef.js",
+   "https://x.klarnacdn.net/meta/merchant-portal/apps/home-fe/assets/main.1e604d155f76d935b091.js",
    "https://x.klarnacdn.net/meta/merchant-portal/apps/home-fe/assets/npm.axios.ced011dbb2528a0dbce3.js",
    "https://x.klarnacdn.net/meta/merchant-portal/apps/home-fe/assets/npm.bubble-contrib.d3e7e971266904918c3b.js",
    "https://x.klarnacdn.net/meta/merchant-portal/apps/home-fe/assets/npm.bubble-ui.fb4e8f963c91c4e07510.js",
@@ -325,7 +327,7 @@
   ],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-14 06:54:11 UTC"
+  "last_checked": "2026-12-14 18:22:46 UTC"
  },
  "portal.klarna.com": {
   "url": "https://portal.klarna.com/",
@@ -334,7 +336,7 @@
   "redirect": "",
   "scripts": [
    "https://x.klarnacdn.net/meta/merchant-portal/apps/home-fe/assets/39.e689ce2ab4ac7e119ce2.js",
-   "https://x.klarnacdn.net/meta/merchant-portal/apps/home-fe/assets/main.665c8b0fcdddd051e5ef.js",
+   "https://x.klarnacdn.net/meta/merchant-portal/apps/home-fe/assets/main.1e604d155f76d935b091.js",
    "https://x.klarnacdn.net/meta/merchant-portal/apps/home-fe/assets/npm.axios.ced011dbb2528a0dbce3.js",
    "https://x.klarnacdn.net/meta/merchant-portal/apps/home-fe/assets/npm.bubble-contrib.d3e7e971266904918c3b.js",
    "https://x.klarnacdn.net/meta/merchant-portal/apps/home-fe/assets/npm.bubble-ui.fb4e8f963c91c4e07510.js",
@@ -354,7 +356,7 @@
   ],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-14 06:54:11 UTC"
+  "last_checked": "2026-12-14 18:22:46 UTC"
  },
  "shopify-test-store.playground.us1.integrationlayer.klarna.net": {
   "url": "https://shopify-test-store.playground.us1.integrationlayer.klarna.net/password",
@@ -364,7 +366,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-14 06:54:11 UTC"
+  "last_checked": "2026-12-14 18:22:46 UTC"
  },
  "cs-gss-eu.staging.c2c.klarna.net": {
   "url": "https://cs-gss-eu.staging.c2c.klarna.net/",
@@ -405,7 +407,7 @@
   ],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-14 06:54:11 UTC"
+  "last_checked": "2026-12-14 18:22:46 UTC"
  },
  "nonprod.eu1.login.klarna.net": {
   "url": "https://nonprod.eu1.login.klarna.net/",
@@ -424,20 +426,20 @@
    "https://nonprod.eu1.login.klarna.net/static/js/defaultComponentTokens.D2S_8z6Q.chunk.js",
    "https://nonprod.eu1.login.klarna.net/static/js/defineProperty.CDbW6Ect.chunk.js",
    "https://nonprod.eu1.login.klarna.net/static/js/defineProperty.D36W847_.chunk.js",
-   "https://nonprod.eu1.login.klarna.net/static/js/env.INgVMJOD.chunk.js",
+   "https://nonprod.eu1.login.klarna.net/static/js/env.BQsQ1aX1.chunk.js",
    "https://nonprod.eu1.login.klarna.net/static/js/esm.DkWl7sYT.chunk.js",
-   "https://nonprod.eu1.login.klarna.net/static/js/event-logger.BfKS0Go4.chunk.js",
+   "https://nonprod.eu1.login.klarna.net/static/js/event-logger.swr_Mwzl.chunk.js",
    "https://nonprod.eu1.login.klarna.net/static/js/events.DlEAT5i-.chunk.js",
    "https://nonprod.eu1.login.klarna.net/static/js/exports.RZ43n2QL.chunk.js",
    "https://nonprod.eu1.login.klarna.net/static/js/fontScale.G6otun2P.chunk.js",
-   "https://nonprod.eu1.login.klarna.net/static/js/fullStoryUtils.BjDAfWji.chunk.js",
+   "https://nonprod.eu1.login.klarna.net/static/js/fullStoryUtils.BCzc40C4.chunk.js",
    "https://nonprod.eu1.login.klarna.net/static/js/hoist-non-react-statics.cjs.3oVfVfDM.chunk.js",
    "https://nonprod.eu1.login.klarna.net/static/js/httpcontext.Blei377i.chunk.js",
-   "https://nonprod.eu1.login.klarna.net/static/js/index.BCQLNZSY.js",
    "https://nonprod.eu1.login.klarna.net/static/js/index.esm.HJf6qudu.chunk.js",
+   "https://nonprod.eu1.login.klarna.net/static/js/index.j1hxuG79.js",
    "https://nonprod.eu1.login.klarna.net/static/js/jsx-runtime.Dj8dUOwh.chunk.js",
    "https://nonprod.eu1.login.klarna.net/static/js/preload-helper.B8t82CrF.chunk.js",
-   "https://nonprod.eu1.login.klarna.net/static/js/providers.BAavxjVh.chunk.js",
+   "https://nonprod.eu1.login.klarna.net/static/js/providers.DRO15M51.chunk.js",
    "https://nonprod.eu1.login.klarna.net/static/js/react.Dj8wUgu_.chunk.js",
    "https://nonprod.eu1.login.klarna.net/static/js/rolldown-runtime.DoHqwKmD.chunk.js",
    "https://nonprod.eu1.login.klarna.net/static/js/sdk.BEjrYPE2.chunk.js",
@@ -446,7 +448,7 @@
   ],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-14 06:54:11 UTC"
+  "last_checked": "2026-12-14 18:22:46 UTC"
  },
  "card-acquiring-settlement-624e61-us.staging.us1.fd.klarna.net": {
   "url": "https://card-acquiring-settlement-624e61-us.staging.us1.fd.klarna.net/",
@@ -1764,11 +1766,11 @@
   "title": "Communication preferences",
   "redirect": "",
   "scripts": [
-   "https://communication-preferences.klarna.com/assets/index-DwjKyzCN.js"
+   "https://communication-preferences.klarna.com/assets/index-CYvFjpWf.js"
   ],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-14 06:17:54 UTC"
+  "last_checked": "2026-12-14 18:22:46 UTC"
  },
  "incentives-admin-eu.production.us1.fd.klarna.net": {
   "url": "https://incentives-admin-eu.production.us1.fd.klarna.net/",
@@ -1855,7 +1857,9 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-14 06:17:54 UTC"
+  "last_checked": "2026-12-14 18:22:46 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "staging.static.nonprod.us1.influencer-platform.klarna.net": {
   "url": "https://staging.static.nonprod.us1.influencer-platform.klarna.net/",
@@ -1909,7 +1913,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-14 06:17:54 UTC"
+  "last_checked": "2026-12-14 18:22:46 UTC"
  },
  "msat-survey-backend-ap.staging.c2c.klarna.net": {
   "url": "https://msat-survey-backend-ap.staging.c2c.klarna.net/",
@@ -1930,7 +1934,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-14 06:17:54 UTC"
+  "last_checked": "2026-12-14 18:22:46 UTC"
  },
  "marketing-content-ap.staging.us1.fd.klarna.net": {
   "url": "https://marketing-content-ap.staging.us1.fd.klarna.net/",
@@ -1995,7 +1999,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-14 06:17:54 UTC"
+  "last_checked": "2026-12-14 18:22:46 UTC"
  },
  "authapi.openbanking.klarna.com": {
   "url": "https://authapi.openbanking.klarna.com/",
@@ -2005,7 +2009,9 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-14 06:17:54 UTC"
+  "last_checked": "2026-12-14 18:22:46 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "consumer-crypto-event-service-eu.staging.c2c.klarna.net": {
   "url": "https://consumer-crypto-event-service-eu.staging.c2c.klarna.net/",
@@ -2114,7 +2120,9 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-14 06:17:54 UTC"
+  "last_checked": "2026-12-14 18:22:46 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "marketing-content-eu.staging.us1.fd.klarna.net": {
   "url": "https://marketing-content-eu.staging.us1.fd.klarna.net/",
@@ -2124,7 +2132,9 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-14 06:17:54 UTC"
+  "last_checked": "2026-12-14 18:22:46 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "jamf-conf-ext-eu.staging.us1.fd.klarna.net": {
   "url": "https://jamf-conf-ext-eu.staging.us1.fd.klarna.net/",
@@ -2134,7 +2144,9 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-14 06:17:54 UTC"
+  "last_checked": "2026-12-14 18:22:46 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "purecloud-gateway-eu.staging.us1.fd.klarna.net": {
   "url": "https://purecloud-gateway-eu.staging.us1.fd.klarna.net/",
@@ -2155,7 +2167,9 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-14 06:17:54 UTC"
+  "last_checked": "2026-12-14 18:22:46 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "regional-payment-public-gateway-eu.staging.c2c.klarna.net": {
   "url": "https://regional-payment-public-gateway-eu.staging.c2c.klarna.net/",
@@ -2165,7 +2179,9 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-14 06:17:54 UTC"
+  "last_checked": "2026-12-14 18:22:46 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "cpv-sendgrid-event-ntfctn-eu.staging.us1.fd.klarna.net": {
   "url": "https://cpv-sendgrid-event-ntfctn-eu.staging.us1.fd.klarna.net/",
@@ -2175,7 +2191,9 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-14 06:17:54 UTC"
+  "last_checked": "2026-12-14 18:22:46 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "content-webhook-api-us.production.us1.fd.klarna.net": {
   "url": "https://content-webhook-api-us.production.us1.fd.klarna.net/",
@@ -2185,7 +2203,9 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-14 06:17:54 UTC"
+  "last_checked": "2026-12-14 18:22:46 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "api.production.eu3.artifacts-gateway.klarna.net": {
   "url": "https://api.production.eu3.artifacts-gateway.klarna.net/",
@@ -2195,7 +2215,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-14 06:17:54 UTC"
+  "last_checked": "2026-12-14 18:22:46 UTC"
  },
  "api-governance.klarna.net": {
   "url": "https://api-governance.klarna.net/",
@@ -2205,7 +2225,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-14 06:17:54 UTC"
+  "last_checked": "2026-12-14 18:22:46 UTC"
  },
  "phone-assistant-external-api-us.staging.c2c.klarna.net": {
   "url": "https://phone-assistant-external-api-us.staging.c2c.klarna.net/",
@@ -2215,7 +2235,9 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-14 06:17:54 UTC"
+  "last_checked": "2026-12-14 18:22:46 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "logistics-external-updates-ap.staging.c2c.klarna.net": {
   "url": "https://logistics-external-updates-ap.staging.c2c.klarna.net/",
@@ -2225,7 +2247,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-14 06:17:54 UTC"
+  "last_checked": "2026-12-14 18:22:46 UTC"
  },
  "openbanking-banksearch-eu.staging.c2c.klarna.net": {
   "url": "https://openbanking-banksearch-eu.staging.c2c.klarna.net/",
@@ -2235,7 +2257,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-14 06:17:54 UTC"
+  "last_checked": "2026-12-14 18:22:46 UTC"
  },
  "owp-pricerunner-uk.staging.us1.fd.klarna.net": {
   "url": "https://owp-pricerunner-uk.staging.us1.fd.klarna.net/",
@@ -4799,7 +4821,9 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-14 02:26:14 UTC"
+  "last_checked": "2026-12-14 18:22:46 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "klapp-app.production.us1.fd.klarna.net": {
   "url": "https://klapp-app.production.us1.fd.klarna.net/",
@@ -4831,7 +4855,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-14 02:26:14 UTC"
+  "last_checked": "2026-12-14 18:22:46 UTC"
  },
  "authentication-platform-service-eu.production.us1.fd.klarna.net": {
   "url": "https://authentication-platform-service-eu.production.us1.fd.klarna.net/",
@@ -4863,7 +4887,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-14 02:26:14 UTC"
+  "last_checked": "2026-12-14 18:22:46 UTC"
  },
  "cloudcare.staging.us1.fd.klarna.net": {
   "url": "https://cloudcare.staging.us1.fd.klarna.net/",
@@ -4884,7 +4908,9 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-14 02:26:14 UTC"
+  "last_checked": "2026-12-14 18:22:46 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "api.kosma.klarna.com": {
   "url": "https://api.kosma.klarna.com/",
@@ -4894,7 +4920,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-14 02:26:14 UTC"
+  "last_checked": "2026-12-14 18:22:46 UTC"
  },
  "oslo-service-external-eu.staging.us1.fd.klarna.net": {
   "url": "https://oslo-service-external-eu.staging.us1.fd.klarna.net/",
@@ -4959,7 +4985,9 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-14 02:26:14 UTC"
+  "last_checked": "2026-12-14 18:22:46 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "3d-secure-service-eu.staging.us1.fd.klarna.net": {
   "url": "https://3d-secure-service-eu.staging.us1.fd.klarna.net/",
@@ -4980,7 +5008,9 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-14 02:26:14 UTC"
+  "last_checked": "2026-12-14 18:22:46 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "meeting-transcriptions-eu.staging.c2c.klarna.net": {
   "url": "https://meeting-transcriptions-eu.staging.c2c.klarna.net/",
@@ -4990,7 +5020,9 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-14 02:26:14 UTC"
+  "last_checked": "2026-12-14 18:22:46 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "cpv-comms-hist-gw-service-ap.staging.us1.fd.klarna.net": {
   "url": "https://cpv-comms-hist-gw-service-ap.staging.us1.fd.klarna.net/",
@@ -5011,7 +5043,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-14 06:17:54 UTC"
+  "last_checked": "2026-12-14 18:22:46 UTC"
  },
  "il-alipay-eu.playground.us1.integrationlayer.klarna.net": {
   "url": "http://il-alipay-eu.playground.us1.integrationlayer.klarna.net/",
@@ -5032,7 +5064,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-14 06:17:54 UTC"
+  "last_checked": "2026-12-14 18:22:46 UTC"
  },
  "webhook-inbound-email-eu.staging.c2c.klarna.net": {
   "url": "https://webhook-inbound-email-eu.staging.c2c.klarna.net/",
@@ -5042,7 +5074,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-14 06:17:54 UTC"
+  "last_checked": "2026-12-14 18:22:46 UTC"
  },
  "premium-partner-gateway-eu.staging.us1.fd.klarna.net": {
   "url": "https://premium-partner-gateway-eu.staging.us1.fd.klarna.net/",
@@ -5074,7 +5106,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-14 06:17:54 UTC"
+  "last_checked": "2026-12-14 18:22:46 UTC"
  },
  "production.us1.partner-wallet-integration.klarna.net": {
   "url": "https://production.us1.partner-wallet-integration.klarna.net/",
@@ -5095,7 +5127,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-14 06:17:54 UTC"
+  "last_checked": "2026-12-14 18:22:46 UTC"
  },
  "api.playground.us1.brandenburg.klarna.net": {
   "url": "https://api.playground.us1.brandenburg.klarna.net/",
@@ -5127,7 +5159,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-14 06:17:54 UTC"
+  "last_checked": "2026-12-14 18:22:46 UTC"
  },
  "nonprod.us1.premium-bundle-and-content-management.klarna.net": {
   "url": "https://nonprod.us1.premium-bundle-and-content-management.klarna.net/",
@@ -5192,7 +5224,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-14 06:17:54 UTC"
+  "last_checked": "2026-12-14 18:22:46 UTC"
  },
  "api-dev.nonprod.us1.core-banking.klarna.net": {
   "url": "https://api-dev.nonprod.us1.core-banking.klarna.net/",
@@ -5224,7 +5256,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-14 06:17:54 UTC"
+  "last_checked": "2026-12-14 18:22:46 UTC"
  },
  "api-na-2.production.us1.yaco.klarna.net": {
   "url": "http://api-na-2.production.us1.yaco.klarna.net/",
@@ -5267,7 +5299,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-14 06:17:54 UTC"
+  "last_checked": "2026-12-14 18:22:46 UTC"
  },
  "support-chat-webhooks-us.staging.c2c.klarna.net": {
   "url": "https://support-chat-webhooks-us.staging.c2c.klarna.net/",
@@ -5299,7 +5331,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-14 06:17:54 UTC"
+  "last_checked": "2026-12-14 18:22:46 UTC"
  },
  "authentication-service-eu.staging.us1.fd.klarna.net": {
   "url": "https://authentication-service-eu.staging.us1.fd.klarna.net/",
@@ -5353,7 +5385,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-14 06:17:54 UTC"
+  "last_checked": "2026-12-14 18:22:46 UTC"
  },
  "frontend-staging.nonprod.us1.kcp-frontend.klarna.net": {
   "url": "https://frontend-staging.nonprod.us1.kcp-frontend.klarna.net/",
@@ -5374,7 +5406,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-14 06:17:54 UTC"
+  "last_checked": "2026-12-14 18:22:46 UTC"
  },
  "card-issuing-alb.staging.ap1.kcp-pci.klarna.net": {
   "url": "https://card-issuing-alb.staging.ap1.kcp-pci.klarna.net/",
@@ -5384,7 +5416,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-14 06:17:54 UTC"
+  "last_checked": "2026-12-14 18:22:46 UTC"
  },
  "il-shopify-payment-nginx-us.playground.us1.fd.klarna.net": {
   "url": "https://il-shopify-payment-nginx-us.playground.us1.fd.klarna.net/",
@@ -5416,7 +5448,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-14 06:17:54 UTC"
+  "last_checked": "2026-12-14 18:22:46 UTC"
  },
  "screensharing-api-eu.nonprod.klarna.com": {
   "url": "https://screensharing-api-eu.nonprod.klarna.com/",
@@ -5426,7 +5458,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-14 06:17:54 UTC"
+  "last_checked": "2026-12-14 18:22:46 UTC"
  },
  "cpv-sendgrid-event-ntfctn-us.staging.us1.fd.klarna.net": {
   "url": "https://cpv-sendgrid-event-ntfctn-us.staging.us1.fd.klarna.net/",
@@ -5447,7 +5479,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-14 06:17:54 UTC"
+  "last_checked": "2026-12-14 18:22:46 UTC"
  },
  "api.production.eu1.brandenburg.klarna.net": {
   "url": "https://api.production.eu1.brandenburg.klarna.net/",
@@ -5468,7 +5500,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-14 06:17:54 UTC"
+  "last_checked": "2026-12-14 18:22:46 UTC"
  },
  "partner-api-ap.playground.c2c.klarna.net": {
   "url": "https://partner-api-ap.playground.c2c.klarna.net/",
@@ -5478,7 +5510,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-14 06:17:54 UTC"
+  "last_checked": "2026-12-14 18:22:46 UTC"
  },
  "docs.klarna.com": {
   "url": "https://docs.klarna.com/",
@@ -13119,5 +13151,17 @@
   "interesting": true,
   "last_checked": "2026-12-14 06:53:06 UTC",
   "v42_audited": true
+ },
+ "content-webhook-api-eu.production.c2c.klarna.net": {
+  "url": "https://content-webhook-api-eu.production.c2c.klarna.net/",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-14 18:21:35 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  }
 }
