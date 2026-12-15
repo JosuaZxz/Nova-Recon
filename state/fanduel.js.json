@@ -1,4 +1,327 @@
 {
+ "https://sportsbook.fanduel.com/static/js/main.HASH.js": {
+  "last_url": "https://sportsbook.fanduel.com/static/js/main.adb9611a19a2c3d0.js",
+  "sha256": "c7854cab5a49b37ba01f",
+  "routes": [
+   "/api/sports/fixedodds/transactional/v1/implyBets",
+   "/api/sports/fixedodds/transactional/v1/placeBet"
+  ],
+  "graphql_ops": [],
+  "updated": "2026-12-15 03:13:44 UTC",
+  "v47_js_audited": true,
+  "v28_swept": true
+ },
+ "https://partnerships.fanduel.com/_next/static/chunks/2560-HASH.js": {
+  "last_url": "https://partnerships.fanduel.com/_next/static/chunks/2560-754e36ef906af722.js",
+  "sha256": "a3da20244a5f2d2a595d",
+  "routes": [
+   "/api/auth/signout"
+  ],
+  "graphql_ops": [],
+  "updated": "2026-12-15 03:13:42 UTC",
+  "v28_swept": true,
+  "v47_js_audited": true
+ },
+ "https://gw.xsell.sportsbook.fanduel.com/assets/fanduel-C2XT3lTN.js": {
+  "last_url": "https://gw.xsell.sportsbook.fanduel.com/assets/fanduel-C2XT3lTN.js",
+  "sha256": "73890ed13f9d77f97eac",
+  "routes": [
+   "/users/current",
+   "/users/display-details",
+   "/users/validate"
+  ],
+  "graphql_ops": [],
+  "updated": "2026-12-15 03:13:40 UTC",
+  "v28_swept": true,
+  "v47_js_audited": true
+ },
+ "https://explore.sportsbook.fanduel.com/static/js/main.HASH.js": {
+  "last_url": "https://explore.sportsbook.fanduel.com/static/js/main.6df37730.js",
+  "sha256": "44b42ed98a89f7f6060a",
+  "routes": [
+   "/api/sports/fixedodds/readonly/v1/getMarketPrices",
+   "/api/sports/navigation/facet/v1.0/search",
+   "/api/v1/fdx/competitions",
+   "/api/v2/",
+   "/users/{USER_ID}/jurisdictions/{STATE}/acknowledge/",
+   "/users/{USER_ID}/jurisdictions/{STATE}/product/SB"
+  ],
+  "graphql_ops": [],
+  "updated": "2026-12-15 03:13:37 UTC",
+  "v28_swept": true,
+  "v47_js_audited": true
+ },
+ "https://oh.sportsbook.fanduel.com/static/js/main.HASH.js": {
+  "last_url": "https://oh.sportsbook.fanduel.com/static/js/main.56f75672cf636b88.js",
+  "sha256": "5475365f196db30bef2d",
+  "routes": [
+   "/api/sports/fixedodds/transactional/v1/implyBets",
+   "/api/sports/fixedodds/transactional/v1/placeBet"
+  ],
+  "graphql_ops": [],
+  "updated": "2026-12-15 03:13:35 UTC",
+  "v47_js_audited": true,
+  "v28_swept": true
+ },
+ "https://oh.sportsbook.fanduel.com/static/js/dependencies.HASH.js": {
+  "last_url": "https://oh.sportsbook.fanduel.com/static/js/dependencies.3ca67ee719fcac88.js",
+  "sha256": "327c363fa477e36e239f",
+  "routes": [
+   "/api/sports/fixedodds/readonly/v1/getMarketPrices",
+   "/api/sports/fixedodds/transactional/v1.0/cashoutBet",
+   "/api/sports/fixedodds/transactional/v1.0/getCashoutStatus",
+   "/api/sports/fixedodds/transactional/v1.0/requestCashout",
+   "/api/v0.1/getBetQuotes",
+   "/api/v0.1/getEligibleBets",
+   "/api/v0.1/validateMarketsEligibility",
+   "/api/v1/customer-stats",
+   "/api/v1/see-more-players",
+   "/api/v1/selections",
+   "/v1/live-scoring/events/stats",
+   "/v1/live-scoring/season-data",
+   "/v1/live/event-ids/stream-details",
+   "/v1/users/onboarding/attestation",
+   "/v2/generosity-games/get-game",
+   "/v2/merchandising",
+   "/v2/promotions",
+   "/v2/saved-bets",
+   "/v2/search-bets"
+  ],
+  "graphql_ops": [
+   "CheckCashout",
+   "GetCashoutCalculations",
+   "StartCashout",
+   "StartComboCashout",
+   "ValidateAndQuoteCombo"
+  ],
+  "updated": "2026-12-15 03:13:34 UTC",
+  "v28_swept": true,
+  "v47_js_audited": true
+ },
+ "https://oh.sportsbook.fanduel.com/static/js/react-vendor.HASH.js": {
+  "last_url": "https://oh.sportsbook.fanduel.com/static/js/react-vendor.52a418f35fdc33e2.js",
+  "sha256": "f83f05c2f44946f45607",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-15 03:13:34 UTC",
+  "v47_js_audited": true
+ },
+ "https://oh.sportsbook.fanduel.com/static/js/date-utility-vendor.HASH.js": {
+  "last_url": "https://oh.sportsbook.fanduel.com/static/js/date-utility-vendor.2f4f4c1876172e19.js",
+  "sha256": "9fc126ed395ef758e433",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-15 03:13:34 UTC",
+  "v47_js_audited": true
+ },
+ "https://oh.sportsbook.fanduel.com/static/js/store-vendor.HASH.js": {
+  "last_url": "https://oh.sportsbook.fanduel.com/static/js/store-vendor.1f9f6f007d50ba5c.js",
+  "sha256": "d67a7693f337be8112e9",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-15 03:13:34 UTC",
+  "v47_js_audited": true
+ },
+ "https://oh.sportsbook.fanduel.com/static/js/vendor.HASH.js": {
+  "last_url": "https://oh.sportsbook.fanduel.com/static/js/vendor.05c2a9cb7f411b08.js",
+  "sha256": "fe7ccfd5a9a5a6744811",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-15 03:13:34 UTC",
+  "v47_js_audited": true
+ },
+ "https://oh.sportsbook.fanduel.com/static/js/store.HASH.js": {
+  "last_url": "https://oh.sportsbook.fanduel.com/static/js/store.89fbd35bde708d6f.js",
+  "sha256": "3989c0ba26854f185249",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-15 03:13:34 UTC",
+  "v47_js_audited": true
+ },
+ "https://oh.sportsbook.fanduel.com/static/js/api.HASH.js": {
+  "last_url": "https://oh.sportsbook.fanduel.com/static/js/api.08ed6c91bcec574f.js",
+  "sha256": "1c9aba24f53c3a9f3ed7",
+  "routes": [
+   "/api/sports/navigation/facet/v1.0/search"
+  ],
+  "graphql_ops": [],
+  "updated": "2026-12-15 03:13:34 UTC",
+  "v47_js_audited": true,
+  "v28_swept": true
+ },
+ "https://oh.sportsbook.fanduel.com/static/js/screens.HASH.js": {
+  "last_url": "https://oh.sportsbook.fanduel.com/static/js/screens.56bd150eb4dd0a85.js",
+  "sha256": "9cb9696812d9c704a345",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-15 03:13:34 UTC",
+  "v47_js_audited": true
+ },
+ "https://oh.sportsbook.fanduel.com/static/js/runtime.HASH.js": {
+  "last_url": "https://oh.sportsbook.fanduel.com/static/js/runtime.40fb4ad7c32cefe2.js",
+  "sha256": "ce74a0fc9601ae040ae5",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-15 03:13:33 UTC",
+  "v47_js_audited": true
+ },
+ "https://oh.sportsbook.fanduel.com/static/js/utility-vendor.HASH.js": {
+  "last_url": "https://oh.sportsbook.fanduel.com/static/js/utility-vendor.f7d3e8ffc886ac77.js",
+  "sha256": "ee3387d3922b9e205b39",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-15 03:13:33 UTC",
+  "v47_js_audited": true
+ },
+ "https://refer.casino.fanduel.com/bundle.js": {
+  "last_url": "https://refer.casino.fanduel.com/bundle.js",
+  "sha256": "f4c49c8fb7af9eebbe15",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-15 03:13:32 UTC",
+  "v47_js_audited": true
+ },
+ "https://optout1.fanduel.com/static/js/main.HASH.js": {
+  "last_url": "https://optout1.fanduel.com/static/js/main.ed952039.js",
+  "sha256": "c39f3b2f28b824773f12",
+  "routes": [
+   "/api/optouts"
+  ],
+  "graphql_ops": [],
+  "updated": "2026-12-15 03:13:30 UTC",
+  "v28_swept": true,
+  "v47_js_audited": true
+ },
+ "https://mr.sportsbook.fanduel.com/static/js/main.HASH.js": {
+  "last_url": "https://mr.sportsbook.fanduel.com/static/js/main.56f75672cf636b88.js",
+  "sha256": "8c40b4f6a373ce8809e8",
+  "routes": [
+   "/api/sports/fixedodds/transactional/v1/implyBets",
+   "/api/sports/fixedodds/transactional/v1/placeBet"
+  ],
+  "graphql_ops": [],
+  "updated": "2026-12-15 03:13:29 UTC",
+  "v47_js_audited": true,
+  "v28_swept": true
+ },
+ "https://mr.sportsbook.fanduel.com/static/js/screens.HASH.js": {
+  "last_url": "https://mr.sportsbook.fanduel.com/static/js/screens.56bd150eb4dd0a85.js",
+  "sha256": "9cb9696812d9c704a345",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-15 03:13:28 UTC",
+  "v47_js_audited": true
+ },
+ "https://mr.sportsbook.fanduel.com/static/js/store.HASH.js": {
+  "last_url": "https://mr.sportsbook.fanduel.com/static/js/store.89fbd35bde708d6f.js",
+  "sha256": "3989c0ba26854f185249",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-15 03:13:27 UTC",
+  "v47_js_audited": true
+ },
+ "https://mr.sportsbook.fanduel.com/static/js/api.HASH.js": {
+  "last_url": "https://mr.sportsbook.fanduel.com/static/js/api.08ed6c91bcec574f.js",
+  "sha256": "1c9aba24f53c3a9f3ed7",
+  "routes": [
+   "/api/sports/navigation/facet/v1.0/search"
+  ],
+  "graphql_ops": [],
+  "updated": "2026-12-15 03:13:27 UTC",
+  "v47_js_audited": true,
+  "v28_swept": true
+ },
+ "https://mr.sportsbook.fanduel.com/static/js/dependencies.HASH.js": {
+  "last_url": "https://mr.sportsbook.fanduel.com/static/js/dependencies.3ca67ee719fcac88.js",
+  "sha256": "d585a917f04a0e70b523",
+  "routes": [
+   "/api/sports/fixedodds/readonly/v1/getMarketPrices",
+   "/api/sports/fixedodds/transactional/v1.0/cashoutBet",
+   "/api/sports/fixedodds/transactional/v1.0/getCashoutStatus",
+   "/api/sports/fixedodds/transactional/v1.0/requestCashout",
+   "/api/v0.1/getBetQuotes",
+   "/api/v0.1/getEligibleBets",
+   "/api/v0.1/validateMarketsEligibility",
+   "/api/v1/customer-stats",
+   "/api/v1/see-more-players",
+   "/api/v1/selections",
+   "/v1/live-scoring/events/stats",
+   "/v1/live-scoring/season-data",
+   "/v1/live/event-ids/stream-details",
+   "/v1/users/onboarding/attestation",
+   "/v2/generosity-games/get-game",
+   "/v2/merchandising",
+   "/v2/promotions",
+   "/v2/saved-bets",
+   "/v2/search-bets"
+  ],
+  "graphql_ops": [
+   "CheckCashout",
+   "GetCashoutCalculations",
+   "StartCashout",
+   "StartComboCashout",
+   "ValidateAndQuoteCombo"
+  ],
+  "updated": "2026-12-15 03:13:24 UTC",
+  "v47_js_audited": true,
+  "v28_swept": true
+ },
+ "https://mr.sportsbook.fanduel.com/static/js/store-vendor.HASH.js": {
+  "last_url": "https://mr.sportsbook.fanduel.com/static/js/store-vendor.1f9f6f007d50ba5c.js",
+  "sha256": "d67a7693f337be8112e9",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-15 03:13:23 UTC",
+  "v47_js_audited": true
+ },
+ "https://mr.sportsbook.fanduel.com/static/js/vendor.HASH.js": {
+  "last_url": "https://mr.sportsbook.fanduel.com/static/js/vendor.05c2a9cb7f411b08.js",
+  "sha256": "fe7ccfd5a9a5a6744811",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-15 03:13:23 UTC",
+  "v47_js_audited": true
+ },
+ "https://mr.sportsbook.fanduel.com/static/js/date-utility-vendor.HASH.js": {
+  "last_url": "https://mr.sportsbook.fanduel.com/static/js/date-utility-vendor.2f4f4c1876172e19.js",
+  "sha256": "9fc126ed395ef758e433",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-15 03:13:22 UTC",
+  "v47_js_audited": true
+ },
+ "https://mr.sportsbook.fanduel.com/static/js/utility-vendor.HASH.js": {
+  "last_url": "https://mr.sportsbook.fanduel.com/static/js/utility-vendor.f7d3e8ffc886ac77.js",
+  "sha256": "ee3387d3922b9e205b39",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-15 03:13:21 UTC",
+  "v47_js_audited": true
+ },
+ "https://mr.sportsbook.fanduel.com/static/js/react-vendor.HASH.js": {
+  "last_url": "https://mr.sportsbook.fanduel.com/static/js/react-vendor.52a418f35fdc33e2.js",
+  "sha256": "f83f05c2f44946f45607",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-15 03:13:21 UTC",
+  "v47_js_audited": true
+ },
+ "https://mr.sportsbook.fanduel.com/static/js/runtime.HASH.js": {
+  "last_url": "https://mr.sportsbook.fanduel.com/static/js/runtime.40fb4ad7c32cefe2.js",
+  "sha256": "ce74a0fc9601ae040ae5",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-15 03:13:20 UTC",
+  "v47_js_audited": true
+ },
+ "https://login-4njbets.us.betfair.com/_next/static/d1fmdk9~bg~jDRws9XRxz/pages/index.js": {
+  "last_url": "https://login-4njbets.us.betfair.com/_next/static/d1fmdk9~bg~jDRws9XRxz/pages/index.js",
+  "sha256": "2fb679b0f2d339c902cd",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-14 18:25:02 UTC",
+  "v47_js_audited": true
+ },
  "https://www.fanduel.com/_next/static/chunks/523.HASH.js": {
   "last_url": "https://www.fanduel.com/_next/static/chunks/523.0c04e4b11269d4db.js",
   "sha256": "8f05d4f9deb37685ac76",
@@ -480,41 +803,6 @@
    "ValidateAndQuoteCombo"
   ],
   "updated": "2026-12-14 18:23:23 UTC",
-  "v28_swept": true,
-  "v47_js_audited": true
- },
- "https://oh.sportsbook.fanduel.com/static/js/dependencies.HASH.js": {
-  "last_url": "https://oh.sportsbook.fanduel.com/static/js/dependencies.8749b182aa75a1ea.js",
-  "sha256": "327c363fa477e36e239f",
-  "routes": [
-   "/api/sports/fixedodds/readonly/v1/getMarketPrices",
-   "/api/sports/fixedodds/transactional/v1.0/cashoutBet",
-   "/api/sports/fixedodds/transactional/v1.0/getCashoutStatus",
-   "/api/sports/fixedodds/transactional/v1.0/requestCashout",
-   "/api/v0.1/getBetQuotes",
-   "/api/v0.1/getEligibleBets",
-   "/api/v0.1/validateMarketsEligibility",
-   "/api/v1/customer-stats",
-   "/api/v1/see-more-players",
-   "/api/v1/selections",
-   "/v1/live-scoring/events/stats",
-   "/v1/live-scoring/season-data",
-   "/v1/live/event-ids/stream-details",
-   "/v1/users/onboarding/attestation",
-   "/v2/generosity-games/get-game",
-   "/v2/merchandising",
-   "/v2/promotions",
-   "/v2/saved-bets",
-   "/v2/search-bets"
-  ],
-  "graphql_ops": [
-   "CheckCashout",
-   "GetCashoutCalculations",
-   "StartCashout",
-   "StartComboCashout",
-   "ValidateAndQuoteCombo"
-  ],
-  "updated": "2026-12-14 18:23:22 UTC",
   "v28_swept": true,
   "v47_js_audited": true
  },
@@ -1041,21 +1329,6 @@
   "graphql_ops": [],
   "updated": "2026-12-14 06:49:39 UTC"
  },
- "https://explore.sportsbook.fanduel.com/static/js/main.HASH.js": {
-  "last_url": "https://explore.sportsbook.fanduel.com/static/js/main.6df37730.js",
-  "sha256": "44b42ed98a89f7f6060a",
-  "routes": [
-   "/api/sports/fixedodds/readonly/v1/getMarketPrices",
-   "/api/sports/navigation/facet/v1.0/search",
-   "/api/v1/fdx/competitions",
-   "/api/v2/",
-   "/users/{USER_ID}/jurisdictions/{STATE}/acknowledge/",
-   "/users/{USER_ID}/jurisdictions/{STATE}/product/SB"
-  ],
-  "graphql_ops": [],
-  "updated": "2026-12-14 06:48:25 UTC",
-  "v28_swept": true
- },
  "https://login-ia.tvg.com/_next/static/runtime/main-HASH.js": {
   "last_url": "https://login-ia.tvg.com/_next/static/runtime/main-19bb844e60a9dc9251cd.js",
   "sha256": "f22f4b2c432db5410278",
@@ -1153,16 +1426,6 @@
   "routes": [],
   "graphql_ops": [],
   "updated": "2026-12-12 23:39:16 UTC"
- },
- "https://partnerships.fanduel.com/_next/static/chunks/2560-HASH.js": {
-  "last_url": "https://partnerships.fanduel.com/_next/static/chunks/2560-754e36ef906af722.js",
-  "sha256": "a3da20244a5f2d2a595d",
-  "routes": [
-   "/api/auth/signout"
-  ],
-  "graphql_ops": [],
-  "updated": "2026-12-12 23:39:16 UTC",
-  "v28_swept": true
  },
  "https://partnerships.fanduel.com/_next/static/chunks/9922-HASH.js": {
   "last_url": "https://partnerships.fanduel.com/_next/static/chunks/9922-9c74baf7e4451dec.js",
@@ -1269,14 +1532,6 @@
   "graphql_ops": [],
   "updated": "2026-12-12 06:25:42 UTC"
  },
- "https://login-4njbets.us.betfair.com/_next/static/d1fmdk9~bg~jDRws9XRxz/pages/index.js": {
-  "last_url": "https://login-4njbets.us.betfair.com/_next/static/d1fmdk9~bg~jDRws9XRxz/pages/index.js",
-  "sha256": "2fb679b0f2d339c902cd",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-14 18:25:02 UTC",
-  "v47_js_audited": true
- },
  "https://login-4njbets.us.betfair.com/_next/static/runtime/main-HASH.js": {
   "last_url": "https://login-4njbets.us.betfair.com/_next/static/runtime/main-19bb844e60a9dc9251cd.js",
   "sha256": "f22f4b2c432db5410278",
@@ -1290,17 +1545,6 @@
   "routes": [],
   "graphql_ops": [],
   "updated": "2026-12-12 06:25:42 UTC"
- },
- "https://oh.sportsbook.fanduel.com/static/js/main.HASH.js": {
-  "last_url": "https://oh.sportsbook.fanduel.com/static/js/main.adb9611a19a2c3d0.js",
-  "sha256": "08019f68faa638803e7f",
-  "routes": [
-   "/api/sports/fixedodds/transactional/v1/implyBets",
-   "/api/sports/fixedodds/transactional/v1/placeBet"
-  ],
-  "graphql_ops": [],
-  "updated": "2026-12-08 16:48:24 UTC",
-  "v28_swept": true
  },
  "https://ky.sportsbook.fanduel.com/static/js/screens.HASH.js": {
   "last_url": "https://ky.sportsbook.fanduel.com/static/js/screens.9fbfe84e79ab7016.js",
@@ -1522,17 +1766,6 @@
   "graphql_ops": [],
   "updated": "2026-12-08 16:48:15 UTC"
  },
- "https://sportsbook.fanduel.com/static/js/main.HASH.js": {
-  "last_url": "https://sportsbook.fanduel.com/static/js/main.adb9611a19a2c3d0.js",
-  "sha256": "bb083000dc8cea7e5a00",
-  "routes": [
-   "/api/sports/fixedodds/transactional/v1/implyBets",
-   "/api/sports/fixedodds/transactional/v1/placeBet"
-  ],
-  "graphql_ops": [],
-  "updated": "2026-12-08 16:48:15 UTC",
-  "v28_swept": true
- },
  "https://gw.ct.xsell.sportsbook.fanduel.com/assets/index-CbjVYDDY.js": {
   "last_url": "https://gw.ct.xsell.sportsbook.fanduel.com/assets/index-CbjVYDDY.js",
   "sha256": "026482f651b526227cb8",
@@ -1553,16 +1786,6 @@
   "routes": [],
   "graphql_ops": [],
   "updated": "2026-12-08 16:48:13 UTC"
- },
- "https://optout1.fanduel.com/static/js/main.HASH.js": {
-  "last_url": "https://optout1.fanduel.com/static/js/main.ed952039.js",
-  "sha256": "c39f3b2f28b824773f12",
-  "routes": [
-   "/api/optouts"
-  ],
-  "graphql_ops": [],
-  "updated": "2026-12-08 16:48:11 UTC",
-  "v28_swept": true
  },
  "https://va.sportsbook.fanduel.com/static/js/store.HASH.js": {
   "last_url": "https://va.sportsbook.fanduel.com/static/js/store.576be9e3a0a24c66.js",
@@ -1717,13 +1940,6 @@
   "routes": [],
   "graphql_ops": [],
   "updated": "2026-12-08 16:48:04 UTC"
- },
- "https://refer.casino.fanduel.com/bundle.js": {
-  "last_url": "https://refer.casino.fanduel.com/bundle.js",
-  "sha256": "d7795c1bd96ff9dee170",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-08 11:47:55 UTC"
  },
  "https://nc.sportsbook.fanduel.com/static/js/store.HASH.js": {
   "last_url": "https://nc.sportsbook.fanduel.com/static/js/store.576be9e3a0a24c66.js",
@@ -2024,18 +2240,6 @@
   "routes": [],
   "graphql_ops": [],
   "updated": "2026-12-08 11:47:41 UTC"
- },
- "https://gw.xsell.sportsbook.fanduel.com/assets/fanduel-C2XT3lTN.js": {
-  "last_url": "https://gw.xsell.sportsbook.fanduel.com/assets/fanduel-C2XT3lTN.js",
-  "sha256": "73890ed13f9d77f97eac",
-  "routes": [
-   "/users/current",
-   "/users/display-details",
-   "/users/validate"
-  ],
-  "graphql_ops": [],
-  "updated": "2026-12-08 11:47:41 UTC",
-  "v28_swept": true
  },
  "https://az.sportsbook.fanduel.com/static/js/react-vendor.HASH.js": {
   "last_url": "https://az.sportsbook.fanduel.com/static/js/react-vendor.11e8997102a3fe76.js",
@@ -2699,181 +2903,5 @@
   "routes": [],
   "graphql_ops": [],
   "updated": "2026-12-08 11:25:22 UTC"
- },
- "https://ma.sportsbook.fanduel.com/static/js/utility-vendor.HASH.js": {
-  "last_url": "https://ma.sportsbook.fanduel.com/static/js/utility-vendor.5a6e09e09ea276d8.js",
-  "sha256": "2808e4060e01092f637d",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-08 11:25:22 UTC"
- },
- "https://ma.sportsbook.fanduel.com/static/js/vendor.HASH.js": {
-  "last_url": "https://ma.sportsbook.fanduel.com/static/js/vendor.9bd6c99467e9e7ba.js",
-  "sha256": "f4e878496f0c680d3f31",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-08 11:25:22 UTC"
- },
- "https://ct.sportsbook.fanduel.com/static/js/api.HASH.js": {
-  "last_url": "https://ct.sportsbook.fanduel.com/static/js/api.ef361d212136cabd.js",
-  "sha256": "ae8693edb68d217c1933",
-  "routes": [
-   "/api/sports/navigation/facet/v1.0/search"
-  ],
-  "graphql_ops": [],
-  "updated": "2026-12-08 11:25:22 UTC",
-  "v28_swept": true
- },
- "https://la.sportsbook.fanduel.com/static/js/react-vendor.HASH.js": {
-  "last_url": "https://la.sportsbook.fanduel.com/static/js/react-vendor.11e8997102a3fe76.js",
-  "sha256": "f47b098cecdbcd5ab6fc",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-08 11:25:21 UTC"
- },
- "https://la.sportsbook.fanduel.com/static/js/runtime.HASH.js": {
-  "last_url": "https://la.sportsbook.fanduel.com/static/js/runtime.bdc1350ac248f48d.js",
-  "sha256": "7df92dac346b277f4865",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-08 11:25:21 UTC"
- },
- "https://la.sportsbook.fanduel.com/static/js/screens.HASH.js": {
-  "last_url": "https://la.sportsbook.fanduel.com/static/js/screens.9fbfe84e79ab7016.js",
-  "sha256": "6d056cea98e9c754f027",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-08 11:25:21 UTC"
- },
- "https://la.sportsbook.fanduel.com/static/js/store-vendor.HASH.js": {
-  "last_url": "https://la.sportsbook.fanduel.com/static/js/store-vendor.9e8cfdfd0fd1c759.js",
-  "sha256": "1e6570139af3ae76e774",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-08 11:25:21 UTC"
- },
- "https://la.sportsbook.fanduel.com/static/js/store.HASH.js": {
-  "last_url": "https://la.sportsbook.fanduel.com/static/js/store.576be9e3a0a24c66.js",
-  "sha256": "a325b8b5fec8807c270e",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-08 11:25:21 UTC"
- },
- "https://la.sportsbook.fanduel.com/static/js/utility-vendor.HASH.js": {
-  "last_url": "https://la.sportsbook.fanduel.com/static/js/utility-vendor.5a6e09e09ea276d8.js",
-  "sha256": "2808e4060e01092f637d",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-08 11:25:21 UTC"
- },
- "https://la.sportsbook.fanduel.com/static/js/vendor.HASH.js": {
-  "last_url": "https://la.sportsbook.fanduel.com/static/js/vendor.9bd6c99467e9e7ba.js",
-  "sha256": "1eda254d54afaeee90f3",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-08 11:25:21 UTC"
- },
- "https://ma.sportsbook.fanduel.com/static/js/api.HASH.js": {
-  "last_url": "https://ma.sportsbook.fanduel.com/static/js/api.ef361d212136cabd.js",
-  "sha256": "ae8693edb68d217c1933",
-  "routes": [
-   "/api/sports/navigation/facet/v1.0/search"
-  ],
-  "graphql_ops": [],
-  "updated": "2026-12-08 11:25:21 UTC",
-  "v28_swept": true
- },
- "https://ma.sportsbook.fanduel.com/static/js/date-utility-vendor.HASH.js": {
-  "last_url": "https://ma.sportsbook.fanduel.com/static/js/date-utility-vendor.b68e824c92ac828d.js",
-  "sha256": "0e5ca285161287a1edd0",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-08 11:25:21 UTC"
- },
- "https://ma.sportsbook.fanduel.com/static/js/dependencies.HASH.js": {
-  "last_url": "https://ma.sportsbook.fanduel.com/static/js/dependencies.8749b182aa75a1ea.js",
-  "sha256": "327c363fa477e36e239f",
-  "routes": [
-   "/api/sports/fixedodds/readonly/v1/getMarketPrices",
-   "/api/sports/fixedodds/transactional/v1.0/cashoutBet",
-   "/api/sports/fixedodds/transactional/v1.0/getCashoutStatus",
-   "/api/sports/fixedodds/transactional/v1.0/requestCashout",
-   "/api/v0.1/getBetQuotes",
-   "/api/v0.1/getEligibleBets",
-   "/api/v0.1/validateMarketsEligibility",
-   "/api/v1/customer-stats",
-   "/api/v1/see-more-players",
-   "/api/v1/selections",
-   "/v1/live-scoring/events/stats",
-   "/v1/live-scoring/season-data",
-   "/v1/live/event-ids/stream-details",
-   "/v1/users/onboarding/attestation",
-   "/v2/generosity-games/get-game",
-   "/v2/merchandising",
-   "/v2/promotions",
-   "/v2/saved-bets",
-   "/v2/search-bets"
-  ],
-  "graphql_ops": [
-   "CheckCashout",
-   "GetCashoutCalculations",
-   "StartCashout",
-   "StartComboCashout",
-   "ValidateAndQuoteCombo"
-  ],
-  "updated": "2026-12-08 11:25:21 UTC",
-  "v28_swept": true
- },
- "https://il.sportsbook.fanduel.com/static/js/react-vendor.HASH.js": {
-  "last_url": "https://il.sportsbook.fanduel.com/static/js/react-vendor.11e8997102a3fe76.js",
-  "sha256": "f47b098cecdbcd5ab6fc",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-08 11:25:20 UTC"
- },
- "https://il.sportsbook.fanduel.com/static/js/runtime.HASH.js": {
-  "last_url": "https://il.sportsbook.fanduel.com/static/js/runtime.bdc1350ac248f48d.js",
-  "sha256": "7df92dac346b277f4865",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-08 11:25:20 UTC"
- },
- "https://il.sportsbook.fanduel.com/static/js/screens.HASH.js": {
-  "last_url": "https://il.sportsbook.fanduel.com/static/js/screens.9fbfe84e79ab7016.js",
-  "sha256": "6d056cea98e9c754f027",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-08 11:25:20 UTC"
- },
- "https://il.sportsbook.fanduel.com/static/js/store.HASH.js": {
-  "last_url": "https://il.sportsbook.fanduel.com/static/js/store.576be9e3a0a24c66.js",
-  "sha256": "a325b8b5fec8807c270e",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-08 11:25:20 UTC"
- },
- "https://il.sportsbook.fanduel.com/static/js/utility-vendor.HASH.js": {
-  "last_url": "https://il.sportsbook.fanduel.com/static/js/utility-vendor.5a6e09e09ea276d8.js",
-  "sha256": "2808e4060e01092f637d",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-08 11:25:20 UTC"
- },
- "https://il.sportsbook.fanduel.com/static/js/vendor.HASH.js": {
-  "last_url": "https://il.sportsbook.fanduel.com/static/js/vendor.9bd6c99467e9e7ba.js",
-  "sha256": "f4e878496f0c680d3f31",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-08 11:25:20 UTC"
- },
- "https://la.sportsbook.fanduel.com/static/js/api.HASH.js": {
-  "last_url": "https://la.sportsbook.fanduel.com/static/js/api.ef361d212136cabd.js",
-  "sha256": "ae8693edb68d217c1933",
-  "routes": [
-   "/api/sports/navigation/facet/v1.0/search"
-  ],
-  "graphql_ops": [],
-  "updated": "2026-12-08 11:25:20 UTC",
-  "v28_swept": true
  }
 }
