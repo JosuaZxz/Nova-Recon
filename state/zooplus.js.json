@@ -14,11 +14,11 @@
   "updated": "2026-12-07 10:34:35 UTC"
  },
  "https://www.zooplus.de/_next/static/chunks/webpack-HASH.js": {
-  "last_url": "https://www.zooplus.de/_next/static/chunks/webpack-0f5e096a3382e11f.js",
-  "sha256": "fd7b31cce101550e6896",
+  "last_url": "https://www.zooplus.de/_next/static/chunks/webpack-54090217f9a612d4.js",
+  "sha256": "b99fe096cf6638c96f8b",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-15 03:56:42 UTC",
+  "updated": "2026-12-15 14:58:17 UTC",
   "v47_js_audited": true
  },
  "https://www.zooplus.de/_next/static/chunks/29467c0a-HASH.js": {
@@ -26,7 +26,7 @@
   "sha256": "851d09e4cf9720d10331",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-15 03:56:42 UTC",
+  "updated": "2026-12-15 14:58:18 UTC",
   "v47_js_audited": true
  },
  "https://www.zooplus.de/_next/static/chunks/4613-HASH.js": {
@@ -34,15 +34,15 @@
   "sha256": "cb04bd62aaed06ec70bc",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-15 03:56:43 UTC",
+  "updated": "2026-12-15 14:58:18 UTC",
   "v47_js_audited": true
  },
  "https://www.zooplus.de/_next/static/chunks/main-app-HASH.js": {
-  "last_url": "https://www.zooplus.de/_next/static/chunks/main-app-fc6822c6c9376590.js",
-  "sha256": "3354c272d8cf376d8d53",
+  "last_url": "https://www.zooplus.de/_next/static/chunks/main-app-48bf21fe7e61093b.js",
+  "sha256": "ca0dec76035c1c032ce5",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-15 03:56:43 UTC",
+  "updated": "2026-12-15 14:58:18 UTC",
   "v47_js_audited": true
  },
  "https://www.zooplus.de/_next/static/chunks/0848da23-HASH.js": {
@@ -50,7 +50,7 @@
   "sha256": "0108c62aaca37caaa0ae",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-15 03:56:43 UTC",
+  "updated": "2026-12-15 14:58:20 UTC",
   "v47_js_audited": true
  },
  "https://www.zooplus.de/_next/static/chunks/fc5f0366-HASH.js": {
@@ -83,26 +83,35 @@
   "updated": "2026-12-08 05:52:17 UTC"
  },
  "https://www.zooplus.de/_next/static/chunks/4250-HASH.js": {
-  "last_url": "https://www.zooplus.de/_next/static/chunks/4250-c6e1257d9044996d.js",
-  "sha256": "33c0e175aed999960e23",
+  "last_url": "https://www.zooplus.de/_next/static/chunks/4250-0b7ec58c3d6e571b.js",
+  "sha256": "e978d3c0a0c128947a25",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-15 03:56:46 UTC",
+  "updated": "2026-12-15 14:59:04 UTC",
   "v47_js_audited": true
  },
  "https://www.zooplus.de/_next/static/chunks/app/%5B%5B...pathSegments%5D%5D/page-HASH.js": {
-  "last_url": "https://www.zooplus.de/_next/static/chunks/app/%5B%5B...pathSegments%5D%5D/page-7909d81ecccbc832.js",
-  "sha256": "8b473665be263d3fc34d",
+  "last_url": "https://www.zooplus.de/_next/static/chunks/app/%5B%5B...pathSegments%5D%5D/page-434a0d636d2f95f9.js",
+  "sha256": "4257aa84b673499638e4",
   "routes": [
+   "/api/v1/header/aggregate",
    "/auth/redirect",
+   "/v1/audiences",
    "/v1/delete",
    "/v1/delete-picture",
+   "/v1/me",
+   "/v1/pet-type/site/{site_id}",
    "/v1/picture",
    "/v1/pictures/love",
    "/v1/pictures/{pciId}/love",
    "/v1/pictures/{pciId}/unlove",
    "/v1/products/{productId}/pictures/info",
    "/v1/products/{productId}/pictures/preview",
+   "/v1/shop/redirect/options/{domain}/{locale}/{ip}/{language}",
+   "/v1/shop/redirect/options/{domain}/{locale}/{language}",
+   "/v1/sites/{siteId}/{locale}/products",
+   "/v1/sites/{siteId}/{locale}/variants",
+   "/v1/sites/{site_id}/audiences",
    "/v1/submit",
    "/v1/submit-form",
    "/v1/view-my-pictures",
@@ -128,6 +137,8 @@
    "/v2/metrics",
    "/v2/picture",
    "/v2/sendEmailUpdateVerification",
+   "/v2/sites/{siteId}/{locale}/products",
+   "/v2/sites/{siteId}/{locale}/variants",
    "/v2/sites/{site_id}/{language}/pages/{page_type}/recommendations",
    "/v2/suggested-prompts/sites/{site_id}",
    "/v2/verifyEmailUpdateVerification",
@@ -145,16 +156,15 @@
    "/v7/pets/{petId}/assets/{assetKey}"
   ],
   "graphql_ops": [],
-  "updated": "2026-12-15 03:56:47 UTC",
-  "v28_swept": true,
+  "updated": "2026-12-15 14:59:08 UTC",
   "v47_js_audited": true
  },
  "https://www.zooplus.de/_next/static/chunks/app/layout-HASH.js": {
-  "last_url": "https://www.zooplus.de/_next/static/chunks/app/layout-165e87fd475cd36c.js",
-  "sha256": "52c47299e7616bf78174",
+  "last_url": "https://www.zooplus.de/_next/static/chunks/app/layout-84286c24668c2808.js",
+  "sha256": "ae5d2613fd6ec8e8d3ec",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-15 03:56:47 UTC",
+  "updated": "2026-12-15 14:59:16 UTC",
   "v47_js_audited": true
  },
  "https://cdn.public.zooplus.net/media/vendor-assets-manager/js/shop/events-bus.js": {
@@ -165,11 +175,11 @@
   "updated": "2026-12-07 10:35:02 UTC"
  },
  "https://www.zooplus.co.uk/_next/static/chunks/webpack-HASH.js": {
-  "last_url": "https://www.zooplus.co.uk/_next/static/chunks/webpack-0f5e096a3382e11f.js",
+  "last_url": "https://www.zooplus.co.uk/_next/static/chunks/webpack-54090217f9a612d4.js",
   "sha256": "0b36acbf5c4735340399",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-15 03:55:53 UTC",
+  "updated": "2026-12-15 14:59:44 UTC",
   "v47_js_audited": true
  },
  "https://www.zooplus.co.uk/_next/static/chunks/29467c0a-HASH.js": {
@@ -177,7 +187,7 @@
   "sha256": "851d09e4cf9720d10331",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-15 03:55:53 UTC",
+  "updated": "2026-12-15 14:59:44 UTC",
   "v47_js_audited": true
  },
  "https://www.zooplus.co.uk/_next/static/chunks/4613-HASH.js": {
@@ -185,15 +195,15 @@
   "sha256": "cb04bd62aaed06ec70bc",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-15 03:55:53 UTC",
+  "updated": "2026-12-15 14:59:45 UTC",
   "v47_js_audited": true
  },
  "https://www.zooplus.co.uk/_next/static/chunks/main-app-HASH.js": {
-  "last_url": "https://www.zooplus.co.uk/_next/static/chunks/main-app-fc6822c6c9376590.js",
+  "last_url": "https://www.zooplus.co.uk/_next/static/chunks/main-app-48bf21fe7e61093b.js",
   "sha256": "714fc9a7e9b338eba7d2",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-15 03:55:54 UTC",
+  "updated": "2026-12-15 14:59:45 UTC",
   "v47_js_audited": true
  },
  "https://www.zooplus.co.uk/_next/static/chunks/0848da23-HASH.js": {
@@ -201,7 +211,7 @@
   "sha256": "0108c62aaca37caaa0ae",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-15 03:55:54 UTC",
+  "updated": "2026-12-15 14:59:45 UTC",
   "v47_js_audited": true
  },
  "https://www.zooplus.co.uk/_next/static/chunks/fc5f0366-HASH.js": {
@@ -320,11 +330,11 @@
   "v47_js_audited": true
  },
  "https://www.zooplus.com/_next/static/chunks/webpack-HASH.js": {
-  "last_url": "https://www.zooplus.com/_next/static/chunks/webpack-0f5e096a3382e11f.js",
+  "last_url": "https://www.zooplus.com/_next/static/chunks/webpack-54090217f9a612d4.js",
   "sha256": "fd7b31cce101550e6896",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-15 03:56:25 UTC",
+  "updated": "2026-12-15 14:59:19 UTC",
   "v47_js_audited": true
  },
  "https://www.zooplus.com/_next/static/chunks/29467c0a-HASH.js": {
@@ -332,7 +342,7 @@
   "sha256": "851d09e4cf9720d10331",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-15 03:56:25 UTC",
+  "updated": "2026-12-15 14:59:20 UTC",
   "v47_js_audited": true
  },
  "https://www.zooplus.com/_next/static/chunks/4613-HASH.js": {
@@ -340,15 +350,15 @@
   "sha256": "cb04bd62aaed06ec70bc",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-15 03:56:25 UTC",
+  "updated": "2026-12-15 14:59:20 UTC",
   "v47_js_audited": true
  },
  "https://www.zooplus.com/_next/static/chunks/main-app-HASH.js": {
-  "last_url": "https://www.zooplus.com/_next/static/chunks/main-app-fc6822c6c9376590.js",
+  "last_url": "https://www.zooplus.com/_next/static/chunks/main-app-48bf21fe7e61093b.js",
   "sha256": "74f9d3c1ece4a9a1aa21",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-15 03:56:25 UTC",
+  "updated": "2026-12-15 14:59:20 UTC",
   "v47_js_audited": true
  },
  "https://www.zooplus.com/_next/static/chunks/0848da23-HASH.js": {
@@ -356,7 +366,7 @@
   "sha256": "0108c62aaca37caaa0ae",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-15 03:56:26 UTC",
+  "updated": "2026-12-15 14:59:20 UTC",
   "v47_js_audited": true
  },
  "https://www.zooplus.com/_next/static/chunks/fc5f0366-HASH.js": {
@@ -389,15 +399,15 @@
   "updated": "2026-12-08 05:52:13 UTC"
  },
  "https://www.zooplus.com/_next/static/chunks/4250-HASH.js": {
-  "last_url": "https://www.zooplus.com/_next/static/chunks/4250-c6e1257d9044996d.js",
+  "last_url": "https://www.zooplus.com/_next/static/chunks/4250-0b7ec58c3d6e571b.js",
   "sha256": "33c0e175aed999960e23",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-15 03:56:31 UTC",
+  "updated": "2026-12-15 14:59:42 UTC",
   "v47_js_audited": true
  },
  "https://www.zooplus.com/_next/static/chunks/app/%5B%5B...pathSegments%5D%5D/page-HASH.js": {
-  "last_url": "https://www.zooplus.com/_next/static/chunks/app/%5B%5B...pathSegments%5D%5D/page-7909d81ecccbc832.js",
+  "last_url": "https://www.zooplus.com/_next/static/chunks/app/%5B%5B...pathSegments%5D%5D/page-434a0d636d2f95f9.js",
   "sha256": "d53a4bd5548f65c38018",
   "routes": [
    "/auth/redirect",
@@ -451,16 +461,16 @@
    "/v7/pets/{petId}/assets/{assetKey}"
   ],
   "graphql_ops": [],
-  "updated": "2026-12-15 03:56:34 UTC",
+  "updated": "2026-12-15 14:59:43 UTC",
   "v28_swept": true,
   "v47_js_audited": true
  },
  "https://www.zooplus.com/_next/static/chunks/app/layout-HASH.js": {
-  "last_url": "https://www.zooplus.com/_next/static/chunks/app/layout-165e87fd475cd36c.js",
+  "last_url": "https://www.zooplus.com/_next/static/chunks/app/layout-84286c24668c2808.js",
   "sha256": "3d59ac28389962b1f39f",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-15 03:56:34 UTC",
+  "updated": "2026-12-15 14:59:43 UTC",
   "v47_js_audited": true
  },
  "https://www.zooplus.co.uk/_next/static/chunks/3036-HASH.js": {
@@ -593,7 +603,7 @@
   "sha256": "646c31193d59e877d6af",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-15 03:56:36 UTC",
+  "updated": "2026-12-15 14:59:43 UTC",
   "v47_js_audited": true
  },
  "https://www.zooplus.com/_next/static/chunks/7360.HASH.js": {
@@ -617,7 +627,7 @@
   "sha256": "2993a317457fb8a72de6",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-15 03:56:38 UTC",
+  "updated": "2026-12-15 14:59:43 UTC",
   "v47_js_audited": true
  },
  "https://www.zooplus.com/_next/static/chunks/270.HASH.js": {
@@ -625,7 +635,7 @@
   "sha256": "e599e08b8918496377fe",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-15 03:56:38 UTC",
+  "updated": "2026-12-15 14:59:43 UTC",
   "v47_js_audited": true
  },
  "https://www.zooplus.com/_next/static/chunks/6090.HASH.js": {
@@ -633,7 +643,7 @@
   "sha256": "d7235d5a68cd6b7fcc6d",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-15 03:56:39 UTC",
+  "updated": "2026-12-15 14:59:43 UTC",
   "v47_js_audited": true
  },
  "https://www.zooplus.com/_next/static/chunks/9122.HASH.js": {
@@ -641,7 +651,7 @@
   "sha256": "58023c8632fa3eec85a6",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-15 03:56:39 UTC",
+  "updated": "2026-12-15 14:59:44 UTC",
   "v47_js_audited": true
  },
  "https://www.zooplus.com/_next/static/chunks/5793.HASH.js": {
@@ -649,7 +659,7 @@
   "sha256": "a40a1486506f80184122",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-15 03:56:39 UTC",
+  "updated": "2026-12-15 14:59:44 UTC",
   "v47_js_audited": true
  },
  "https://www.zooplus.com/_next/static/chunks/5915.HASH.js": {
@@ -657,7 +667,7 @@
   "sha256": "0b120b143deacd166c94",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-15 03:56:42 UTC",
+  "updated": "2026-12-15 14:59:44 UTC",
   "v47_js_audited": true
  },
  "https://www.zooplus.com/_next/static/chunks/9835.HASH.js": {
@@ -665,7 +675,7 @@
   "sha256": "ee20d7e891fae2dca992",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-15 03:56:39 UTC",
+  "updated": "2026-12-15 14:59:44 UTC",
   "v47_js_audited": true
  },
  "https://www.zooplus.de/_next/static/chunks/6834-HASH.js": {
@@ -681,7 +691,7 @@
   "sha256": "646c31193d59e877d6af",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-15 03:56:47 UTC",
+  "updated": "2026-12-15 14:59:18 UTC",
   "v47_js_audited": true
  },
  "https://www.zooplus.de/_next/static/chunks/7360.HASH.js": {
@@ -705,7 +715,7 @@
   "sha256": "2993a317457fb8a72de6",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-15 03:56:49 UTC",
+  "updated": "2026-12-15 14:59:18 UTC",
   "v47_js_audited": true
  },
  "https://www.zooplus.de/_next/static/chunks/270.HASH.js": {
@@ -713,7 +723,7 @@
   "sha256": "e599e08b8918496377fe",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-15 03:56:49 UTC",
+  "updated": "2026-12-15 14:59:18 UTC",
   "v47_js_audited": true
  },
  "https://www.zooplus.de/_next/static/chunks/6090.HASH.js": {
@@ -721,7 +731,7 @@
   "sha256": "d7235d5a68cd6b7fcc6d",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-15 03:56:50 UTC",
+  "updated": "2026-12-15 14:59:18 UTC",
   "v47_js_audited": true
  },
  "https://www.zooplus.de/_next/static/chunks/9122.HASH.js": {
@@ -729,7 +739,7 @@
   "sha256": "58023c8632fa3eec85a6",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-15 03:56:50 UTC",
+  "updated": "2026-12-15 14:59:18 UTC",
   "v47_js_audited": true
  },
  "https://www.zooplus.de/_next/static/chunks/9835.HASH.js": {
@@ -737,7 +747,7 @@
   "sha256": "ee20d7e891fae2dca992",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-15 03:56:50 UTC",
+  "updated": "2026-12-15 14:59:19 UTC",
   "v47_js_audited": true
  },
  "https://www.zooplus.de/_next/static/chunks/1946.HASH.js": {
@@ -745,7 +755,7 @@
   "sha256": "70caa0b84fe9cd7ccbb7",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-15 03:56:50 UTC",
+  "updated": "2026-12-15 14:59:18 UTC",
   "v47_js_audited": true
  },
  "https://www.zooplus.de/_next/static/chunks/5793.HASH.js": {
@@ -753,7 +763,7 @@
   "sha256": "a40a1486506f80184122",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-15 03:56:50 UTC",
+  "updated": "2026-12-15 14:59:19 UTC",
   "v47_js_audited": true
  },
  "https://www.zooplus.de/_next/static/chunks/5915.HASH.js": {
@@ -761,7 +771,47 @@
   "sha256": "0b120b143deacd166c94",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-15 03:56:52 UTC",
+  "updated": "2026-12-15 14:59:19 UTC",
+  "v47_js_audited": true
+ },
+ "https://www.zooplus.de/_next/static/chunks/3249-HASH.js": {
+  "last_url": "https://www.zooplus.de/_next/static/chunks/3249-d085d0ed8caed197.js",
+  "sha256": "564232b3b1e4226bd905",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-15 14:58:21 UTC",
+  "v47_js_audited": true
+ },
+ "https://www.zooplus.de/_next/static/chunks/463-HASH.js": {
+  "last_url": "https://www.zooplus.de/_next/static/chunks/463-6447966ead2c44e6.js",
+  "sha256": "80e00e00e5a719e81d9e",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-15 14:58:50 UTC",
+  "v47_js_audited": true
+ },
+ "https://www.zooplus.com/_next/static/chunks/3249-HASH.js": {
+  "last_url": "https://www.zooplus.com/_next/static/chunks/3249-d085d0ed8caed197.js",
+  "sha256": "21f208d151bf863f8f57",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-15 14:59:21 UTC",
+  "v47_js_audited": true
+ },
+ "https://www.zooplus.com/_next/static/chunks/463-HASH.js": {
+  "last_url": "https://www.zooplus.com/_next/static/chunks/463-6447966ead2c44e6.js",
+  "sha256": "80e00e00e5a719e81d9e",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-15 14:59:35 UTC",
+  "v47_js_audited": true
+ },
+ "https://www.zooplus.co.uk/_next/static/chunks/3249-HASH.js": {
+  "last_url": "https://www.zooplus.co.uk/_next/static/chunks/3249-d085d0ed8caed197.js",
+  "sha256": "21f208d151bf863f8f57",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-15 14:59:46 UTC",
   "v47_js_audited": true
  }
 }
