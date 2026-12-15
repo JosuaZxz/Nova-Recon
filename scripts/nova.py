@@ -962,11 +962,18 @@ def probe_host(host: str, policy: ProgramPolicy, deadline: float | None = None) 
                 m = re.search(r"<title[^>]*>(.*?)</title>", body, re.IGNORECASE | re.DOTALL)
                 if m:
                     result["title"] = m.group(1).strip()[:120]
+                script_base = curr_url
+                bm = re.search(r"""<base[^>]+href=["']([^"'\s<>]+)["']""", body[:4000], re.IGNORECASE)
+                if bm:
+                    cand_base = urljoin(curr_url, bm.group(1).strip())
+                    cand_host = urlparse(cand_base).netloc.split("@")[-1].split(":")[0].lower()
+                    if not cand_host or _same_logical_host(host, cand_host):
+                        script_base = cand_base
                 for sm in SCRIPT_TAG_RE.finditer(body):
-                    js_u = urljoin(curr_url, sm.group(1))
+                    js_u = urljoin(script_base, sm.group(1))
                     if policy.in_scope(js_u) and not is_vendor_js(js_u):
                         result["scripts"].append(js_u)
-                manifest_urls, _ = extract_manifest_and_chunk_urls(full_body, curr_url)
+                manifest_urls, _ = extract_manifest_and_chunk_urls(full_body, script_base)
                 for mu in manifest_urls:
                     if policy.in_scope(mu) and not is_vendor_js(mu) and mu not in result["scripts"]:
                         result["scripts"].append(mu)
@@ -2545,11 +2552,14 @@ def _fetch_and_analyze_js(
             continue
 
         fetched += 1
-        r, _ = http_get(js_url, max_bytes=600_000)
+        r, _ = http_get(js_url, max_bytes=1_800_000)
         if r is None or r.status_code != 200:
             continue
         body = getattr(r, "_nova_body", b"").decode("utf-8", "ignore")
         if len(body) < 40:
+            continue
+        ct_js = (r.headers.get("Content-Type") or "").lower()
+        if "text/html" in ct_js or body.lstrip()[:15].lower().startswith(("<!doctype", "<html")):
             continue
 
         findings.extend(scan_js_secrets(body, js_url, verify_live=True))
@@ -2557,7 +2567,7 @@ def _fetch_and_analyze_js(
 
         chunk_urls, manifest_routes = extract_manifest_and_chunk_urls(body, js_url)
         for cu in chunk_urls:
-            if lazy_enqueued >= 8:
+            if lazy_enqueued >= 20:
                 break
             if cu not in seen_urls and policy.in_scope(cu) and not is_vendor_js(cu):
                 queue.append((cu, True))
@@ -2572,6 +2582,7 @@ def _fetch_and_analyze_js(
         if run_diff:
             ckey = canonical_js_key(js_url)
             needs_v47_js_audit = not bool((js_state.get(ckey) or {}).get("v47_js_audited"))
+            needs_v48_js_audit = not bool((js_state.get(ckey) or {}).get("v48_js_audited"))
             entry, diff_finding = diff_js_bundle(js_url, body, js_state, is_interesting)
             is_unseen = bool(entry and entry.get("_unseen_hash"))
             candidate_routes = list(
@@ -2579,7 +2590,7 @@ def _fetch_and_analyze_js(
                 or (entry.get("_added_routes") if entry else None)
                 or []
             )
-            if needs_v47_js_audit and not candidate_routes and entry:
+            if (needs_v47_js_audit or needs_v48_js_audit) and not candidate_routes and entry:
                 stored_routes = entry.get("routes") or []
                 candidate_routes = [
                     r
@@ -2601,9 +2612,10 @@ def _fetch_and_analyze_js(
             )
             if entry is not None:
                 entry["v47_js_audited"] = True
+                entry["v48_js_audited"] = True
                 js_state[ckey] = entry
 
-            if is_unseen or diff_finding is not None or needs_v47_js_audit:
+            if is_unseen or diff_finding is not None or needs_v47_js_audit or needs_v48_js_audit:
                 if ai_hunts_done < MAX_AI_JS_HUNTS:
                     snippets = extract_high_signal_snippets(body)
                     if is_interesting or snippets:
@@ -2892,7 +2904,7 @@ def cmd_verify(args) -> None:
             j_entry
             for j_entry in js_state.values()
             if isinstance(j_entry, dict)
-            and not j_entry.get("v47_js_audited")
+            and not j_entry.get("v48_js_audited")
             and j_entry.get("last_url")
             and j_entry["last_url"] not in existing_js_urls
         ]
@@ -3333,12 +3345,81 @@ def build_hot_surface_digest(date: str | None = None) -> str:
     if not rows:
         return ""
     header = [
-        f"NOVA v4.7 LIVE HOT-SURFACE DIGEST ({day})",
+        f"NOVA v4.8 LIVE HOT-SURFACE DIGEST ({day})",
         "=" * 44,
         "Scope baru & aset/route JS prioritas hari ini (diurutkan berdasarkan sinyal tertinggi):",
         "",
     ]
     return "\n".join(header + rows)
+
+
+def build_new_scope_flash(date: str | None = None, last_alert_ts: int = 0) -> tuple[str, int]:
+    """Build an intraday alert message for brand-new scopes/assets detected after the morning digest."""
+    day = date or today_str()
+    new_scopes_file = TARGETS_DIR / "_new_scopes.json"
+    if not new_scopes_file.exists():
+        return "", last_alert_ts
+    try:
+        ns_data = json.loads(new_scopes_file.read_text(encoding="utf-8"))
+    except Exception:
+        return "", last_alert_ts
+
+    matched: list[tuple[str, dict]] = []
+    for slug, entry in (ns_data.get("programs") or {}).items():
+        if not isinstance(entry, dict):
+            continue
+        if entry.get("date") != day:
+            continue
+        added_at = int(entry.get("added_at") or 0)
+        if added_at > last_alert_ts:
+            matched.append((slug, entry))
+    if not matched:
+        return "", last_alert_ts
+
+    max_ts = max(int(e.get("added_at") or 0) for _, e in matched)
+    matched.sort(key=lambda kv: (-int(kv[1].get("added_at") or 0), kv[0]))
+
+    blocks: list[str] = []
+    has_waf_blocked = False
+    for slug, entry in matched[:10]:
+        raw_assets = [str(a).strip() for a in (entry.get("assets") or []) if str(a).strip()][:10]
+        if not raw_assets:
+            continue
+        hosts_snap = load_hosts_state(slug)
+        asset_lines: list[str] = []
+        for raw_a in raw_assets:
+            h_clean = raw_a.lstrip("=")
+            info = hosts_snap.get(h_clean) if isinstance(hosts_snap, dict) else None
+            if isinstance(info, dict) and info.get("http_status"):
+                st = info.get("http_status")
+                if st == 403:
+                    badge = "[403 WAF-BLOCKED di IP Cloud -> cek dari IP rumah/HP]"
+                    has_waf_blocked = True
+                elif st == 200:
+                    badge = "[200 LIVE]"
+                else:
+                    badge = f"[{st}]"
+            else:
+                badge = "[baru masuk antrean]"
+            asset_lines.append(f"  - {raw_a} {badge}")
+        blocks.append(f"* {slug} ({len(entry.get('assets') or [])} aset baru):\n" + "\n".join(asset_lines))
+
+    if not blocks:
+        return "", max_ts
+
+    lines = [
+        f"NOVA v4.8 NEW-SCOPE FLASH ({day})",
+        "=" * 40,
+        "Scope/aset paid HackerOne baru terdeteksi di run terbaru & langsung diprioritaskan:",
+        "",
+        *blocks,
+    ]
+    if has_waf_blocked:
+        lines.extend([
+            "",
+            "Catatan: Aset bertanda 403 WAF-BLOCKED memblokir IP cloud GitHub Actions sehingga aman untuk dicek manual lewat browser/IP rumah dengan kompetisi scanner minim.",
+        ])
+    return "\n".join(lines), max_ts
 
 
 def collect_findings(date: str | None = None) -> list[dict]:
@@ -3367,7 +3448,7 @@ def build_briefing(date: str | None = None, include_ai: bool = True) -> str:
     """Build daily Markdown briefing of AI-validated findings."""
     findings = collect_findings(date)
     lines = [
-        f"NOVA v4.7 VALIDATED BRIEFING - {date or today_str()}",
+        f"NOVA v4.8 VALIDATED BRIEFING - {date or today_str()}",
         "=" * 48,
     ]
     if not findings:
@@ -3665,19 +3746,33 @@ def cmd_brief(args) -> None:
             print(f"[!] Kirim zip gagal: {type(e).__name__}")
 
     digest_sent = False
+    scope_flash_sent = False
     if args.send_telegram and TG_TOKEN and TG_DATA and TG_DATA != TG_GENERAL:
         STATE_DIR.mkdir(exist_ok=True)
         digest_marker = STATE_DIR / "_last_digest_date.txt"
+        scope_ts_marker = STATE_DIR / "_last_new_scope_ts.txt"
         last_digest = digest_marker.read_text(encoding="utf-8", errors="ignore").strip() if digest_marker.exists() else ""
         if last_digest != day:
             digest_text = build_hot_surface_digest(day)
             if digest_text and tg_send_text(digest_text, chat_id=TG_DATA):
                 digest_marker.write_text(day, encoding="utf-8")
                 digest_sent = True
+                _, morning_ts = build_new_scope_flash(day, 0)
+                if morning_ts > 0:
+                    scope_ts_marker.write_text(str(morning_ts), encoding="utf-8")
+        else:
+            try:
+                last_scope_ts = int(scope_ts_marker.read_text(encoding="utf-8", errors="ignore").strip() or "0") if scope_ts_marker.exists() else 0
+            except ValueError:
+                last_scope_ts = 0
+            flash_text, flash_ts = build_new_scope_flash(day, last_scope_ts)
+            if flash_text and tg_send_text(flash_text, chat_id=TG_DATA):
+                scope_ts_marker.write_text(str(flash_ts), encoding="utf-8")
+                scope_flash_sent = True
 
     print(
         f"[+] Briefing: {out.name} | validated_reports: {len(findings)} | "
-        f"tg_msg_sent: {msg_ok} | tg_docs_sent: {docs_sent} | digest_sent: {digest_sent}"
+        f"tg_msg_sent: {msg_ok} | tg_docs_sent: {docs_sent} | digest_sent: {digest_sent} | scope_flash_sent: {scope_flash_sent}"
     )
 
     step_summary = os.environ.get("GITHUB_STEP_SUMMARY")

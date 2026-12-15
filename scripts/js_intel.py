@@ -20,15 +20,20 @@ VENDOR_JS_RE = re.compile(
     re.IGNORECASE,
 )
 
-# Normalize content-hashed filenames such as main.a1b2c3d4.js or app-main.b3800100.hashedasset.js.
+# Normalize content-hashed filenames such as main.a1b2c3d4.js or esbuild chunk-262V7VMP.js.
 HASH_CHUNK_RE = re.compile(
-    r"([.\-_])[a-f0-9]{6,32}(?=(?:\.hashedasset|\.chunk|\.bundle|\.min)?\.m?js$)",
-    re.IGNORECASE,
+    r"([.\-_])(?:[a-fA-F0-9]{6,32}|[A-Z0-9]{8,12})(?=(?:\.hashedasset|\.chunk|\.bundle|\.min)?\.m?js$)"
 )
 
 ENDPOINT_RE = re.compile(
-    r"""['"`]((?:/api/|/v[1-9][0-9]?/|/graphql(?:/[a-z0-9_\-]+)?|/internal/|/admin/|/management/|/private/|/auth/|/oauth2?/|/webhook[s]?/|/billing/|/export|/users/|/debug/|/actuator/)[a-zA-Z0-9_\-./:{}]{1,90})['"`]"""
+    r"""['"`]((?:/api/|/v[1-9][0-9]?/|/graphql(?:/[a-z0-9_\-]+)?|/internal/|/admin/|/management/|/private/|/auth/|/oauth2?/|/webhook[s]?/|/billing/|/export|/users/|/debug/|/actuator/|/frontend/|/backend/|/rest/|/webapi/|/gateway/|/trpc/|/rpc/)[a-zA-Z0-9_\-./:{}]{1,90})['"`]"""
 )
+
+TEMPLATE_ENDPOINT_RE = re.compile(
+    r"`(?:\$\{[^}`\r\n]{1,80}\})?((?:/(?:api|v[1-9][0-9]?|graphql|internal|admin|management|private|auth|oauth2?|webhooks?|billing|export|users|debug|actuator|frontend|backend|rest|webapi|gateway|trpc|rpc)(?:/|$))[a-zA-Z0-9_\-./:{}$()]{1,120})(?:\?[^`\r\n]*)?`"
+)
+_TPL_SUFFIX_EXPR_RE = re.compile(r"([a-zA-Z0-9_\-])\$\{[^}`\r\n]+\}")
+_TPL_SEGMENT_EXPR_RE = re.compile(r"\$\{[^}`\r\n]+\}")
 
 IGNORE_ROUTE_PARTS = (
     "/api/v1/widget",
@@ -69,6 +74,12 @@ HIGH_SIGNAL_ROUTE_KW = (
     "/secret",
     "/token",
     "/tenant",
+    "/frontend",
+    "/backend",
+    "/rest",
+    "/webapi",
+    "/gateway",
+    "/trpc",
 )
 
 GRAPHQL_OP_RE = re.compile(
@@ -269,6 +280,15 @@ def extract_js_intel(js_text: str, js_url: str) -> dict:
         if len(route) < 4 or any(part in lower for part in IGNORE_ROUTE_PARTS):
             continue
         routes.add(route)
+    for tpl_match in TEMPLATE_ENDPOINT_RE.findall(js_text):
+        cleaned = _TPL_SUFFIX_EXPR_RE.sub(r"\1", tpl_match.strip())
+        cleaned = _TPL_SEGMENT_EXPR_RE.sub("{param}", cleaned).rstrip("/")
+        if not cleaned.startswith("/"):
+            continue
+        lower = cleaned.lower()
+        if len(cleaned) < 4 or any(part in lower for part in IGNORE_ROUTE_PARTS):
+            continue
+        routes.add(cleaned[:110])
 
     gql_ops = set(GRAPHQL_OP_RE.findall(js_text))
     keywords = {m.lower() for m in SENSITIVE_KEY_RE.findall(js_text)}
@@ -728,6 +748,9 @@ _JS_CHUNK_PATH_RE = re.compile(
     r"""['"]((?:/?(?:_next/)?(?:static|assets)/[^'"\s<>?#]{3,140}\.m?js))['"]""",
     re.IGNORECASE,
 )
+_ESBUILD_CHUNK_RE = re.compile(
+    r"""['"](\./[a-zA-Z0-9_\-/]{1,90}\.m?js|/?chunk[.\-_][A-Za-z0-9_\-]{6,32}\.m?js)['"]"""
+)
 _MANIFEST_ROUTE_RE = re.compile(
     r"""['"](/(?:admin|internal|billing|auth|account|user|users|api|graphql|config|vendor|partner|settings|dashboard)[a-zA-Z0-9_\-/:]{0,80})['"]""",
     re.IGNORECASE,
@@ -757,7 +780,12 @@ def extract_manifest_and_chunk_urls(text: str, base_url: str) -> tuple[list[str]
     def _add_chunk(raw_path: str) -> None:
         if not raw_path or is_vendor_js(raw_path):
             return
-        norm = raw_path if raw_path.startswith(("http://", "https://")) else urljoin(origin.rstrip("/") + "/", raw_path.lstrip("/"))
+        if raw_path.startswith(("http://", "https://")):
+            norm = raw_path
+        elif raw_path.startswith("./"):
+            norm = urljoin(base_url, raw_path)
+        else:
+            norm = urljoin(origin.rstrip("/") + "/", raw_path.lstrip("/"))
         if norm not in seen_chunks:
             seen_chunks.add(norm)
             chunk_urls.append(norm)
@@ -773,6 +801,11 @@ def extract_manifest_and_chunk_urls(text: str, base_url: str) -> tuple[list[str]
         if p.startswith(("static/", "assets/")):
             p = ("/_next/" + p) if "_next" in text else ("/" + p)
         _add_chunk(p)
+
+    for em in _ESBUILD_CHUNK_RE.finditer(text):
+        _add_chunk(em.group(1))
+        if len(chunk_urls) >= 60:
+            break
 
     # Detect webpack chunk hash maps like {12:"a1b2c3d4", admin:"deadbeef"} paired with static/chunks/
     if "static/chunks" in text or "__webpack_require__" in text:
@@ -798,7 +831,7 @@ def extract_manifest_and_chunk_urls(text: str, base_url: str) -> tuple[list[str]
         )
     )
     routes.sort(key=lambda r: (0 if any(k in r.lower() for k in _CHUNK_PRIORITY_WORDS[:6]) else 1, len(r)))
-    return chunk_urls[:12], routes[:20]
+    return chunk_urls[:20], routes[:20]
 
 
 _SM_VENDOR_PATH_PARTS = ("node_modules/", "webpack/", "vite/", ".pnpm/", "polyfills", "commonjs")

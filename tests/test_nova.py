@@ -2048,6 +2048,8 @@ class TestNovaV22(unittest.TestCase):
     def test_hot_surface_digest_is_isolated_from_validated_findings_and_sent_once_daily(self):
         with tempfile.TemporaryDirectory() as tmp:
             tpath = Path(tmp)
+            tdir = tpath / "targets"
+            tdir.mkdir()
             fdir = tpath / "findings"
             sdir = tpath / "state"
             ddir = tpath / "data"
@@ -2059,6 +2061,7 @@ class TestNovaV22(unittest.TestCase):
                 return True
 
             with (
+                patch.object(nova, "TARGETS_DIR", tdir),
                 patch.object(nova, "FINDINGS_DIR", fdir),
                 patch.object(nova, "STATE_DIR", sdir),
                 patch.object(nova, "DATA_DIR", ddir),
@@ -2607,7 +2610,7 @@ class TestNovaV22(unittest.TestCase):
                 nova._record_hot_surface("mid_admin", new_hosts=["admin-api.mid.org"], new_routes=["/api/v1/users/{id}"])
                 digest = nova.build_hot_surface_digest(day)
 
-            self.assertIn("NOVA v4.7 LIVE HOT-SURFACE DIGEST", digest)
+            self.assertIn("NOVA v4.8 LIVE HOT-SURFACE DIGEST", digest)
             self.assertIn("NEW-SCOPE: *.zeta.io", digest)
             rows = [ln for ln in digest.splitlines() if ln.startswith("- ")]
             self.assertEqual(len(rows), 3)
@@ -3276,6 +3279,189 @@ class TestNovaV22(unittest.TestCase):
             saved_hosts = json.loads((sdir / "demo.hosts.json").read_text(encoding="utf-8"))
             self.assertTrue(saved_hosts["api-legacy.demo.org"].get("v42_audited"))
             self.assertTrue(saved_hosts["api-legacy.demo.org"].get("v47_audited"))
+
+    def test_js_intel_extracts_es6_template_literal_routes_esbuild_chunks_and_base32_hashes(self):
+        bundle_code = (
+            'import"./chunk-262V7VMP.js";'
+            'import{a as x}from"./chunk-IARX3SFX.js";'
+            'export class ApiClient{'
+            'getPending(){return this.http.get(`${this.config.rootUrl}/frontend/user/partner-link`)}'
+            'confirm(e,flag){return this.http.post(`${baseUrl}/api/v2/users/${encodeURIComponent(e)}/confirm?dry=${flag}`,{})}'
+            'checkStatic(){return "/frontend/assets/logo.png";}'
+            '}'
+        )
+        intel = js_intel.extract_js_intel(bundle_code, "https://app.demo.org/main-GWIA6H6S.js")
+        self.assertIn("/frontend/user/partner-link", intel["routes"])
+        self.assertIn("/api/v2/users/{param}/confirm", intel["routes"])
+
+        chunks, _ = js_intel.extract_manifest_and_chunk_urls(bundle_code, "https://app.demo.org/sub/main-GWIA6H6S.js")
+        self.assertIn("https://app.demo.org/sub/chunk-262V7VMP.js", chunks)
+        self.assertIn("https://app.demo.org/sub/chunk-IARX3SFX.js", chunks)
+
+        self.assertEqual(
+            js_intel.canonical_js_key("https://app.demo.org/chunk-262V7VMP.js"),
+            "https://app.demo.org/chunk-HASH.js",
+        )
+        self.assertEqual(
+            js_intel.canonical_js_key("https://app.demo.org/chunk-settings.js"),
+            "https://app.demo.org/chunk-settings.js",
+        )
+
+    def test_probe_host_respects_base_href_and_fetch_js_reads_beyond_600kb_skipping_html_fallback(self):
+        policy = scope_guard.ProgramPolicy(program="demo", includes=["*.demo.org"])
+        html_doc = (
+            '<!doctype html><html><head><base href="/">'
+            '<script src="main-GWIA6H6S.js" type="module"></script>'
+            '</head><body>Demo App</body></html>'
+        )
+        big_padding = "/*pad*/" + ("x" * 700_000)
+        large_bundle = (
+            f'import"./chunk-HTMLFALLBACK.js";{big_padding}\n'
+            'export const cfg = {url: `${api}/api/v1/users/export`};\n'
+            '//# sourceMappingURL=main-GWIA6H6S.js.map\n'
+        )
+        recorded_max_bytes = []
+
+        def fake_probe_http(url, **kwargs):
+            r = MagicMock()
+            if url == "https://app.demo.org/":
+                r.status_code = 302
+                r.headers = {"Location": "/en", "Content-Type": "text/html"}
+                r._nova_body = b""
+                return r, None
+            if url == "https://app.demo.org/en":
+                r.status_code = 200
+                r.headers = {"Content-Type": "text/html"}
+                r._nova_body = html_doc.encode("utf-8")
+                return r, None
+            r.status_code = 404
+            r.headers = {"Content-Type": "text/html"}
+            r._nova_body = b"not found"
+            return r, None
+
+        with (
+            patch.object(nova, "resolve_a", return_value=["93.184.216.34"]),
+            patch.object(nova, "http_get", side_effect=fake_probe_http),
+        ):
+            res = nova.probe_host("app.demo.org", policy)
+        self.assertIn("https://app.demo.org/main-GWIA6H6S.js", res["scripts"])
+        self.assertNotIn("https://app.demo.org/en/main-GWIA6H6S.js", res["scripts"])
+
+        def fake_js_http(url, **kwargs):
+            recorded_max_bytes.append((url, kwargs.get("max_bytes")))
+            r = MagicMock()
+            if url == "https://app.demo.org/main-GWIA6H6S.js":
+                r.status_code = 200
+                r.headers = {"Content-Type": "application/javascript"}
+                r._nova_body = large_bundle.encode("utf-8")
+                return r, None
+            if url == "https://app.demo.org/chunk-HTMLFALLBACK.js":
+                r.status_code = 200
+                r.headers = {"Content-Type": "text/html; charset=utf-8"}
+                r._nova_body = b"<!doctype html><html><body>SPA index</body></html>"
+                return r, None
+            if url == "https://app.demo.org/main-GWIA6H6S.js.map":
+                r.status_code = 200
+                r.headers = {"Content-Type": "application/json"}
+                r._nova_body = json.dumps({
+                    "sources": ["src/app/admin.ts"],
+                    "sourcesContent": ['const s = "https://hidden-v48.demo.org/admin";'],
+                }).encode("utf-8")
+                return r, None
+            r.status_code = 404
+            r.headers = {"Content-Type": "text/plain"}
+            r._nova_body = b""
+            return r, None
+
+        js_state = {}
+        out_subs = set()
+        with (
+            patch.object(nova, "http_get", side_effect=fake_js_http),
+            patch.dict("os.environ", {"NVIDIA_API_KEY": ""}),
+        ):
+            nova._fetch_and_analyze_js(
+                [("https://app.demo.org/main-GWIA6H6S.js", False)],
+                policy,
+                js_state,
+                run_diff=True,
+                program="demo",
+                out_subs=out_subs,
+            )
+
+        self.assertIn(("https://app.demo.org/main-GWIA6H6S.js", 1_800_000), recorded_max_bytes)
+        self.assertTrue(js_state["https://app.demo.org/main-HASH.js"].get("v48_js_audited"))
+        self.assertNotIn("https://app.demo.org/chunk-HTMLFALLBACK.js", js_state)
+        self.assertIn("hidden-v48.demo.org", out_subs)
+
+    def test_intraday_new_scope_flash_alerts_data_channel_immediately_with_waf_annotation(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            tdir, sdir, ddir, fdir = root / "targets", root / "state", root / "data", root / "findings"
+            tdir.mkdir()
+            sdir.mkdir()
+            ddir.mkdir()
+            fdir.mkdir()
+            day = "2026-12-15"
+            (sdir / "_last_digest_date.txt").write_text(day, encoding="utf-8")
+            (tdir / "_new_scopes.json").write_text(
+                json.dumps(
+                    {
+                        "updated_at": 1797344668,
+                        "programs": {
+                            "coupang": {
+                                "added_at": 1797344668,
+                                "date": day,
+                                "assets": ["=ljc-test.tw.coupang.com"],
+                            },
+                            "coinmate": {
+                                "added_at": 1797344668,
+                                "date": day,
+                                "assets": ["=coinmate.io"],
+                            },
+                        },
+                    }
+                ),
+                encoding="utf-8",
+            )
+            (sdir / "coupang.hosts.json").write_text(
+                json.dumps({"ljc-test.tw.coupang.com": {"http_status": 403}}),
+                encoding="utf-8",
+            )
+            (sdir / "coinmate.hosts.json").write_text(
+                json.dumps({"coinmate.io": {"http_status": 200}}),
+                encoding="utf-8",
+            )
+            sent_texts = []
+
+            def fake_tg_send(text, chat_id=""):
+                sent_texts.append((chat_id, text))
+                return True
+
+            with (
+                patch.object(nova, "TARGETS_DIR", tdir),
+                patch.object(nova, "STATE_DIR", sdir),
+                patch.object(nova, "DATA_DIR", ddir),
+                patch.object(nova, "FINDINGS_DIR", fdir),
+                patch.object(nova, "TG_TOKEN", "bot-token"),
+                patch.object(nova, "TG_GENERAL", "gen-chat"),
+                patch.object(nova, "TG_DATA", "data-chat"),
+                patch.object(nova, "tg_send_text", side_effect=fake_tg_send),
+                patch.object(nova, "tg_send_report_documents", return_value=0),
+                patch.object(nova, "today_str", return_value=day),
+            ):
+                args = argparse.Namespace(date=day, send_telegram=True, force=False, no_ai=True)
+                nova.cmd_brief(args)
+                nova.cmd_brief(args)
+
+            data_msgs = [(cid, txt) for cid, txt in sent_texts if cid == "data-chat"]
+            gen_msgs = [(cid, txt) for cid, txt in sent_texts if cid == "gen-chat"]
+            self.assertEqual(len(gen_msgs), 0)
+            self.assertEqual(len(data_msgs), 1)
+            msg = data_msgs[0][1]
+            self.assertIn("NOVA v4.8 NEW-SCOPE FLASH", msg)
+            self.assertIn("403 WAF-BLOCKED", msg)
+            self.assertIn("200 LIVE", msg)
+            self.assertEqual((sdir / "_last_new_scope_ts.txt").read_text(encoding="utf-8").strip(), "1797344668")
 
 
 if __name__ == "__main__":

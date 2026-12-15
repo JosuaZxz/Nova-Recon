@@ -1,10 +1,10 @@
-name: NOVA v4.7 - High-Severity HackerOne 6-Shard Recon, Service Audit & Reporting Pipeline
+name: NOVA v4.8 - High-Severity HackerOne 6-Shard Recon, Service Audit & Reporting Pipeline
 
 on:
   schedule:
-    - cron: '11 * * * *'
-    - cron: '37 */2 * * *'
-    - cron: '51 */3 * * *'
+    - cron: '23 * * * *'
+    - cron: '47 */2 * * *'
+    - cron: '09 */3 * * *'
   push:
     branches: [main]
     paths:
@@ -74,7 +74,7 @@ jobs:
             --programs "$INPUT_PROGRAMS" \
             --github-output "$GITHUB_OUTPUT"
           {
-            echo "### NOVA v4.7 run #${{ github.run_number }} (High-Severity HackerOne 6-Shard Matrix)"
+            echo "### NOVA v4.8 run #${{ github.run_number }} (High-Severity HackerOne 6-Shard Matrix)"
             echo "- Target per shard: **$PER_SHARD**"
           } >> "$GITHUB_STEP_SUMMARY"
 
