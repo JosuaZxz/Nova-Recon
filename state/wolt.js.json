@@ -168,9 +168,10 @@
    "/api/feature-flags"
   ],
   "graphql_ops": [],
-  "updated": "2026-12-14 08:19:35 UTC",
+  "updated": "2026-12-15 17:03:43 UTC",
   "v28_swept": true,
-  "v47_js_audited": true
+  "v47_js_audited": true,
+  "v48_js_audited": true
  },
  "https://developer.wolt.com/_next/static/chunks/app/page-HASH.js": {
   "last_url": "https://developer.wolt.com/_next/static/chunks/app/page-cc00c6cd90616480.js",
@@ -217,8 +218,13 @@
  },
  "https://corporate.wolt.com/main.HASH.js": {
   "last_url": "https://corporate.wolt.com/main.3bc93bae9e64f0f9dfc1.js",
-  "sha256": "e4e134e6e6566423bc46",
+  "sha256": "b8a5ad072accb1fea19b",
   "routes": [
+   "/oauth2/authorize",
+   "/oauth2/login-callback",
+   "/oauth2/logout-callback",
+   "/oauth2/token",
+   "/users/{param}",
    "/v1/admin/seven-eleven/taskboard-zipcodes/delete",
    "/v1/admin/seven-eleven/taskboard-zipcodes/upload",
    "/v1/alerts",
@@ -246,13 +252,22 @@
    "/v1/utils/routemill/cod-payment-result/{purchase_id}",
    "/v1/utils/send-email",
    "/v1/waw-api/corporates",
+   "/v1/waw-api/corporates/{param}",
+   "/v1/waw-api/corporates/{param}/corporate-purchases",
+   "/v1/waw-api/corporates/{param}/cx-purchases/{param}",
+   "/v1/waw-api/corporates/{param}/cx-purchases/{param}/download-receipts",
+   "/v1/waw-api/corporates/{param}/purchases/{param}",
+   "/v1/waw-api/corporates/{param}/purchases/{param}/download-receipts",
+   "/v1/waw-api/corporates/{param}/restricted",
+   "/v1/waw-api/country-configs",
+   "/v1/waw-api/country-configs/{param}",
    "/v1/waw-api/user-permissions",
    "/v1/webhooks/{webhook_id}"
   ],
   "graphql_ops": [],
-  "updated": "2026-12-15 03:36:52 UTC",
+  "updated": "2026-12-15 17:05:43 UTC",
   "v47_js_audited": true,
-  "v28_swept": true
+  "v48_js_audited": true
  },
  "https://fulfillment-admin.wolt.com/versioned/42bbc1dfddae9c905a0abdc0a563fac7fa9312a0/assets/index-BE_Hr02y.js": {
   "last_url": "https://fulfillment-admin.wolt.com/versioned/42bbc1dfddae9c905a0abdc0a563fac7fa9312a0/assets/index-BE_Hr02y.js",
@@ -398,9 +413,10 @@
    "/v3/users/email_login"
   ],
   "graphql_ops": [],
-  "updated": "2026-12-14 08:19:39 UTC",
+  "updated": "2026-12-15 17:03:47 UTC",
   "v28_swept": true,
-  "v47_js_audited": true
+  "v47_js_audited": true,
+  "v48_js_audited": true
  },
  "https://courier.wolt.com/_next/static/chunks/8073-HASH.js": {
   "last_url": "https://courier.wolt.com/_next/static/chunks/8073-606a5678bcb0a5bd.js",
@@ -578,30 +594,57 @@
    "/oauth2/logout-callback"
   ],
   "graphql_ops": [],
-  "updated": "2026-12-14 08:19:40 UTC",
+  "updated": "2026-12-15 17:03:48 UTC",
   "v28_swept": true,
-  "v47_js_audited": true
+  "v47_js_audited": true,
+  "v48_js_audited": true
  },
  "https://fulfillment.wolt.com/versioned/d07f9ea12631a65ef750d5272f00e655f2c97c00/assets/index-B2Gm9hhh.js": {
   "last_url": "https://fulfillment.wolt.com/versioned/d07f9ea12631a65ef750d5272f00e655f2c97c00/assets/index-B2Gm9hhh.js",
-  "sha256": "6e7bb10f5bff83f22de9",
+  "sha256": "fc194d9e270b7929cbeb",
   "routes": [
+   "/auth/merchant/menuLayout/assortment",
    "/auth/merchant/menuLayout/assortment/",
    "/auth/merchant/menuLayout/assortment/categories",
+   "/auth/merchant/menuLayout/assortment/products/$assortmentProductId",
+   "/auth/merchant/menuLayout/assortment/products/$countryCode/$productId",
    "/auth/merchant/menuLayout/assortment/sets",
+   "/auth/merchant/menuLayout/assortment/sets/$setId",
    "/auth/merchant/menuLayout/assortment/suggestions",
+   "/auth/merchant/menuLayout/finance/clawback/$requestId",
+   "/auth/merchant/menuLayout/finance/clawback/clawback-list-layout",
    "/auth/merchant/menuLayout/finance/clawback/clawback-list-layout/",
+   "/auth/merchant/menuLayout/finance/grir/$caseId",
+   "/auth/merchant/menuLayout/finance/grir/grir-list-layout",
    "/auth/merchant/menuLayout/finance/grir/grir-list-layout/",
+   "/auth/merchant/menuLayout/finance/invoices/$invoiceId",
+   "/auth/merchant/menuLayout/finance/invoices/invoices-list-layout",
    "/auth/merchant/menuLayout/finance/invoices/invoices-list-layout/",
+   "/auth/merchant/menuLayout/finance/non-inventory-invoices/non-inventory-list-layout",
    "/auth/merchant/menuLayout/finance/non-inventory-invoices/non-inventory-list-layout/",
+   "/auth/merchant/menuLayout/finance/tasks/ppv/$taskId",
    "/auth/merchant/menuLayout/finance/tasks/tasks-list-layout",
+   "/auth/merchant/menuLayout/finance/tasks/tasks-list-layout/$taskType",
+   "/auth/merchant/menuLayout/override-management",
    "/auth/merchant/menuLayout/override-management/",
    "/auth/merchant/menuLayout/pricing",
-   "/auth/merchant/menuLayout/pricing/"
+   "/auth/merchant/menuLayout/pricing/",
+   "/auth/merchant/menuLayout/pricing/product/$countryCode/$productId",
+   "/auth/merchant/menuLayout/selection-recommendations",
+   "/auth/merchant/menuLayout/selection-recommendations/",
+   "/auth/merchant/menuLayout/vendors/$vendorId/fundings",
+   "/auth/merchant/menuLayout/vendors/vendor-communication",
+   "/auth/merchant/menuLayout/vendors/vendor-communication/",
+   "/auth/merchant/menuLayout/vendors/vendorsLayout/fundings",
+   "/oauth2/authorize",
+   "/oauth2/token",
+   "/v1/wauth2/access_token",
+   "/v1/wauth2/logout"
   ],
   "graphql_ops": [],
-  "updated": "2026-12-14 08:19:27 UTC",
+  "updated": "2026-12-15 17:03:31 UTC",
   "v47_js_audited": true,
+  "v48_js_audited": true,
   "v28_swept": true
  },
  "https://fulfillment.wolt.com/versioned/d07f9ea12631a65ef750d5272f00e655f2c97c00/assets/rolldown-runtime-BCiCTKAo.js": {
@@ -744,9 +787,10 @@
    "/v1/users/me"
   ],
   "graphql_ops": [],
-  "updated": "2026-12-14 08:19:23 UTC",
+  "updated": "2026-12-15 17:03:25 UTC",
   "v28_swept": true,
-  "v47_js_audited": true
+  "v47_js_audited": true,
+  "v48_js_audited": true
  },
  "https://drive.wolt.com/_next/static/chunks/45b7062e-HASH.js": {
   "last_url": "https://drive.wolt.com/_next/static/chunks/45b7062e-b8c2eed37dfbeca3.js",
@@ -776,9 +820,10 @@
    "/api/v2/"
   ],
   "graphql_ops": [],
-  "updated": "2026-12-14 08:19:50 UTC",
+  "updated": "2026-12-15 17:04:01 UTC",
   "v28_swept": true,
-  "v47_js_audited": true
+  "v47_js_audited": true,
+  "v48_js_audited": true
  },
  "https://drive.wolt.com/_next/static/chunks/app/%5Blocale%5D/error-HASH.js": {
   "last_url": "https://drive.wolt.com/_next/static/chunks/app/%5Blocale%5D/error-70e2df10da609e76.js",
@@ -794,9 +839,10 @@
    "/oauth2/login-callback"
   ],
   "graphql_ops": [],
-  "updated": "2026-12-14 08:19:48 UTC",
+  "updated": "2026-12-15 17:03:58 UTC",
   "v28_swept": true,
-  "v47_js_audited": true
+  "v47_js_audited": true,
+  "v48_js_audited": true
  },
  "https://drive.wolt.com/_next/static/chunks/app/%5Blocale%5D/not-found-HASH.js": {
   "last_url": "https://drive.wolt.com/_next/static/chunks/app/%5Blocale%5D/not-found-41273881d8a24a7a.js",
@@ -813,9 +859,10 @@
    "/oauth2/logout-callback"
   ],
   "graphql_ops": [],
-  "updated": "2026-12-14 08:19:43 UTC",
+  "updated": "2026-12-15 17:03:51 UTC",
   "v28_swept": true,
-  "v47_js_audited": true
+  "v47_js_audited": true,
+  "v48_js_audited": true
  },
  "https://fulfillment.wolt.com/versioned/d07f9ea12631a65ef750d5272f00e655f2c97c00/assets/Button-C3j3fjAK.js": {
   "last_url": "https://fulfillment.wolt.com/versioned/d07f9ea12631a65ef750d5272f00e655f2c97c00/assets/Button-C3j3fjAK.js",
@@ -1240,14 +1287,19 @@
  },
  "https://ops.wolt.com/static/apps/shell/releases/706b6ca813d44bc41a0340b9b07a9982a7afebe4/main.js": {
   "last_url": "https://ops.wolt.com/static/apps/shell/releases/706b6ca813d44bc41a0340b9b07a9982a7afebe4/main.js",
-  "sha256": "7cf3ad09898337b9f632",
+  "sha256": "b010246a5a0866aca61f",
   "routes": [
+   "/oauth2/authorize",
    "/oauth2/login-callback",
-   "/oauth2/logout-callback"
+   "/oauth2/logout-callback",
+   "/oauth2/token",
+   "/v1/wauth2/access_token",
+   "/v1/wauth2/logout"
   ],
   "graphql_ops": [],
-  "updated": "2026-12-14 08:19:44 UTC",
+  "updated": "2026-12-15 17:03:54 UTC",
   "v47_js_audited": true,
+  "v48_js_audited": true,
   "v28_swept": true
  },
  "https://ops.wolt.com/static/apps/shell/releases/706b6ca813d44bc41a0340b9b07a9982a7afebe4/runtime.js": {

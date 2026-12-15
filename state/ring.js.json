@@ -1,18 +1,44 @@
 {
  "https://publicsafety.ring.com/588.HASH.js": {
   "last_url": "https://publicsafety.ring.com/588.6465920d01ca0ae34039.js",
-  "sha256": "cfa09f3eae95b4e26677",
+  "sha256": "f62e1a01e65897feed4d",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-15 14:46:26 UTC",
-  "v47_js_audited": true
+  "updated": "2026-12-15 17:00:56 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
  },
  "https://publicsafety.ring.com/app.HASH.js": {
   "last_url": "https://publicsafety.ring.com/app.1413b5a8a2f84eac0c08.js",
-  "sha256": "e6c27275894421811f1d",
-  "routes": [],
+  "sha256": "77feaeb765c658d6c0be",
+  "routes": [
+   "/users/:id",
+   "/users/sign_out",
+   "/v2/2fa",
+   "/v2/2fa/verify_code",
+   "/v2/agencies/known",
+   "/v2/alert_zones",
+   "/v2/alert_zones/",
+   "/v2/alerts",
+   "/v2/alerts/",
+   "/v2/alerts/scheduled",
+   "/v2/alerts/scheduled/",
+   "/v2/alerts/search",
+   "/v2/config_vars/portal_ui",
+   "/v2/events/track",
+   "/v2/features",
+   "/v2/reports/post_count",
+   "/v2/session",
+   "/v2/users/",
+   "/v2/users/invitation",
+   "/v2/users/password",
+   "/v2/users/proxy_phone_number/",
+   "/v2/users/update_password"
+  ],
   "graphql_ops": [],
-  "updated": "2026-12-15 14:46:27 UTC",
-  "v47_js_audited": true
+  "updated": "2026-12-15 17:00:57 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v28_swept": true
  }
 }

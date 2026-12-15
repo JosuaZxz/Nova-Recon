@@ -267,13 +267,15 @@
  },
  "https://stonrok.boredapeyachtclub.com/_next/static/chunks/8677-HASH.js": {
   "last_url": "https://stonrok.boredapeyachtclub.com/_next/static/chunks/8677-6da53e63256b3c98.js?dpl=dpl_78FXzA1zdMy5PdDu5PKjy7e3oZwj",
-  "sha256": "167b97cc8b8512d47dc4",
+  "sha256": "28c620578aadcd875a20",
   "routes": [
+   "/api/v1/apps/{param}/cross-app/details",
    "/api/v1/custom_jwt_account/authenticate",
    "/api/v1/custom_jwt_account/link",
    "/api/v1/farcaster/authenticate",
    "/api/v1/farcaster/init",
    "/api/v1/farcaster/link",
+   "/api/v1/farcaster/signer/status",
    "/api/v1/farcaster/status",
    "/api/v1/farcaster/transfer",
    "/api/v1/farcaster/unlink",
@@ -323,18 +325,23 @@
    "/api/v1/siws/link",
    "/api/v1/siws/transfer",
    "/api/v1/siws/unlink",
+   "/api/v1/spl_token_info",
    "/api/v1/telegram/authenticate",
    "/api/v1/telegram/link",
    "/api/v1/telegram/transfer",
    "/api/v1/telegram/unlink",
+   "/api/v1/token_price",
    "/api/v1/users/me",
    "/api/v1/users/me/accept_terms",
+   "/api/v1/wallets",
+   "/api/v1/wallets/:wallet_id/rpc",
    "/api/v1/wallets/revoke"
   ],
   "graphql_ops": [],
-  "updated": "2026-12-14 08:24:53 UTC",
-  "v28_swept": true,
-  "v47_js_audited": true
+  "updated": "2026-12-15 16:58:51 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v28_swept": true
  },
  "https://stonrok.boredapeyachtclub.com/_next/static/chunks/96331c56-HASH.js": {
   "last_url": "https://stonrok.boredapeyachtclub.com/_next/static/chunks/96331c56-0418d33e3c6fa9dd.js?dpl=dpl_78FXzA1zdMy5PdDu5PKjy7e3oZwj",
@@ -486,9 +493,10 @@
    "/api/v1/wallets/revoke"
   ],
   "graphql_ops": [],
-  "updated": "2026-12-14 08:24:54 UTC",
+  "updated": "2026-12-15 16:58:56 UTC",
   "v28_swept": true,
-  "v47_js_audited": true
+  "v47_js_audited": true,
+  "v48_js_audited": true
  },
  "https://uchi.boredapeyachtclub.com/_next/static/chunks/96331c56-HASH.js": {
   "last_url": "https://uchi.boredapeyachtclub.com/_next/static/chunks/96331c56-0418d33e3c6fa9dd.js?dpl=dpl_2wD3sQVUbYfrNvCTvEBxoYDERdFP",
@@ -680,9 +688,10 @@
    "/api/v1/wallets/revoke"
   ],
   "graphql_ops": [],
-  "updated": "2026-12-14 08:24:56 UTC",
+  "updated": "2026-12-15 16:58:58 UTC",
   "v28_swept": true,
-  "v47_js_audited": true
+  "v47_js_audited": true,
+  "v48_js_audited": true
  },
  "https://madeby.boredapeyachtclub.com/_next/static/chunks/7102-HASH.js": {
   "last_url": "https://madeby.boredapeyachtclub.com/_next/static/chunks/7102-b3d65edfd56c17b2.js",
@@ -885,9 +894,10 @@
    "/api/v1/wallets/revoke"
   ],
   "graphql_ops": [],
-  "updated": "2026-12-14 08:24:58 UTC",
+  "updated": "2026-12-15 16:59:01 UTC",
   "v28_swept": true,
-  "v47_js_audited": true
+  "v47_js_audited": true,
+  "v48_js_audited": true
  },
  "https://manifests.boredapeyachtclub.com/_next/static/chunks/00056da9-HASH.js": {
   "last_url": "https://manifests.boredapeyachtclub.com/_next/static/chunks/00056da9-2510cfb0fc94d6ab.js?dpl=dpl_8nvX2SXcRgKAwN6zciemq2WArjxP",
@@ -1124,9 +1134,10 @@
    "/api/v2/farcaster/init"
   ],
   "graphql_ops": [],
-  "updated": "2026-12-14 08:24:49 UTC",
+  "updated": "2026-12-15 16:58:42 UTC",
   "v28_swept": true,
-  "v47_js_audited": true
+  "v47_js_audited": true,
+  "v48_js_audited": true
  },
  "https://dashboard.otherside.xyz/dashboard/_next/static/chunks/29s0p5jklro1b.js": {
   "last_url": "https://dashboard.otherside.xyz/dashboard/_next/static/chunks/29s0p5jklro1b.js",
@@ -1348,9 +1359,10 @@
    "/api/v1/wallets/revoke"
   ],
   "graphql_ops": [],
-  "updated": "2026-12-14 08:24:51 UTC",
+  "updated": "2026-12-15 16:58:48 UTC",
   "v28_swept": true,
-  "v47_js_audited": true
+  "v47_js_audited": true,
+  "v48_js_audited": true
  },
  "https://dashboard.otherside.xyz/dashboard/_next/static/chunks/0ae13swhz2o0i.js": {
   "last_url": "https://dashboard.otherside.xyz/dashboard/_next/static/chunks/0ae13swhz2o0i.js",
@@ -2250,9 +2262,10 @@
    "/api/v1/wallets/revoke"
   ],
   "graphql_ops": [],
-  "updated": "2026-12-14 08:24:59 UTC",
+  "updated": "2026-12-15 16:59:05 UTC",
   "v28_swept": true,
-  "v47_js_audited": true
+  "v47_js_audited": true,
+  "v48_js_audited": true
  },
  "https://nfclisbon.boredapeyachtclub.com/_next/static/chunks/96331c56-HASH.js": {
   "last_url": "https://nfclisbon.boredapeyachtclub.com/_next/static/chunks/96331c56-0418d33e3c6fa9dd.js?dpl=dpl_EAvx5qjkNvC3vRnb661UvQmD4qsR",
@@ -2389,9 +2402,10 @@
    "/api/v1/wallets/revoke"
   ],
   "graphql_ops": [],
-  "updated": "2026-12-14 08:25:01 UTC",
+  "updated": "2026-12-15 16:59:07 UTC",
   "v28_swept": true,
-  "v47_js_audited": true
+  "v47_js_audited": true,
+  "v48_js_audited": true
  },
  "https://kingsaladeenworldcup.boredapeyachtclub.com/_next/static/chunks/96331c56-HASH.js": {
   "last_url": "https://kingsaladeenworldcup.boredapeyachtclub.com/_next/static/chunks/96331c56-0418d33e3c6fa9dd.js?dpl=dpl_8FdoszHUDD1HHFCKERzgw7SkB3FQ",
@@ -2570,9 +2584,10 @@
    "/api/v1/wallets/revoke"
   ],
   "graphql_ops": [],
-  "updated": "2026-12-14 08:25:01 UTC",
+  "updated": "2026-12-15 16:59:08 UTC",
   "v28_swept": true,
-  "v47_js_audited": true
+  "v47_js_audited": true,
+  "v48_js_audited": true
  },
  "https://tickets.boredapeyachtclub.com/_next/static/chunks/96331c56-HASH.js": {
   "last_url": "https://tickets.boredapeyachtclub.com/_next/static/chunks/96331c56-0418d33e3c6fa9dd.js?dpl=dpl_BpYjfzTD4L4YBtwQYreRUxyRrhvG",
@@ -2817,9 +2832,10 @@
    "/api/v1/wallets/revoke"
   ],
   "graphql_ops": [],
-  "updated": "2026-12-14 08:25:02 UTC",
+  "updated": "2026-12-15 16:59:10 UTC",
   "v28_swept": true,
-  "v47_js_audited": true
+  "v47_js_audited": true,
+  "v48_js_audited": true
  },
  "https://tickets.otherside.xyz/_next/static/chunks/96331c56-HASH.js": {
   "last_url": "https://tickets.otherside.xyz/_next/static/chunks/96331c56-0418d33e3c6fa9dd.js?dpl=dpl_DHMVpewcbCebvUkTgJeRevxJPGXG",
@@ -2984,9 +3000,10 @@
    "/api/v1/wallets/revoke"
   ],
   "graphql_ops": [],
-  "updated": "2026-12-14 08:25:03 UTC",
+  "updated": "2026-12-15 16:59:12 UTC",
   "v28_swept": true,
-  "v47_js_audited": true
+  "v47_js_audited": true,
+  "v48_js_audited": true
  },
  "https://cigars.boredapeyachtclub.com/_next/static/chunks/main-app-HASH.js": {
   "last_url": "https://cigars.boredapeyachtclub.com/_next/static/chunks/main-app-b7ac91ae224968d9.js?dpl=dpl_3mBc2gBYoZ6mQNRqSrxrgFxVcdLV",
@@ -3160,9 +3177,10 @@
    "/api/v1/wallets/revoke"
   ],
   "graphql_ops": [],
-  "updated": "2026-12-14 08:25:04 UTC",
+  "updated": "2026-12-15 16:59:14 UTC",
   "v28_swept": true,
-  "v47_js_audited": true
+  "v47_js_audited": true,
+  "v48_js_audited": true
  },
  "https://cigars.boredapeyachtclub.com/_next/static/chunks/96331c56-HASH.js": {
   "last_url": "https://cigars.boredapeyachtclub.com/_next/static/chunks/96331c56-0418d33e3c6fa9dd.js?dpl=dpl_3mBc2gBYoZ6mQNRqSrxrgFxVcdLV",

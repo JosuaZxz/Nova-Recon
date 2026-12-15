@@ -1,79 +1,181 @@
 {
  "https://web.grindr.com/assets/index-uhq1ZaY7.js": {
   "last_url": "https://web.grindr.com/assets/index-uhq1ZaY7.js",
-  "sha256": "9b029ca7a27157c21d8e",
+  "sha256": "6a31db33093422fa1034",
   "routes": [
+   "/v1/agreements/ban",
+   "/v1/albums",
+   "/v1/albums/{param}",
+   "/v1/albums/{param}/content",
+   "/v1/albums/{param}/content/chat/list-by-id",
+   "/v1/albums/{param}/content/order",
+   "/v1/albums/{param}/content/{param}",
+   "/v1/albums/{param}/shares",
+   "/v1/albums/{param}/shares/remove",
+   "/v1/albums/{param}/unshares",
+   "/v1/favorites/notes/{param}",
+   "/v1/handoff-token/exchange",
+   "/v1/hides",
+   "/v1/hides/{param}",
+   "/v1/inbox/conversation",
+   "/v1/me/hides/{param}",
+   "/v1/media/public/drawer",
+   "/v1/media/upload",
+   "/v1/profiles/me/settings",
+   "/v1/push/conversation/{param}/mute",
+   "/v1/push/conversation/{param}/unmute",
+   "/v1/tags",
+   "/v1/throb/mark-read/{param}",
+   "/v1/toppicks/passed/{param}",
+   "/v1/vip/suggested-opener",
+   "/v1/warnings",
+   "/v1/wingman/feedback",
+   "/v2/access-requests",
+   "/v2/access-requests/codes",
+   "/v2/access-requests/confirm",
+   "/v2/albums",
+   "/v2/albums/shares",
+   "/v2/albums/shares${t",
+   "/v2/albums/{param}",
    "/v2/api-tokens",
-   "/v2/third-party"
+   "/v2/recsys-mutual-matches",
+   "/v2/recsys-recommendations",
+   "/v2/smart-boost/active-sessions",
+   "/v2/smart-boost/events/stop",
+   "/v2/smart-boost/session-summary",
+   "/v2/smart-boost/sessions/",
+   "/v2/taps/add",
+   "/v2/taps/received",
+   "/v2/third-party",
+   "/v2/vip/passed/",
+   "/v2/vip/smart-boost/events/start",
+   "/v2/warnings",
+   "/v3/albums/{param}/view",
+   "/v3/assignment",
+   "/v3/inbox",
+   "/v3/logging/mobile/logs",
+   "/v3/me/audio",
+   "/v3/me/blocks",
+   "/v3/me/blocks/{param}",
+   "/v3/me/favorites/{param}",
+   "/v3/me/location",
+   "/v3/me/prefs",
+   "/v3/me/prefs/phrases",
+   "/v3/me/prefs/phrases/{param}",
+   "/v3/me/prefs/settings",
+   "/v3/me/profile/images",
+   "/v3/me/subscriptions",
+   "/v3/profiles",
+   "/v3/users/email",
+   "/v3/users/forgot-password",
+   "/v3/users/update-password",
+   "/v4/albums/{param}/shares",
+   "/v4/blocks",
+   "/v4/blocks/{param}",
+   "/v4/cascade",
+   "/v4/chat/conversation/{param}",
+   "/v4/chat/conversation/{param}/message",
+   "/v4/chat/conversation/{param}/message-by-id",
+   "/v4/chat/conversation/{param}/pin",
+   "/v4/chat/conversation/{param}/read",
+   "/v4/chat/conversation/{param}/unpin",
+   "/v4/chat/media/drawer",
+   "/v4/chat/media/drawer/{param}",
+   "/v4/chat/message/delete",
+   "/v4/chat/message/reaction",
+   "/v4/chat/message/unsend",
+   "/v4/chatstatus/typing",
+   "/v4/phrases/frequency/{param}",
+   "/v4/pics/expiring",
+   "/v4/pics/expiring/status",
+   "/v4/users/reset-password",
+   "/v4/videos/expiring/status",
+   "/v4/views/{param}",
+   "/v5/favorites",
+   "/v6/views",
+   "/v7/profiles/{param}",
+   "/v7/views"
   ],
   "graphql_ops": [],
-  "updated": "2026-12-14 08:27:38 UTC",
+  "updated": "2026-12-15 17:00:16 UTC",
   "v47_js_audited": true,
+  "v48_js_audited": true,
   "v28_swept": true
  },
  "https://web.grindr.com/assets/mapbox-D_eUMkxh.js": {
   "last_url": "https://web.grindr.com/assets/mapbox-D_eUMkxh.js",
-  "sha256": "29538bbfb0c587c9ffd0",
-  "routes": [],
+  "sha256": "7c3f7f3144e4978241b9",
+  "routes": [
+   "/v4/{param}.json"
+  ],
   "graphql_ops": [],
-  "updated": "2026-12-14 08:27:40 UTC",
-  "v47_js_audited": true
+  "updated": "2026-12-15 17:00:29 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v28_swept": true
  },
  "https://web.grindr.com/assets/mapbox-gl-BtYmCuaB.js": {
   "last_url": "https://web.grindr.com/assets/mapbox-gl-BtYmCuaB.js",
   "sha256": "63e184556d786f26f747",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-14 08:27:43 UTC",
-  "v47_js_audited": true
+  "updated": "2026-12-15 17:00:31 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
  },
  "https://assets.grindr.com/static/js/mini-cookies.js": {
   "last_url": "https://assets.grindr.com/static/js/mini-cookies.js",
   "sha256": "228d3f24ff078f826cc3",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-14 08:27:44 UTC",
-  "v47_js_audited": true
+  "updated": "2026-12-15 17:00:31 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
  },
  "https://founding-member.grindr.com/_next/static/chunks/0-4oo_oi06i0r.js": {
   "last_url": "https://founding-member.grindr.com/_next/static/chunks/0-4oo_oi06i0r.js",
   "sha256": "45a710b07607043bf695",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-14 08:27:44 UTC",
-  "v47_js_audited": true
+  "updated": "2026-12-15 17:00:32 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
  },
  "https://founding-member.grindr.com/_next/static/chunks/0wawlhdej4yr~.js": {
   "last_url": "https://founding-member.grindr.com/_next/static/chunks/0wawlhdej4yr~.js",
   "sha256": "fa40f9bffde814e9159b",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-14 08:27:45 UTC",
-  "v47_js_audited": true
+  "updated": "2026-12-15 17:00:32 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
  },
  "https://founding-member.grindr.com/_next/static/chunks/0rmy7eh~6r1ak.js": {
   "last_url": "https://founding-member.grindr.com/_next/static/chunks/0rmy7eh~6r1ak.js",
   "sha256": "c0351ae0550b25341c12",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-14 08:27:45 UTC",
-  "v47_js_audited": true
+  "updated": "2026-12-15 17:00:32 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
  },
  "https://founding-member.grindr.com/_next/static/chunks/0.ttjo9l3ywrj.js": {
   "last_url": "https://founding-member.grindr.com/_next/static/chunks/0.ttjo9l3ywrj.js",
   "sha256": "294d04065058bd48e65f",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-14 08:27:45 UTC",
-  "v47_js_audited": true
+  "updated": "2026-12-15 17:00:32 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
  },
  "https://founding-member.grindr.com/_next/static/chunks/0pqt~8bl3ukh4.js": {
   "last_url": "https://founding-member.grindr.com/_next/static/chunks/0pqt~8bl3ukh4.js",
   "sha256": "5261101892e2476e4346",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-14 08:27:46 UTC",
-  "v47_js_audited": true
+  "updated": "2026-12-15 17:00:33 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
  },
  "https://founding-member.grindr.com/_next/static/chunks/turbopack-0hv5ma5v--csd.js": {
   "last_url": "https://founding-member.grindr.com/_next/static/chunks/turbopack-0hv5ma5v--csd.js",
@@ -98,9 +200,10 @@
    "/api/vip-onboarding"
   ],
   "graphql_ops": [],
-  "updated": "2026-12-14 08:27:35 UTC",
+  "updated": "2026-12-15 17:00:19 UTC",
   "v28_swept": true,
-  "v47_js_audited": true
+  "v47_js_audited": true,
+  "v48_js_audited": true
  },
  "https://founding-member.grindr.com/_next/static/chunks/0d3shmwh5_nmn.js": {
   "last_url": "https://founding-member.grindr.com/_next/static/chunks/0d3shmwh5_nmn.js",
@@ -213,9 +316,10 @@
    "/api/vip-onboarding"
   ],
   "graphql_ops": [],
-  "updated": "2026-12-14 08:27:36 UTC",
+  "updated": "2026-12-15 17:00:21 UTC",
   "v28_swept": true,
-  "v47_js_audited": true
+  "v47_js_audited": true,
+  "v48_js_audited": true
  },
  "https://founding-member-hampton.grindr.com/_next/static/chunks/0d3shmwh5_nmn.js": {
   "last_url": "https://founding-member-hampton.grindr.com/_next/static/chunks/0d3shmwh5_nmn.js",
@@ -240,9 +344,10 @@
    "/api/hampton/requests"
   ],
   "graphql_ops": [],
-  "updated": "2026-12-14 08:27:36 UTC",
+  "updated": "2026-12-15 17:00:24 UTC",
   "v28_swept": true,
-  "v47_js_audited": true
+  "v47_js_audited": true,
+  "v48_js_audited": true
  },
  "https://founding-member-hampton.grindr.com/_next/static/chunks/0s7u.r8.yct2d.js": {
   "last_url": "https://founding-member-hampton.grindr.com/_next/static/chunks/0s7u.r8.yct2d.js",
@@ -475,9 +580,10 @@
    "/api/vip-onboarding"
   ],
   "graphql_ops": [],
-  "updated": "2026-12-15 03:16:12 UTC",
+  "updated": "2026-12-15 17:00:25 UTC",
   "v47_js_audited": true,
-  "v28_swept": true
+  "v28_swept": true,
+  "v48_js_audited": true
  },
  "https://founding-member-hampton.dev2.grindr.io/_next/static/chunks/0d3shmwh5_nmn.js": {
   "last_url": "https://founding-member-hampton.dev2.grindr.io/_next/static/chunks/0d3shmwh5_nmn.js",
@@ -502,9 +608,10 @@
    "/api/hampton/requests"
   ],
   "graphql_ops": [],
-  "updated": "2026-12-15 03:16:14 UTC",
+  "updated": "2026-12-15 17:00:27 UTC",
   "v47_js_audited": true,
-  "v28_swept": true
+  "v28_swept": true,
+  "v48_js_audited": true
  },
  "https://founding-member-hampton.dev2.grindr.io/_next/static/chunks/0s7u.r8.yct2d.js": {
   "last_url": "https://founding-member-hampton.dev2.grindr.io/_next/static/chunks/0s7u.r8.yct2d.js",
@@ -521,5 +628,50 @@
   "graphql_ops": [],
   "updated": "2026-12-15 03:16:15 UTC",
   "v47_js_audited": true
+ },
+ "https://web.grindr.com/assets/index-uKzcqeCP.js": {
+  "last_url": "https://web.grindr.com/assets/index-uKzcqeCP.js",
+  "sha256": "f6ea66341062c45af239",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-15 17:00:33 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://web.grindr.com/assets/indexUS-DjmS21w9.js": {
+  "last_url": "https://web.grindr.com/assets/indexUS-DjmS21w9.js",
+  "sha256": "cc232f200690f026fbb1",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-15 17:00:34 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://web.grindr.com/assets/indexTW-YVFnyTEn.js": {
+  "last_url": "https://web.grindr.com/assets/indexTW-YVFnyTEn.js",
+  "sha256": "8ac3d2e08ef4bd1b8dc0",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-15 17:00:34 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://web.grindr.com/assets/twitter-D51oVwE3.js": {
+  "last_url": "https://web.grindr.com/assets/twitter-D51oVwE3.js",
+  "sha256": "aa93957a2bb15ae9c61b",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-15 17:00:35 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://web.grindr.com/assets/MapWithDot-BOnSglRs.js": {
+  "last_url": "https://web.grindr.com/assets/MapWithDot-BOnSglRs.js",
+  "sha256": "86ae836a2f8cba7edea8",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-15 17:00:35 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
  }
 }
