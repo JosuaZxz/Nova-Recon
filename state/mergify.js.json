@@ -4,7 +4,7 @@
   "sha256": "b9f8fd1fab167cd3aad9",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-16 07:53:21 UTC",
+  "updated": "2026-12-16 09:02:10 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true
  },
@@ -1816,7 +1816,8 @@
   "graphql_ops": [],
   "updated": "2026-12-16 07:53:22 UTC",
   "v47_js_audited": true,
-  "v48_js_audited": true
+  "v48_js_audited": true,
+  "v28_swept": true
  },
  "https://dashboard.mergify.com/assets/rolldown-runtime-C3cMv5OK.js": {
   "last_url": "https://dashboard.mergify.com/assets/rolldown-runtime-C3cMv5OK.js",
@@ -1855,7 +1856,8 @@
   "graphql_ops": [],
   "updated": "2026-12-16 07:53:27 UTC",
   "v47_js_audited": true,
-  "v48_js_audited": true
+  "v48_js_audited": true,
+  "v28_swept": true
  },
  "https://dashboard.mergify.com/assets/attributeCatalog-CWxeOfED.js": {
   "last_url": "https://dashboard.mergify.com/assets/attributeCatalog-CWxeOfED.js",
@@ -1885,7 +1887,8 @@
   "graphql_ops": [],
   "updated": "2026-12-16 07:53:31 UTC",
   "v47_js_audited": true,
-  "v48_js_audited": true
+  "v48_js_audited": true,
+  "v28_swept": true
  },
  "https://dashboard.mergify.com/assets/BatchPeekContent-pI1nCQwF.js": {
   "last_url": "https://dashboard.mergify.com/assets/BatchPeekContent-pI1nCQwF.js",
@@ -1893,6 +1896,26 @@
   "routes": [],
   "graphql_ops": [],
   "updated": "2026-12-16 07:53:32 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://dashboard.mergify.com/assets/index-BEjqcVpA.js": {
+  "last_url": "https://dashboard.mergify.com/assets/index-BEjqcVpA.js",
+  "sha256": "8f2ed1f694d2f52f1299",
+  "routes": [
+   "/admin/dev-bind",
+   "/admin/feature-flags",
+   "/admin/feature-flags{param}",
+   "/api/v1/summary",
+   "/auth/callback",
+   "/auth/error",
+   "/auth/login",
+   "/auth/logout",
+   "/auth/post-setup",
+   "/auth/setup"
+  ],
+  "graphql_ops": [],
+  "updated": "2026-12-16 09:02:11 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true
  }

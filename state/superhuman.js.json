@@ -683,7 +683,7 @@
   "sha256": "8a26f426fc2da0c14807",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-16 08:10:52 UTC",
+  "updated": "2026-12-16 08:41:55 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true
  },
@@ -790,11 +790,23 @@
  },
  "https://account-internal.grammarly.io/assets/index-D2Hyp1I5.js": {
   "last_url": "https://account-internal.grammarly.io/assets/index-D2Hyp1I5.js",
-  "sha256": "fca811e1c4f159874408",
-  "routes": [],
+  "sha256": "589b8de85a4e9ccf927a",
+  "routes": [
+   "/api/v1",
+   "/auth/info",
+   "/auth/v3",
+   "/auth/v3/logout",
+   "/oauth2/exchange",
+   "/oauth2/token",
+   "/v1/mediator/initiate",
+   "/v1/mediator/logout",
+   "/v1/mediator/token"
+  ],
   "graphql_ops": [],
-  "updated": "2026-12-15 04:09:07 UTC",
-  "v47_js_audited": true
+  "updated": "2026-12-16 08:41:11 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v28_swept": true
  },
  "https://cdn.coda.io/assets/external-cms.c3af536631fbf8c1.entry.js": {
   "last_url": "https://cdn.coda.io/assets/external-cms.c3af536631fbf8c1.entry.js",
@@ -846,11 +858,23 @@
  },
  "https://account-internal.grammarly.io/assets/index-DqrxGyD6.js": {
   "last_url": "https://account-internal.grammarly.io/assets/index-DqrxGyD6.js",
-  "sha256": "42dae383237b8464a803",
-  "routes": [],
+  "sha256": "f29aa9f53fb7699acf6b",
+  "routes": [
+   "/api/v1",
+   "/auth/info",
+   "/auth/v3",
+   "/auth/v3/logout",
+   "/oauth2/exchange",
+   "/oauth2/token",
+   "/v1/mediator/initiate",
+   "/v1/mediator/logout",
+   "/v1/mediator/token"
+  ],
   "graphql_ops": [],
-  "updated": "2026-12-15 14:44:37 UTC",
-  "v47_js_audited": true
+  "updated": "2026-12-16 08:41:16 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v28_swept": true
  },
  "https://be.superhuman.com/vendor/phaser.min.js": {
   "last_url": "https://be.superhuman.com/vendor/phaser.min.js",

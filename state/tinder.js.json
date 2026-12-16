@@ -261,31 +261,34 @@
   "sha256": "078ea0e273a89953a5a1",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-15 03:15:32 UTC",
-  "v47_js_audited": true
+  "updated": "2026-12-16 08:45:05 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
  },
  "https://events.tinder.com/_next/static/chunks/5355-HASH.js": {
   "last_url": "https://events.tinder.com/_next/static/chunks/5355-b2ea15424a67ad1c.js",
   "sha256": "5beec9af82991fce7c5e",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-15 03:15:33 UTC",
-  "v47_js_audited": true
+  "updated": "2026-12-16 08:45:08 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
  },
  "https://events.tinder.com/_next/static/chunks/app/%5Blocale%5D/events/page-HASH.js": {
   "last_url": "https://events.tinder.com/_next/static/chunks/app/%5Blocale%5D/events/page-315627b19b50a31c.js",
   "sha256": "fdc018d75b4336881e10",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-15 03:15:33 UTC",
-  "v47_js_audited": true
+  "updated": "2026-12-16 08:45:09 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
  },
  "https://webviews.tinder.com/_next/static/chunks/webpack-HASH.js": {
   "last_url": "https://webviews.tinder.com/_next/static/chunks/webpack-f0a92244a57bdbe5.js",
   "sha256": "34b4e037579ffc745c39",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-16 08:27:29 UTC",
+  "updated": "2026-12-16 08:45:29 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true
  },
@@ -294,7 +297,7 @@
   "sha256": "37241cd3183b7a3ec7a3",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-16 08:27:29 UTC",
+  "updated": "2026-12-16 08:45:29 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true
  },
@@ -303,7 +306,7 @@
   "sha256": "1c9c99119251725750c1",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-16 08:27:29 UTC",
+  "updated": "2026-12-16 08:45:29 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true
  },
@@ -312,33 +315,44 @@
   "sha256": "ff6ed4e10f8dd1ffcc43",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-16 08:27:30 UTC",
+  "updated": "2026-12-16 08:45:29 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true
  },
  "https://sharemydate.gotinder.com/static/js/main.HASH.js": {
   "last_url": "https://sharemydate.gotinder.com/static/js/main.a206bac4.js",
-  "sha256": "ce8c12c2c7c2320c4048",
-  "routes": [],
+  "sha256": "6a20ef098ba09b4495ec",
+  "routes": [
+   "/v1/location",
+   "/v1/location/details/{placeId}",
+   "/v1/location/textsearch",
+   "/v1/meetups",
+   "/v1/meetups/{meetupId}",
+   "/v1/public_meetup/{publicMeetupId}"
+  ],
   "graphql_ops": [],
-  "updated": "2026-12-15 03:15:35 UTC",
-  "v47_js_audited": true
+  "updated": "2026-12-16 08:45:10 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v28_swept": true
  },
  "https://sharemydate.ue1.stg1.tstaging.com/static/js/main.HASH.js": {
   "last_url": "https://sharemydate.ue1.stg1.tstaging.com/static/js/main.a206bac4.js",
   "sha256": "42729316207e3143c6f9",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-15 03:15:37 UTC",
-  "v47_js_audited": true
+  "updated": "2026-12-16 08:45:13 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
  },
  "https://sharemydate.ue1.d1.tstaging.com/static/js/main.HASH.js": {
   "last_url": "https://sharemydate.ue1.d1.tstaging.com/static/js/main.a206bac4.js",
   "sha256": "42729316207e3143c6f9",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-15 03:15:38 UTC",
-  "v47_js_audited": true
+  "updated": "2026-12-16 08:45:15 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
  },
  "https://events.tinder.com/_next/static/chunks/6485.HASH.js": {
   "last_url": "https://events.tinder.com/_next/static/chunks/6485.16e23a211529dd65.js",
@@ -381,7 +395,7 @@
   "sha256": "cfe1665291c4d49df05b",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-16 08:27:30 UTC",
+  "updated": "2026-12-16 08:45:30 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true
  }

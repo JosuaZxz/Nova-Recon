@@ -10,10 +10,10 @@
  },
  "https://dashboard.instacart.com/env.js": {
   "last_url": "https://dashboard.instacart.com/env.js",
-  "sha256": "d7a0e219404fba0ce683",
+  "sha256": "3906cab22e4055b3bc87",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-15 17:09:18 UTC",
+  "updated": "2026-12-16 09:03:11 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true
  },
@@ -60,10 +60,26 @@
  },
  "https://super-c.postcheckout-cf.instacart.com/assets/index-HASH.js": {
   "last_url": "https://super-c.postcheckout-cf.instacart.com/assets/index-d8cc72d0.js",
-  "sha256": "005f831a33b606154246",
-  "routes": [],
+  "sha256": "4439d7db0121e2966f2e",
+  "routes": [
+   "/v2/post_checkout/chat/{param}/messages",
+   "/v2/post_checkout/configurations/{param}",
+   "/v2/post_checkout/orders/{param}",
+   "/v2/post_checkout/orders/{param}/certified_delivery/confirm_order",
+   "/v2/post_checkout/orders/{param}/handling",
+   "/v2/post_checkout/orders/{param}/items",
+   "/v2/post_checkout/orders/{param}/items/{param}/replacement",
+   "/v2/post_checkout/orders/{param}/location",
+   "/v2/post_checkout/orders/{param}/pickup/details",
+   "/v2/post_checkout/orders/{param}/pickup/user_arrived",
+   "/v2/post_checkout/orders/{param}/pickup/vehicle_info",
+   "/v4/{param}.json"
+  ],
   "graphql_ops": [],
-  "updated": "2026-12-06 23:07:37 UTC"
+  "updated": "2026-12-16 09:02:27 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v28_swept": true
  },
  "https://enterprise.instacart.com/env.js": {
   "last_url": "https://enterprise.instacart.com/env.js",
@@ -95,35 +111,53 @@
  },
  "https://wakefern.postcheckout-cf.instacart.com/assets/index-HASH.js": {
   "last_url": "https://wakefern.postcheckout-cf.instacart.com/assets/index-d8cc72d0.js",
-  "sha256": "2fc4106bbeb1c63d16ee",
-  "routes": [],
+  "sha256": "93d159071032466b142c",
+  "routes": [
+   "/v2/post_checkout/chat/{param}/messages",
+   "/v2/post_checkout/configurations/{param}",
+   "/v2/post_checkout/orders/{param}",
+   "/v2/post_checkout/orders/{param}/certified_delivery/confirm_order",
+   "/v2/post_checkout/orders/{param}/handling",
+   "/v2/post_checkout/orders/{param}/items",
+   "/v2/post_checkout/orders/{param}/items/{param}/replacement",
+   "/v2/post_checkout/orders/{param}/location",
+   "/v2/post_checkout/orders/{param}/pickup/details",
+   "/v2/post_checkout/orders/{param}/pickup/user_arrived",
+   "/v2/post_checkout/orders/{param}/pickup/vehicle_info",
+   "/v4/{param}.json"
+  ],
   "graphql_ops": [],
-  "updated": "2026-12-14 08:33:14 UTC",
-  "v47_js_audited": true
+  "updated": "2026-12-16 09:02:33 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v28_swept": true
  },
  "https://holiday-2025.instacart.com/_app/immutable/entry/start.DSy80Iuv.js": {
   "last_url": "https://holiday-2025.instacart.com/_app/immutable/entry/start.DSy80Iuv.js",
   "sha256": "1f0b0b99476efaf78871",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-14 18:34:18 UTC",
-  "v47_js_audited": true
+  "updated": "2026-12-16 09:02:36 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
  },
  "https://holiday-2025.instacart.com/_app/immutable/chunks/C_H3zFSR.js": {
   "last_url": "https://holiday-2025.instacart.com/_app/immutable/chunks/C_H3zFSR.js",
   "sha256": "8de5c120ff2334bdb0ee",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-14 18:34:20 UTC",
-  "v47_js_audited": true
+  "updated": "2026-12-16 09:02:39 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
  },
  "https://holiday-2025.instacart.com/_app/immutable/chunks/BGIDJ8Gu.js": {
   "last_url": "https://holiday-2025.instacart.com/_app/immutable/chunks/BGIDJ8Gu.js",
   "sha256": "01ff604fd1867595938f",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-14 18:34:24 UTC",
-  "v47_js_audited": true
+  "updated": "2026-12-16 09:02:41 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
  },
  "https://holiday-2025.instacart.com/_app/immutable/entry/app.BUOSRI89.js": {
   "last_url": "https://holiday-2025.instacart.com/_app/immutable/entry/app.BUOSRI89.js",
@@ -138,40 +172,45 @@
   "sha256": "437eafa3e6f311834044",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-14 18:34:27 UTC",
-  "v47_js_audited": true
+  "updated": "2026-12-16 09:02:44 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
  },
  "https://holiday-2025.instacart.com/_app/immutable/chunks/Bzw21iEy.js": {
   "last_url": "https://holiday-2025.instacart.com/_app/immutable/chunks/Bzw21iEy.js",
   "sha256": "9f8f6815f7602d0e77b4",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-14 18:34:27 UTC",
-  "v47_js_audited": true
+  "updated": "2026-12-16 09:02:48 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
  },
  "https://holiday-2025.instacart.com/_app/immutable/nodes/0.UwPn71Aw.js": {
   "last_url": "https://holiday-2025.instacart.com/_app/immutable/nodes/0.UwPn71Aw.js",
   "sha256": "05b2a848f828ee20feb2",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-14 18:34:28 UTC",
-  "v47_js_audited": true
+  "updated": "2026-12-16 09:02:49 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
  },
  "https://holiday-2025.instacart.com/_app/immutable/chunks/a9WNgItG.js": {
   "last_url": "https://holiday-2025.instacart.com/_app/immutable/chunks/a9WNgItG.js",
   "sha256": "9ee4030dae3ff48e306e",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-14 18:34:31 UTC",
-  "v47_js_audited": true
+  "updated": "2026-12-16 09:02:50 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
  },
  "https://holiday-2025.instacart.com/_app/immutable/chunks/BFggMDVE.js": {
   "last_url": "https://holiday-2025.instacart.com/_app/immutable/chunks/BFggMDVE.js",
   "sha256": "5deec9c7b88a4d4d937b",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-14 18:34:33 UTC",
-  "v47_js_audited": true
+  "updated": "2026-12-16 09:02:51 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
  },
  "https://holiday-2025.instacart.com/_app/immutable/chunks/BVNMSOdR.js": {
   "last_url": "https://holiday-2025.instacart.com/_app/immutable/chunks/BVNMSOdR.js",
@@ -665,7 +704,7 @@
   "sha256": "d6c183239bf2f43ec2d9",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-15 17:08:49 UTC",
+  "updated": "2026-12-16 09:02:44 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true
  }
