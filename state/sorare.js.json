@@ -4,8 +4,9 @@
   "sha256": "b95b77aa1ca33c5e9ccc",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-14 18:00:24 UTC",
-  "v47_js_audited": true
+  "updated": "2026-12-16 08:02:01 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
  },
  "https://sorare.com/assets/index-BDFY3G3U.js": {
   "last_url": "https://sorare.com/assets/index-BDFY3G3U.js",
@@ -17,19 +18,84 @@
  },
  "https://sorare.com/assets/vendor-B5ZldUb7.js": {
   "last_url": "https://sorare.com/assets/vendor-B5ZldUb7.js",
-  "sha256": "2a2d17d368a42bfb0a24",
+  "sha256": "6bbd4a8e14e687508131",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-14 18:00:28 UTC",
-  "v47_js_audited": true
+  "updated": "2026-12-16 08:02:03 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
  },
  "https://sorare.com/assets/app-LUrKuBDq.js": {
   "last_url": "https://sorare.com/assets/app-LUrKuBDq.js",
-  "sha256": "49efb04e56d7e75b7650",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-14 18:00:29 UTC",
-  "v47_js_audited": true
+  "sha256": "f8e7bd432984641472a3",
+  "routes": [
+   "/admin/leaderboard/:leaderboard/rewards",
+   "/oauth/authorize",
+   "/users/sign_out.json"
+  ],
+  "graphql_ops": [
+   "AcceptOfferMutation",
+   "AddToCartMutation",
+   "AddToWatchlistMutation",
+   "AddToWatchlistQuery",
+   "ApproveMigratorMutation",
+   "AvailablePrimaryOfferForAPlayerQuery",
+   "CollectJonumPersonalInfoMutation",
+   "ConfigQuery",
+   "ConsumeEphemeralTokenMutation",
+   "CreateFiatWalletMutation",
+   "CreateJonumVerificationMutation",
+   "CreateStarkwareEscapeHatchMutation",
+   "CreateSubscriptionMutation",
+   "CurrentUserFiatAccountsQuery",
+   "DeleteSubscriptionMutation",
+   "DeliverableCountriesQuery",
+   "DestroyWatchlistMutation",
+   "ExchangeRateQuery",
+   "GetCurrentUserConsentQuery",
+   "HostedIdentityVerificationRefusedQuery",
+   "InviteCodeStatusQuery",
+   "InviteFriendCardQuery",
+   "LazyFixtureChartQuery",
+   "LockProModeMutation",
+   "MatchdayPicksTabQuery",
+   "MyClubNavItemQuery",
+   "NextRelayBatchNonceQuery",
+   "PingConfigQuery",
+   "PlayerGameScoreDialogQuery",
+   "PrepareAcceptOfferMutation",
+   "PriceHistoryQuery",
+   "PrimaryBuyPaymentFlowQuery",
+   "RefreshCartMutation",
+   "RefreshSignedAmountQuery",
+   "RefreshSportConversionCreditsQuery",
+   "RemoveFromCartMutation",
+   "RemoveFromWatchlistMutation",
+   "ReportTelemetry",
+   "SaveForLaterMutation",
+   "ScoreTimelineCardQuery",
+   "SeriesScoutNavItemQuery",
+   "SetJonumPlaytimeLimitMutation",
+   "SetJonumSpendingLimitMutation",
+   "SetManagerNavItemQuery",
+   "SetTwaDeviceTokenMutation",
+   "SkinCatalogQuery",
+   "SkinOnboardingCompletedQuery",
+   "StarkwareEscapeHatchQuery",
+   "StartFiatWalletIdentityVerificationMutation",
+   "StreaksPromotionQuery",
+   "TokenPotentialDiscount",
+   "UnlockProModeMutation",
+   "UpdateFiatWalletMutation",
+   "UpdateLifecycleMutation",
+   "UpdateUserProfileMutation",
+   "UpdateUserSettingsLocaleMutation",
+   "UpsertWatchlistMutation"
+  ],
+  "updated": "2026-12-16 08:02:08 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v28_swept": true
  },
  "https://wallet.sorare.com/assets/index-DBDwXqdu.js": {
   "last_url": "https://wallet.sorare.com/assets/index-DBDwXqdu.js",
@@ -43,32 +109,36 @@
   "sha256": "3b97653ec3d2d2f02867",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-15 14:25:04 UTC",
-  "v47_js_audited": true
+  "updated": "2026-12-16 08:02:39 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
  },
  "https://sorare.com/assets/vendor-NsX6a7uD.js": {
   "last_url": "https://sorare.com/assets/vendor-NsX6a7uD.js",
-  "sha256": "5bda7b1dbed817d3ffd0",
+  "sha256": "ad1bb17bf8de1dc2d8aa",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-14 18:00:35 UTC",
-  "v47_js_audited": true
+  "updated": "2026-12-16 08:02:20 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
  },
  "https://sorare.com/assets/graphql-5Io3XXPP.js": {
   "last_url": "https://sorare.com/assets/graphql-5Io3XXPP.js",
   "sha256": "3cc76e38b9a731a0715c",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-15 14:25:06 UTC",
-  "v47_js_audited": true
+  "updated": "2026-12-16 08:02:44 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
  },
  "https://sorare.com/assets/iconUsers-r5w7hyYh.js": {
   "last_url": "https://sorare.com/assets/iconUsers-r5w7hyYh.js",
   "sha256": "2188d0d9f424f8fe9834",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-15 14:25:07 UTC",
-  "v47_js_audited": true
+  "updated": "2026-12-16 08:02:44 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
  },
  "https://sorare.com/assets/useUserCardsSearchClient-QFUVkW5l.js": {
   "last_url": "https://sorare.com/assets/useUserCardsSearchClient-QFUVkW5l.js",
@@ -77,24 +147,27 @@
   "graphql_ops": [
    "UserCardsSearchFacetValuesQuery"
   ],
-  "updated": "2026-12-14 18:00:36 UTC",
-  "v47_js_audited": true
+  "updated": "2026-12-16 08:02:23 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
  },
  "https://sorare.com/assets/useIsAuthorizedToPurchase-P671XXkX.js": {
   "last_url": "https://sorare.com/assets/useIsAuthorizedToPurchase-P671XXkX.js",
   "sha256": "7c0def0a14ebda941e7c",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-15 14:25:08 UTC",
-  "v47_js_audited": true
+  "updated": "2026-12-16 08:02:45 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
  },
  "https://sorare.com/assets/vendor--PelG_sK.js": {
   "last_url": "https://sorare.com/assets/vendor--PelG_sK.js",
-  "sha256": "442f4f8af86bf74c2adb",
+  "sha256": "f3fd984e2a6bd0de53aa",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-14 18:00:37 UTC",
-  "v47_js_audited": true
+  "updated": "2026-12-16 08:02:24 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
  },
  "https://sorare.com/assets/useUserCardsSearchClient-KeeBq6hL.js": {
   "last_url": "https://sorare.com/assets/useUserCardsSearchClient-KeeBq6hL.js",
@@ -103,32 +176,36 @@
   "graphql_ops": [
    "UserCardsSearchFacetValuesQuery"
   ],
-  "updated": "2026-12-15 14:25:07 UTC",
-  "v47_js_audited": true
+  "updated": "2026-12-16 08:02:45 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
  },
  "https://sorare.com/assets/Users-Dy0s7amO.js": {
   "last_url": "https://sorare.com/assets/Users-Dy0s7amO.js",
   "sha256": "bcdc59a06167dd87186f",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-14 18:00:38 UTC",
-  "v47_js_audited": true
+  "updated": "2026-12-16 08:02:27 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
  },
  "https://sorare.com/assets/graphql-BWkxx-G8.js": {
   "last_url": "https://sorare.com/assets/graphql-BWkxx-G8.js",
   "sha256": "4dbc6414fb59368b9d17",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-14 18:00:39 UTC",
-  "v47_js_audited": true
+  "updated": "2026-12-16 08:02:27 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
  },
  "https://sorare.com/assets/iconUsers-BSzm_woC.js": {
   "last_url": "https://sorare.com/assets/iconUsers-BSzm_woC.js",
   "sha256": "909a82c681b419fa90ab",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-14 18:00:40 UTC",
-  "v47_js_audited": true
+  "updated": "2026-12-16 08:02:27 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
  },
  "https://sorare.com/assets/useUserCardsSearchClient-BpKHr13y.js": {
   "last_url": "https://sorare.com/assets/useUserCardsSearchClient-BpKHr13y.js",
@@ -137,16 +214,18 @@
   "graphql_ops": [
    "UserCardsSearchFacetValuesQuery"
   ],
-  "updated": "2026-12-14 18:00:40 UTC",
-  "v47_js_audited": true
+  "updated": "2026-12-16 08:02:28 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
  },
  "https://sorare.com/assets/useIsAuthorizedToPurchase-ByybCldF.js": {
   "last_url": "https://sorare.com/assets/useIsAuthorizedToPurchase-ByybCldF.js",
   "sha256": "d0d79b86a8e1206d90f8",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-14 18:00:41 UTC",
-  "v47_js_audited": true
+  "updated": "2026-12-16 08:02:29 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
  },
  "https://sorare.com/assets/useUpdateUserPostalAddress-B-JMzo-U.js": {
   "last_url": "https://sorare.com/assets/useUpdateUserPostalAddress-B-JMzo-U.js",
@@ -155,23 +234,174 @@
   "graphql_ops": [
    "UpdateUserPostalAddressMutation"
   ],
-  "updated": "2026-12-14 18:00:42 UTC",
-  "v47_js_audited": true
+  "updated": "2026-12-16 08:02:29 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
  },
  "https://sorare.com/assets/useReferenceCurrencyForSale-Btg8b29P.js": {
   "last_url": "https://sorare.com/assets/useReferenceCurrencyForSale-Btg8b29P.js",
   "sha256": "208a02506f9afbe6a5c6",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-14 18:00:43 UTC",
-  "v47_js_audited": true
+  "updated": "2026-12-16 08:02:30 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
  },
  "https://sorare.com/assets/vendor-ojnn8i4_.js": {
   "last_url": "https://sorare.com/assets/vendor-ojnn8i4_.js",
-  "sha256": "26d47c491d147b7de563",
+  "sha256": "6279530cb71833e1919b",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-15 14:25:05 UTC",
-  "v47_js_audited": true
+  "updated": "2026-12-16 08:02:40 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://sorare.com/assets/index-HASH.js": {
+  "last_url": "https://sorare.com/assets/index-BDFY3G3U.js",
+  "sha256": "8fead5f6844a670b0869",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-16 08:01:51 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://sorare.com/assets/useRefreshExchangeRateOnOpen-BY1Wz3Ln.js": {
+  "last_url": "https://sorare.com/assets/useRefreshExchangeRateOnOpen-BY1Wz3Ln.js",
+  "sha256": "126af4910766fa7feafc",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-16 08:02:30 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://sorare.com/assets/useSendUserEngagementIncrement-Bbby2DyV.js": {
+  "last_url": "https://sorare.com/assets/useSendUserEngagementIncrement-Bbby2DyV.js",
+  "sha256": "6bbf762d20d6bee36247",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-16 08:02:31 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://sorare.com/assets/useRefreshBenchObjectsFromCart-BkXkmIoh.js": {
+  "last_url": "https://sorare.com/assets/useRefreshBenchObjectsFromCart-BkXkmIoh.js",
+  "sha256": "ce9205b4c35da06e673f",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-16 08:02:32 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://sorare.com/assets/useCurrentUserAcceptedCurrencies-ViiDQ4j6.js": {
+  "last_url": "https://sorare.com/assets/useCurrentUserAcceptedCurrencies-ViiDQ4j6.js",
+  "sha256": "29f0ea0dfc01c80e39f0",
+  "routes": [],
+  "graphql_ops": [
+   "CurrentUserAcceptedCurrenciesQuery"
+  ],
+  "updated": "2026-12-16 08:02:33 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://sorare.com/assets/ui-D9SZoZbx.js": {
+  "last_url": "https://sorare.com/assets/ui-D9SZoZbx.js",
+  "sha256": "d8d507d43a567032dbd4",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-16 08:02:33 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://sorare.com/assets/ui-0CFN_yiH.js": {
+  "last_url": "https://sorare.com/assets/ui-0CFN_yiH.js",
+  "sha256": "2c60b969d48d2afaf554",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-16 08:02:34 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://sorare.com/assets/ui-Cstd9uSf.js": {
+  "last_url": "https://sorare.com/assets/ui-Cstd9uSf.js",
+  "sha256": "d666407de22d934e17da",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-16 08:02:35 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://sorare.com/assets/ui-BTwnTMLh.js": {
+  "last_url": "https://sorare.com/assets/ui-BTwnTMLh.js",
+  "sha256": "8f0f07ee6d98829ad13c",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-16 08:02:35 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://sorare.com/assets/ui-B7TNYcas.js": {
+  "last_url": "https://sorare.com/assets/ui-B7TNYcas.js",
+  "sha256": "d45c42cc1ff76644b053",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-16 08:02:36 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://sorare.com/assets/ui-DosGg9Ve.js": {
+  "last_url": "https://sorare.com/assets/ui-DosGg9Ve.js",
+  "sha256": "81ccbf569d9405b11964",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-16 08:02:37 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://sorare.com/assets/ui-C3cXZMOh.js": {
+  "last_url": "https://sorare.com/assets/ui-C3cXZMOh.js",
+  "sha256": "fbe8ea66d000fa201378",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-16 08:02:38 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://sorare.com/assets/useUpdateUserPostalAddress-WDp0kRhH.js": {
+  "last_url": "https://sorare.com/assets/useUpdateUserPostalAddress-WDp0kRhH.js",
+  "sha256": "19bb469606b8916e1372",
+  "routes": [],
+  "graphql_ops": [
+   "UpdateUserPostalAddressMutation"
+  ],
+  "updated": "2026-12-16 08:02:46 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://sorare.com/assets/useReferenceCurrencyForSale-oikWYFus.js": {
+  "last_url": "https://sorare.com/assets/useReferenceCurrencyForSale-oikWYFus.js",
+  "sha256": "3c1c9a3411cb1c87ad3e",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-16 08:02:48 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://sorare.com/assets/useRefreshExchangeRateOnOpen-zZVMwn3V.js": {
+  "last_url": "https://sorare.com/assets/useRefreshExchangeRateOnOpen-zZVMwn3V.js",
+  "sha256": "b36945c4896f82448a4d",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-16 08:02:49 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://sorare.com/assets/useSendUserEngagementIncrement-SPYs30Br.js": {
+  "last_url": "https://sorare.com/assets/useSendUserEngagementIncrement-SPYs30Br.js",
+  "sha256": "577bcd0412a26aad83cc",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-16 08:02:50 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
  }
 }

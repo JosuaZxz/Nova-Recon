@@ -1,7 +1,7 @@
 {
  "_last_passive_date": "2026-12-07",
  "_seeded": true,
- "_last_wayback_date": "2026-12-15",
+ "_last_wayback_date": "2026-12-16",
  "_last_scope_hash": "cd5397db91097b1a",
  "artifacts-sandboxu.cluster-api-ibmcloud.sigs.k8s.io": {
   "url": "https://artifacts-sandboxu.cluster-api-ibmcloud.sigs.k8s.io/",
@@ -2223,17 +2223,21 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-15 14:59:52 UTC"
+  "last_checked": "2026-12-16 07:52:01 UTC"
  },
  "prow.k8s.io": {
   "url": "https://prow.k8s.io/",
-  "http_status": 503,
-  "title": "",
+  "http_status": 200,
+  "title": "Prow Status",
   "redirect": "",
-  "scripts": [],
+  "scripts": [
+   "https://prow.k8s.io/prowjobs.js?var=allBuilds&omit=annotations,labels,decoration_config,pod_spec",
+   "https://prow.k8s.io/static/extensions/script.js?v=v20261028-c06373a3e",
+   "https://prow.k8s.io/static/prow_bundle.min.js?v=v20261028-c06373a3e"
+  ],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-15 14:59:52 UTC",
+  "last_checked": "2026-12-16 07:52:01 UTC",
   "v42_audited": true,
   "v47_audited": true
  },
@@ -2245,7 +2249,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-15 14:59:52 UTC",
+  "last_checked": "2026-12-16 07:52:01 UTC",
   "v42_audited": true,
   "v47_audited": true
  }

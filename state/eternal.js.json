@@ -1,23 +1,45 @@
 {
  "https://delivery-leads-partner.zomans.com/assets/index-C6HUipR6.js": {
   "last_url": "https://delivery-leads-partner.zomans.com/assets/index-C6HUipR6.js",
-  "sha256": "eb26de6e0ae2c430ad0c",
+  "sha256": "ac7b59a84ae0cc18a31e",
   "routes": [
    "/oauth2/auth",
-   "/users/:id"
+   "/users/:id",
+   "/users/fetch_by_phone",
+   "/users/fetch_profile",
+   "/users/generate_lead_report",
+   "/users/get_tags",
+   "/users/lead_reports",
+   "/users/list",
+   "/users/onboard",
+   "/users/qc_docs/generate/pre_signed_url",
+   "/users/qc_docs/list",
+   "/users/qc_docs/upload_ack",
+   "/users/update"
   ],
   "graphql_ops": [],
-  "updated": "2026-12-15 02:57:03 UTC",
-  "v28_swept": true,
-  "v47_js_audited": true
+  "updated": "2026-12-16 08:09:27 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v28_swept": true
  },
  "https://dashboard.runnr.in/assets/index-DzFTdM_H.js": {
   "last_url": "https://dashboard.runnr.in/assets/index-DzFTdM_H.js",
-  "sha256": "6f1f5f3bdf889578b7e6",
-  "routes": [],
+  "sha256": "39d58bbfdf587dce54dd",
+  "routes": [
+   "/v2/fleet-coach",
+   "/v2/fleet-coach-app-releases",
+   "/v2/fleet-coach-bulk-upload",
+   "/v2/fleet-coach-driver-mapping",
+   "/v2/fleet-coach-store-mapping-bulk-upload",
+   "/v2/fleet-coach-task",
+   "/v2/fleet-coach/:id"
+  ],
   "graphql_ops": [],
-  "updated": "2026-12-14 18:02:47 UTC",
-  "v47_js_audited": true
+  "updated": "2026-12-16 08:10:04 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v28_swept": true
  },
  "https://dev.runnr.in/assets/active_admin-da875be025cc9648a1111480f2e9cfb787154b32c5dddf0073cec3be0ecaab9b.js": {
   "last_url": "https://dev.runnr.in/assets/active_admin-da875be025cc9648a1111480f2e9cfb787154b32c5dddf0073cec3be0ecaab9b.js",
@@ -59,40 +81,45 @@
   "sha256": "8ce8c7919e2e92c20ad1",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-14 18:02:51 UTC",
-  "v47_js_audited": true
+  "updated": "2026-12-16 08:10:09 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
  },
  "https://studio.district.in/_next/static/chunks/1rvslxhrdp3q3.js": {
   "last_url": "https://studio.district.in/_next/static/chunks/1rvslxhrdp3q3.js",
   "sha256": "20312a550d7309077187",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-15 02:55:39 UTC",
-  "v47_js_audited": true
+  "updated": "2026-12-16 08:10:09 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
  },
  "https://studio.district.in/_next/static/chunks/2np_31sqnuguc.js": {
   "last_url": "https://studio.district.in/_next/static/chunks/2np_31sqnuguc.js",
   "sha256": "29746d8972fcb90f7b18",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-15 02:55:39 UTC",
-  "v47_js_audited": true
+  "updated": "2026-12-16 08:10:09 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
  },
  "https://studio.district.in/_next/static/chunks/0l2cx5oql2llh.js": {
   "last_url": "https://studio.district.in/_next/static/chunks/0l2cx5oql2llh.js",
   "sha256": "f0b797c6f438bba3190f",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-15 02:55:39 UTC",
-  "v47_js_audited": true
+  "updated": "2026-12-16 08:10:10 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
  },
  "https://studio.district.in/_next/static/chunks/turbopack-0akytp1e79d4n.js": {
   "last_url": "https://studio.district.in/_next/static/chunks/turbopack-0akytp1e79d4n.js",
   "sha256": "2ad09afb0e2fadcb6585",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-15 02:55:37 UTC",
-  "v47_js_audited": true
+  "updated": "2026-12-16 08:10:10 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
  },
  "https://studio.district.in/_next/static/chunks/33asw-6sxr19m.js": {
   "last_url": "https://studio.district.in/_next/static/chunks/33asw-6sxr19m.js",
@@ -123,7 +150,7 @@
   "sha256": "8181ef8909b65b8d602e",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-15 16:45:06 UTC",
+  "updated": "2026-12-16 08:10:10 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true
  },
@@ -180,7 +207,7 @@
   "sha256": "c7b843bc2bba461110e5",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-15 16:45:06 UTC",
+  "updated": "2026-12-16 08:10:10 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true
  },
@@ -198,7 +225,7 @@
   "sha256": "c006f86c197edfe86e7b",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-15 16:45:06 UTC",
+  "updated": "2026-12-16 08:10:10 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true
  },
@@ -207,7 +234,7 @@
   "sha256": "2ef2c2b3ce14990ba82b",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-15 16:45:07 UTC",
+  "updated": "2026-12-16 08:10:10 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true
  },
@@ -216,7 +243,7 @@
   "sha256": "20292294f3b221e0ecc1",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-15 16:45:06 UTC",
+  "updated": "2026-12-16 08:10:10 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true
  },
@@ -225,7 +252,7 @@
   "sha256": "372b382961a0782678ce",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-15 16:45:07 UTC",
+  "updated": "2026-12-16 08:10:11 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true
  },
@@ -234,7 +261,7 @@
   "sha256": "7b219e0ceb12b713287f",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-15 16:45:07 UTC",
+  "updated": "2026-12-16 08:10:10 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true
  },
@@ -267,8 +294,9 @@
   "sha256": "d0162f170b4b752b25b0",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-15 04:06:15 UTC",
-  "v47_js_audited": true
+  "updated": "2026-12-16 08:10:11 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
  },
  "https://gym.zomans.com/assets/firebase-To3eHRXP.js": {
   "last_url": "https://gym.zomans.com/assets/firebase-To3eHRXP.js",
@@ -287,9 +315,10 @@
    "/v2/passwordPolicy"
   ],
   "graphql_ops": [],
-  "updated": "2026-12-14 18:02:16 UTC",
+  "updated": "2026-12-16 08:09:26 UTC",
   "v28_swept": true,
-  "v47_js_audited": true
+  "v47_js_audited": true,
+  "v48_js_audited": true
  },
  "https://gym.zomans.com/assets/goober-D2HZIzZw.js": {
   "last_url": "https://gym.zomans.com/assets/goober-D2HZIzZw.js",
@@ -516,14 +545,17 @@
  },
  "https://forms.eternal.com/assets/main-uE5lFqOf.js": {
   "last_url": "https://forms.eternal.com/assets/main-uE5lFqOf.js",
-  "sha256": "60af5277f07ce97039d2",
+  "sha256": "3c75f1105a2ae30764e6",
   "routes": [
+   "/api/v2/{param}",
+   "/auth/validate",
    "/oauth2/auth"
   ],
   "graphql_ops": [],
-  "updated": "2026-12-14 18:02:23 UTC",
-  "v28_swept": true,
-  "v47_js_audited": true
+  "updated": "2026-12-16 08:09:33 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v28_swept": true
  },
  "https://forms.eternal.com/assets/preload-helper-ckwbz45p.js": {
   "last_url": "https://forms.eternal.com/assets/preload-helper-ckwbz45p.js",
@@ -579,21 +611,27 @@
   "sha256": "2d514d21da282512f772",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-07 12:43:05 UTC"
+  "updated": "2026-12-16 08:10:15 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
  },
  "https://forms.eternal.com/assets/jumbo-BHvohEwp.js": {
   "last_url": "https://forms.eternal.com/assets/jumbo-BHvohEwp.js",
   "sha256": "c4ccd8f2616d0af15840",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-07 12:43:05 UTC"
+  "updated": "2026-12-16 08:10:12 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
  },
  "https://forms.eternal.com/assets/index-Bm3p2kXX.js": {
   "last_url": "https://forms.eternal.com/assets/index-Bm3p2kXX.js",
   "sha256": "15ceb182358a9253b4d5",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-07 12:43:06 UTC"
+  "updated": "2026-12-16 08:10:12 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
  },
  "https://theatres.ticketnew.com/inline.HASH.bundle.js": {
   "last_url": "https://theatres.ticketnew.com/inline.29b3b1a67f5de9d22c0a.bundle.js",
@@ -623,9 +661,10 @@
    "/api/csrf-token"
   ],
   "graphql_ops": [],
-  "updated": "2026-12-14 18:02:38 UTC",
+  "updated": "2026-12-16 08:09:53 UTC",
   "v28_swept": true,
-  "v47_js_audited": true
+  "v47_js_audited": true,
+  "v48_js_audited": true
  },
  "https://www.zomato.com/zpaykit/js/v3/hook.js": {
   "last_url": "https://www.zomato.com/zpaykit/js/v3/hook.js",
@@ -668,13 +707,15 @@
  },
  "https://assets.hyperpure.com/static/js/main.HASH.js": {
   "last_url": "https://assets.hyperpure.com/static/js/main.31497f32.js",
-  "sha256": "da5264da9276c509b636",
+  "sha256": "74e8b5bffe941ed54b1e",
   "routes": [
+   "/api/pos/link_outlet",
    "/auth/sign-in"
   ],
   "graphql_ops": [],
-  "updated": "2026-12-14 18:02:26 UTC",
+  "updated": "2026-12-16 08:09:36 UTC",
   "v47_js_audited": true,
+  "v48_js_audited": true,
   "v28_swept": true
  },
  "https://seller.hyperpure.com/static/js/main.HASH.js": {
@@ -1198,25 +1239,27 @@
  },
  "https://fleet-partner.zomans.com/assets/index-BtGApiYr.js": {
   "last_url": "https://fleet-partner.zomans.com/assets/index-BtGApiYr.js",
-  "sha256": "b4f9acc870eed386b620",
+  "sha256": "c07c30999df26676829a",
   "routes": [
    "/oauth2/auth"
   ],
   "graphql_ops": [],
-  "updated": "2026-12-14 18:02:31 UTC",
+  "updated": "2026-12-16 08:09:43 UTC",
   "v47_js_audited": true,
+  "v48_js_audited": true,
   "v28_swept": true
  },
  "https://fleet-partner.zomans.com/assets/index-LSoN-Bry.js": {
   "last_url": "https://fleet-partner.zomans.com/assets/index-LSoN-Bry.js",
-  "sha256": "4dc29016737d3f366935",
+  "sha256": "01e184fe681dbf3946d3",
   "routes": [
    "/oauth2/auth"
   ],
   "graphql_ops": [],
-  "updated": "2026-12-14 18:02:33 UTC",
-  "v28_swept": true,
-  "v47_js_audited": true
+  "updated": "2026-12-16 08:09:48 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v28_swept": true
  },
  "https://dashboard.runnr.in/assets/index-DyxoS4RB.js": {
   "last_url": "https://dashboard.runnr.in/assets/index-DyxoS4RB.js",
@@ -1227,14 +1270,15 @@
  },
  "https://fleet-partner.zomans.com/assets/index-Bic2bUEd.js": {
   "last_url": "https://fleet-partner.zomans.com/assets/index-Bic2bUEd.js",
-  "sha256": "63d671d8f580a647ec2a",
+  "sha256": "79190b578db953989f1e",
   "routes": [
    "/oauth2/auth"
   ],
   "graphql_ops": [],
-  "updated": "2026-12-14 18:02:35 UTC",
-  "v28_swept": true,
-  "v47_js_audited": true
+  "updated": "2026-12-16 08:09:51 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v28_swept": true
  },
  "https://dashboard.runnr.in/assets/index-C9Yq0nU-.js": {
   "last_url": "https://dashboard.runnr.in/assets/index-C9Yq0nU-.js",
@@ -1243,5 +1287,43 @@
   "graphql_ops": [],
   "updated": "2026-12-15 02:57:06 UTC",
   "v47_js_audited": true
+ },
+ "https://forms.eternal.com/assets/index-B7pR0EB3.js": {
+  "last_url": "https://forms.eternal.com/assets/index-B7pR0EB3.js",
+  "sha256": "16da3cf96ac981f16a79",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-16 08:10:13 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://forms.eternal.com/assets/index-CpoNmsrk.js": {
+  "last_url": "https://forms.eternal.com/assets/index-CpoNmsrk.js",
+  "sha256": "02aca1bd65a94f886d8a",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-16 08:10:14 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://forms.eternal.com/assets/profiler-CuRHP811.js": {
+  "last_url": "https://forms.eternal.com/assets/profiler-CuRHP811.js",
+  "sha256": "04c798a0851a73f26702",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-16 08:10:15 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://fleet-partner.zomans.com/assets/index-CKg9lmFh.js": {
+  "last_url": "https://fleet-partner.zomans.com/assets/index-CKg9lmFh.js",
+  "sha256": "a36e2d1dc677256cf11a",
+  "routes": [
+   "/oauth2/auth"
+  ],
+  "graphql_ops": [],
+  "updated": "2026-12-16 08:11:57 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
  }
 }

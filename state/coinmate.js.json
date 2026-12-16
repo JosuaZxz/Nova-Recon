@@ -106,8 +106,8 @@
   "v47_js_audited": true
  },
  "https://coinmate.io/chunk-HASH.js": {
-  "last_url": "https://coinmate.io/chunk-S7YU5ML6.js",
-  "sha256": "479c169f4054a1c3e7b2",
+  "last_url": "https://coinmate.io/chunk-FTGXAW4D.js",
+  "sha256": "f2161812ed8864cd3c84",
   "routes": [
    "/api/v1/frontend/user/accounts/{accountId}/balances",
    "/frontend/countries",
@@ -180,7 +180,14 @@
    "/frontend/user/transfers/history/{transferId}/redirect",
    "/frontend/user/transfers/{transferId}",
    "/frontend/user/trezor-session",
+   "/frontend/users/activate",
+   "/frontend/users/change-email",
    "/frontend/users/currency-pairs/selected",
+   "/frontend/users/disable-login",
+   "/frontend/users/newsletter",
+   "/frontend/users/set-sendy-to-blocked",
+   "/frontend/users/sign-up",
+   "/frontend/users/unsubscribe-newsletter",
    "/frontend/validate/crypto-address/{param}/{param}",
    "/frontend/websocket/channel/currency-pair-stats",
    "/frontend/websocket/channel/order-book/{currPair}",
@@ -194,7 +201,7 @@
    "/frontend/websocket/user/channel/my-trades/{currPair}"
   ],
   "graphql_ops": [],
-  "updated": "2026-12-15 16:41:55 UTC",
+  "updated": "2026-12-16 07:48:09 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v28_swept": true
@@ -209,7 +216,7 @@
    "/frontend/user/partner-link/{param}/confirm"
   ],
   "graphql_ops": [],
-  "updated": "2026-12-15 16:41:34 UTC",
+  "updated": "2026-12-16 07:48:04 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v28_swept": true

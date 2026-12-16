@@ -4,7 +4,7 @@
   "sha256": "b9f8fd1fab167cd3aad9",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-15 17:13:16 UTC",
+  "updated": "2026-12-16 07:53:21 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true
  },
@@ -1715,7 +1715,8 @@
   "graphql_ops": [],
   "updated": "2026-12-15 17:13:18 UTC",
   "v47_js_audited": true,
-  "v48_js_audited": true
+  "v48_js_audited": true,
+  "v28_swept": true
  },
  "https://dashboard.mergify.com/assets/rolldown-runtime-N5d8-8jK.js": {
   "last_url": "https://dashboard.mergify.com/assets/rolldown-runtime-N5d8-8jK.js",
@@ -1754,7 +1755,8 @@
   "graphql_ops": [],
   "updated": "2026-12-15 17:13:23 UTC",
   "v47_js_audited": true,
-  "v48_js_audited": true
+  "v48_js_audited": true,
+  "v28_swept": true
  },
  "https://dashboard.mergify.com/assets/attributeCatalog-CB4yNkvp.js": {
   "last_url": "https://dashboard.mergify.com/assets/attributeCatalog-CB4yNkvp.js",
@@ -1784,7 +1786,8 @@
   "graphql_ops": [],
   "updated": "2026-12-15 17:13:27 UTC",
   "v47_js_audited": true,
-  "v48_js_audited": true
+  "v48_js_audited": true,
+  "v28_swept": true
  },
  "https://dashboard.mergify.com/assets/BatchPeekContent-CQdoNrHn.js": {
   "last_url": "https://dashboard.mergify.com/assets/BatchPeekContent-CQdoNrHn.js",
@@ -1792,6 +1795,104 @@
   "routes": [],
   "graphql_ops": [],
   "updated": "2026-12-15 17:13:27 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://dashboard.mergify.com/assets/index-_c5e9-cB.js": {
+  "last_url": "https://dashboard.mergify.com/assets/index-_c5e9-cB.js",
+  "sha256": "5b115d14c550a43b9479",
+  "routes": [
+   "/admin/dev-bind",
+   "/admin/feature-flags",
+   "/admin/feature-flags{param}",
+   "/api/v1/summary",
+   "/auth/callback",
+   "/auth/error",
+   "/auth/login",
+   "/auth/logout",
+   "/auth/post-setup",
+   "/auth/setup"
+  ],
+  "graphql_ops": [],
+  "updated": "2026-12-16 07:53:22 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://dashboard.mergify.com/assets/rolldown-runtime-C3cMv5OK.js": {
+  "last_url": "https://dashboard.mergify.com/assets/rolldown-runtime-C3cMv5OK.js",
+  "sha256": "8d2a0b6be23842187bbc",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-16 07:53:24 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://dashboard.mergify.com/assets/mergify-config-schema-ClK1liLW.js": {
+  "last_url": "https://dashboard.mergify.com/assets/mergify-config-schema-ClK1liLW.js",
+  "sha256": "cae6265b27c084996953",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-16 07:53:25 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://dashboard.mergify.com/assets/emojilib-BXBlWVGH.js": {
+  "last_url": "https://dashboard.mergify.com/assets/emojilib-BXBlWVGH.js",
+  "sha256": "dc45d0e7b461d16b96c9",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-16 07:53:26 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://dashboard.mergify.com/assets/GitHubLabelBadge-RIVlnGwq.js": {
+  "last_url": "https://dashboard.mergify.com/assets/GitHubLabelBadge-RIVlnGwq.js",
+  "sha256": "4857fa393f719b0dd1c0",
+  "routes": [
+   "/auth/error",
+   "/auth/login"
+  ],
+  "graphql_ops": [],
+  "updated": "2026-12-16 07:53:27 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://dashboard.mergify.com/assets/attributeCatalog-CWxeOfED.js": {
+  "last_url": "https://dashboard.mergify.com/assets/attributeCatalog-CWxeOfED.js",
+  "sha256": "30ac4857bd9baace4a17",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-16 07:53:28 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://dashboard.mergify.com/assets/d3-usImve5Z.js": {
+  "last_url": "https://dashboard.mergify.com/assets/d3-usImve5Z.js",
+  "sha256": "a090a6d338aee4eeb6ea",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-16 07:53:29 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://dashboard.mergify.com/assets/RateLimit-C4XFkfdr.js": {
+  "last_url": "https://dashboard.mergify.com/assets/RateLimit-C4XFkfdr.js",
+  "sha256": "c1d994cdd25813818249",
+  "routes": [
+   "/auth/login",
+   "/auth/logout"
+  ],
+  "graphql_ops": [],
+  "updated": "2026-12-16 07:53:31 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://dashboard.mergify.com/assets/BatchPeekContent-pI1nCQwF.js": {
+  "last_url": "https://dashboard.mergify.com/assets/BatchPeekContent-pI1nCQwF.js",
+  "sha256": "9e5c601636135a1a7846",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-16 07:53:32 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true
  }
