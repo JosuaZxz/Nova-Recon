@@ -2171,258 +2171,6 @@
   "v42_audited": true,
   "v47_audited": true
  },
- "ap-southeast-1.console.aws.amazon.com": {
-  "url": "https://ap-southeast-1.console.aws.amazon.com/console/home",
-  "http_status": 200,
-  "title": "",
-  "redirect": "https://ap-southeast-1.console.aws.amazon.com/console/home",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-16 08:35:13 UTC"
- },
- "api.ap-southeast-1.quicksight.aws.amazon.com": {
-  "url": "https://api.ap-southeast-1.quicksight.aws.amazon.com:443/sn/start",
-  "http_status": 200,
-  "title": "",
-  "redirect": "https://api.ap-southeast-1.quicksight.aws.amazon.com:443/sn/start",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-16 08:35:13 UTC"
- },
- "eu-api-avs-idrs.amazon.ae": {
-  "url": "https://eu-api-avs-idrs.amazon.ae/",
-  "http_status": 200,
-  "title": "",
-  "redirect": "",
-  "scripts": [],
-  "catchall": true,
-  "interesting": true,
-  "last_checked": "2026-12-16 08:35:13 UTC"
- },
- "billing-devices.amazon.com": {
-  "url": "https://billing-devices.amazon.com/",
-  "http_status": 200,
-  "title": "",
-  "redirect": "",
-  "scripts": [
-   "https://billing-devices.amazon.com/vendor.bundle.js"
-  ],
-  "catchall": true,
-  "interesting": true,
-  "last_checked": "2026-12-16 08:35:13 UTC"
- },
- "paymentsverificationgamma.aws.amazon.com": {
-  "url": "https://paymentsverificationgamma.aws.amazon.com/",
-  "http_status": 200,
-  "title": "AWS Payments Verification",
-  "redirect": "",
-  "scripts": [
-   "https://paymentsverificationgamma.aws.amazon.com/index.js"
-  ],
-  "catchall": true,
-  "interesting": true,
-  "last_checked": "2026-12-16 08:35:13 UTC"
- },
- "af-south-1.console.aws.amazon.com": {
-  "url": "https://af-south-1.console.aws.amazon.com/console/home",
-  "http_status": 200,
-  "title": "",
-  "redirect": "https://af-south-1.console.aws.amazon.com/console/home",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-16 08:35:13 UTC"
- },
- "api-onebox.ap-southeast-1.quicksight.aws.amazon.com": {
-  "url": "https://api-onebox.ap-southeast-1.quicksight.aws.amazon.com:443/sn/start",
-  "http_status": 200,
-  "title": "",
-  "redirect": "https://api-onebox.ap-southeast-1.quicksight.aws.amazon.com:443/sn/start",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-16 08:35:13 UTC",
-  "v42_audited": true,
-  "v47_audited": true
- },
- "taxcentral-preprod.amazon.com": {
-  "url": "https://taxcentral-preprod.amazon.com/",
-  "http_status": 200,
-  "title": "",
-  "redirect": "",
-  "scripts": [],
-  "catchall": true,
-  "interesting": true,
-  "last_checked": "2026-12-16 08:35:13 UTC"
- },
- "pay.amazon.co.uk": {
-  "url": "https://pay.amazon.co.uk/",
-  "http_status": 200,
-  "title": "Online payment service from Amazon | Amazon Pay",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-16 08:35:13 UTC"
- },
- "ap-southeast-6.console-api.aws.amazon.com": {
-  "url": "https://ap-southeast-6.console-api.aws.amazon.com/console/home",
-  "http_status": 200,
-  "title": "",
-  "redirect": "https://ap-southeast-6.console-api.aws.amazon.com/console/home",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-16 08:35:13 UTC"
- },
- "api-amazondevices.amazon.it": {
-  "url": "https://api-amazondevices.amazon.it/",
-  "http_status": 200,
-  "title": "",
-  "redirect": "",
-  "scripts": [],
-  "catchall": true,
-  "interesting": true,
-  "last_checked": "2026-12-16 08:35:13 UTC"
- },
- "ddee-preprod-uk.amazon.co.uk": {
-  "url": "https://ddee-preprod-uk.amazon.co.uk/",
-  "http_status": 200,
-  "title": "",
-  "redirect": "",
-  "scripts": [],
-  "catchall": true,
-  "interesting": true,
-  "last_checked": "2026-12-16 08:35:13 UTC"
- },
- "alexa-fe-pre-release-1.amazon.com": {
-  "url": "https://alexa-fe-pre-release-1.amazon.com/",
-  "http_status": 200,
-  "title": "",
-  "redirect": "",
-  "scripts": [],
-  "catchall": true,
-  "interesting": true,
-  "last_checked": "2026-12-16 08:35:13 UTC"
- },
- "fe-api-avs-idrs.amazon.com.mx": {
-  "url": "https://fe-api-avs-idrs.amazon.com.mx/",
-  "http_status": 200,
-  "title": "",
-  "redirect": "",
-  "scripts": [],
-  "catchall": true,
-  "interesting": true,
-  "last_checked": "2026-12-16 08:35:13 UTC"
- },
- "na-api-avs-idrs.amazon.it": {
-  "url": "https://na-api-avs-idrs.amazon.it/",
-  "http_status": 200,
-  "title": "",
-  "redirect": "",
-  "scripts": [],
-  "catchall": true,
-  "interesting": true,
-  "last_checked": "2026-12-16 08:35:13 UTC"
- },
- "alexa-skills-beta-eu.amazon.de": {
-  "url": "https://alexa-skills-beta-eu.amazon.de/",
-  "http_status": 200,
-  "title": "Alexa Skill Buttons",
-  "redirect": "",
-  "scripts": [
-   "https://alexa-skills-beta-eu.amazon.de/main.75a86167249d888c5f49.min.js"
-  ],
-  "catchall": true,
-  "interesting": true,
-  "last_checked": "2026-12-16 08:35:13 UTC"
- },
- "aftx-tools-prepcertification.amazon.com": {
-  "url": "https://aftx-tools-prepcertification.amazon.com/",
-  "http_status": 200,
-  "title": "",
-  "redirect": "",
-  "scripts": [],
-  "catchall": true,
-  "interesting": true,
-  "last_checked": "2026-12-16 08:35:13 UTC"
- },
- "ap-southeast-4.api.console.aws.amazon.com": {
-  "url": "https://ap-southeast-4.api.console.aws.amazon.com/console/home",
-  "http_status": 200,
-  "title": "",
-  "redirect": "https://ap-southeast-4.api.console.aws.amazon.com/console/home",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-16 08:35:13 UTC"
- },
- "ap-southeast-3.console.aws.amazon.com": {
-  "url": "https://ap-southeast-3.console.aws.amazon.com/console/home",
-  "http_status": 200,
-  "title": "",
-  "redirect": "https://ap-southeast-3.console.aws.amazon.com/console/home",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-16 08:35:13 UTC"
- },
- "ap-east-2.console-api.aws.amazon.com": {
-  "url": "https://ap-east-2.console-api.aws.amazon.com/console/home",
-  "http_status": 200,
-  "title": "",
-  "redirect": "https://ap-east-2.console-api.aws.amazon.com/console/home",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-16 08:35:13 UTC",
-  "v42_audited": true,
-  "v47_audited": true
- },
- "api-amazondevices.amazon.cn": {
-  "url": "https://api-amazondevices.amazon.cn/",
-  "http_status": 200,
-  "title": "",
-  "redirect": "",
-  "scripts": [],
-  "catchall": true,
-  "interesting": true,
-  "last_checked": "2026-12-16 08:35:13 UTC"
- },
- "ap-southeast-7.console-api.aws.amazon.com": {
-  "url": "https://ap-southeast-7.console-api.aws.amazon.com/console/home",
-  "http_status": 200,
-  "title": "",
-  "redirect": "https://ap-southeast-7.console-api.aws.amazon.com/console/home",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-16 08:35:13 UTC"
- },
- "ap-south-1.api.console.aws.amazon.com": {
-  "url": "https://ap-south-1.api.console.aws.amazon.com/console/home",
-  "http_status": 200,
-  "title": "",
-  "redirect": "https://ap-south-1.api.console.aws.amazon.com/console/home",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-16 08:35:13 UTC",
-  "v42_audited": true,
-  "v47_audited": true
- },
- "fe-api-avs-idrs.amazon.com.au": {
-  "url": "https://fe-api-avs-idrs.amazon.com.au/",
-  "http_status": 200,
-  "title": "",
-  "redirect": "",
-  "scripts": [],
-  "catchall": true,
-  "interesting": true,
-  "last_checked": "2026-12-16 08:35:13 UTC"
- },
  "preprod.alexa.amazon.com.au": {
   "url": "https://preprod.alexa.amazon.com.au/",
   "http_status": 200,
@@ -2434,184 +2182,6 @@
   "last_checked": "2026-12-15 14:38:20 UTC",
   "v42_audited": true,
   "v47_audited": true
- },
- "ringauth.amazon.com": {
-  "url": "https://ringauth.amazon.com/",
-  "http_status": 200,
-  "title": "",
-  "redirect": "",
-  "scripts": [],
-  "catchall": true,
-  "interesting": true,
-  "last_checked": "2026-12-16 08:35:13 UTC"
- },
- "api-amazondevices.amazon.com.mx": {
-  "url": "https://api-amazondevices.amazon.com.mx/",
-  "http_status": 200,
-  "title": "",
-  "redirect": "",
-  "scripts": [],
-  "catchall": true,
-  "interesting": true,
-  "last_checked": "2026-12-16 08:35:13 UTC"
- },
- "eu-central-2.console-api.aws.amazon.com": {
-  "url": "https://eu-central-2.console-api.aws.amazon.com/console/home",
-  "http_status": 200,
-  "title": "",
-  "redirect": "https://eu-central-2.console-api.aws.amazon.com/console/home",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-16 08:35:13 UTC",
-  "v42_audited": true,
-  "v47_audited": true
- },
- "ssofaast-fusepp.amazon.co.uk": {
-  "url": "https://ssofaast-fusepp.amazon.co.uk/",
-  "http_status": 200,
-  "title": "",
-  "redirect": "",
-  "scripts": [],
-  "catchall": true,
-  "interesting": true,
-  "last_checked": "2026-12-16 08:35:13 UTC"
- },
- "ap-southeast-3.api.console.aws.amazon.com": {
-  "url": "https://ap-southeast-3.api.console.aws.amazon.com/console/home",
-  "http_status": 200,
-  "title": "",
-  "redirect": "https://ap-southeast-3.api.console.aws.amazon.com/console/home",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-16 08:35:13 UTC"
- },
- "me-central-1.console.aws.amazon.com": {
-  "url": "https://me-central-1.console.aws.amazon.com/console/home",
-  "http_status": 200,
-  "title": "",
-  "redirect": "https://me-central-1.console.aws.amazon.com/console/home",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-16 08:35:13 UTC"
- },
- "eu-api-avs-idrs.amazon.com.mx": {
-  "url": "https://eu-api-avs-idrs.amazon.com.mx/",
-  "http_status": 200,
-  "title": "",
-  "redirect": "",
-  "scripts": [],
-  "catchall": true,
-  "interesting": true,
-  "last_checked": "2026-12-16 08:35:13 UTC"
- },
- "origin-ipv6.api.amazon.com": {
-  "url": "https://origin-ipv6.api.amazon.com/",
-  "http_status": 200,
-  "title": "",
-  "redirect": "",
-  "scripts": [],
-  "catchall": true,
-  "interesting": true,
-  "last_checked": "2026-12-16 08:35:13 UTC"
- },
- "na-api-avs-idrs.amazon.ae": {
-  "url": "https://na-api-avs-idrs.amazon.ae/",
-  "http_status": 200,
-  "title": "",
-  "redirect": "",
-  "scripts": [],
-  "catchall": true,
-  "interesting": true,
-  "last_checked": "2026-12-16 08:35:13 UTC"
- },
- "beta-us-west-2.musicmaker.kids-play.amazon.co.jp": {
-  "url": "https://beta-us-west-2.musicmaker.kids-play.amazon.co.jp/",
-  "http_status": 200,
-  "title": "Amazon Kids Music Maker",
-  "redirect": "",
-  "scripts": [
-   "https://beta-us-west-2.musicmaker.kids-play.amazon.co.jp/main.js"
-  ],
-  "catchall": true,
-  "interesting": true,
-  "last_checked": "2026-12-16 08:35:13 UTC"
- },
- "staging2.artists.amazon.com": {
-  "url": "https://staging2.artists.amazon.com/",
-  "http_status": 200,
-  "title": "Amazon Music for Artists",
-  "redirect": "",
-  "scripts": [
-   "https://staging2.artists.amazon.com/static/js/main.9f5c4e98.js"
-  ],
-  "catchall": true,
-  "interesting": true,
-  "last_checked": "2026-12-16 08:35:13 UTC"
- },
- "beta-eu-west-1.musicmaker.kids-play.amazon.co.uk": {
-  "url": "https://beta-eu-west-1.musicmaker.kids-play.amazon.co.uk/",
-  "http_status": 200,
-  "title": "Amazon Kids Music Maker",
-  "redirect": "",
-  "scripts": [
-   "https://beta-eu-west-1.musicmaker.kids-play.amazon.co.uk/main.js"
-  ],
-  "catchall": true,
-  "interesting": true,
-  "last_checked": "2026-12-16 08:35:13 UTC"
- },
- "api-amazondevices.amazon.co.jp": {
-  "url": "https://api-amazondevices.amazon.co.jp/",
-  "http_status": 200,
-  "title": "",
-  "redirect": "",
-  "scripts": [],
-  "catchall": true,
-  "interesting": true,
-  "last_checked": "2026-12-16 08:35:13 UTC"
- },
- "api-amazondevices.amazon.de": {
-  "url": "https://api-amazondevices.amazon.de/",
-  "http_status": 200,
-  "title": "",
-  "redirect": "",
-  "scripts": [],
-  "catchall": true,
-  "interesting": true,
-  "last_checked": "2026-12-16 08:35:13 UTC"
- },
- "alexa-expressions-service-na.amazon.com": {
-  "url": "https://alexa-expressions-service-na.amazon.com/",
-  "http_status": 200,
-  "title": "",
-  "redirect": "",
-  "scripts": [],
-  "catchall": true,
-  "interesting": true,
-  "last_checked": "2026-12-16 08:35:13 UTC"
- },
- "sa-west-1.api.console.aws.amazon.com": {
-  "url": "https://sa-west-1.api.console.aws.amazon.com/console/home",
-  "http_status": 200,
-  "title": "",
-  "redirect": "https://sa-west-1.api.console.aws.amazon.com/console/home",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-16 08:35:13 UTC"
- },
- "eu-api-avs-idrs.amazon.ca": {
-  "url": "https://eu-api-avs-idrs.amazon.ca/",
-  "http_status": 200,
-  "title": "",
-  "redirect": "",
-  "scripts": [],
-  "catchall": true,
-  "interesting": true,
-  "last_checked": "2026-12-16 08:35:13 UTC"
  },
  "eu-north-1.api.console.aws.amazon.com": {
   "url": "https://eu-north-1.api.console.aws.amazon.com/console/home",
@@ -2625,51 +2195,6 @@
   "v42_audited": true,
   "v47_audited": true
  },
- "kuato.amazon.co.jp": {
-  "url": "https://kuato.amazon.co.jp/",
-  "http_status": 200,
-  "title": "",
-  "redirect": "",
-  "scripts": [],
-  "catchall": true,
-  "interesting": true,
-  "last_checked": "2026-12-16 08:35:13 UTC"
- },
- "atozworkforce.idprism-auth.amazon.com": {
-  "url": "https://atozworkforce.idprism-auth.amazon.com/",
-  "http_status": 200,
-  "title": "Amazon IdPrism",
-  "redirect": "",
-  "scripts": [
-   "https://atozworkforce.idprism-auth.amazon.com/assets/index.CjPv5BmM.js",
-   "https://atozworkforce.idprism-auth.amazon.com/assets/vendor-i18n.DjrQi64f.js",
-   "https://atozworkforce.idprism-auth.amazon.com/assets/vendor-react.BdwwwUQM.js",
-   "https://atozworkforce.idprism-auth.amazon.com/assets/vendor-shared.DCkbJHCi.js"
-  ],
-  "catchall": true,
-  "interesting": true,
-  "last_checked": "2026-12-16 08:35:13 UTC"
- },
- "ap-south-2.api.console.aws.amazon.com": {
-  "url": "https://ap-south-2.api.console.aws.amazon.com/console/home",
-  "http_status": 200,
-  "title": "",
-  "redirect": "https://ap-south-2.api.console.aws.amazon.com/console/home",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-16 08:35:13 UTC"
- },
- "concessions-e-cscsandbox-delta.amazon.com": {
-  "url": "https://concessions-e-cscsandbox-delta.amazon.com/",
-  "http_status": 200,
-  "title": "",
-  "redirect": "",
-  "scripts": [],
-  "catchall": true,
-  "interesting": true,
-  "last_checked": "2026-12-16 08:35:13 UTC"
- },
  "ap-southeast-6.console.aws.amazon.com": {
   "url": "https://ap-southeast-6.console.aws.amazon.com/console/home",
   "http_status": 200,
@@ -2681,96 +2206,6 @@
   "last_checked": "2026-12-15 16:50:25 UTC",
   "v42_audited": true,
   "v47_audited": true
- },
- "concessions-e-cscsandbox.amazon.com": {
-  "url": "https://concessions-e-cscsandbox.amazon.com/",
-  "http_status": 200,
-  "title": "",
-  "redirect": "",
-  "scripts": [],
-  "catchall": true,
-  "interesting": true,
-  "last_checked": "2026-12-16 08:35:13 UTC"
- },
- "eu-api-avs-idrs.amazon.co.uk": {
-  "url": "https://eu-api-avs-idrs.amazon.co.uk/",
-  "http_status": 200,
-  "title": "",
-  "redirect": "",
-  "scripts": [],
-  "catchall": true,
-  "interesting": true,
-  "last_checked": "2026-12-16 08:35:13 UTC"
- },
- "pay.amazon.de": {
-  "url": "https://pay.amazon.de/",
-  "http_status": 200,
-  "title": "Die Vorteile von Online-Bezahlsystemen | Amazon Pay",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-16 08:35:13 UTC"
- },
- "ap-south-1.console-api.aws.amazon.com": {
-  "url": "https://ap-south-1.console-api.aws.amazon.com/console/home",
-  "http_status": 200,
-  "title": "",
-  "redirect": "https://ap-south-1.console-api.aws.amazon.com/console/home",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-16 08:35:13 UTC"
- },
- "kuato.amazon.co.uk": {
-  "url": "https://kuato.amazon.co.uk/",
-  "http_status": 200,
-  "title": "",
-  "redirect": "",
-  "scripts": [],
-  "catchall": true,
-  "interesting": true,
-  "last_checked": "2026-12-16 08:35:13 UTC"
- },
- "api-amazondevices.amazon.com.be": {
-  "url": "https://api-amazondevices.amazon.com.be/",
-  "http_status": 200,
-  "title": "",
-  "redirect": "",
-  "scripts": [],
-  "catchall": true,
-  "interesting": true,
-  "last_checked": "2026-12-16 08:35:13 UTC"
- },
- "eu-api-avs-idrs.amazon.com.au": {
-  "url": "https://eu-api-avs-idrs.amazon.com.au/",
-  "http_status": 200,
-  "title": "",
-  "redirect": "",
-  "scripts": [],
-  "catchall": true,
-  "interesting": true,
-  "last_checked": "2026-12-16 08:35:13 UTC"
- },
- "freightpartner.amazon.de": {
-  "url": "https://freightpartner.amazon.de:443/marketing/home",
-  "http_status": 200,
-  "title": "Werden Sie Amazon Freight Partner",
-  "redirect": "https://freightpartner.amazon.de:443/marketing/home",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-16 08:35:13 UTC"
- },
- "ap-southeast-4.console-api.aws.amazon.com": {
-  "url": "https://ap-southeast-4.console-api.aws.amazon.com/console/home",
-  "http_status": 200,
-  "title": "",
-  "redirect": "https://ap-southeast-4.console-api.aws.amazon.com/console/home",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-16 08:35:13 UTC"
  },
  "ap-southeast-6.api.console.aws.amazon.com": {
   "url": "https://ap-southeast-6.api.console.aws.amazon.com/console/home",
@@ -2796,42 +2231,6 @@
   "v42_audited": true,
   "v47_audited": true
  },
- "beta-eu-west-1.musicmaker.kids-play.amazon.de": {
-  "url": "https://beta-eu-west-1.musicmaker.kids-play.amazon.de/",
-  "http_status": 200,
-  "title": "Amazon Kids Music Maker",
-  "redirect": "",
-  "scripts": [
-   "https://beta-eu-west-1.musicmaker.kids-play.amazon.de/main.js"
-  ],
-  "catchall": true,
-  "interesting": true,
-  "last_checked": "2026-12-16 08:35:13 UTC"
- },
- "alexa-enterprise-gammatest.amazon.com": {
-  "url": "https://alexa-enterprise-gammatest.amazon.com/",
-  "http_status": 200,
-  "title": "Alexa Enterprise",
-  "redirect": "",
-  "scripts": [
-   "https://alexa-enterprise-gammatest.amazon.com/assets/index-BHc3F0Ij.js"
-  ],
-  "catchall": true,
-  "interesting": true,
-  "last_checked": "2026-12-16 08:35:13 UTC"
- },
- "alexa-skills-beta-eu.amazon.it": {
-  "url": "https://alexa-skills-beta-eu.amazon.it/",
-  "http_status": 200,
-  "title": "Alexa Skill Buttons",
-  "redirect": "",
-  "scripts": [
-   "https://alexa-skills-beta-eu.amazon.it/main.75a86167249d888c5f49.min.js"
-  ],
-  "catchall": true,
-  "interesting": true,
-  "last_checked": "2026-12-16 08:35:13 UTC"
- },
  "api-onebox.ap-northeast-2.quicksight.aws.amazon.com": {
   "url": "https://api-onebox.ap-northeast-2.quicksight.aws.amazon.com:443/sn/start",
   "http_status": 200,
@@ -2844,38 +2243,6 @@
   "v42_audited": true,
   "v47_audited": true
  },
- "partners.buywithprime.amazon.com": {
-  "url": "https://partners.buywithprime.amazon.com/",
-  "http_status": 200,
-  "title": "",
-  "redirect": "",
-  "scripts": [
-   "https://partners.buywithprime.amazon.com/main.d18a437587c8be79e01e.js"
-  ],
-  "catchall": true,
-  "interesting": true,
-  "last_checked": "2026-12-16 08:35:13 UTC"
- },
- "annotation-mapping-proxy-na-preprod.amazon.com": {
-  "url": "https://annotation-mapping-proxy-na-preprod.amazon.com/",
-  "http_status": 200,
-  "title": "",
-  "redirect": "",
-  "scripts": [],
-  "catchall": true,
-  "interesting": true,
-  "last_checked": "2026-12-16 08:35:13 UTC"
- },
- "api-amazondevices-eu.amazon.com": {
-  "url": "https://api-amazondevices-eu.amazon.com/",
-  "http_status": 200,
-  "title": "",
-  "redirect": "",
-  "scripts": [],
-  "catchall": true,
-  "interesting": true,
-  "last_checked": "2026-12-16 08:35:13 UTC"
- },
  "alexa-skills-beta-eu.amazon.com.mx": {
   "url": "https://alexa-skills-beta-eu.amazon.com.mx/",
   "http_status": 200,
@@ -2886,7 +2253,7 @@
   ],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-15 16:50:25 UTC"
+  "last_checked": "2026-12-16 19:38:05 UTC"
  },
  "na-api-avs-idrs.amazon.co.jp": {
   "url": "https://na-api-avs-idrs.amazon.co.jp/",
@@ -2896,7 +2263,7 @@
   "scripts": [],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-15 16:50:25 UTC"
+  "last_checked": "2026-12-16 19:38:05 UTC"
  },
  "ddee-preprod-jp.amazon.co.jp": {
   "url": "https://ddee-preprod-jp.amazon.co.jp/",
@@ -2906,7 +2273,7 @@
   "scripts": [],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-15 16:50:25 UTC"
+  "last_checked": "2026-12-16 19:38:05 UTC"
  },
  "artelescope.cupid-eu.idprism-auth.amazon.com": {
   "url": "https://artelescope.cupid-eu.idprism-auth.amazon.com/",
@@ -2914,14 +2281,14 @@
   "title": "Amazon IdPrism",
   "redirect": "",
   "scripts": [
-   "https://artelescope.cupid-eu.idprism-auth.amazon.com/assets/index.BmhdaOph.js",
+   "https://artelescope.cupid-eu.idprism-auth.amazon.com/assets/index.CHJ6uQj1.js",
    "https://artelescope.cupid-eu.idprism-auth.amazon.com/assets/vendor-i18n.DjrQi64f.js",
    "https://artelescope.cupid-eu.idprism-auth.amazon.com/assets/vendor-react.BdwwwUQM.js",
    "https://artelescope.cupid-eu.idprism-auth.amazon.com/assets/vendor-shared.DCkbJHCi.js"
   ],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-15 16:50:25 UTC"
+  "last_checked": "2026-12-16 19:38:05 UTC"
  },
  "ap-east-1.console.aws.amazon.com": {
   "url": "https://ap-east-1.console.aws.amazon.com/console/home",
@@ -2931,7 +2298,9 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-15 16:50:25 UTC"
+  "last_checked": "2026-12-16 19:38:05 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "pay.amazon.it": {
   "url": "https://pay.amazon.it/",
@@ -2941,7 +2310,9 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-15 16:50:25 UTC"
+  "last_checked": "2026-12-16 19:38:05 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "na-api-avs-idrs.amazon.co.uk": {
   "url": "https://na-api-avs-idrs.amazon.co.uk/",
@@ -2951,7 +2322,7 @@
   "scripts": [],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-15 16:50:25 UTC"
+  "last_checked": "2026-12-16 19:38:05 UTC"
  },
  "ap-east-1.console-api.aws.amazon.com": {
   "url": "https://ap-east-1.console-api.aws.amazon.com/console/home",
@@ -2961,7 +2332,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-15 16:50:25 UTC"
+  "last_checked": "2026-12-16 19:38:05 UTC"
  },
  "gc-in-preprod.amazon.com": {
   "url": "https://gc-in-preprod.amazon.com/",
@@ -2971,7 +2342,7 @@
   "scripts": [],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-15 16:50:25 UTC"
+  "last_checked": "2026-12-16 19:38:05 UTC"
  },
  "alexa-skills-beta-eu.amazon.ca": {
   "url": "https://alexa-skills-beta-eu.amazon.ca/",
@@ -2983,7 +2354,7 @@
   ],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-15 16:50:25 UTC"
+  "last_checked": "2026-12-16 19:38:05 UTC"
  },
  "api-prime.amazon.cn": {
   "url": "https://api-prime.amazon.cn/",
@@ -2993,7 +2364,7 @@
   "scripts": [],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-15 16:50:25 UTC"
+  "last_checked": "2026-12-16 19:38:05 UTC"
  },
  "rabbit-eu-preprod.amazon.com": {
   "url": "https://rabbit-eu-preprod.amazon.com/",
@@ -3003,7 +2374,7 @@
   "scripts": [],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-15 16:50:25 UTC"
+  "last_checked": "2026-12-16 19:38:05 UTC"
  },
  "me-central-1.console-api.aws.amazon.com": {
   "url": "https://me-central-1.console-api.aws.amazon.com/console/home",
@@ -3013,7 +2384,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-15 16:50:25 UTC"
+  "last_checked": "2026-12-16 19:38:05 UTC"
  },
  "wechat-contract-pay.amazon.cn": {
   "url": "https://wechat-contract-pay.amazon.cn/",
@@ -3023,7 +2394,7 @@
   "scripts": [],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-15 16:50:25 UTC"
+  "last_checked": "2026-12-16 19:38:05 UTC"
  },
  "na-api-avs-idrs.amazon.ca": {
   "url": "https://na-api-avs-idrs.amazon.ca/",
@@ -3033,7 +2404,7 @@
   "scripts": [],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-15 16:50:25 UTC"
+  "last_checked": "2026-12-16 19:38:05 UTC"
  },
  "auth-woot.amazon.com": {
   "url": "https://auth-woot.amazon.com/",
@@ -3043,7 +2414,7 @@
   "scripts": [],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-15 16:50:25 UTC"
+  "last_checked": "2026-12-16 19:38:05 UTC"
  },
  "ptr-ar-internal.amazon.com": {
   "url": "https://ptr-ar-internal.amazon.com/",
@@ -3053,7 +2424,7 @@
   "scripts": [],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-15 16:50:25 UTC"
+  "last_checked": "2026-12-16 19:38:05 UTC"
  },
  "app.social.amazon.de": {
   "url": "https://app.social.amazon.de/",
@@ -3061,11 +2432,11 @@
   "title": "Amazon",
   "redirect": "",
   "scripts": [
-   "https://app.social.amazon.de/main.58433e64.js"
+   "https://app.social.amazon.de/main.9e86dbce.js"
   ],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-15 16:50:25 UTC"
+  "last_checked": "2026-12-16 19:38:05 UTC"
  },
  "eu-api-avs-idrs.amazon.com.br": {
   "url": "https://eu-api-avs-idrs.amazon.com.br/",
@@ -3075,7 +2446,7 @@
   "scripts": [],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-15 16:50:25 UTC"
+  "last_checked": "2026-12-16 19:38:05 UTC"
  },
  "ap-south-2.console-api.aws.amazon.com": {
   "url": "https://ap-south-2.console-api.aws.amazon.com/console/home",
@@ -3085,7 +2456,9 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-15 16:50:25 UTC"
+  "last_checked": "2026-12-16 19:38:05 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "alexa-skills-beta-eu.amazon.com": {
   "url": "https://alexa-skills-beta-eu.amazon.com/",
@@ -3097,7 +2470,7 @@
   ],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-15 16:50:25 UTC"
+  "last_checked": "2026-12-16 19:38:05 UTC"
  },
  "kuato.amazon.cn": {
   "url": "https://kuato.amazon.cn/",
@@ -3107,7 +2480,7 @@
   "scripts": [],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-15 16:50:25 UTC"
+  "last_checked": "2026-12-16 19:38:05 UTC"
  },
  "api-cslp-emt.amazon.cn": {
   "url": "https://api-cslp-emt.amazon.cn/",
@@ -3117,7 +2490,7 @@
   "scripts": [],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-15 16:50:25 UTC"
+  "last_checked": "2026-12-16 19:38:05 UTC"
  },
  "api.ap-southeast-2.quicksight.aws.amazon.com": {
   "url": "https://api.ap-southeast-2.quicksight.aws.amazon.com:443/sn/start",
@@ -3127,7 +2500,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-15 16:50:25 UTC"
+  "last_checked": "2026-12-16 19:38:05 UTC"
  },
  "ap-south-1.console.aws.amazon.com": {
   "url": "https://ap-south-1.console.aws.amazon.com/console/home",
@@ -3137,7 +2510,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-15 16:50:25 UTC"
+  "last_checked": "2026-12-16 19:38:05 UTC"
  },
  "me-west-1.api.console.aws.amazon.com": {
   "url": "https://me-west-1.api.console.aws.amazon.com/console/home",
@@ -3147,7 +2520,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-15 16:50:25 UTC"
+  "last_checked": "2026-12-16 19:38:05 UTC"
  },
  "app.social.amazon.ca": {
   "url": "https://app.social.amazon.ca/",
@@ -3155,11 +2528,11 @@
   "title": "Amazon",
   "redirect": "",
   "scripts": [
-   "https://app.social.amazon.ca/main.58433e64.js"
+   "https://app.social.amazon.ca/main.9e86dbce.js"
   ],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-15 16:50:25 UTC"
+  "last_checked": "2026-12-16 19:38:05 UTC"
  },
  "kuato.amazon.com": {
   "url": "https://kuato.amazon.com/",
@@ -3169,7 +2542,7 @@
   "scripts": [],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-15 16:50:25 UTC"
+  "last_checked": "2026-12-16 19:38:05 UTC"
  },
  "staging1.artists.amazon.com": {
   "url": "https://staging1.artists.amazon.com/",
@@ -3181,7 +2554,7 @@
   ],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-15 16:50:25 UTC"
+  "last_checked": "2026-12-16 19:38:05 UTC"
  },
  "beta.artists.amazon.com": {
   "url": "https://beta.artists.amazon.com/",
@@ -3193,7 +2566,7 @@
   ],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-15 16:50:25 UTC"
+  "last_checked": "2026-12-16 19:38:05 UTC"
  },
  "eu-api-avs-idrs.amazon.de": {
   "url": "https://eu-api-avs-idrs.amazon.de/",
@@ -3203,7 +2576,7 @@
   "scripts": [],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-15 16:50:25 UTC"
+  "last_checked": "2026-12-16 19:38:05 UTC"
  },
  "amazonlive-data.amazon.com": {
   "url": "https://amazonlive-data.amazon.com/",
@@ -3213,7 +2586,7 @@
   "scripts": [],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-15 16:50:25 UTC"
+  "last_checked": "2026-12-16 19:38:05 UTC"
  },
  "console.buywithprime.amazon.com": {
   "url": "https://console.buywithprime.amazon.com/",
@@ -3225,7 +2598,7 @@
   ],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-15 16:50:25 UTC"
+  "last_checked": "2026-12-16 19:38:05 UTC"
  },
  "eu-api-avs-idrs.amazon.co.jp": {
   "url": "https://eu-api-avs-idrs.amazon.co.jp/",
@@ -3235,7 +2608,7 @@
   "scripts": [],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-15 16:50:25 UTC"
+  "last_checked": "2026-12-16 19:38:05 UTC"
  },
  "af-mobile-api.amazon.co.uk": {
   "url": "https://af-mobile-api.amazon.co.uk/",
@@ -3245,7 +2618,7 @@
   "scripts": [],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-15 16:50:25 UTC"
+  "last_checked": "2026-12-16 19:38:05 UTC"
  },
  "alexa-skills-beta-eu.amazon.co.uk": {
   "url": "https://alexa-skills-beta-eu.amazon.co.uk/",
@@ -3257,7 +2630,7 @@
   ],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-16 08:15:02 UTC"
+  "last_checked": "2026-12-16 19:38:05 UTC"
  },
  "partnercentral.amazon.eg": {
   "url": "https://partnercentral.amazon.eg/",
@@ -3267,7 +2640,7 @@
   "scripts": [],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-16 08:15:02 UTC"
+  "last_checked": "2026-12-16 19:38:05 UTC"
  },
  "data-exchange.amazon.co.jp": {
   "url": "https://data-exchange.amazon.co.jp/",
@@ -3277,7 +2650,7 @@
   "scripts": [],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-16 08:15:02 UTC"
+  "last_checked": "2026-12-16 19:38:05 UTC"
  },
  "af-mobile-api.amazon.com": {
   "url": "https://af-mobile-api.amazon.com/",
@@ -3287,7 +2660,7 @@
   "scripts": [],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-16 08:15:02 UTC"
+  "last_checked": "2026-12-16 19:38:05 UTC"
  },
  "app.social.amazon.co.uk": {
   "url": "https://app.social.amazon.co.uk/",
@@ -3299,7 +2672,7 @@
   ],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-16 08:15:02 UTC"
+  "last_checked": "2026-12-16 19:38:05 UTC"
  },
  "api-amazondevices-na.amazon.com": {
   "url": "https://api-amazondevices-na.amazon.com/",
@@ -3309,7 +2682,7 @@
   "scripts": [],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-16 08:15:02 UTC"
+  "last_checked": "2026-12-16 19:38:05 UTC"
  },
  "api-amazondevices.amazon.com": {
   "url": "https://api-amazondevices.amazon.com/",
@@ -3319,7 +2692,7 @@
   "scripts": [],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-16 08:15:02 UTC"
+  "last_checked": "2026-12-16 19:38:05 UTC"
  },
  "alexa-skills-beta-eu.amazon.com.au": {
   "url": "https://alexa-skills-beta-eu.amazon.com.au/",
@@ -3331,7 +2704,7 @@
   ],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-16 08:15:02 UTC"
+  "last_checked": "2026-12-16 19:38:05 UTC"
  },
  "api-amazondevices.amazon.ca": {
   "url": "https://api-amazondevices.amazon.ca/",
@@ -3341,7 +2714,7 @@
   "scripts": [],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-16 08:15:02 UTC"
+  "last_checked": "2026-12-16 19:38:05 UTC"
  },
  "cats-eu-preprod.amazon.com": {
   "url": "https://cats-eu-preprod.amazon.com/",
@@ -3351,7 +2724,7 @@
   "scripts": [],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-16 08:15:02 UTC"
+  "last_checked": "2026-12-16 19:38:05 UTC"
  },
  "shopper-panel-receipts-fe.amazon.com": {
   "url": "https://shopper-panel-receipts-fe.amazon.com/",
@@ -3361,7 +2734,7 @@
   "scripts": [],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-16 08:15:02 UTC"
+  "last_checked": "2026-12-16 19:38:05 UTC"
  },
  "ap-southeast-7.console.aws.amazon.com": {
   "url": "https://ap-southeast-7.console.aws.amazon.com/console/home",
@@ -3371,7 +2744,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-16 08:15:02 UTC"
+  "last_checked": "2026-12-16 19:38:05 UTC"
  },
  "ap-southeast-2.console-api.aws.amazon.com": {
   "url": "https://ap-southeast-2.console-api.aws.amazon.com/console/home",
@@ -3393,7 +2766,7 @@
   "scripts": [],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-16 08:15:02 UTC"
+  "last_checked": "2026-12-16 19:38:05 UTC"
  },
  "switchyard-fe-preprod.amazon.com": {
   "url": "https://switchyard-fe-preprod.amazon.com/",
@@ -3403,7 +2776,7 @@
   "scripts": [],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-16 08:15:02 UTC"
+  "last_checked": "2026-12-16 19:38:05 UTC"
  },
  "ap-southeast-5.console-api.aws.amazon.com": {
   "url": "https://ap-southeast-5.console-api.aws.amazon.com/console/home",
@@ -3425,7 +2798,7 @@
   "scripts": [],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-16 08:15:02 UTC"
+  "last_checked": "2026-12-16 19:38:05 UTC"
  },
  "ap-southeast-7.api.console.aws.amazon.com": {
   "url": "https://ap-southeast-7.api.console.aws.amazon.com/console/home",
@@ -3449,7 +2822,7 @@
   ],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-16 08:15:02 UTC"
+  "last_checked": "2026-12-16 19:38:05 UTC"
  },
  "ap-southeast-1.console-api.aws.amazon.com": {
   "url": "https://ap-southeast-1.console-api.aws.amazon.com/console/home",
@@ -3471,7 +2844,7 @@
   "scripts": [],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-16 08:15:02 UTC"
+  "last_checked": "2026-12-16 19:38:05 UTC"
  },
  "me-west-1.console.aws.amazon.com": {
   "url": "https://me-west-1.console.aws.amazon.com/console/home",
@@ -3481,7 +2854,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-16 08:15:02 UTC"
+  "last_checked": "2026-12-16 19:38:05 UTC"
  },
  "api-amazondevices.amazon.com.au": {
   "url": "https://api-amazondevices.amazon.com.au/",
@@ -3491,7 +2864,7 @@
   "scripts": [],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-16 08:15:02 UTC"
+  "last_checked": "2026-12-16 19:38:05 UTC"
  },
  "af-south-1.console-api.aws.amazon.com": {
   "url": "https://af-south-1.console-api.aws.amazon.com/console/home",
@@ -3501,7 +2874,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-16 08:15:02 UTC"
+  "last_checked": "2026-12-16 19:38:05 UTC"
  },
  "mccs-preview-uk.amazon.com": {
   "url": "https://mccs-preview-uk.amazon.com/",
@@ -3511,7 +2884,7 @@
   "scripts": [],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-16 08:15:02 UTC"
+  "last_checked": "2026-12-16 19:38:05 UTC"
  },
  "tas-preprod-na-extern.amazon.com": {
   "url": "https://tas-preprod-na-extern.amazon.com/",
@@ -3521,7 +2894,7 @@
   "scripts": [],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-16 08:15:02 UTC"
+  "last_checked": "2026-12-16 19:38:05 UTC"
  },
  "alexa-skills-beta-eu.amazon.co.jp": {
   "url": "https://alexa-skills-beta-eu.amazon.co.jp/",
@@ -3533,7 +2906,7 @@
   ],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-16 08:15:02 UTC"
+  "last_checked": "2026-12-16 19:38:05 UTC"
  },
  "api-amazondevices.amazon.ae": {
   "url": "https://api-amazondevices.amazon.ae/",
@@ -3543,7 +2916,7 @@
   "scripts": [],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-16 08:15:02 UTC"
+  "last_checked": "2026-12-16 19:38:05 UTC"
  },
  "atoz-login.integ.amazon.com": {
   "url": "https://atoz-login.integ.amazon.com/",
@@ -3555,7 +2928,7 @@
   ],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-16 08:15:02 UTC"
+  "last_checked": "2026-12-16 19:38:05 UTC"
  },
  "api.ap-south-1.quicksight.aws.amazon.com": {
   "url": "https://api.ap-south-1.quicksight.aws.amazon.com:443/sn/start",
@@ -3883,6 +3256,639 @@
   "catchall": true,
   "interesting": true,
   "last_checked": "2026-12-16 08:15:02 UTC"
+ },
+ "ap-southeast-1.console.aws.amazon.com": {
+  "url": "https://ap-southeast-1.console.aws.amazon.com/console/home",
+  "http_status": 200,
+  "title": "",
+  "redirect": "https://ap-southeast-1.console.aws.amazon.com/console/home",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-16 08:35:13 UTC"
+ },
+ "api.ap-southeast-1.quicksight.aws.amazon.com": {
+  "url": "https://api.ap-southeast-1.quicksight.aws.amazon.com:443/sn/start",
+  "http_status": 200,
+  "title": "",
+  "redirect": "https://api.ap-southeast-1.quicksight.aws.amazon.com:443/sn/start",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-16 08:35:13 UTC"
+ },
+ "eu-api-avs-idrs.amazon.ae": {
+  "url": "https://eu-api-avs-idrs.amazon.ae/",
+  "http_status": 200,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": true,
+  "interesting": true,
+  "last_checked": "2026-12-16 08:35:13 UTC"
+ },
+ "billing-devices.amazon.com": {
+  "url": "https://billing-devices.amazon.com/",
+  "http_status": 200,
+  "title": "",
+  "redirect": "",
+  "scripts": [
+   "https://billing-devices.amazon.com/vendor.bundle.js"
+  ],
+  "catchall": true,
+  "interesting": true,
+  "last_checked": "2026-12-16 08:35:13 UTC"
+ },
+ "paymentsverificationgamma.aws.amazon.com": {
+  "url": "https://paymentsverificationgamma.aws.amazon.com/",
+  "http_status": 200,
+  "title": "AWS Payments Verification",
+  "redirect": "",
+  "scripts": [
+   "https://paymentsverificationgamma.aws.amazon.com/index.js"
+  ],
+  "catchall": true,
+  "interesting": true,
+  "last_checked": "2026-12-16 08:35:13 UTC"
+ },
+ "af-south-1.console.aws.amazon.com": {
+  "url": "https://af-south-1.console.aws.amazon.com/console/home",
+  "http_status": 200,
+  "title": "",
+  "redirect": "https://af-south-1.console.aws.amazon.com/console/home",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-16 08:35:13 UTC"
+ },
+ "api-onebox.ap-southeast-1.quicksight.aws.amazon.com": {
+  "url": "https://api-onebox.ap-southeast-1.quicksight.aws.amazon.com:443/sn/start",
+  "http_status": 200,
+  "title": "",
+  "redirect": "https://api-onebox.ap-southeast-1.quicksight.aws.amazon.com:443/sn/start",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-16 08:35:13 UTC",
+  "v42_audited": true,
+  "v47_audited": true
+ },
+ "taxcentral-preprod.amazon.com": {
+  "url": "https://taxcentral-preprod.amazon.com/",
+  "http_status": 200,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": true,
+  "interesting": true,
+  "last_checked": "2026-12-16 08:35:13 UTC"
+ },
+ "pay.amazon.co.uk": {
+  "url": "https://pay.amazon.co.uk/",
+  "http_status": 200,
+  "title": "Online payment service from Amazon | Amazon Pay",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-16 08:35:13 UTC"
+ },
+ "ap-southeast-6.console-api.aws.amazon.com": {
+  "url": "https://ap-southeast-6.console-api.aws.amazon.com/console/home",
+  "http_status": 200,
+  "title": "",
+  "redirect": "https://ap-southeast-6.console-api.aws.amazon.com/console/home",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-16 08:35:13 UTC"
+ },
+ "api-amazondevices.amazon.it": {
+  "url": "https://api-amazondevices.amazon.it/",
+  "http_status": 200,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": true,
+  "interesting": true,
+  "last_checked": "2026-12-16 08:35:13 UTC"
+ },
+ "ddee-preprod-uk.amazon.co.uk": {
+  "url": "https://ddee-preprod-uk.amazon.co.uk/",
+  "http_status": 200,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": true,
+  "interesting": true,
+  "last_checked": "2026-12-16 08:35:13 UTC"
+ },
+ "alexa-fe-pre-release-1.amazon.com": {
+  "url": "https://alexa-fe-pre-release-1.amazon.com/",
+  "http_status": 200,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": true,
+  "interesting": true,
+  "last_checked": "2026-12-16 08:35:13 UTC"
+ },
+ "fe-api-avs-idrs.amazon.com.mx": {
+  "url": "https://fe-api-avs-idrs.amazon.com.mx/",
+  "http_status": 200,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": true,
+  "interesting": true,
+  "last_checked": "2026-12-16 08:35:13 UTC"
+ },
+ "na-api-avs-idrs.amazon.it": {
+  "url": "https://na-api-avs-idrs.amazon.it/",
+  "http_status": 200,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": true,
+  "interesting": true,
+  "last_checked": "2026-12-16 08:35:13 UTC"
+ },
+ "alexa-skills-beta-eu.amazon.de": {
+  "url": "https://alexa-skills-beta-eu.amazon.de/",
+  "http_status": 200,
+  "title": "Alexa Skill Buttons",
+  "redirect": "",
+  "scripts": [
+   "https://alexa-skills-beta-eu.amazon.de/main.75a86167249d888c5f49.min.js"
+  ],
+  "catchall": true,
+  "interesting": true,
+  "last_checked": "2026-12-16 08:35:13 UTC"
+ },
+ "aftx-tools-prepcertification.amazon.com": {
+  "url": "https://aftx-tools-prepcertification.amazon.com/",
+  "http_status": 200,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": true,
+  "interesting": true,
+  "last_checked": "2026-12-16 08:35:13 UTC"
+ },
+ "ap-southeast-4.api.console.aws.amazon.com": {
+  "url": "https://ap-southeast-4.api.console.aws.amazon.com/console/home",
+  "http_status": 200,
+  "title": "",
+  "redirect": "https://ap-southeast-4.api.console.aws.amazon.com/console/home",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-16 08:35:13 UTC"
+ },
+ "ap-southeast-3.console.aws.amazon.com": {
+  "url": "https://ap-southeast-3.console.aws.amazon.com/console/home",
+  "http_status": 200,
+  "title": "",
+  "redirect": "https://ap-southeast-3.console.aws.amazon.com/console/home",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-16 08:35:13 UTC"
+ },
+ "ap-east-2.console-api.aws.amazon.com": {
+  "url": "https://ap-east-2.console-api.aws.amazon.com/console/home",
+  "http_status": 200,
+  "title": "",
+  "redirect": "https://ap-east-2.console-api.aws.amazon.com/console/home",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-16 08:35:13 UTC",
+  "v42_audited": true,
+  "v47_audited": true
+ },
+ "api-amazondevices.amazon.cn": {
+  "url": "https://api-amazondevices.amazon.cn/",
+  "http_status": 200,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": true,
+  "interesting": true,
+  "last_checked": "2026-12-16 08:35:13 UTC"
+ },
+ "ap-southeast-7.console-api.aws.amazon.com": {
+  "url": "https://ap-southeast-7.console-api.aws.amazon.com/console/home",
+  "http_status": 200,
+  "title": "",
+  "redirect": "https://ap-southeast-7.console-api.aws.amazon.com/console/home",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-16 08:35:13 UTC"
+ },
+ "ap-south-1.api.console.aws.amazon.com": {
+  "url": "https://ap-south-1.api.console.aws.amazon.com/console/home",
+  "http_status": 200,
+  "title": "",
+  "redirect": "https://ap-south-1.api.console.aws.amazon.com/console/home",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-16 08:35:13 UTC",
+  "v42_audited": true,
+  "v47_audited": true
+ },
+ "fe-api-avs-idrs.amazon.com.au": {
+  "url": "https://fe-api-avs-idrs.amazon.com.au/",
+  "http_status": 200,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": true,
+  "interesting": true,
+  "last_checked": "2026-12-16 08:35:13 UTC"
+ },
+ "ringauth.amazon.com": {
+  "url": "https://ringauth.amazon.com/",
+  "http_status": 200,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": true,
+  "interesting": true,
+  "last_checked": "2026-12-16 08:35:13 UTC"
+ },
+ "api-amazondevices.amazon.com.mx": {
+  "url": "https://api-amazondevices.amazon.com.mx/",
+  "http_status": 200,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": true,
+  "interesting": true,
+  "last_checked": "2026-12-16 08:35:13 UTC"
+ },
+ "eu-central-2.console-api.aws.amazon.com": {
+  "url": "https://eu-central-2.console-api.aws.amazon.com/console/home",
+  "http_status": 200,
+  "title": "",
+  "redirect": "https://eu-central-2.console-api.aws.amazon.com/console/home",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-16 08:35:13 UTC",
+  "v42_audited": true,
+  "v47_audited": true
+ },
+ "ssofaast-fusepp.amazon.co.uk": {
+  "url": "https://ssofaast-fusepp.amazon.co.uk/",
+  "http_status": 200,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": true,
+  "interesting": true,
+  "last_checked": "2026-12-16 08:35:13 UTC"
+ },
+ "ap-southeast-3.api.console.aws.amazon.com": {
+  "url": "https://ap-southeast-3.api.console.aws.amazon.com/console/home",
+  "http_status": 200,
+  "title": "",
+  "redirect": "https://ap-southeast-3.api.console.aws.amazon.com/console/home",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-16 08:35:13 UTC"
+ },
+ "me-central-1.console.aws.amazon.com": {
+  "url": "https://me-central-1.console.aws.amazon.com/console/home",
+  "http_status": 200,
+  "title": "",
+  "redirect": "https://me-central-1.console.aws.amazon.com/console/home",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-16 08:35:13 UTC"
+ },
+ "eu-api-avs-idrs.amazon.com.mx": {
+  "url": "https://eu-api-avs-idrs.amazon.com.mx/",
+  "http_status": 200,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": true,
+  "interesting": true,
+  "last_checked": "2026-12-16 08:35:13 UTC"
+ },
+ "origin-ipv6.api.amazon.com": {
+  "url": "https://origin-ipv6.api.amazon.com/",
+  "http_status": 200,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": true,
+  "interesting": true,
+  "last_checked": "2026-12-16 08:35:13 UTC"
+ },
+ "na-api-avs-idrs.amazon.ae": {
+  "url": "https://na-api-avs-idrs.amazon.ae/",
+  "http_status": 200,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": true,
+  "interesting": true,
+  "last_checked": "2026-12-16 08:35:13 UTC"
+ },
+ "beta-us-west-2.musicmaker.kids-play.amazon.co.jp": {
+  "url": "https://beta-us-west-2.musicmaker.kids-play.amazon.co.jp/",
+  "http_status": 200,
+  "title": "Amazon Kids Music Maker",
+  "redirect": "",
+  "scripts": [
+   "https://beta-us-west-2.musicmaker.kids-play.amazon.co.jp/main.js"
+  ],
+  "catchall": true,
+  "interesting": true,
+  "last_checked": "2026-12-16 08:35:13 UTC"
+ },
+ "staging2.artists.amazon.com": {
+  "url": "https://staging2.artists.amazon.com/",
+  "http_status": 200,
+  "title": "Amazon Music for Artists",
+  "redirect": "",
+  "scripts": [
+   "https://staging2.artists.amazon.com/static/js/main.9f5c4e98.js"
+  ],
+  "catchall": true,
+  "interesting": true,
+  "last_checked": "2026-12-16 08:35:13 UTC"
+ },
+ "beta-eu-west-1.musicmaker.kids-play.amazon.co.uk": {
+  "url": "https://beta-eu-west-1.musicmaker.kids-play.amazon.co.uk/",
+  "http_status": 200,
+  "title": "Amazon Kids Music Maker",
+  "redirect": "",
+  "scripts": [
+   "https://beta-eu-west-1.musicmaker.kids-play.amazon.co.uk/main.js"
+  ],
+  "catchall": true,
+  "interesting": true,
+  "last_checked": "2026-12-16 08:35:13 UTC"
+ },
+ "api-amazondevices.amazon.co.jp": {
+  "url": "https://api-amazondevices.amazon.co.jp/",
+  "http_status": 200,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": true,
+  "interesting": true,
+  "last_checked": "2026-12-16 08:35:13 UTC"
+ },
+ "api-amazondevices.amazon.de": {
+  "url": "https://api-amazondevices.amazon.de/",
+  "http_status": 200,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": true,
+  "interesting": true,
+  "last_checked": "2026-12-16 08:35:13 UTC"
+ },
+ "alexa-expressions-service-na.amazon.com": {
+  "url": "https://alexa-expressions-service-na.amazon.com/",
+  "http_status": 200,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": true,
+  "interesting": true,
+  "last_checked": "2026-12-16 08:35:13 UTC"
+ },
+ "sa-west-1.api.console.aws.amazon.com": {
+  "url": "https://sa-west-1.api.console.aws.amazon.com/console/home",
+  "http_status": 200,
+  "title": "",
+  "redirect": "https://sa-west-1.api.console.aws.amazon.com/console/home",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-16 08:35:13 UTC"
+ },
+ "eu-api-avs-idrs.amazon.ca": {
+  "url": "https://eu-api-avs-idrs.amazon.ca/",
+  "http_status": 200,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": true,
+  "interesting": true,
+  "last_checked": "2026-12-16 08:35:13 UTC"
+ },
+ "kuato.amazon.co.jp": {
+  "url": "https://kuato.amazon.co.jp/",
+  "http_status": 200,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": true,
+  "interesting": true,
+  "last_checked": "2026-12-16 08:35:13 UTC"
+ },
+ "atozworkforce.idprism-auth.amazon.com": {
+  "url": "https://atozworkforce.idprism-auth.amazon.com/",
+  "http_status": 200,
+  "title": "Amazon IdPrism",
+  "redirect": "",
+  "scripts": [
+   "https://atozworkforce.idprism-auth.amazon.com/assets/index.CjPv5BmM.js",
+   "https://atozworkforce.idprism-auth.amazon.com/assets/vendor-i18n.DjrQi64f.js",
+   "https://atozworkforce.idprism-auth.amazon.com/assets/vendor-react.BdwwwUQM.js",
+   "https://atozworkforce.idprism-auth.amazon.com/assets/vendor-shared.DCkbJHCi.js"
+  ],
+  "catchall": true,
+  "interesting": true,
+  "last_checked": "2026-12-16 08:35:13 UTC"
+ },
+ "ap-south-2.api.console.aws.amazon.com": {
+  "url": "https://ap-south-2.api.console.aws.amazon.com/console/home",
+  "http_status": 200,
+  "title": "",
+  "redirect": "https://ap-south-2.api.console.aws.amazon.com/console/home",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-16 08:35:13 UTC"
+ },
+ "concessions-e-cscsandbox-delta.amazon.com": {
+  "url": "https://concessions-e-cscsandbox-delta.amazon.com/",
+  "http_status": 200,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": true,
+  "interesting": true,
+  "last_checked": "2026-12-16 08:35:13 UTC"
+ },
+ "concessions-e-cscsandbox.amazon.com": {
+  "url": "https://concessions-e-cscsandbox.amazon.com/",
+  "http_status": 200,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": true,
+  "interesting": true,
+  "last_checked": "2026-12-16 08:35:13 UTC"
+ },
+ "eu-api-avs-idrs.amazon.co.uk": {
+  "url": "https://eu-api-avs-idrs.amazon.co.uk/",
+  "http_status": 200,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": true,
+  "interesting": true,
+  "last_checked": "2026-12-16 08:35:13 UTC"
+ },
+ "pay.amazon.de": {
+  "url": "https://pay.amazon.de/",
+  "http_status": 200,
+  "title": "Die Vorteile von Online-Bezahlsystemen | Amazon Pay",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-16 08:35:13 UTC"
+ },
+ "ap-south-1.console-api.aws.amazon.com": {
+  "url": "https://ap-south-1.console-api.aws.amazon.com/console/home",
+  "http_status": 200,
+  "title": "",
+  "redirect": "https://ap-south-1.console-api.aws.amazon.com/console/home",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-16 08:35:13 UTC"
+ },
+ "kuato.amazon.co.uk": {
+  "url": "https://kuato.amazon.co.uk/",
+  "http_status": 200,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": true,
+  "interesting": true,
+  "last_checked": "2026-12-16 08:35:13 UTC"
+ },
+ "api-amazondevices.amazon.com.be": {
+  "url": "https://api-amazondevices.amazon.com.be/",
+  "http_status": 200,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": true,
+  "interesting": true,
+  "last_checked": "2026-12-16 08:35:13 UTC"
+ },
+ "eu-api-avs-idrs.amazon.com.au": {
+  "url": "https://eu-api-avs-idrs.amazon.com.au/",
+  "http_status": 200,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": true,
+  "interesting": true,
+  "last_checked": "2026-12-16 08:35:13 UTC"
+ },
+ "freightpartner.amazon.de": {
+  "url": "https://freightpartner.amazon.de:443/marketing/home",
+  "http_status": 200,
+  "title": "Werden Sie Amazon Freight Partner",
+  "redirect": "https://freightpartner.amazon.de:443/marketing/home",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-16 08:35:13 UTC"
+ },
+ "ap-southeast-4.console-api.aws.amazon.com": {
+  "url": "https://ap-southeast-4.console-api.aws.amazon.com/console/home",
+  "http_status": 200,
+  "title": "",
+  "redirect": "https://ap-southeast-4.console-api.aws.amazon.com/console/home",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-16 08:35:13 UTC"
+ },
+ "beta-eu-west-1.musicmaker.kids-play.amazon.de": {
+  "url": "https://beta-eu-west-1.musicmaker.kids-play.amazon.de/",
+  "http_status": 200,
+  "title": "Amazon Kids Music Maker",
+  "redirect": "",
+  "scripts": [
+   "https://beta-eu-west-1.musicmaker.kids-play.amazon.de/main.js"
+  ],
+  "catchall": true,
+  "interesting": true,
+  "last_checked": "2026-12-16 08:35:13 UTC"
+ },
+ "alexa-enterprise-gammatest.amazon.com": {
+  "url": "https://alexa-enterprise-gammatest.amazon.com/",
+  "http_status": 200,
+  "title": "Alexa Enterprise",
+  "redirect": "",
+  "scripts": [
+   "https://alexa-enterprise-gammatest.amazon.com/assets/index-BHc3F0Ij.js"
+  ],
+  "catchall": true,
+  "interesting": true,
+  "last_checked": "2026-12-16 08:35:13 UTC"
+ },
+ "alexa-skills-beta-eu.amazon.it": {
+  "url": "https://alexa-skills-beta-eu.amazon.it/",
+  "http_status": 200,
+  "title": "Alexa Skill Buttons",
+  "redirect": "",
+  "scripts": [
+   "https://alexa-skills-beta-eu.amazon.it/main.75a86167249d888c5f49.min.js"
+  ],
+  "catchall": true,
+  "interesting": true,
+  "last_checked": "2026-12-16 08:35:13 UTC"
+ },
+ "partners.buywithprime.amazon.com": {
+  "url": "https://partners.buywithprime.amazon.com/",
+  "http_status": 200,
+  "title": "",
+  "redirect": "",
+  "scripts": [
+   "https://partners.buywithprime.amazon.com/main.d18a437587c8be79e01e.js"
+  ],
+  "catchall": true,
+  "interesting": true,
+  "last_checked": "2026-12-16 08:35:13 UTC"
+ },
+ "annotation-mapping-proxy-na-preprod.amazon.com": {
+  "url": "https://annotation-mapping-proxy-na-preprod.amazon.com/",
+  "http_status": 200,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": true,
+  "interesting": true,
+  "last_checked": "2026-12-16 08:35:13 UTC"
+ },
+ "api-amazondevices-eu.amazon.com": {
+  "url": "https://api-amazondevices-eu.amazon.com/",
+  "http_status": 200,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": true,
+  "interesting": true,
+  "last_checked": "2026-12-16 08:35:13 UTC"
  },
  "tax-direct-wf-test.aka.amazon.com": {
   "url": "https://tax-direct-wf-test.aka.amazon.com/",
@@ -12448,6 +12454,102 @@
   "v42_audited": true,
   "v47_audited": true
  },
+ "api.border.gamma.us-east-1.kids-bordering.amazon.ca": {
+  "url": "https://api.border.gamma.us-east-1.kids-bordering.amazon.ca/",
+  "http_status": 403,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-16 19:36:09 UTC",
+  "v42_audited": true,
+  "v47_audited": true
+ },
+ "api.border.prod.us-east-1.kids-bordering.amazon.com": {
+  "url": "https://api.border.prod.us-east-1.kids-bordering.amazon.com/",
+  "http_status": 403,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-16 19:36:09 UTC",
+  "v42_audited": true,
+  "v47_audited": true
+ },
+ "api.border.gamma.us-east-1.kids-bordering.amazon.com": {
+  "url": "https://api.border.gamma.us-east-1.kids-bordering.amazon.com/",
+  "http_status": 403,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-16 19:36:09 UTC",
+  "v42_audited": true,
+  "v47_audited": true
+ },
+ "api.border.gamma.us-west-2.kids-bordering.amazon.co.jp": {
+  "url": "https://api.border.gamma.us-west-2.kids-bordering.amazon.co.jp/",
+  "http_status": 403,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-16 19:36:09 UTC",
+  "v42_audited": true,
+  "v47_audited": true
+ },
+ "api.border.prod.eu-west-1.kids-bordering.amazon.de": {
+  "url": "https://api.border.prod.eu-west-1.kids-bordering.amazon.de/",
+  "http_status": 403,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-16 19:36:09 UTC",
+  "v42_audited": true,
+  "v47_audited": true
+ },
+ "api.border.gamma.eu-west-1.kids-bordering.amazon.de": {
+  "url": "https://api.border.gamma.eu-west-1.kids-bordering.amazon.de/",
+  "http_status": 403,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-16 19:36:09 UTC",
+  "v42_audited": true,
+  "v47_audited": true
+ },
+ "api.border.prod.us-east-1.kids-bordering.amazon.ca": {
+  "url": "https://api.border.prod.us-east-1.kids-bordering.amazon.ca/",
+  "http_status": 403,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-16 19:36:09 UTC",
+  "v42_audited": true,
+  "v47_audited": true
+ },
+ "api.border.prod.us-west-2.kids-bordering.amazon.co.jp": {
+  "url": "https://api.border.prod.us-west-2.kids-bordering.amazon.co.jp/",
+  "http_status": 403,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-16 19:36:09 UTC",
+  "v42_audited": true,
+  "v47_audited": true
+ },
  "dp-gw-na.amazon.co.uk": {
   "url": "https://dp-gw-na.amazon.co.uk/",
   "http_status": 200,
@@ -17568,6 +17670,165 @@
   "catchall": false,
   "interesting": false,
   "last_checked": "2026-12-16 08:33:26 UTC",
+  "v42_audited": true,
+  "v47_audited": true
+ },
+ "sell.amazon.com": {
+  "url": "https://sell.amazon.com/",
+  "http_status": 200,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-16 19:36:09 UTC",
+  "v42_audited": true,
+  "v47_audited": true
+ },
+ "affiliate.amazon.co.jp": {
+  "url": "https://affiliate.amazon.co.jp/",
+  "http_status": 200,
+  "title": "アソシエイト・セントラル",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-16 19:36:09 UTC",
+  "v42_audited": true,
+  "v47_audited": true
+ },
+ "dub-r-orca.amazon.com": {
+  "url": "https://dub-r-orca.amazon.com/",
+  "http_status": 200,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-16 19:36:09 UTC",
+  "v42_audited": true,
+  "v47_audited": true
+ },
+ "us.amazon.com": {
+  "url": "https://us.amazon.com/",
+  "http_status": 200,
+  "title": "&nbsp;",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-16 19:36:09 UTC",
+  "v42_audited": true,
+  "v47_audited": true
+ },
+ "hub.amazon.com.au": {
+  "url": "https://hub.amazon.com.au/",
+  "http_status": 200,
+  "title": "Welcome to Partner Portal",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-16 19:36:09 UTC",
+  "v42_audited": true,
+  "v47_audited": true
+ },
+ "avs-adps-fe.amazon.com": {
+  "url": "https://avs-adps-fe.amazon.com/",
+  "http_status": 200,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": true,
+  "interesting": false,
+  "last_checked": "2026-12-16 19:36:09 UTC",
+  "v42_audited": true,
+  "v47_audited": true
+ },
+ "avs-alexa-1-fe.amazon.com": {
+  "url": "https://avs-alexa-1-fe.amazon.com/",
+  "http_status": 200,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-16 19:36:09 UTC",
+  "v42_audited": true,
+  "v47_audited": true
+ },
+ "reseller.amazon.com": {
+  "url": "https://reseller.amazon.com/",
+  "http_status": 200,
+  "title": "Reseller Portal",
+  "redirect": "",
+  "scripts": [
+   "https://reseller.amazon.com/static/js/2.8c12fd57.chunk.js",
+   "https://reseller.amazon.com/static/js/main.00b0e0b9.chunk.js"
+  ],
+  "catchall": true,
+  "interesting": false,
+  "last_checked": "2026-12-16 19:36:09 UTC",
+  "v42_audited": true,
+  "v47_audited": true
+ },
+ "gc-na.amazon.com": {
+  "url": "https://gc-na.amazon.com/",
+  "http_status": 200,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": true,
+  "interesting": false,
+  "last_checked": "2026-12-16 19:36:09 UTC",
+  "v42_audited": true,
+  "v47_audited": true
+ },
+ "fe-bob-dispatch-gamma-alexa.amazon.de": {
+  "url": "https://fe-bob-dispatch-gamma-alexa.amazon.de/",
+  "http_status": 200,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-16 19:36:09 UTC",
+  "v42_audited": true,
+  "v47_audited": true
+ },
+ "bom-v-orca.amazon.com": {
+  "url": "https://bom-v-orca.amazon.com/",
+  "http_status": 200,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-16 19:36:09 UTC",
+  "v42_audited": true,
+  "v47_audited": true
+ },
+ "adinfo-na.amazon.com": {
+  "url": "https://adinfo-na.amazon.com/",
+  "http_status": 200,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-16 19:36:09 UTC",
+  "v42_audited": true,
+  "v47_audited": true
+ },
+ "freight.amazon.de": {
+  "url": "https://freight.amazon.de/",
+  "http_status": 200,
+  "title": "Nutzen Sie das Transportnetzwerk von Amazon f&uuml;r Komplett - und Teilladungen | Amazon Freight",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-16 19:36:09 UTC",
   "v42_audited": true,
   "v47_audited": true
  },
@@ -26164,217 +26425,5 @@
   "catchall": false,
   "interesting": false,
   "last_checked": "2026-12-13 06:44:21 UTC"
- },
- "cmt-apps-eu.amazon.com": {
-  "url": "https://cmt-apps-eu.amazon.com/",
-  "http_status": 307,
-  "title": "307 Temporary Redirect",
-  "redirect": "https://midway-auth.amazon.com/SSO/redirect?redirect_uri=https%3A%2F%2Fcmt-apps-eu.amazon.com%2F&client_id=cmt-apps-eu.amazon.com%3A443&scope=openid&sentry_handler_version=midwaygateway&response_mode=",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2026-12-13 06:44:21 UTC"
- },
- "foundry-gamma-arn.aka.amazon.com": {
-  "url": "https://foundry-gamma-arn.aka.amazon.com/",
-  "http_status": 307,
-  "title": "307 Temporary Redirect",
-  "redirect": "https://midway-auth.amazon.com/SSO/redirect?redirect_uri=https%3A%2F%2Ffoundry-gamma-arn.aka.amazon.com%2F&client_id=https%3A%2F%2Ffoundry-gamma-arn.aka.amazon.com%3A443&scope=openid&sentry_handler_ve",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2026-12-13 06:44:21 UTC"
- },
- "area-readiness-iad.amazon.com": {
-  "url": "https://area-readiness-iad.amazon.com/",
-  "http_status": 307,
-  "title": "307 Temporary Redirect",
-  "redirect": "https://midway-auth.amazon.com/SSO/redirect?redirect_uri=https%3A%2F%2Farea-readiness-iad.amazon.com%2F&client_id=https%3A%2F%2Farea-readiness-iad.amazon.com%3A443&scope=openid&sentry_handler_version=",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2026-12-13 06:44:21 UTC"
- },
- "snowball-ops.aka.amazon.com": {
-  "url": "https://snowball-ops.aka.amazon.com/",
-  "http_status": 307,
-  "title": "307 Temporary Redirect",
-  "redirect": "https://idp.federate.amazon.com/api/oauth2/v1/authorize?redirect_uri=https%3A%2F%2Fsnowball-ops.aka.amazon.com&client_id=aws.snowball.internal.prod.us-east-1&scope=openid&sentry_handler_version=midway",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2026-12-13 06:44:21 UTC"
- },
- "product-browserapps.amazon.ae": {
-  "url": "https://product-browserapps.amazon.ae/",
-  "http_status": 503,
-  "title": "Website Temporarily Unavailable",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2026-12-13 06:44:21 UTC"
- },
- "afttransshipmenthub-eu.aka.amazon.com": {
-  "url": "https://afttransshipmenthub-eu.aka.amazon.com/",
-  "http_status": 307,
-  "title": "307 Temporary Redirect",
-  "redirect": "https://midway-auth.amazon.com/SSO/redirect?redirect_uri=https%3A%2F%2Fafttransshipmenthub-eu.aka.amazon.com%2F&client_id=afttransshipmenthub-eu.aka.amazon.com%3A443&scope=openid&sentry_handler_versio",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2026-12-13 06:44:21 UTC"
- },
- "orders.amazon.com": {
-  "url": "https://orders.amazon.com/",
-  "http_status": 301,
-  "title": "301 Moved Permanently",
-  "redirect": "https://www.amazon.com:443/orders",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2026-12-13 06:44:21 UTC"
- },
- "aws21exo-kul.aka.amazon.com": {
-  "url": "https://aws21exo-kul.aka.amazon.com/",
-  "http_status": 307,
-  "title": "307 Temporary Redirect",
-  "redirect": "https://midway-auth.amazon.com/SSO/redirect?redirect_uri=https%3A%2F%2Faws21exo-kul.aka.amazon.com%2F&client_id=https%3A%2F%2Faws21exo-kul.aka.amazon.com%3A443&scope=openid&sentry_handler_version=midw",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2026-12-13 06:44:21 UTC"
- },
- "paifas.amazon.com": {
-  "url": "https://paifas.amazon.com/",
-  "http_status": 404,
-  "title": "",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2026-12-13 06:44:21 UTC"
- },
- "sopha.aka.amazon.com": {
-  "url": "https://sopha.aka.amazon.com/",
-  "http_status": 307,
-  "title": "307 Temporary Redirect",
-  "redirect": "https://midway-auth.amazon.com/SSO/redirect?redirect_uri=https%3A%2F%2Fsopha.aka.amazon.com%2F&client_id=https%3A%2F%2Fsopha.aka.amazon.com%3A443&scope=openid&sentry_handler_version=midwaygateway&resp",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2026-12-13 06:44:21 UTC"
- },
- "lighten.aka.amazon.com": {
-  "url": "https://lighten.aka.amazon.com/",
-  "http_status": 307,
-  "title": "307 Temporary Redirect",
-  "redirect": "https://midway-auth.amazon.com/SSO/redirect?redirect_uri=https%3A%2F%2Flighten.aka.amazon.com%2F&client_id=https%3A%2F%2Flighten.aka.amazon.com%3A443&scope=openid&sentry_handler_version=midwaygateway&",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2026-12-13 06:44:21 UTC"
- },
- "goku-ops-ap-southeast-4.aka.amazon.com": {
-  "url": "https://goku-ops-ap-southeast-4.aka.amazon.com/",
-  "http_status": 307,
-  "title": "307 Temporary Redirect",
-  "redirect": "https://midway-auth.amazon.com/SSO/redirect?redirect_uri=https%3A%2F%2Fgoku-ops-ap-southeast-4.aka.amazon.com%2F&client_id=https%3A%2F%2Fgoku-ops-ap-southeast-4.aka.amazon.com%3A443&scope=openid&sentr",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2026-12-13 06:44:21 UTC"
- },
- "completion.amazon.co.uk": {
-  "url": "https://completion.amazon.co.uk/",
-  "http_status": 404,
-  "title": "",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2026-12-13 06:44:21 UTC"
- },
- "cscentral-gamma-cn-external.amazon.cn": {
-  "url": "https://cscentral-gamma-cn-external.amazon.cn/",
-  "http_status": 400,
-  "title": "We're sorry!",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2026-12-13 06:44:21 UTC"
- },
- "guitar-webtools-zaz.aka.amazon.com": {
-  "url": "https://guitar-webtools-zaz.aka.amazon.com/",
-  "http_status": 307,
-  "title": "307 Temporary Redirect",
-  "redirect": "https://midway-auth.amazon.com/SSO/redirect?redirect_uri=https%3A%2F%2Fguitar-webtools-zaz.aka.amazon.com%2F&client_id=https%3A%2F%2Fguitar-webtools-zaz.aka.amazon.com%3A443&scope=openid&sentry_handle",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2026-12-13 07:57:53 UTC"
- },
- "aescloudopstools-mechanic-bjs.aka.amazon.com": {
-  "url": "https://aescloudopstools-mechanic-bjs.aka.amazon.com/",
-  "http_status": 307,
-  "title": "307 Temporary Redirect",
-  "redirect": "https://midway-auth.amazon.com/SSO/redirect?redirect_uri=https%3A%2F%2Faescloudopstools-mechanic-bjs.aka.amazon.com%2F&client_id=https%3A%2F%2Faescloudopstools-mechanic-bjs.aka.amazon.com%3A443&scope=",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2026-12-13 07:57:53 UTC"
- },
- "cloudforge-requisition.aka.amazon.com": {
-  "url": "https://cloudforge-requisition.aka.amazon.com/",
-  "http_status": 307,
-  "title": "307 Temporary Redirect",
-  "redirect": "https://midway-auth.amazon.com/SSO/redirect?redirect_uri=https%3A%2F%2Fcloudforge-requisition.aka.amazon.com%2F&client_id=https%3A%2F%2Fcloudforge-requisition.aka.amazon.com%3A443&scope=openid&sentry_",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2026-12-13 07:57:53 UTC"
- },
- "cdn.us-east-1.threat-mitigation.cname-proxy.amazon.com": {
-  "url": "http://cdn.us-east-1.threat-mitigation.cname-proxy.amazon.com/",
-  "http_status": 403,
-  "title": "ERROR: The request could not be satisfied",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2026-12-13 07:57:53 UTC",
-  "v42_audited": true
- },
- "tp.6635f685c-frontier.amazon.de": {
-  "url": "http://tp.6635f685c-frontier.amazon.de/",
-  "http_status": 403,
-  "title": "ERROR: The request could not be satisfied",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2026-12-13 07:57:53 UTC",
-  "v42_audited": true
- },
- "holloway-prod.aka.amazon.com": {
-  "url": "https://holloway-prod.aka.amazon.com/",
-  "http_status": 307,
-  "title": "307 Temporary Redirect",
-  "redirect": "https://midway-auth.amazon.com/SSO/redirect?redirect_uri=https%3A%2F%2Fholloway-prod.aka.amazon.com%2F&client_id=https%3A%2F%2Fholloway-prod.aka.amazon.com%3A443&scope=openid&sentry_handler_version=mi",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2026-12-13 07:57:53 UTC"
- },
- "kdmws-eu-gamma.aka.amazon.com": {
-  "url": "https://kdmws-eu-gamma.aka.amazon.com/",
-  "http_status": 307,
-  "title": "307 Temporary Redirect",
-  "redirect": "https://midway-auth.amazon.com/SSO/redirect?redirect_uri=https%3A%2F%2Fkdmws-eu-gamma.aka.amazon.com%2F&client_id=kdmws-eu-gamma.aka.amazon.com%3A443&scope=openid&sentry_handler_version=midwaygateway&",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2026-12-13 07:57:53 UTC"
  }
 }

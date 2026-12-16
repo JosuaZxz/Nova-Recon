@@ -3,7 +3,7 @@
  "_seeded": true,
  "_last_wayback_date": "2026-12-16",
  "_last_scope_hash": "7ad99c97415903b9",
- "_seed_offset": 6716,
+ "_seed_offset": 7735,
  "container-registry-dev.elastic.dev": {
   "url": "https://container-registry-dev.elastic.dev/",
   "http_status": 200,
@@ -502,17 +502,29 @@
   "last_checked": "2026-12-12 23:30:50 UTC",
   "v42_audited": true
  },
+ "console.estccdn.com": {
+  "url": "https://console.estccdn.com/",
+  "http_status": 200,
+  "title": "CDN Test Page",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-16 08:32:48 UTC",
+  "v42_audited": true,
+  "v47_audited": true
+ },
  "found-api.elastic.co": {
   "url": "https://found-api.elastic.co/",
   "http_status": 200,
   "title": "...",
   "redirect": "",
   "scripts": [
-   "https://console.estccdn.com/user/public/init.app.f2e7f149142e9b3135a7.js"
+   "https://console.estccdn.com/user/public/init.app.f0aa7cabb83b46ab2134.js"
   ],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-16 08:33:55 UTC"
+  "last_checked": "2026-12-16 19:40:18 UTC"
  },
  "pulsar.hub-staging.elastic.dev": {
   "url": "https://pulsar.hub-staging.elastic.dev/",
@@ -520,13 +532,15 @@
   "title": "SDR Portal",
   "redirect": "",
   "scripts": [
-   "https://pulsar.hub-staging.elastic.dev/assets/index-D3xcijNC.js",
+   "https://pulsar.hub-staging.elastic.dev/assets/index-Bjm1_5Ip.js",
    "https://pulsar.hub-staging.elastic.dev/assets/metrics-api-B5qGkNw4.js",
-   "https://pulsar.hub-staging.elastic.dev/assets/preload-helper-B4PQQ3Fu.js"
+   "https://pulsar.hub-staging.elastic.dev/assets/preload-helper-DX_PzLxw.js",
+   "https://pulsar.hub-staging.elastic.dev/assets/react--_SQtVtf.js",
+   "https://pulsar.hub-staging.elastic.dev/assets/rolldown-runtime-DJdMvP4l.js"
   ],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-16 08:33:55 UTC"
+  "last_checked": "2026-12-16 19:40:18 UTC"
  },
  "buy-test.elastic.co": {
   "url": "https://buy-test.elastic.co/",
@@ -542,7 +556,7 @@
   ],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-16 08:33:55 UTC"
+  "last_checked": "2026-12-16 19:40:18 UTC"
  },
  "partnercredentials.elastic.co": {
   "url": "https://partnercredentials.elastic.co/",
@@ -556,7 +570,7 @@
   ],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-16 08:33:55 UTC"
+  "last_checked": "2026-12-16 19:40:18 UTC"
  },
  "watch-staging.app.elastic.dev": {
   "url": "https://watch-staging.app.elastic.dev/",
@@ -568,7 +582,7 @@
   ],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-16 08:33:55 UTC"
+  "last_checked": "2026-12-16 19:40:18 UTC"
  },
  "staging.support-hub.elastic.dev": {
   "url": "https://staging.support-hub.elastic.dev/",
@@ -576,31 +590,29 @@
   "title": "Elastic Support Hub",
   "redirect": "",
   "scripts": [
-   "https://staging.support-hub.elastic.dev/assets/MainPage-GRdtnmC_.js",
-   "https://staging.support-hub.elastic.dev/assets/_getPrototype-zwWlieDp.js",
-   "https://staging.support-hub.elastic.dev/assets/_list_item_layout-D80Tcctm.js",
-   "https://staging.support-hub.elastic.dev/assets/api-slice-BUowte1B.js",
-   "https://staging.support-hub.elastic.dev/assets/article_category-DIjjsoWs.js",
+   "https://staging.support-hub.elastic.dev/assets/MainPage-D3biLw32.js",
+   "https://staging.support-hub.elastic.dev/assets/api-slice-CjCDyu-M.js",
    "https://staging.support-hub.elastic.dev/assets/check_circle_fill-sBdtNJwD.js",
-   "https://staging.support-hub.elastic.dev/assets/color_utils-CR0dAiPg.js",
-   "https://staging.support-hub.elastic.dev/assets/context_menu_panel-oXfQrj0-.js",
-   "https://staging.support-hub.elastic.dev/assets/current_breakpoint_hook-BIsB0TuN.js",
+   "https://staging.support-hub.elastic.dev/assets/chunk-6KYCQHYJ-Duh5HjXS.js",
+   "https://staging.support-hub.elastic.dev/assets/color_utils-DtmqHD7Z.js",
+   "https://staging.support-hub.elastic.dev/assets/context_menu_panel-y2TSCmJ5.js",
+   "https://staging.support-hub.elastic.dev/assets/current_breakpoint_hook-zJcvHgOV.js",
    "https://staging.support-hub.elastic.dev/assets/emotion-react.browser.esm-GxwRtPPR.js",
    "https://staging.support-hub.elastic.dev/assets/empty-CdtHbhe4.js",
    "https://staging.support-hub.elastic.dev/assets/error_fill-BxMO9brs.js",
-   "https://staging.support-hub.elastic.dev/assets/flex_item-rwAMsf3m.js",
-   "https://staging.support-hub.elastic.dev/assets/form_control_layout-JRSVqMeW.js",
+   "https://staging.support-hub.elastic.dev/assets/flex_item-BRBAaeu5.js",
+   "https://staging.support-hub.elastic.dev/assets/form_control_layout-DcYWefVp.js",
    "https://staging.support-hub.elastic.dev/assets/html_id_generator-CW2bMLE2.js",
-   "https://staging.support-hub.elastic.dev/assets/index-D6iLG0bl.js",
-   "https://staging.support-hub.elastic.dev/assets/input_popover-qlvv6meX.js",
-   "https://staging.support-hub.elastic.dev/assets/markdown_format-ChutBmkH.js",
+   "https://staging.support-hub.elastic.dev/assets/index-CNG099_e.js",
+   "https://staging.support-hub.elastic.dev/assets/input_popover-CPZpDCt8.js",
+   "https://staging.support-hub.elastic.dev/assets/markdown_format-ChQOkuZd.js",
    "https://staging.support-hub.elastic.dev/assets/rolldown-runtime-BCiCTKAo.js",
-   "https://staging.support-hub.elastic.dev/assets/screen_reader_live-DElmEUqp.js",
+   "https://staging.support-hub.elastic.dev/assets/screen_reader_live-HBQKxfc0.js",
    "https://staging.support-hub.elastic.dev/env-config.js"
   ],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-16 08:33:55 UTC"
+  "last_checked": "2026-12-16 19:40:18 UTC"
  },
  "app.auto-ops.cloud.elastic.co": {
   "url": "https://app.auto-ops.cloud.elastic.co/",
@@ -608,11 +620,11 @@
   "title": "Elastic Cloud",
   "redirect": "",
   "scripts": [
-   "https://console.estccdn.com/autoops/public/assets/index-D1NHeOOo.js"
+   "https://console.estccdn.com/autoops/public/assets/index-BPeuV82i.js"
   ],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-16 08:33:55 UTC"
+  "last_checked": "2026-12-16 19:40:18 UTC"
  },
  "cloud-api.elastic.co": {
   "url": "https://cloud-api.elastic.co/",
@@ -620,11 +632,11 @@
   "title": "...",
   "redirect": "",
   "scripts": [
-   "https://console.estccdn.com/user/public/init.app.f2e7f149142e9b3135a7.js"
+   "https://console.estccdn.com/user/public/init.app.f0aa7cabb83b46ab2134.js"
   ],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-16 08:33:55 UTC"
+  "last_checked": "2026-12-16 19:40:18 UTC"
  },
  "partners.elastic.co": {
   "url": "https://partners.elastic.co/",
@@ -634,7 +646,7 @@
   "scripts": [],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-16 08:33:55 UTC"
+  "last_checked": "2026-12-16 19:40:18 UTC"
  },
  "staging.dream-machine.elastic.dev": {
   "url": "https://staging.dream-machine.elastic.dev/",
@@ -642,543 +654,29 @@
   "title": "Elastic Support Hub",
   "redirect": "",
   "scripts": [
-   "https://staging.dream-machine.elastic.dev/assets/MainPage-GRdtnmC_.js",
-   "https://staging.dream-machine.elastic.dev/assets/_getPrototype-zwWlieDp.js",
-   "https://staging.dream-machine.elastic.dev/assets/_list_item_layout-D80Tcctm.js",
-   "https://staging.dream-machine.elastic.dev/assets/api-slice-BUowte1B.js",
-   "https://staging.dream-machine.elastic.dev/assets/article_category-DIjjsoWs.js",
+   "https://staging.dream-machine.elastic.dev/assets/MainPage-D3biLw32.js",
+   "https://staging.dream-machine.elastic.dev/assets/api-slice-CjCDyu-M.js",
    "https://staging.dream-machine.elastic.dev/assets/check_circle_fill-sBdtNJwD.js",
-   "https://staging.dream-machine.elastic.dev/assets/color_utils-CR0dAiPg.js",
-   "https://staging.dream-machine.elastic.dev/assets/context_menu_panel-oXfQrj0-.js",
-   "https://staging.dream-machine.elastic.dev/assets/current_breakpoint_hook-BIsB0TuN.js",
+   "https://staging.dream-machine.elastic.dev/assets/chunk-6KYCQHYJ-Duh5HjXS.js",
+   "https://staging.dream-machine.elastic.dev/assets/color_utils-DtmqHD7Z.js",
+   "https://staging.dream-machine.elastic.dev/assets/context_menu_panel-y2TSCmJ5.js",
+   "https://staging.dream-machine.elastic.dev/assets/current_breakpoint_hook-zJcvHgOV.js",
    "https://staging.dream-machine.elastic.dev/assets/emotion-react.browser.esm-GxwRtPPR.js",
    "https://staging.dream-machine.elastic.dev/assets/empty-CdtHbhe4.js",
    "https://staging.dream-machine.elastic.dev/assets/error_fill-BxMO9brs.js",
-   "https://staging.dream-machine.elastic.dev/assets/flex_item-rwAMsf3m.js",
-   "https://staging.dream-machine.elastic.dev/assets/form_control_layout-JRSVqMeW.js",
+   "https://staging.dream-machine.elastic.dev/assets/flex_item-BRBAaeu5.js",
+   "https://staging.dream-machine.elastic.dev/assets/form_control_layout-DcYWefVp.js",
    "https://staging.dream-machine.elastic.dev/assets/html_id_generator-CW2bMLE2.js",
-   "https://staging.dream-machine.elastic.dev/assets/index-D6iLG0bl.js",
-   "https://staging.dream-machine.elastic.dev/assets/input_popover-qlvv6meX.js",
-   "https://staging.dream-machine.elastic.dev/assets/markdown_format-ChutBmkH.js",
+   "https://staging.dream-machine.elastic.dev/assets/index-CNG099_e.js",
+   "https://staging.dream-machine.elastic.dev/assets/input_popover-CPZpDCt8.js",
+   "https://staging.dream-machine.elastic.dev/assets/markdown_format-ChQOkuZd.js",
    "https://staging.dream-machine.elastic.dev/assets/rolldown-runtime-BCiCTKAo.js",
-   "https://staging.dream-machine.elastic.dev/assets/screen_reader_live-DElmEUqp.js",
+   "https://staging.dream-machine.elastic.dev/assets/screen_reader_live-HBQKxfc0.js",
    "https://staging.dream-machine.elastic.dev/env-config.js"
   ],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-16 08:33:55 UTC"
- },
- "console.estccdn.com": {
-  "url": "https://console.estccdn.com/",
-  "http_status": 200,
-  "title": "CDN Test Page",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-16 08:32:48 UTC",
-  "v42_audited": true,
-  "v47_audited": true
- },
- "nginx-ingress-test-77632.ea-global-au.elastic.dev": {
-  "url": "http://nginx-ingress-test-77632.ea-global-au.elastic.dev/",
-  "http_status": 404,
-  "title": "404 Not Found",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-16 08:33:55 UTC"
- },
- "nginx-ingress-test-81075.ea-global-au.elastic.dev": {
-  "url": "http://nginx-ingress-test-81075.ea-global-au.elastic.dev/",
-  "http_status": 404,
-  "title": "404 Not Found",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-16 08:33:55 UTC"
- },
- "nginx-ingress-test-98638.ea-eden-3-staging.elastic.dev": {
-  "url": "http://nginx-ingress-test-98638.ea-eden-3-staging.elastic.dev/",
-  "http_status": 404,
-  "title": "",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-16 08:33:55 UTC"
- },
- "nginx-ingress-test-05237.ea-ci-systems-prod.elastic.dev": {
-  "url": "http://nginx-ingress-test-05237.ea-ci-systems-prod.elastic.dev/",
-  "http_status": 404,
-  "title": "404 Not Found",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-16 08:33:55 UTC"
- },
- "www.kibana-app.whitesector-qa.inf.elasticnet.co": {
-  "url": "http://www.kibana-app.whitesector-qa.inf.elasticnet.co/",
-  "http_status": 404,
-  "title": "",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-16 08:33:55 UTC"
- },
- "nginx-ingress-test-80979a.ea-eden-3-staging.elastic.dev": {
-  "url": "http://nginx-ingress-test-80979a.ea-eden-3-staging.elastic.dev/",
-  "http_status": 404,
-  "title": "",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-16 08:33:55 UTC"
- },
- "nginx-ingress-test-34064.ea-support-ops.elastic.dev": {
-  "url": "http://nginx-ingress-test-34064.ea-support-ops.elastic.dev/",
-  "http_status": 404,
-  "title": "404 Not Found",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-16 08:33:55 UTC"
- },
- "cloud-test-stats.elastic.co": {
-  "url": "https://cloud-test-stats.elastic.co/",
-  "http_status": 302,
-  "title": "",
-  "redirect": "https://accounts.google.com/o/oauth2/auth?access_type=offline&approval_prompt=force&client_id=622299151827-2eikboslp8mk9ehnq9amf7jh34at9fal.apps.googleusercontent.com&redirect_uri=https%3A%2F%2Fcloud-",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-16 08:33:55 UTC"
- },
- "nginx-ingress-test-91666.ea-ems-prod.elastic.dev": {
-  "url": "http://nginx-ingress-test-91666.ea-ems-prod.elastic.dev/",
-  "http_status": 404,
-  "title": "404 Not Found",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-16 08:33:55 UTC"
- },
- "nginx-ingress-test-16482.ea-global-eu.elastic.dev": {
-  "url": "http://nginx-ingress-test-16482.ea-global-eu.elastic.dev/",
-  "http_status": 404,
-  "title": "404 Not Found",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-16 08:33:55 UTC"
- },
- "nginx-ingress-test-73037.ea-ci-systems-dev.elastic.dev": {
-  "url": "http://nginx-ingress-test-73037.ea-ci-systems-dev.elastic.dev/",
-  "http_status": 404,
-  "title": "404 Not Found",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-16 08:33:55 UTC"
- },
- "kibana.estccdn.com": {
-  "url": "https://kibana.estccdn.com/",
-  "http_status": 404,
-  "title": "",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-16 08:33:55 UTC"
- },
- "nginx-ingress-test-70038.ea-ci-systems-prod.elastic.dev": {
-  "url": "http://nginx-ingress-test-70038.ea-ci-systems-prod.elastic.dev/",
-  "http_status": 404,
-  "title": "404 Not Found",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-16 08:33:55 UTC"
- },
- "nginx-ingress-test-77764.ea-vault-ci-dev.elastic.dev": {
-  "url": "http://nginx-ingress-test-77764.ea-vault-ci-dev.elastic.dev/",
-  "http_status": 404,
-  "title": "404 Not Found",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-16 08:33:55 UTC"
- },
- "tines.whitesector-qa.inf.elasticnet.co": {
-  "url": "http://tines.whitesector-qa.inf.elasticnet.co/",
-  "http_status": 404,
-  "title": "",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-16 08:33:55 UTC"
- },
- "nginx-ingress-test-87712.ea-eden-3-staging.elastic.dev": {
-  "url": "http://nginx-ingress-test-87712.ea-eden-3-staging.elastic.dev/",
-  "http_status": 404,
-  "title": "",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-16 08:33:55 UTC"
- },
- "nginx-ingress-test-28431.ea-ci-systems-prod.elastic.dev": {
-  "url": "http://nginx-ingress-test-28431.ea-ci-systems-prod.elastic.dev/",
-  "http_status": 404,
-  "title": "404 Not Found",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-16 08:33:55 UTC"
- },
- "nginx-ingress-test-76956.ea-vault-ci-dev.elastic.dev": {
-  "url": "http://nginx-ingress-test-76956.ea-vault-ci-dev.elastic.dev/",
-  "http_status": 404,
-  "title": "404 Not Found",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-16 08:33:55 UTC"
- },
- "nginx-ingress-test-51315.ea-web.elastic.dev": {
-  "url": "http://nginx-ingress-test-51315.ea-web.elastic.dev/",
-  "http_status": 404,
-  "title": "404 Not Found",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-16 08:33:55 UTC"
- },
- "nginx-ingress-test-93890.ea-support-ops.elastic.dev": {
-  "url": "http://nginx-ingress-test-93890.ea-support-ops.elastic.dev/",
-  "http_status": 404,
-  "title": "404 Not Found",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-16 08:33:55 UTC"
- },
- "nginx-ingress-test-24476.ea-eden-3-staging.elastic.dev": {
-  "url": "http://nginx-ingress-test-24476.ea-eden-3-staging.elastic.dev/",
-  "http_status": 404,
-  "title": "",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-16 08:33:55 UTC"
- },
- "nginx-ingress-test-40026.ea-telemetry.elastic.dev": {
-  "url": "http://nginx-ingress-test-40026.ea-telemetry.elastic.dev/",
-  "http_status": 404,
-  "title": "404 Not Found",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-16 08:33:55 UTC"
- },
- "nginx-ingress-test-66743.elastic-uploader-staging.elastic.dev": {
-  "url": "http://nginx-ingress-test-66743.elastic-uploader-staging.elastic.dev/",
-  "http_status": 404,
-  "title": "404 Not Found",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-16 08:33:55 UTC"
- },
- "pr-310.security-portal.staging.sde.elastic.dev": {
-  "url": "http://pr-310.security-portal.staging.sde.elastic.dev/",
-  "http_status": 404,
-  "title": "404 Not Found",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-16 08:33:55 UTC"
- },
- "nginx-ingress-test-59665.ea-ems-prod.elastic.dev": {
-  "url": "http://nginx-ingress-test-59665.ea-ems-prod.elastic.dev/",
-  "http_status": 404,
-  "title": "404 Not Found",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-16 08:33:55 UTC"
- },
- "vault022.ea-management.elastic.dev": {
-  "url": "http://vault022.ea-management.elastic.dev/",
-  "http_status": 404,
-  "title": "404 Not Found",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-16 08:33:55 UTC"
- },
- "nginx-ingress-test-88945.ea-eden-partners.elastic.dev": {
-  "url": "http://nginx-ingress-test-88945.ea-eden-partners.elastic.dev/",
-  "http_status": 404,
-  "title": "",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-16 08:33:55 UTC"
- },
- "nginx-ingress-test-04182.ea-telemetry.elastic.dev": {
-  "url": "http://nginx-ingress-test-04182.ea-telemetry.elastic.dev/",
-  "http_status": 404,
-  "title": "404 Not Found",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-16 08:33:55 UTC"
- },
- "nginx-ingress-test-24400.ea-support-ops.elastic.dev": {
-  "url": "http://nginx-ingress-test-24400.ea-support-ops.elastic.dev/",
-  "http_status": 404,
-  "title": "404 Not Found",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-16 08:33:55 UTC"
- },
- "nginx-ingress-test-96563.ea-telemetry.elastic.dev": {
-  "url": "http://nginx-ingress-test-96563.ea-telemetry.elastic.dev/",
-  "http_status": 404,
-  "title": "404 Not Found",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-16 08:33:55 UTC"
- },
- "nginx-ingress-test-34508.ea-ci-systems-dev.elastic.dev": {
-  "url": "http://nginx-ingress-test-34508.ea-ci-systems-dev.elastic.dev/",
-  "http_status": 404,
-  "title": "404 Not Found",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-16 08:33:55 UTC"
- },
- "nginx-ingress-test-54142.ea-ci-systems-prod.elastic.dev": {
-  "url": "http://nginx-ingress-test-54142.ea-ci-systems-prod.elastic.dev/",
-  "http_status": 404,
-  "title": "404 Not Found",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-16 08:33:55 UTC"
- },
- "nginx-ingress-test-35470.elastic-uploader-staging.elastic.dev": {
-  "url": "http://nginx-ingress-test-35470.elastic-uploader-staging.elastic.dev/",
-  "http_status": 404,
-  "title": "404 Not Found",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-16 08:33:55 UTC"
- },
- "nginx-ingress-test-13216.ea-ci-systems-prod.elastic.dev": {
-  "url": "http://nginx-ingress-test-13216.ea-ci-systems-prod.elastic.dev/",
-  "http_status": 404,
-  "title": "404 Not Found",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-16 08:33:55 UTC"
- },
- "nginx-ingress-test-05203.ea-web.elastic.dev": {
-  "url": "http://nginx-ingress-test-05203.ea-web.elastic.dev/",
-  "http_status": 404,
-  "title": "404 Not Found",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-16 08:33:55 UTC"
- },
- "nginx-ingress-test-81069.ea-global-us.elastic.dev": {
-  "url": "http://nginx-ingress-test-81069.ea-global-us.elastic.dev/",
-  "http_status": 404,
-  "title": "404 Not Found",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-16 08:33:55 UTC"
- },
- "nginx-ingress-test-03145.ea-management.elastic.dev": {
-  "url": "http://nginx-ingress-test-03145.ea-management.elastic.dev/",
-  "http_status": 404,
-  "title": "404 Not Found",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-16 08:33:55 UTC"
- },
- "nginx-ingress-test-10631.ea-global-us.elastic.dev": {
-  "url": "http://nginx-ingress-test-10631.ea-global-us.elastic.dev/",
-  "http_status": 404,
-  "title": "404 Not Found",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-16 08:33:55 UTC"
- },
- "nginx-ingress-test-12165.ea-infra-vault-production.elastic.dev": {
-  "url": "http://nginx-ingress-test-12165.ea-infra-vault-production.elastic.dev/",
-  "http_status": 404,
-  "title": "404 Not Found",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-16 08:33:55 UTC"
- },
- "nginx-ingress-test-72439.ea-ci-systems-prod.elastic.dev": {
-  "url": "http://nginx-ingress-test-72439.ea-ci-systems-prod.elastic.dev/",
-  "http_status": 404,
-  "title": "404 Not Found",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-16 08:33:55 UTC"
- },
- "pr-287.security-portal.staging.sde.elastic.dev": {
-  "url": "http://pr-287.security-portal.staging.sde.elastic.dev/",
-  "http_status": 404,
-  "title": "404 Not Found",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-16 08:33:55 UTC"
- },
- "nginx-ingress-test-60934.ea-eden-partners.elastic.dev": {
-  "url": "http://nginx-ingress-test-60934.ea-eden-partners.elastic.dev/",
-  "http_status": 404,
-  "title": "",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-16 08:33:55 UTC"
- },
- "nginx-ingress-test-38985.ea-management.elastic.dev": {
-  "url": "http://nginx-ingress-test-38985.ea-management.elastic.dev/",
-  "http_status": 404,
-  "title": "404 Not Found",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-16 08:33:55 UTC"
- },
- "nginx-ingress-test-80985.ea-ems-prod.elastic.dev": {
-  "url": "http://nginx-ingress-test-80985.ea-ems-prod.elastic.dev/",
-  "http_status": 404,
-  "title": "404 Not Found",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-16 08:33:55 UTC"
- },
- "nginx-ingress-test-30594.ea-ci-systems-dev.elastic.dev": {
-  "url": "http://nginx-ingress-test-30594.ea-ci-systems-dev.elastic.dev/",
-  "http_status": 404,
-  "title": "404 Not Found",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-16 08:33:55 UTC"
- },
- "nginx-ingress-test-95231.ea-global-au.elastic.dev": {
-  "url": "http://nginx-ingress-test-95231.ea-global-au.elastic.dev/",
-  "http_status": 404,
-  "title": "404 Not Found",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-16 08:33:55 UTC"
- },
- "nginx-ingress-test-73160.ea-global-us.elastic.dev": {
-  "url": "http://nginx-ingress-test-73160.ea-global-us.elastic.dev/",
-  "http_status": 404,
-  "title": "404 Not Found",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-16 08:33:55 UTC"
- },
- "nginx-ingress-test-61786.ea-global-au.elastic.dev": {
-  "url": "http://nginx-ingress-test-61786.ea-global-au.elastic.dev/",
-  "http_status": 404,
-  "title": "404 Not Found",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-16 08:33:55 UTC"
- },
- "nginx-ingress-test-80558.ea-telemetry.elastic.dev": {
-  "url": "http://nginx-ingress-test-80558.ea-telemetry.elastic.dev/",
-  "http_status": 404,
-  "title": "404 Not Found",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-16 08:33:55 UTC"
- },
- "nginx-ingress-test-21141.elastic-uploader-staging.elastic.dev": {
-  "url": "http://nginx-ingress-test-21141.elastic-uploader-staging.elastic.dev/",
-  "http_status": 404,
-  "title": "404 Not Found",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-16 08:33:55 UTC"
+  "last_checked": "2026-12-16 19:40:18 UTC"
  },
  "nginx-ingress-test-50657.ea-ci-systems-dev.elastic.dev": {
   "url": "http://nginx-ingress-test-50657.ea-ci-systems-dev.elastic.dev/",
@@ -1188,7 +686,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-09 00:33:10 UTC"
+  "last_checked": "2026-12-16 19:40:18 UTC"
  },
  "nginx-ingress-test-19721.ea-eden-3-staging.elastic.dev": {
   "url": "http://nginx-ingress-test-19721.ea-eden-3-staging.elastic.dev/",
@@ -1198,7 +696,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-09 00:33:10 UTC"
+  "last_checked": "2026-12-16 19:40:18 UTC"
  },
  "nginx-ingress-test-49218.ea-web.elastic.dev": {
   "url": "http://nginx-ingress-test-49218.ea-web.elastic.dev/",
@@ -1208,7 +706,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-09 00:33:10 UTC"
+  "last_checked": "2026-12-16 19:40:18 UTC"
  },
  "zwischending-staging3.ea-web.elastic.dev": {
   "url": "http://zwischending-staging3.ea-web.elastic.dev/",
@@ -1218,7 +716,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-09 00:33:10 UTC"
+  "last_checked": "2026-12-16 19:40:18 UTC"
  },
  "nginx-ingress-test-85743.elastic-uploader-staging.elastic.dev": {
   "url": "http://nginx-ingress-test-85743.elastic-uploader-staging.elastic.dev/",
@@ -1228,7 +726,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-09 00:33:10 UTC"
+  "last_checked": "2026-12-16 19:40:18 UTC"
  },
  "nginx-ingress-test-80257.ea-ci-systems-dev.elastic.dev": {
   "url": "http://nginx-ingress-test-80257.ea-ci-systems-dev.elastic.dev/",
@@ -1238,7 +736,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-09 00:33:10 UTC"
+  "last_checked": "2026-12-16 19:40:18 UTC"
  },
  "nginx-ingress-test-15561.ea-web.elastic.dev": {
   "url": "http://nginx-ingress-test-15561.ea-web.elastic.dev/",
@@ -1248,7 +746,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-09 00:33:10 UTC"
+  "last_checked": "2026-12-16 19:40:18 UTC"
  },
  "nginx-ingress-test-94198.app.elastic.dev": {
   "url": "http://nginx-ingress-test-94198.app.elastic.dev/",
@@ -1258,7 +756,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-09 00:33:10 UTC"
+  "last_checked": "2026-12-16 19:40:18 UTC"
  },
  "nginx-ingress-test-01253.ea-eden-3-staging.elastic.dev": {
   "url": "http://nginx-ingress-test-01253.ea-eden-3-staging.elastic.dev/",
@@ -1268,7 +766,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-09 00:33:10 UTC"
+  "last_checked": "2026-12-16 19:40:18 UTC"
  },
  "nginx-ingress-test-72292.ea-support-ops.elastic.dev": {
   "url": "http://nginx-ingress-test-72292.ea-support-ops.elastic.dev/",
@@ -1278,7 +776,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-09 00:33:10 UTC"
+  "last_checked": "2026-12-16 19:40:18 UTC"
  },
  "nginx-ingress-test-25041.ea-vault-ci-prod.elastic.dev": {
   "url": "http://nginx-ingress-test-25041.ea-vault-ci-prod.elastic.dev/",
@@ -1288,7 +786,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-09 00:33:10 UTC"
+  "last_checked": "2026-12-16 19:40:18 UTC"
  },
  "kibana.ea-innovation-eng-prod.elastic.dev": {
   "url": "http://kibana.ea-innovation-eng-prod.elastic.dev/",
@@ -1298,7 +796,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-09 00:33:10 UTC"
+  "last_checked": "2026-12-16 19:40:18 UTC"
  },
  "nginx-ingress-test-02848.ea-ci-systems-prod.elastic.dev": {
   "url": "http://nginx-ingress-test-02848.ea-ci-systems-prod.elastic.dev/",
@@ -1308,7 +806,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-09 00:33:10 UTC"
+  "last_checked": "2026-12-16 19:40:18 UTC"
  },
  "nginx-ingress-test-13321.ea-management.elastic.dev": {
   "url": "http://nginx-ingress-test-13321.ea-management.elastic.dev/",
@@ -1318,7 +816,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-09 00:33:10 UTC"
+  "last_checked": "2026-12-16 19:40:18 UTC"
  },
  "nginx-ingress-test-81228.ea-ci-systems-prod.elastic.dev": {
   "url": "http://nginx-ingress-test-81228.ea-ci-systems-prod.elastic.dev/",
@@ -1328,7 +826,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-09 00:33:10 UTC"
+  "last_checked": "2026-12-16 19:40:18 UTC"
  },
  "login-all.oauth.inf.elasticnet.co": {
   "url": "https://login-all.oauth.inf.elasticnet.co/",
@@ -1338,7 +836,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-09 00:33:10 UTC"
+  "last_checked": "2026-12-16 19:40:18 UTC"
  },
  "nginx-ingress-test-54630.ea-ci-systems-dev.elastic.dev": {
   "url": "http://nginx-ingress-test-54630.ea-ci-systems-dev.elastic.dev/",
@@ -1348,7 +846,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-09 00:33:10 UTC"
+  "last_checked": "2026-12-16 19:40:18 UTC"
  },
  "nginx-ingress-test-69010.ea-telemetry.elastic.dev": {
   "url": "http://nginx-ingress-test-69010.ea-telemetry.elastic.dev/",
@@ -1358,7 +856,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-09 00:33:10 UTC"
+  "last_checked": "2026-12-16 19:40:18 UTC"
  },
  "nginx-ingress-test-99406.ea-ems-prod.elastic.dev": {
   "url": "http://nginx-ingress-test-99406.ea-ems-prod.elastic.dev/",
@@ -1368,7 +866,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-09 00:33:10 UTC"
+  "last_checked": "2026-12-16 19:40:18 UTC"
  },
  "nginx-ingress-test-16463.ea-management.elastic.dev": {
   "url": "http://nginx-ingress-test-16463.ea-management.elastic.dev/",
@@ -1378,7 +876,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-09 00:33:10 UTC"
+  "last_checked": "2026-12-16 19:40:18 UTC"
  },
  "beta.support.elastic.co": {
   "url": "https://beta.support.elastic.co/",
@@ -1388,7 +886,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-09 00:33:10 UTC"
+  "last_checked": "2026-12-16 19:40:18 UTC"
  },
  "cloud-billing-staging.app.elastic.dev": {
   "url": "http://cloud-billing-staging.app.elastic.dev/",
@@ -1398,7 +896,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-09 00:33:10 UTC"
+  "last_checked": "2026-12-16 19:40:18 UTC"
  },
  "nginx-ingress-test-38524.ea-web.elastic.dev": {
   "url": "http://nginx-ingress-test-38524.ea-web.elastic.dev/",
@@ -1408,7 +906,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-09 00:33:10 UTC"
+  "last_checked": "2026-12-16 19:40:18 UTC"
  },
  "www.kibana.ea-eden-partners.elastic.dev": {
   "url": "http://www.kibana.ea-eden-partners.elastic.dev/",
@@ -1418,7 +916,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-09 00:33:10 UTC"
+  "last_checked": "2026-12-16 19:40:18 UTC"
  },
  "nginx-ingress-test-78138.ea-management.elastic.dev": {
   "url": "http://nginx-ingress-test-78138.ea-management.elastic.dev/",
@@ -1428,7 +926,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-09 00:33:10 UTC"
+  "last_checked": "2026-12-16 19:40:18 UTC"
  },
  "nginx-ingress-test-73175.ea-eden-3-prod.elastic.dev": {
   "url": "http://nginx-ingress-test-73175.ea-eden-3-prod.elastic.dev/",
@@ -1438,7 +936,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-09 00:33:10 UTC"
+  "last_checked": "2026-12-16 19:40:18 UTC"
  },
  "nginx-ingress-test-34774.app.elastic.dev": {
   "url": "http://nginx-ingress-test-34774.app.elastic.dev/",
@@ -1448,7 +946,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-09 00:33:10 UTC"
+  "last_checked": "2026-12-16 19:40:18 UTC"
  },
  "nginx-ingress-test-38975.ea-ems-prod.elastic.dev": {
   "url": "http://nginx-ingress-test-38975.ea-ems-prod.elastic.dev/",
@@ -1458,7 +956,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-09 00:33:10 UTC"
+  "last_checked": "2026-12-16 19:40:18 UTC"
  },
  "nginx-ingress-test-29739.ea-eden-partners.elastic.dev": {
   "url": "http://nginx-ingress-test-29739.ea-eden-partners.elastic.dev/",
@@ -1468,7 +966,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-09 00:33:10 UTC"
+  "last_checked": "2026-12-16 19:40:18 UTC"
  },
  "nginx-ingress-test-68861.ea-global-us.elastic.dev": {
   "url": "http://nginx-ingress-test-68861.ea-global-us.elastic.dev/",
@@ -1478,7 +976,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-09 00:33:10 UTC"
+  "last_checked": "2026-12-16 19:40:18 UTC"
  },
  "staging.eden.elastic.dev": {
   "url": "http://staging.eden.elastic.dev/",
@@ -1488,7 +986,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-09 00:33:10 UTC"
+  "last_checked": "2026-12-16 19:40:18 UTC"
  },
  "nginx-ingress-test-15031.app.elastic.dev": {
   "url": "http://nginx-ingress-test-15031.app.elastic.dev/",
@@ -1498,7 +996,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-09 00:33:10 UTC"
+  "last_checked": "2026-12-16 19:40:18 UTC"
  },
  "nginx-ingress-test-79623.elastic-uploader-staging.elastic.dev": {
   "url": "http://nginx-ingress-test-79623.elastic-uploader-staging.elastic.dev/",
@@ -1508,7 +1006,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-09 00:33:10 UTC"
+  "last_checked": "2026-12-16 19:40:18 UTC"
  },
  "nginx-ingress-test-91352.ea-vault-ci-dev.elastic.dev": {
   "url": "http://nginx-ingress-test-91352.ea-vault-ci-dev.elastic.dev/",
@@ -1518,7 +1016,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-09 00:33:10 UTC"
+  "last_checked": "2026-12-16 19:40:18 UTC"
  },
  "nginx-ingress-test-69808.ea-management.elastic.dev": {
   "url": "http://nginx-ingress-test-69808.ea-management.elastic.dev/",
@@ -1528,7 +1026,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-09 00:33:10 UTC"
+  "last_checked": "2026-12-16 19:40:18 UTC"
  },
  "nginx-ingress-test-69794e.ea-eden-3-staging.elastic.dev": {
   "url": "http://nginx-ingress-test-69794e.ea-eden-3-staging.elastic.dev/",
@@ -1538,7 +1036,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-09 00:33:10 UTC"
+  "last_checked": "2026-12-16 19:40:18 UTC"
  },
  "nginx-ingress-test-71470.ea-eden-3-staging.elastic.dev": {
   "url": "http://nginx-ingress-test-71470.ea-eden-3-staging.elastic.dev/",
@@ -1548,7 +1046,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-09 00:33:10 UTC"
+  "last_checked": "2026-12-16 19:40:18 UTC"
  },
  "nginx-ingress-test-62570.ea-vault-ci-prod.elastic.dev": {
   "url": "http://nginx-ingress-test-62570.ea-vault-ci-prod.elastic.dev/",
@@ -1558,7 +1056,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-09 00:33:10 UTC"
+  "last_checked": "2026-12-16 19:40:18 UTC"
  },
  "nginx-ingress-test-87423.ea-vault-ci-prod.elastic.dev": {
   "url": "http://nginx-ingress-test-87423.ea-vault-ci-prod.elastic.dev/",
@@ -1568,7 +1066,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-09 00:33:10 UTC"
+  "last_checked": "2026-12-16 19:40:18 UTC"
  },
  "apm-agent-versions-staging.elastic.co": {
   "url": "https://apm-agent-versions-staging.elastic.co/",
@@ -1578,7 +1076,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-09 00:33:10 UTC"
+  "last_checked": "2026-12-16 19:40:18 UTC"
  },
  "nginx-ingress-test-85116.ea-global-au.elastic.dev": {
   "url": "http://nginx-ingress-test-85116.ea-global-au.elastic.dev/",
@@ -1588,7 +1086,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-09 00:33:10 UTC"
+  "last_checked": "2026-12-16 19:40:18 UTC"
  },
  "pr-322.security-portal.staging.sde.elastic.dev": {
   "url": "https://pr-322.security-portal.staging.sde.elastic.dev/",
@@ -1598,7 +1096,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-09 00:33:10 UTC"
+  "last_checked": "2026-12-16 19:40:18 UTC"
  },
  "nginx-ingress-test-45618.ea-global-au.elastic.dev": {
   "url": "http://nginx-ingress-test-45618.ea-global-au.elastic.dev/",
@@ -1608,7 +1106,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-09 00:33:10 UTC"
+  "last_checked": "2026-12-16 19:40:18 UTC"
  },
  "download-stats-staging.elastic.co": {
   "url": "https://download-stats-staging.elastic.co/",
@@ -1618,7 +1116,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-09 00:33:10 UTC"
+  "last_checked": "2026-12-16 19:40:18 UTC"
  },
  "nginx-ingress-test-63200.ea-global-au.elastic.dev": {
   "url": "http://nginx-ingress-test-63200.ea-global-au.elastic.dev/",
@@ -1628,7 +1126,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-09 00:33:10 UTC"
+  "last_checked": "2026-12-16 19:40:18 UTC"
  },
  "nginx-ingress-test-63318.ea-global-au.elastic.dev": {
   "url": "http://nginx-ingress-test-63318.ea-global-au.elastic.dev/",
@@ -1638,7 +1136,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-09 00:33:10 UTC"
+  "last_checked": "2026-12-16 19:40:18 UTC"
  },
  "www.registry-tester-api-staging.app.elastic.dev": {
   "url": "http://www.registry-tester-api-staging.app.elastic.dev/",
@@ -1648,17 +1146,17 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-09 00:33:10 UTC"
+  "last_checked": "2026-12-16 19:40:18 UTC"
  },
  "test-ce.elastic.dev": {
   "url": "https://test-ce.elastic.dev/",
   "http_status": 302,
   "title": "302 Found",
-  "redirect": "https://github.com/pages/auth?nonce=e533d80a-b514-4070-a105-ec0f72ac7805&page_id=49625223&path=Lw",
+  "redirect": "https://github.com/pages/auth?nonce=9c7ae9a4-5c37-4f85-afdb-c6ec21852bc3&page_id=49625223&path=Lw",
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-09 00:33:10 UTC"
+  "last_checked": "2026-12-16 19:40:18 UTC"
  },
  "nginx-ingress-test-79869.ea-vault-ci-prod.elastic.dev": {
   "url": "http://nginx-ingress-test-79869.ea-vault-ci-prod.elastic.dev/",
@@ -1668,7 +1166,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-09 00:33:10 UTC"
+  "last_checked": "2026-12-16 19:40:18 UTC"
  },
  "nginx-ingress-test-25673.ea-eden-3-prod.elastic.dev": {
   "url": "http://nginx-ingress-test-25673.ea-eden-3-prod.elastic.dev/",
@@ -1678,7 +1176,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-09 00:33:10 UTC"
+  "last_checked": "2026-12-16 19:40:18 UTC"
  },
  "found-api-staging.elastic.co": {
   "url": "https://found-api-staging.elastic.co/",
@@ -27432,5 +26930,505 @@
   "catchall": false,
   "interesting": true,
   "last_checked": "2026-12-16 08:16:58 UTC"
+ },
+ "nginx-ingress-test-77632.ea-global-au.elastic.dev": {
+  "url": "http://nginx-ingress-test-77632.ea-global-au.elastic.dev/",
+  "http_status": 404,
+  "title": "404 Not Found",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-16 08:33:55 UTC"
+ },
+ "nginx-ingress-test-81075.ea-global-au.elastic.dev": {
+  "url": "http://nginx-ingress-test-81075.ea-global-au.elastic.dev/",
+  "http_status": 404,
+  "title": "404 Not Found",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-16 08:33:55 UTC"
+ },
+ "nginx-ingress-test-98638.ea-eden-3-staging.elastic.dev": {
+  "url": "http://nginx-ingress-test-98638.ea-eden-3-staging.elastic.dev/",
+  "http_status": 404,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-16 08:33:55 UTC"
+ },
+ "nginx-ingress-test-05237.ea-ci-systems-prod.elastic.dev": {
+  "url": "http://nginx-ingress-test-05237.ea-ci-systems-prod.elastic.dev/",
+  "http_status": 404,
+  "title": "404 Not Found",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-16 08:33:55 UTC"
+ },
+ "www.kibana-app.whitesector-qa.inf.elasticnet.co": {
+  "url": "http://www.kibana-app.whitesector-qa.inf.elasticnet.co/",
+  "http_status": 404,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-16 08:33:55 UTC"
+ },
+ "nginx-ingress-test-80979a.ea-eden-3-staging.elastic.dev": {
+  "url": "http://nginx-ingress-test-80979a.ea-eden-3-staging.elastic.dev/",
+  "http_status": 404,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-16 08:33:55 UTC"
+ },
+ "nginx-ingress-test-34064.ea-support-ops.elastic.dev": {
+  "url": "http://nginx-ingress-test-34064.ea-support-ops.elastic.dev/",
+  "http_status": 404,
+  "title": "404 Not Found",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-16 08:33:55 UTC"
+ },
+ "cloud-test-stats.elastic.co": {
+  "url": "https://cloud-test-stats.elastic.co/",
+  "http_status": 302,
+  "title": "",
+  "redirect": "https://accounts.google.com/o/oauth2/auth?access_type=offline&approval_prompt=force&client_id=622299151827-2eikboslp8mk9ehnq9amf7jh34at9fal.apps.googleusercontent.com&redirect_uri=https%3A%2F%2Fcloud-",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-16 08:33:55 UTC"
+ },
+ "nginx-ingress-test-91666.ea-ems-prod.elastic.dev": {
+  "url": "http://nginx-ingress-test-91666.ea-ems-prod.elastic.dev/",
+  "http_status": 404,
+  "title": "404 Not Found",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-16 08:33:55 UTC"
+ },
+ "nginx-ingress-test-16482.ea-global-eu.elastic.dev": {
+  "url": "http://nginx-ingress-test-16482.ea-global-eu.elastic.dev/",
+  "http_status": 404,
+  "title": "404 Not Found",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-16 08:33:55 UTC"
+ },
+ "nginx-ingress-test-73037.ea-ci-systems-dev.elastic.dev": {
+  "url": "http://nginx-ingress-test-73037.ea-ci-systems-dev.elastic.dev/",
+  "http_status": 404,
+  "title": "404 Not Found",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-16 08:33:55 UTC"
+ },
+ "kibana.estccdn.com": {
+  "url": "https://kibana.estccdn.com/",
+  "http_status": 404,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-16 08:33:55 UTC"
+ },
+ "nginx-ingress-test-70038.ea-ci-systems-prod.elastic.dev": {
+  "url": "http://nginx-ingress-test-70038.ea-ci-systems-prod.elastic.dev/",
+  "http_status": 404,
+  "title": "404 Not Found",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-16 08:33:55 UTC"
+ },
+ "nginx-ingress-test-77764.ea-vault-ci-dev.elastic.dev": {
+  "url": "http://nginx-ingress-test-77764.ea-vault-ci-dev.elastic.dev/",
+  "http_status": 404,
+  "title": "404 Not Found",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-16 08:33:55 UTC"
+ },
+ "tines.whitesector-qa.inf.elasticnet.co": {
+  "url": "http://tines.whitesector-qa.inf.elasticnet.co/",
+  "http_status": 404,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-16 08:33:55 UTC"
+ },
+ "nginx-ingress-test-87712.ea-eden-3-staging.elastic.dev": {
+  "url": "http://nginx-ingress-test-87712.ea-eden-3-staging.elastic.dev/",
+  "http_status": 404,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-16 08:33:55 UTC"
+ },
+ "nginx-ingress-test-28431.ea-ci-systems-prod.elastic.dev": {
+  "url": "http://nginx-ingress-test-28431.ea-ci-systems-prod.elastic.dev/",
+  "http_status": 404,
+  "title": "404 Not Found",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-16 08:33:55 UTC"
+ },
+ "nginx-ingress-test-76956.ea-vault-ci-dev.elastic.dev": {
+  "url": "http://nginx-ingress-test-76956.ea-vault-ci-dev.elastic.dev/",
+  "http_status": 404,
+  "title": "404 Not Found",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-16 08:33:55 UTC"
+ },
+ "nginx-ingress-test-51315.ea-web.elastic.dev": {
+  "url": "http://nginx-ingress-test-51315.ea-web.elastic.dev/",
+  "http_status": 404,
+  "title": "404 Not Found",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-16 08:33:55 UTC"
+ },
+ "nginx-ingress-test-93890.ea-support-ops.elastic.dev": {
+  "url": "http://nginx-ingress-test-93890.ea-support-ops.elastic.dev/",
+  "http_status": 404,
+  "title": "404 Not Found",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-16 08:33:55 UTC"
+ },
+ "nginx-ingress-test-24476.ea-eden-3-staging.elastic.dev": {
+  "url": "http://nginx-ingress-test-24476.ea-eden-3-staging.elastic.dev/",
+  "http_status": 404,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-16 08:33:55 UTC"
+ },
+ "nginx-ingress-test-40026.ea-telemetry.elastic.dev": {
+  "url": "http://nginx-ingress-test-40026.ea-telemetry.elastic.dev/",
+  "http_status": 404,
+  "title": "404 Not Found",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-16 08:33:55 UTC"
+ },
+ "nginx-ingress-test-66743.elastic-uploader-staging.elastic.dev": {
+  "url": "http://nginx-ingress-test-66743.elastic-uploader-staging.elastic.dev/",
+  "http_status": 404,
+  "title": "404 Not Found",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-16 08:33:55 UTC"
+ },
+ "pr-310.security-portal.staging.sde.elastic.dev": {
+  "url": "http://pr-310.security-portal.staging.sde.elastic.dev/",
+  "http_status": 404,
+  "title": "404 Not Found",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-16 08:33:55 UTC"
+ },
+ "nginx-ingress-test-59665.ea-ems-prod.elastic.dev": {
+  "url": "http://nginx-ingress-test-59665.ea-ems-prod.elastic.dev/",
+  "http_status": 404,
+  "title": "404 Not Found",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-16 08:33:55 UTC"
+ },
+ "vault022.ea-management.elastic.dev": {
+  "url": "http://vault022.ea-management.elastic.dev/",
+  "http_status": 404,
+  "title": "404 Not Found",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-16 08:33:55 UTC"
+ },
+ "nginx-ingress-test-88945.ea-eden-partners.elastic.dev": {
+  "url": "http://nginx-ingress-test-88945.ea-eden-partners.elastic.dev/",
+  "http_status": 404,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-16 08:33:55 UTC"
+ },
+ "nginx-ingress-test-04182.ea-telemetry.elastic.dev": {
+  "url": "http://nginx-ingress-test-04182.ea-telemetry.elastic.dev/",
+  "http_status": 404,
+  "title": "404 Not Found",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-16 08:33:55 UTC"
+ },
+ "nginx-ingress-test-24400.ea-support-ops.elastic.dev": {
+  "url": "http://nginx-ingress-test-24400.ea-support-ops.elastic.dev/",
+  "http_status": 404,
+  "title": "404 Not Found",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-16 08:33:55 UTC"
+ },
+ "nginx-ingress-test-96563.ea-telemetry.elastic.dev": {
+  "url": "http://nginx-ingress-test-96563.ea-telemetry.elastic.dev/",
+  "http_status": 404,
+  "title": "404 Not Found",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-16 08:33:55 UTC"
+ },
+ "nginx-ingress-test-34508.ea-ci-systems-dev.elastic.dev": {
+  "url": "http://nginx-ingress-test-34508.ea-ci-systems-dev.elastic.dev/",
+  "http_status": 404,
+  "title": "404 Not Found",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-16 08:33:55 UTC"
+ },
+ "nginx-ingress-test-54142.ea-ci-systems-prod.elastic.dev": {
+  "url": "http://nginx-ingress-test-54142.ea-ci-systems-prod.elastic.dev/",
+  "http_status": 404,
+  "title": "404 Not Found",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-16 08:33:55 UTC"
+ },
+ "nginx-ingress-test-35470.elastic-uploader-staging.elastic.dev": {
+  "url": "http://nginx-ingress-test-35470.elastic-uploader-staging.elastic.dev/",
+  "http_status": 404,
+  "title": "404 Not Found",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-16 08:33:55 UTC"
+ },
+ "nginx-ingress-test-13216.ea-ci-systems-prod.elastic.dev": {
+  "url": "http://nginx-ingress-test-13216.ea-ci-systems-prod.elastic.dev/",
+  "http_status": 404,
+  "title": "404 Not Found",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-16 08:33:55 UTC"
+ },
+ "nginx-ingress-test-05203.ea-web.elastic.dev": {
+  "url": "http://nginx-ingress-test-05203.ea-web.elastic.dev/",
+  "http_status": 404,
+  "title": "404 Not Found",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-16 08:33:55 UTC"
+ },
+ "nginx-ingress-test-81069.ea-global-us.elastic.dev": {
+  "url": "http://nginx-ingress-test-81069.ea-global-us.elastic.dev/",
+  "http_status": 404,
+  "title": "404 Not Found",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-16 08:33:55 UTC"
+ },
+ "nginx-ingress-test-03145.ea-management.elastic.dev": {
+  "url": "http://nginx-ingress-test-03145.ea-management.elastic.dev/",
+  "http_status": 404,
+  "title": "404 Not Found",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-16 08:33:55 UTC"
+ },
+ "nginx-ingress-test-10631.ea-global-us.elastic.dev": {
+  "url": "http://nginx-ingress-test-10631.ea-global-us.elastic.dev/",
+  "http_status": 404,
+  "title": "404 Not Found",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-16 08:33:55 UTC"
+ },
+ "nginx-ingress-test-12165.ea-infra-vault-production.elastic.dev": {
+  "url": "http://nginx-ingress-test-12165.ea-infra-vault-production.elastic.dev/",
+  "http_status": 404,
+  "title": "404 Not Found",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-16 08:33:55 UTC"
+ },
+ "nginx-ingress-test-72439.ea-ci-systems-prod.elastic.dev": {
+  "url": "http://nginx-ingress-test-72439.ea-ci-systems-prod.elastic.dev/",
+  "http_status": 404,
+  "title": "404 Not Found",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-16 08:33:55 UTC"
+ },
+ "pr-287.security-portal.staging.sde.elastic.dev": {
+  "url": "http://pr-287.security-portal.staging.sde.elastic.dev/",
+  "http_status": 404,
+  "title": "404 Not Found",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-16 08:33:55 UTC"
+ },
+ "nginx-ingress-test-60934.ea-eden-partners.elastic.dev": {
+  "url": "http://nginx-ingress-test-60934.ea-eden-partners.elastic.dev/",
+  "http_status": 404,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-16 08:33:55 UTC"
+ },
+ "nginx-ingress-test-38985.ea-management.elastic.dev": {
+  "url": "http://nginx-ingress-test-38985.ea-management.elastic.dev/",
+  "http_status": 404,
+  "title": "404 Not Found",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-16 08:33:55 UTC"
+ },
+ "nginx-ingress-test-80985.ea-ems-prod.elastic.dev": {
+  "url": "http://nginx-ingress-test-80985.ea-ems-prod.elastic.dev/",
+  "http_status": 404,
+  "title": "404 Not Found",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-16 08:33:55 UTC"
+ },
+ "nginx-ingress-test-30594.ea-ci-systems-dev.elastic.dev": {
+  "url": "http://nginx-ingress-test-30594.ea-ci-systems-dev.elastic.dev/",
+  "http_status": 404,
+  "title": "404 Not Found",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-16 08:33:55 UTC"
+ },
+ "nginx-ingress-test-95231.ea-global-au.elastic.dev": {
+  "url": "http://nginx-ingress-test-95231.ea-global-au.elastic.dev/",
+  "http_status": 404,
+  "title": "404 Not Found",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-16 08:33:55 UTC"
+ },
+ "nginx-ingress-test-73160.ea-global-us.elastic.dev": {
+  "url": "http://nginx-ingress-test-73160.ea-global-us.elastic.dev/",
+  "http_status": 404,
+  "title": "404 Not Found",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-16 08:33:55 UTC"
+ },
+ "nginx-ingress-test-61786.ea-global-au.elastic.dev": {
+  "url": "http://nginx-ingress-test-61786.ea-global-au.elastic.dev/",
+  "http_status": 404,
+  "title": "404 Not Found",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-16 08:33:55 UTC"
+ },
+ "nginx-ingress-test-80558.ea-telemetry.elastic.dev": {
+  "url": "http://nginx-ingress-test-80558.ea-telemetry.elastic.dev/",
+  "http_status": 404,
+  "title": "404 Not Found",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-16 08:33:55 UTC"
+ },
+ "nginx-ingress-test-21141.elastic-uploader-staging.elastic.dev": {
+  "url": "http://nginx-ingress-test-21141.elastic-uploader-staging.elastic.dev/",
+  "http_status": 404,
+  "title": "404 Not Found",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-16 08:33:55 UTC"
  }
 }
