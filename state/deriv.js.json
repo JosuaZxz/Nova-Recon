@@ -1,4 +1,288 @@
 {
+ "https://yourcall.deriv.com/assets/vendor/deriv-analytics-1.44.0.js": {
+  "last_url": "https://yourcall.deriv.com/assets/vendor/deriv-analytics-1.44.0.js",
+  "sha256": "cb210ac516759c80490e",
+  "routes": [
+   "/api/early_access_features",
+   "/api/eval/{param}",
+   "/api/features/{param}",
+   "/api/product_tours",
+   "/api/surveys/",
+   "/api/web_experiments"
+  ],
+  "graphql_ops": [],
+  "updated": "2026-12-17 09:53:58 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v28_swept": true
+ },
+ "https://experts.deriv.com/_next/static/chunks/898-HASH.js": {
+  "last_url": "https://experts.deriv.com/_next/static/chunks/898-c892f127d52e1db0.js?dpl=dpl_FaudqchhtpU9mGoN5Qedm3tAeT5y",
+  "sha256": "d35e0f9ecbb2a56c581c",
+  "routes": [
+   "/api/latest",
+   "/api/tags"
+  ],
+  "graphql_ops": [],
+  "updated": "2026-12-17 09:53:55 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v28_swept": true
+ },
+ "https://dp2p.deriv.com/_next/static/chunks/923-HASH.js": {
+  "last_url": "https://dp2p.deriv.com/_next/static/chunks/923-59752fbea47a9b4a.js",
+  "sha256": "a7188c7d12595b6577f2",
+  "routes": [
+   "/v1/client/preferences",
+   "/v1/client/preferred-language"
+  ],
+  "graphql_ops": [],
+  "updated": "2026-12-17 09:53:53 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v28_swept": true
+ },
+ "https://dp2p.deriv.com/_next/static/chunks/8013-HASH.js": {
+  "last_url": "https://dp2p.deriv.com/_next/static/chunks/8013-434ea187f19d4a7b.js",
+  "sha256": "1289838a7e8554ee6499",
+  "routes": [
+   "/v1/client/onboarding-status",
+   "/v1/client/profile",
+   "/v1/client/total-balance",
+   "/v1/core/business/config/currencies",
+   "/v1/core/business/config/transfer/validate",
+   "/v1/logout",
+   "/v1/p2p/client",
+   "/v1/wallets",
+   "/v1/wallets/transfers",
+   "/v1/wallets/transfers/exchange",
+   "/v2/identity/permissions"
+  ],
+  "graphql_ops": [],
+  "updated": "2026-12-17 09:53:50 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v28_swept": true
+ },
+ "https://blog.deriv.com/_next/static/chunks/898-HASH.js": {
+  "last_url": "https://blog.deriv.com/_next/static/chunks/898-c892f127d52e1db0.js?dpl=dpl_FaudqchhtpU9mGoN5Qedm3tAeT5y",
+  "sha256": "d35e0f9ecbb2a56c581c",
+  "routes": [
+   "/api/latest",
+   "/api/tags"
+  ],
+  "graphql_ops": [],
+  "updated": "2026-12-17 09:53:48 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v28_swept": true
+ },
+ "https://partners.deriv.com/_next/static/chunks/CS0BzIFn.js": {
+  "last_url": "https://partners.deriv.com/_next/static/chunks/CS0BzIFn.js",
+  "sha256": "67e3b0be36ed4c66ff33",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-17 09:53:44 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://dtrader.deriv.com/js/core.main.HASH.js": {
+  "last_url": "https://dtrader.deriv.com/js/core.main.bfd6a5039b2481e0c158.js",
+  "sha256": "665cc8ebd1268625a91e",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-17 09:54:31 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://dtrader.deriv.com/js/core.3584.HASH.js": {
+  "last_url": "https://dtrader.deriv.com/js/core.3584.e9d2e5f82b53c8a7a2fd.js",
+  "sha256": "03961bba326efbb60b03",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-17 09:54:30 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://dtrader.deriv.com/js/core.5401.HASH.js": {
+  "last_url": "https://dtrader.deriv.com/js/core.5401.02cb5ecd822d75a3d089.js",
+  "sha256": "d942e50e715d04d8a2a1",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-17 09:54:30 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://dtrader.deriv.com/js/core.datetime-vendor.HASH.js": {
+  "last_url": "https://dtrader.deriv.com/js/core.datetime-vendor.31c248527582028cd80e.js",
+  "sha256": "978a2c0d5cf908f63584",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-17 09:54:30 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://dtrader.deriv.com/js/core.deriv-vendor.HASH.js": {
+  "last_url": "https://dtrader.deriv.com/js/core.deriv-vendor.09a9b9252a88943ad5c1.js",
+  "sha256": "75c4776876eb974cfe15",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-17 09:54:30 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://dtrader.deriv.com/js/core.framework-vendor.HASH.js": {
+  "last_url": "https://dtrader.deriv.com/js/core.framework-vendor.68ac204fa215085048d3.js",
+  "sha256": "5246367f4a5fe4458690",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-17 09:54:30 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://bot.deriv.com/static/js/index.HASH.js": {
+  "last_url": "https://bot.deriv.com/static/js/index.4b4067c9.js",
+  "sha256": "b6fd64518015f846c381",
+  "routes": [
+   "/v1/derivatives/account"
+  ],
+  "graphql_ops": [],
+  "updated": "2026-12-17 09:54:25 UTC",
+  "v28_swept": true,
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://bot.deriv.com/static/js/517.HASH.js": {
+  "last_url": "https://bot.deriv.com/static/js/517.35120761.js",
+  "sha256": "2fb7982b7c82556ff5b2",
+  "routes": [
+   "/api/eval/{param}",
+   "/api/features/{param}"
+  ],
+  "graphql_ops": [],
+  "updated": "2026-12-17 09:54:24 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://p2p.deriv.com/assets/react.BvukTCRb.js": {
+  "last_url": "https://p2p.deriv.com/assets/react.BvukTCRb.js",
+  "sha256": "28b09c2f452638fd6d28",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-17 09:54:34 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://bot.deriv.com/static/js/lib-router.HASH.js": {
+  "last_url": "https://bot.deriv.com/static/js/lib-router.7b6d0605.js",
+  "sha256": "43d8ee3e7d9162321672",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-17 09:54:23 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://bot.deriv.com/static/js/lib-react.HASH.js": {
+  "last_url": "https://bot.deriv.com/static/js/lib-react.1da542e2.js",
+  "sha256": "5cee1ca6084adb9a027c",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-17 09:54:22 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://p2p.deriv.com/assets/deriv-com.ZCGdRAP3.js": {
+  "last_url": "https://p2p.deriv.com/assets/deriv-com.ZCGdRAP3.js",
+  "sha256": "9307fe4e5b01f1f25f8d",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-17 09:54:34 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://p2p.deriv.com/assets/index.a9s0JyOG.js": {
+  "last_url": "https://p2p.deriv.com/assets/index.a9s0JyOG.js",
+  "sha256": "42ed6dd934893c526a0f",
+  "routes": [
+   "/api/eval/",
+   "/api/features/",
+   "/api/v2/"
+  ],
+  "graphql_ops": [],
+  "updated": "2026-12-17 09:54:32 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://partners-app.deriv.com/passkeys_bundle.js": {
+  "last_url": "https://partners-app.deriv.com/passkeys_bundle.js",
+  "sha256": "2a4ab18f4d49661a4289",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-17 09:54:29 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://partners-app.deriv.com/automation_locators.js": {
+  "last_url": "https://partners-app.deriv.com/automation_locators.js",
+  "sha256": "fb95c0ea11a3adf9dca2",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-17 09:54:29 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://partners-app.deriv.com/canvaskit/f3e3bad6a267/chromium/canvaskit.js": {
+  "last_url": "https://partners-app.deriv.com/canvaskit/f3e3bad6a267/chromium/canvaskit.js",
+  "sha256": "6018b12bd8ed37e6952e",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-17 09:54:29 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://partners-app.deriv.com/main.dart.js": {
+  "last_url": "https://partners-app.deriv.com/main.dart.js?v=c437c58b9a80",
+  "sha256": "5baff60e282385d941f8",
+  "routes": [
+   "/v1/partners/wallet-balance",
+   "/v1/partners/wallets"
+  ],
+  "graphql_ops": [],
+  "updated": "2026-12-17 09:54:26 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://staging-p2p.deriv.com/assets/react.BvukTCRb.js": {
+  "last_url": "https://staging-p2p.deriv.com/assets/react.BvukTCRb.js",
+  "sha256": "28b09c2f452638fd6d28",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-17 09:54:22 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://staging-p2p.deriv.com/assets/deriv-com.ZCGdRAP3.js": {
+  "last_url": "https://staging-p2p.deriv.com/assets/deriv-com.ZCGdRAP3.js",
+  "sha256": "9307fe4e5b01f1f25f8d",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-17 09:54:22 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://staging-p2p.deriv.com/assets/index.a9s0JyOG.js": {
+  "last_url": "https://staging-p2p.deriv.com/assets/index.a9s0JyOG.js",
+  "sha256": "bc9d3ac81318fc68d06a",
+  "routes": [
+   "/api/eval/",
+   "/api/features/",
+   "/api/v2/"
+  ],
+  "graphql_ops": [],
+  "updated": "2026-12-17 09:54:21 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
  "https://partners.deriv.com/_next/static/chunks/L7tjPvKR.js": {
   "last_url": "https://partners.deriv.com/_next/static/chunks/L7tjPvKR.js",
   "sha256": "4afd9b9f18b5c6882346",
@@ -123,18 +407,6 @@
   "v47_js_audited": true,
   "v48_js_audited": true
  },
- "https://bot.deriv.com/static/js/index.HASH.js": {
-  "last_url": "https://bot.deriv.com/static/js/index.4b4067c9.js",
-  "sha256": "b6fd64518015f846c381",
-  "routes": [
-   "/v1/derivatives/account"
-  ],
-  "graphql_ops": [],
-  "updated": "2026-12-17 09:08:21 UTC",
-  "v28_swept": true,
-  "v47_js_audited": true,
-  "v48_js_audited": true
- },
  "https://link.deriv.com/hs/scriptloader/145871480.js": {
   "last_url": "https://link.deriv.com/hs/scriptloader/145871480.js",
   "sha256": "ac8424f262093d145a11",
@@ -161,193 +433,6 @@
   "updated": "2026-12-17 07:44:51 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true
- },
- "https://bot.deriv.com/static/js/517.HASH.js": {
-  "last_url": "https://bot.deriv.com/static/js/517.35120761.js",
-  "sha256": "ca380720cc6d76671bbc",
-  "routes": [
-   "/api/eval/{param}",
-   "/api/features/{param}"
-  ],
-  "graphql_ops": [],
-  "updated": "2026-12-17 09:08:20 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
- },
- "https://p2p.deriv.com/assets/react.BvukTCRb.js": {
-  "last_url": "https://p2p.deriv.com/assets/react.BvukTCRb.js",
-  "sha256": "28b09c2f452638fd6d28",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-17 09:08:19 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
- },
- "https://p2p.deriv.com/assets/deriv-com.ZCGdRAP3.js": {
-  "last_url": "https://p2p.deriv.com/assets/deriv-com.ZCGdRAP3.js",
-  "sha256": "9307fe4e5b01f1f25f8d",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-17 09:08:18 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
- },
- "https://bot.deriv.com/static/js/lib-router.HASH.js": {
-  "last_url": "https://bot.deriv.com/static/js/lib-router.7b6d0605.js",
-  "sha256": "43d8ee3e7d9162321672",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-17 09:08:19 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
- },
- "https://bot.deriv.com/static/js/lib-react.HASH.js": {
-  "last_url": "https://bot.deriv.com/static/js/lib-react.1da542e2.js",
-  "sha256": "5cee1ca6084adb9a027c",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-17 09:08:19 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
- },
- "https://p2p.deriv.com/assets/index.a9s0JyOG.js": {
-  "last_url": "https://p2p.deriv.com/assets/index.a9s0JyOG.js",
-  "sha256": "6d10dc068dc3903fa77e",
-  "routes": [
-   "/api/eval/",
-   "/api/features/",
-   "/api/v2/"
-  ],
-  "graphql_ops": [],
-  "updated": "2026-12-17 09:08:17 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
- },
- "https://dtrader.deriv.com/js/core.main.HASH.js": {
-  "last_url": "https://dtrader.deriv.com/js/core.main.bfd6a5039b2481e0c158.js",
-  "sha256": "665cc8ebd1268625a91e",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-17 09:08:22 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
- },
- "https://dtrader.deriv.com/js/core.3584.HASH.js": {
-  "last_url": "https://dtrader.deriv.com/js/core.3584.e9d2e5f82b53c8a7a2fd.js",
-  "sha256": "03961bba326efbb60b03",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-17 09:08:22 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
- },
- "https://dtrader.deriv.com/js/core.5401.HASH.js": {
-  "last_url": "https://dtrader.deriv.com/js/core.5401.02cb5ecd822d75a3d089.js",
-  "sha256": "d942e50e715d04d8a2a1",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-17 09:08:22 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
- },
- "https://dtrader.deriv.com/js/core.datetime-vendor.HASH.js": {
-  "last_url": "https://dtrader.deriv.com/js/core.datetime-vendor.31c248527582028cd80e.js",
-  "sha256": "978a2c0d5cf908f63584",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-17 09:08:22 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
- },
- "https://dtrader.deriv.com/js/core.deriv-vendor.HASH.js": {
-  "last_url": "https://dtrader.deriv.com/js/core.deriv-vendor.09a9b9252a88943ad5c1.js",
-  "sha256": "75c4776876eb974cfe15",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-17 09:08:22 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
- },
- "https://dtrader.deriv.com/js/core.framework-vendor.HASH.js": {
-  "last_url": "https://dtrader.deriv.com/js/core.framework-vendor.68ac204fa215085048d3.js",
-  "sha256": "5246367f4a5fe4458690",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-17 09:08:22 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
- },
- "https://partners-app.deriv.com/passkeys_bundle.js": {
-  "last_url": "https://partners-app.deriv.com/passkeys_bundle.js",
-  "sha256": "2a4ab18f4d49661a4289",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-17 09:08:16 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
- },
- "https://partners-app.deriv.com/automation_locators.js": {
-  "last_url": "https://partners-app.deriv.com/automation_locators.js",
-  "sha256": "fb95c0ea11a3adf9dca2",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-17 09:08:16 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
- },
- "https://partners-app.deriv.com/canvaskit/f3e3bad6a267/chromium/canvaskit.js": {
-  "last_url": "https://partners-app.deriv.com/canvaskit/f3e3bad6a267/chromium/canvaskit.js",
-  "sha256": "6018b12bd8ed37e6952e",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-17 09:08:16 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
- },
- "https://partners-app.deriv.com/main.dart.js": {
-  "last_url": "https://partners-app.deriv.com/main.dart.js?v=c437c58b9a80",
-  "sha256": "013d85c34e6be998204f",
-  "routes": [
-   "/v1/partners/wallet-balance",
-   "/v1/partners/wallets"
-  ],
-  "graphql_ops": [],
-  "updated": "2026-12-17 09:08:16 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v28_swept": true
- },
- "https://staging-p2p.deriv.com/assets/react.BvukTCRb.js": {
-  "last_url": "https://staging-p2p.deriv.com/assets/react.BvukTCRb.js",
-  "sha256": "28b09c2f452638fd6d28",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-17 09:08:15 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
- },
- "https://staging-p2p.deriv.com/assets/deriv-com.ZCGdRAP3.js": {
-  "last_url": "https://staging-p2p.deriv.com/assets/deriv-com.ZCGdRAP3.js",
-  "sha256": "9307fe4e5b01f1f25f8d",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-17 09:08:15 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
- },
- "https://staging-p2p.deriv.com/assets/index.a9s0JyOG.js": {
-  "last_url": "https://staging-p2p.deriv.com/assets/index.a9s0JyOG.js",
-  "sha256": "e73de62453a3bfc637e5",
-  "routes": [
-   "/api/eval/",
-   "/api/features/",
-   "/api/v2/"
-  ],
-  "graphql_ops": [],
-  "updated": "2026-12-17 09:08:15 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v28_swept": true
  },
  "https://dp2p.deriv.com/_next/static/chunks/2244.HASH.js": {
   "last_url": "https://dp2p.deriv.com/_next/static/chunks/2244.4d4a51cc36db8f96.js",
@@ -2738,70 +2823,6 @@
   "routes": [],
   "graphql_ops": [],
   "updated": "2026-12-16 08:24:22 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
- },
- "https://experts.deriv.com/_next/static/chunks/c15bf2b0-HASH.js": {
-  "last_url": "https://experts.deriv.com/_next/static/chunks/c15bf2b0-52e8419f34af26ab.js?dpl=dpl_FaudqchhtpU9mGoN5Qedm3tAeT5y",
-  "sha256": "35b9dfb5bda8cc8b804b",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-16 08:24:21 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
- },
- "https://experts.deriv.com/_next/static/chunks/6708d04b-HASH.js": {
-  "last_url": "https://experts.deriv.com/_next/static/chunks/6708d04b-b97488ac3aac7c8d.js?dpl=dpl_FaudqchhtpU9mGoN5Qedm3tAeT5y",
-  "sha256": "0122b42e94824730a742",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-16 08:24:20 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
- },
- "https://experts.deriv.com/_next/static/chunks/392.HASH.js": {
-  "last_url": "https://experts.deriv.com/_next/static/chunks/392.a98e1ff53eb71a5c.js",
-  "sha256": "eedefd579f137f0db74e",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-16 08:24:18 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
- },
- "https://experts.deriv.com/_next/static/chunks/554-HASH.js": {
-  "last_url": "https://experts.deriv.com/_next/static/chunks/554-4c1a63fedfa44024.js?dpl=dpl_FaudqchhtpU9mGoN5Qedm3tAeT5y",
-  "sha256": "76cf33a755ac95f4168a",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-16 08:24:18 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
- },
- "https://kyc.deriv.com/_next/static/chunks/1725-HASH.js": {
-  "last_url": "https://kyc.deriv.com/_next/static/chunks/1725-16bc7a08ff426352.js",
-  "sha256": "e964d89e22c993e0ae06",
-  "routes": [
-   "/v1/bff/login",
-   "/v1/bff/signup",
-   "/v1/bff/verify-login",
-   "/v1/bff/verify-signup",
-   "/v1/logout",
-   "/v1/session",
-   "/v1/signup",
-   "/v1/verify"
-  ],
-  "graphql_ops": [],
-  "updated": "2026-12-16 08:24:17 UTC",
-  "v28_swept": true,
-  "v47_js_audited": true,
-  "v48_js_audited": true
- },
- "https://experts.deriv.com/_next/static/chunks/4bd1b696-HASH.js": {
-  "last_url": "https://experts.deriv.com/_next/static/chunks/4bd1b696-409494caf8c83275.js?dpl=dpl_FaudqchhtpU9mGoN5Qedm3tAeT5y",
-  "sha256": "d7fd4b1b9d7f818cc97d",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-15 16:52:00 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true
  }
