@@ -8,10 +8,12 @@
  },
  "https://cdn.plaid.com/link/v2/stable/link-initialize.js": {
   "last_url": "https://cdn.plaid.com/link/v2/stable/link-initialize.js",
-  "sha256": "1527eb4df6e8c42a3fed",
+  "sha256": "34105b17da39322dd24c",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-07 10:37:57 UTC"
+  "updated": "2026-12-17 07:27:40 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
  },
  "https://payment-initiation-demo.plaid.com/static/js/2.HASH.chunk.js": {
   "last_url": "https://payment-initiation-demo.plaid.com/static/js/2.8d8b27ed.chunk.js",
@@ -387,12 +389,12 @@
  },
  "https://my.plaid.com/static/js/main.HASH.js": {
   "last_url": "https://my.plaid.com/static/js/main.37dbed2b.js",
-  "sha256": "4fcc9ca24c67a608cbf0",
+  "sha256": "76c695ab5efb1b6e6e0d",
   "routes": [
    "/api/v2/help_center/"
   ],
   "graphql_ops": [],
-  "updated": "2026-12-17 02:30:21 UTC",
+  "updated": "2026-12-17 07:27:48 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true
  },
@@ -510,7 +512,7 @@
   "sha256": "5be24257baab6d8b7762",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-17 02:30:23 UTC",
+  "updated": "2026-12-17 07:27:49 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true
  },
@@ -1938,13 +1940,16 @@
  },
  "https://dashboard.plaid.com/assets/index-CCHQWBuh.js": {
   "last_url": "https://dashboard.plaid.com/assets/index-CCHQWBuh.js",
-  "sha256": "51d2fa0f38f0e10c1f18",
+  "sha256": "b3a3cc6e02c77624b3cc",
   "routes": [
+   "/users/{param}/verification-token",
+   "/users/{param}/verifications",
    "/v1/projects/"
   ],
   "graphql_ops": [],
-  "updated": "2026-12-15 03:54:42 UTC",
+  "updated": "2026-12-17 07:27:32 UTC",
   "v47_js_audited": true,
+  "v48_js_audited": true,
   "v28_swept": true
  },
  "https://plaid.com/_next/static/9da86703371fcd2a7526d582000895441cf5b6ff/_buildManifest.js": {
@@ -1978,13 +1983,16 @@
  },
  "https://dashboard.plaid.com/assets/index-C5ZARSnf.js": {
   "last_url": "https://dashboard.plaid.com/assets/index-C5ZARSnf.js",
-  "sha256": "7462b5905b137934342c",
+  "sha256": "f35e20f36bee6412c34f",
   "routes": [
+   "/users/{param}/verification-token",
+   "/users/{param}/verifications",
    "/v1/projects/"
   ],
   "graphql_ops": [],
-  "updated": "2026-12-15 14:25:07 UTC",
+  "updated": "2026-12-17 07:27:38 UTC",
   "v47_js_audited": true,
+  "v48_js_audited": true,
   "v28_swept": true
  },
  "https://dashboard.plaid.com/assets/index-DFS7cxWN.js": {
@@ -2023,7 +2031,7 @@
   "sha256": "7e8183bae3644b682985",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-17 02:30:25 UTC",
+  "updated": "2026-12-17 07:27:51 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true
  },
@@ -2032,7 +2040,7 @@
   "sha256": "4a4061f61478795b6391",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-17 02:30:28 UTC",
+  "updated": "2026-12-17 07:27:54 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true
  },
@@ -2050,7 +2058,7 @@
   "sha256": "e527a76119d389a87d0f",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-17 02:30:26 UTC",
+  "updated": "2026-12-17 07:27:52 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true
  },
@@ -2068,7 +2076,7 @@
   "sha256": "a96c256a59bea10029b5",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-17 02:30:28 UTC",
+  "updated": "2026-12-17 07:27:54 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true
  },
@@ -2086,7 +2094,7 @@
   "sha256": "cfe7ba59f0a345a26678",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-17 02:30:24 UTC",
+  "updated": "2026-12-17 07:27:50 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true
  },
@@ -2126,7 +2134,7 @@
   "sha256": "2031e4c06d1b36df5166",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-17 02:30:23 UTC",
+  "updated": "2026-12-17 07:27:49 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true
  },
@@ -2203,7 +2211,7 @@
    "/api/server-export-paths"
   ],
   "graphql_ops": [],
-  "updated": "2026-12-17 02:30:22 UTC",
+  "updated": "2026-12-17 07:27:49 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v28_swept": true
@@ -2213,7 +2221,7 @@
   "sha256": "7d7128da0939bdd6bddd",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-17 02:30:23 UTC",
+  "updated": "2026-12-17 07:27:50 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true
  },
@@ -2222,7 +2230,7 @@
   "sha256": "b55b100f8d472b4202d4",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-17 02:30:23 UTC",
+  "updated": "2026-12-17 07:27:50 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true
  },
@@ -2231,7 +2239,7 @@
   "sha256": "5b5615d9e8a7045f07a3",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-17 02:30:23 UTC",
+  "updated": "2026-12-17 07:27:50 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true
  },
@@ -2240,7 +2248,7 @@
   "sha256": "ef2cd38d16351342e4a7",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-17 02:30:24 UTC",
+  "updated": "2026-12-17 07:27:50 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true
  },
@@ -2251,7 +2259,7 @@
    "/api/form-outage-notice/"
   ],
   "graphql_ops": [],
-  "updated": "2026-12-17 02:30:24 UTC",
+  "updated": "2026-12-17 07:27:50 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v28_swept": true
@@ -2261,7 +2269,7 @@
   "sha256": "6171db9574ff2f1164cd",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-17 02:30:24 UTC",
+  "updated": "2026-12-17 07:27:50 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true
  },
@@ -2270,7 +2278,7 @@
   "sha256": "eebebd1fe00dcd05f33d",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-17 02:30:24 UTC",
+  "updated": "2026-12-17 07:27:50 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true
  },
@@ -2281,7 +2289,7 @@
    "/v1/projects/"
   ],
   "graphql_ops": [],
-  "updated": "2026-12-17 02:30:25 UTC",
+  "updated": "2026-12-17 07:27:50 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v28_swept": true
@@ -2291,7 +2299,7 @@
   "sha256": "e0c8a23cea3fdef1bd10",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-17 02:30:25 UTC",
+  "updated": "2026-12-17 07:27:50 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true
  },
@@ -2300,16 +2308,16 @@
   "sha256": "e25a00054fc355422cee",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-17 02:30:26 UTC",
+  "updated": "2026-12-17 07:27:51 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true
  },
  "https://plaid.com/_next/static/chunks/1_n5ob6-xfyqi.js": {
   "last_url": "https://plaid.com/_next/static/chunks/1_n5ob6-xfyqi.js",
-  "sha256": "b09726fb6cbe3a523d44",
+  "sha256": "8a5ba07d9c038202a073",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-17 02:30:27 UTC",
+  "updated": "2026-12-17 07:27:53 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true
  },
@@ -2318,7 +2326,7 @@
   "sha256": "2e37f876b22d3ac5c037",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-17 02:30:28 UTC",
+  "updated": "2026-12-17 07:27:54 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true
  },
@@ -2332,6 +2340,20 @@
   ],
   "graphql_ops": [],
   "updated": "2026-12-17 02:30:19 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v28_swept": true
+ },
+ "https://dashboard.plaid.com/assets/index-DEes4eCB.js": {
+  "last_url": "https://dashboard.plaid.com/assets/index-DEes4eCB.js",
+  "sha256": "7e60e93d9382921b3f6b",
+  "routes": [
+   "/users/{param}/verification-token",
+   "/users/{param}/verifications",
+   "/v1/projects/"
+  ],
+  "graphql_ops": [],
+  "updated": "2026-12-17 07:27:46 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true
  }
