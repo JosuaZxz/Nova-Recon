@@ -220,13 +220,13 @@
   "sha256": "5da14eec825c11290583",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-17 09:52:38 UTC",
+  "updated": "2026-12-17 17:12:34 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true
  },
  "https://corporate.wolt.com/main.HASH.js": {
-  "last_url": "https://corporate.wolt.com/main.3604853cf76e33e56d9d.js",
-  "sha256": "bbba407a4163130ff111",
+  "last_url": "https://corporate.wolt.com/main.e787364ff7a82487229a.js",
+  "sha256": "96b5ad0c71960c5fe8e3",
   "routes": [
    "/oauth2/authorize",
    "/oauth2/login-callback",
@@ -273,10 +273,9 @@
    "/v1/webhooks/{webhook_id}"
   ],
   "graphql_ops": [],
-  "updated": "2026-12-17 09:08:35 UTC",
+  "updated": "2026-12-17 17:12:31 UTC",
   "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v28_swept": true
+  "v48_js_audited": true
  },
  "https://fulfillment-admin.wolt.com/versioned/42bbc1dfddae9c905a0abdc0a563fac7fa9312a0/assets/index-BE_Hr02y.js": {
   "last_url": "https://fulfillment-admin.wolt.com/versioned/42bbc1dfddae9c905a0abdc0a563fac7fa9312a0/assets/index-BE_Hr02y.js",
@@ -1902,5 +1901,21 @@
   "updated": "2026-12-17 15:43:27 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true
+ },
+ "https://fulfillment-admin.wolt.com/versioned/17fc624a0e1b1f1ed5edbc87d0f3d4b34f95169e/assets/index-CPNQdVJq.js": {
+  "last_url": "https://fulfillment-admin.wolt.com/versioned/17fc624a0e1b1f1ed5edbc87d0f3d4b34f95169e/assets/index-CPNQdVJq.js",
+  "sha256": "1d1d0b000d1e061829e4",
+  "routes": [
+   "/api/v2/{param}",
+   "/oauth2/authorize",
+   "/oauth2/token",
+   "/v1/wauth2/access_token",
+   "/v1/wauth2/logout"
+  ],
+  "graphql_ops": [],
+  "updated": "2026-12-17 17:10:45 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v28_swept": true
  }
 }
