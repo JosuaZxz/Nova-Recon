@@ -1,4 +1,633 @@
 {
+ "https://artifactory-staging.ea-web.elastic.dev/ui/externals/vue-router/dist/vue-router.min.js": {
+  "last_url": "https://artifactory-staging.ea-web.elastic.dev/ui/externals/vue-router/dist/vue-router.min.js",
+  "sha256": "8285c1e3b0755000ea77",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-17 17:59:01 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://artifactory-staging.ea-web.elastic.dev/ui/externals/systemjs/dist/system.min.js": {
+  "last_url": "https://artifactory-staging.ea-web.elastic.dev/ui/externals/systemjs/dist/system.min.js",
+  "sha256": "7f25851d228f7f3b8934",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-17 17:59:00 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://artifactory-staging.ea-web.elastic.dev/ui/externals/systemjs/dist/extras/named-exports.min.js": {
+  "last_url": "https://artifactory-staging.ea-web.elastic.dev/ui/externals/systemjs/dist/extras/named-exports.min.js",
+  "sha256": "caa7c831b9a5458937aa",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-17 17:58:59 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://artifactory-staging.ea-web.elastic.dev/ui/externals/systemjs/dist/extras/amd.min.js": {
+  "last_url": "https://artifactory-staging.ea-web.elastic.dev/ui/externals/systemjs/dist/extras/amd.min.js",
+  "sha256": "ade45d1bf766bd5c99dd",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-17 17:58:58 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://relevance-workbench.staging.demo.elastic.co/_next/static/chunks/react-refresh.js": {
+  "last_url": "https://relevance-workbench.staging.demo.elastic.co/_next/static/chunks/react-refresh.js",
+  "sha256": "ac9fb9b971ed7771c41d",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-17 17:58:56 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://buy-test.elastic.co/sca-dev-kilimanjaro/javascript/shopping.js": {
+  "last_url": "https://buy-test.elastic.co/sca-dev-kilimanjaro/javascript/shopping.js?t=1643128272068",
+  "sha256": "c89dc792df4269285db8",
+  "routes": [
+   "/api/items"
+  ],
+  "graphql_ops": [],
+  "updated": "2026-12-17 17:59:58 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v28_swept": true
+ },
+ "https://buy-test.elastic.co/sca-dev-kilimanjaro/shopping-templates.js": {
+  "last_url": "https://buy-test.elastic.co/sca-dev-kilimanjaro/shopping-templates.js?t=1643128272068",
+  "sha256": "1d883cba5e335b7fe41c",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-17 17:59:57 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://buy-test.elastic.co/sca-dev-kilimanjaro/languages/shopping_en_US.js": {
+  "last_url": "https://buy-test.elastic.co/sca-dev-kilimanjaro/languages/shopping_en_US.js?t=1643128272068",
+  "sha256": "008fbaa76bab932a7242",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-17 17:59:57 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://buy-test.elastic.co/sca-dev-kilimanjaro/javascript/respond.min.js": {
+  "last_url": "https://buy-test.elastic.co/sca-dev-kilimanjaro/javascript/respond.min.js",
+  "sha256": "83a8807ef669fa70d0d9",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-17 17:59:56 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://buy-test.elastic.co/sca-dev-kilimanjaro/javascript/html5shiv.min.js": {
+  "last_url": "https://buy-test.elastic.co/sca-dev-kilimanjaro/javascript/html5shiv.min.js",
+  "sha256": "e0eac80838c161f29e7c",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-17 17:59:56 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://console.estccdn.com/user/public/init.app.HASH.js": {
+  "last_url": "https://console.estccdn.com/user/public/init.app.fedae0fb950acd165c48.js",
+  "sha256": "c5206ce96ae68c71bf97",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-17 17:59:58 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://partnercredentials.elastic.co/assets/js/unsupported-browser.js": {
+  "last_url": "https://partnercredentials.elastic.co/assets/js/unsupported-browser.js",
+  "sha256": "0e8d8029a54865d20962",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-17 17:59:32 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://partnercredentials.elastic.co/assets/js/google-api-config.js": {
+  "last_url": "https://partnercredentials.elastic.co/assets/js/google-api-config.js",
+  "sha256": "9e3ad3c04da564a1acaa",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-17 17:59:32 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://partnercredentials.elastic.co/assets/js/prerender-flags.js": {
+  "last_url": "https://partnercredentials.elastic.co/assets/js/prerender-flags.js",
+  "sha256": "63352d4178f9f016ee59",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-17 17:59:32 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://console.estccdn.com/autoops/public/assets/index-B6383l64.js": {
+  "last_url": "https://console.estccdn.com/autoops/public/assets/index-B6383l64.js",
+  "sha256": "c84c36cad3b1a7e6e80e",
+  "routes": [
+   "/api/accounts/deployments",
+   "/api/accounts/projects",
+   "/api/analyzer/analyses-types",
+   "/api/analyzer/customize",
+   "/api/analyzer/customize/default/analysis/{param}",
+   "/api/analyzer/customize/deployments/{param}/analysis/{param}",
+   "/api/analyzer/customize/reset/analysis/{param}",
+   "/api/analyzer/customize/{param}",
+   "/api/analyzer/dashboard",
+   "/api/analyzer/dashboard/events",
+   "/api/analyzer/deployments/{param}/analysis/{param}",
+   "/api/analyzer/deployments/{param}/closed-event-groups",
+   "/api/analyzer/deployments/{param}/closed-events",
+   "/api/analyzer/deployments/{param}/open-event-groups",
+   "/api/analyzer/deployments/{param}/open-events",
+   "/api/analyzer/deployments/{param}/v2/events-over-time",
+   "/api/analyzer/dismiss",
+   "/api/analyzer/dismiss-able",
+   "/api/analyzer/tools/templates/history/{param}",
+   "/api/analyzer/tools/templates/result/{param}",
+   "/api/installation-wizard/v1/organization/{param}/create-api-key",
+   "/api/installation-wizard/v1/organization/{param}/status",
+   "/api/monitoring/deployment-tier-performance/metrics/deployments/{param}",
+   "/api/monitoring/deployments/{param}/deployment-info/v2",
+   "/api/monitoring/deployments/{param}/index-node-data",
+   "/api/monitoring/deployments/{param}/index-nodes-rates",
+   "/api/monitoring/deployments/{param}/indices",
+   "/api/monitoring/deployments/{param}/nodes",
+   "/api/monitoring/metrics/deployments/{param}/v2",
+   "/api/monitoring/metrics/deployments/{param}/{param}",
+   "/api/monitoring/serverless/v1/projects/{param}/metrics",
+   "/api/monitoring/serverless/v1/projects/{param}/metrics-list",
+   "/api/monitoring/serverless/v1/projects/{param}/search-tier-settings",
+   "/api/monitoring/serverless/v1/projects/{param}/{param}/metrics",
+   "/api/notifier/endpoint",
+   "/api/notifier/endpoint/analysis",
+   "/api/notifier/endpoint/test",
+   "/api/notifier/endpoint/{param}",
+   "/api/notifier/filters",
+   "/api/notifier/filters/{param}",
+   "/api/notifier/notification-view/history",
+   "/api/notifier/notification-view/report",
+   "/api/signup/register/organization",
+   "/api/users/v2/permissions",
+   "/api/v1/saas/auth/_refresh",
+   "/api/v1/saas/user",
+   "/api/v1/user",
+   "/api/v1/users/auth/_refresh"
+  ],
+  "graphql_ops": [],
+  "updated": "2026-12-17 17:59:35 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://watch-staging.app.elastic.dev/assets/index-CfIStTS7.js": {
+  "last_url": "https://watch-staging.app.elastic.dev/assets/index-CfIStTS7.js",
+  "sha256": "b9d82c41ce654e5b0b7d",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-17 17:59:33 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://staging.support-hub.elastic.dev/assets/_getPrototype-BNQuXy7c.js": {
+  "last_url": "https://staging.support-hub.elastic.dev/assets/_getPrototype-BNQuXy7c.js",
+  "sha256": "594ceba3d0342cad442a",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-17 17:59:25 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://pulsar.hub-staging.elastic.dev/assets/preload-helper-DX_PzLxw.js": {
+  "last_url": "https://pulsar.hub-staging.elastic.dev/assets/preload-helper-DX_PzLxw.js",
+  "sha256": "b0ad993dc7d4bb3214fd",
+  "routes": [
+   "/api/config",
+   "/api/events"
+  ],
+  "graphql_ops": [],
+  "updated": "2026-12-17 17:59:19 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v28_swept": true
+ },
+ "https://pulsar.hub-staging.elastic.dev/assets/metrics-api-B5qGkNw4.js": {
+  "last_url": "https://pulsar.hub-staging.elastic.dev/assets/metrics-api-B5qGkNw4.js",
+  "sha256": "5a317ad152811c120d66",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-17 17:59:19 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://pulsar.hub-staging.elastic.dev/assets/react--_SQtVtf.js": {
+  "last_url": "https://pulsar.hub-staging.elastic.dev/assets/react--_SQtVtf.js",
+  "sha256": "645950c7fc69a0402dcc",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-17 17:59:19 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://pulsar.hub-staging.elastic.dev/assets/rolldown-runtime-DJdMvP4l.js": {
+  "last_url": "https://pulsar.hub-staging.elastic.dev/assets/rolldown-runtime-DJdMvP4l.js",
+  "sha256": "92521f76850ecd52b864",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-17 17:59:19 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://pulsar.hub-staging.elastic.dev/assets/index-_i3T_My-.js": {
+  "last_url": "https://pulsar.hub-staging.elastic.dev/assets/index-_i3T_My-.js",
+  "sha256": "f27a8d4429048932b8de",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-17 17:59:19 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://staging.support-hub.elastic.dev/assets/form_control_layout-HASH.js": {
+  "last_url": "https://staging.support-hub.elastic.dev/assets/form_control_layout-DFI4Y48W.js",
+  "sha256": "dc427f1bc41ba1c52f00",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-17 17:59:25 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://staging.support-hub.elastic.dev/assets/_list_item_layout-BSL4dw_F.js": {
+  "last_url": "https://staging.support-hub.elastic.dev/assets/_list_item_layout-BSL4dw_F.js",
+  "sha256": "3197db167c88f4223500",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-17 17:59:25 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://staging.support-hub.elastic.dev/assets/screen_reader_live-DYt3HREH.js": {
+  "last_url": "https://staging.support-hub.elastic.dev/assets/screen_reader_live-DYt3HREH.js",
+  "sha256": "a5ef7df9071b8c59c2ea",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-17 17:59:25 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://staging.support-hub.elastic.dev/assets/color_utils-CeRM8NWJ.js": {
+  "last_url": "https://staging.support-hub.elastic.dev/assets/color_utils-CeRM8NWJ.js",
+  "sha256": "ed06d3c25f5386ccc5ca",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-17 17:59:25 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://staging.support-hub.elastic.dev/assets/context_menu_panel-BJFuc76u.js": {
+  "last_url": "https://staging.support-hub.elastic.dev/assets/context_menu_panel-BJFuc76u.js",
+  "sha256": "e1ce54629b05a37500cc",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-17 17:59:25 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://staging.support-hub.elastic.dev/assets/article_category-DIjjsoWs.js": {
+  "last_url": "https://staging.support-hub.elastic.dev/assets/article_category-DIjjsoWs.js",
+  "sha256": "dd1af00ac9e2780b46ac",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-17 17:59:24 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://staging.support-hub.elastic.dev/assets/flex_item-0WqEugph.js": {
+  "last_url": "https://staging.support-hub.elastic.dev/assets/flex_item-0WqEugph.js",
+  "sha256": "3e06598cd4017167cc6d",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-17 17:59:24 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://staging.support-hub.elastic.dev/assets/MainPage-aTpoS_la.js": {
+  "last_url": "https://staging.support-hub.elastic.dev/assets/MainPage-aTpoS_la.js",
+  "sha256": "0598366f5df2a73237b9",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-17 17:59:24 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://staging.support-hub.elastic.dev/assets/input_popover-t4xWJdH3.js": {
+  "last_url": "https://staging.support-hub.elastic.dev/assets/input_popover-t4xWJdH3.js",
+  "sha256": "9e334f82f713150959b0",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-17 17:59:24 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://staging.support-hub.elastic.dev/assets/markdown_format-Ch3qdXcl.js": {
+  "last_url": "https://staging.support-hub.elastic.dev/assets/markdown_format-Ch3qdXcl.js",
+  "sha256": "f60bc7ecc627ea56f4aa",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-17 17:59:24 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://staging.support-hub.elastic.dev/assets/current_breakpoint_hook-CLXba057.js": {
+  "last_url": "https://staging.support-hub.elastic.dev/assets/current_breakpoint_hook-CLXba057.js",
+  "sha256": "5036a3c09a8c7fa5ca76",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-17 17:59:24 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://staging.support-hub.elastic.dev/assets/api-slice-CpD_TGcj.js": {
+  "last_url": "https://staging.support-hub.elastic.dev/assets/api-slice-CpD_TGcj.js",
+  "sha256": "81c5badd20d9f350ca8d",
+  "routes": [
+   "/api/v1/deployments",
+   "/api/v1/serverless/projects/elasticsearch",
+   "/api/v1/serverless/projects/observability",
+   "/api/v1/serverless/projects/security",
+   "/api/v1/serverless/projects/vectordb"
+  ],
+  "graphql_ops": [],
+  "updated": "2026-12-17 17:59:23 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v28_swept": true
+ },
+ "https://staging.support-hub.elastic.dev/assets/check_circle_fill-sBdtNJwD.js": {
+  "last_url": "https://staging.support-hub.elastic.dev/assets/check_circle_fill-sBdtNJwD.js",
+  "sha256": "6e95c3ec472fd25822c8",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-17 17:59:22 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://staging.support-hub.elastic.dev/assets/error_fill-BxMO9brs.js": {
+  "last_url": "https://staging.support-hub.elastic.dev/assets/error_fill-BxMO9brs.js",
+  "sha256": "8c186ec7d38ddfecbc03",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-17 17:59:21 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://staging.support-hub.elastic.dev/assets/empty-CdtHbhe4.js": {
+  "last_url": "https://staging.support-hub.elastic.dev/assets/empty-CdtHbhe4.js",
+  "sha256": "8c8877eb5be1d1fb1b1f",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-17 17:59:21 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://staging.support-hub.elastic.dev/assets/html_id_generator-CW2bMLE2.js": {
+  "last_url": "https://staging.support-hub.elastic.dev/assets/html_id_generator-CW2bMLE2.js",
+  "sha256": "614142f48490381bdf0e",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-17 17:59:21 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://staging.support-hub.elastic.dev/assets/emotion-react.browser.esm-GxwRtPPR.js": {
+  "last_url": "https://staging.support-hub.elastic.dev/assets/emotion-react.browser.esm-GxwRtPPR.js",
+  "sha256": "8577c3c7505710a09c30",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-17 17:59:21 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://staging.support-hub.elastic.dev/assets/rolldown-runtime-BCiCTKAo.js": {
+  "last_url": "https://staging.support-hub.elastic.dev/assets/rolldown-runtime-BCiCTKAo.js",
+  "sha256": "f85e715d54a11fa37b77",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-17 17:59:21 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://staging.support-hub.elastic.dev/assets/index-DtW6k_cD.js": {
+  "last_url": "https://staging.support-hub.elastic.dev/assets/index-DtW6k_cD.js",
+  "sha256": "b767a0090b14a237e633",
+  "routes": [
+   "/api/search",
+   "/api/terms-of-service",
+   "/api/user/configure-session"
+  ],
+  "graphql_ops": [],
+  "updated": "2026-12-17 17:59:21 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v28_swept": true
+ },
+ "https://staging.dream-machine.elastic.dev/assets/_getPrototype-BNQuXy7c.js": {
+  "last_url": "https://staging.dream-machine.elastic.dev/assets/_getPrototype-BNQuXy7c.js",
+  "sha256": "594ceba3d0342cad442a",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-17 17:59:32 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://staging.dream-machine.elastic.dev/assets/_list_item_layout-BSL4dw_F.js": {
+  "last_url": "https://staging.dream-machine.elastic.dev/assets/_list_item_layout-BSL4dw_F.js",
+  "sha256": "3197db167c88f4223500",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-17 17:59:31 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://staging.dream-machine.elastic.dev/assets/screen_reader_live-DYt3HREH.js": {
+  "last_url": "https://staging.dream-machine.elastic.dev/assets/screen_reader_live-DYt3HREH.js",
+  "sha256": "a5ef7df9071b8c59c2ea",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-17 17:59:31 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://staging.dream-machine.elastic.dev/assets/color_utils-CeRM8NWJ.js": {
+  "last_url": "https://staging.dream-machine.elastic.dev/assets/color_utils-CeRM8NWJ.js",
+  "sha256": "ed06d3c25f5386ccc5ca",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-17 17:59:31 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://staging.dream-machine.elastic.dev/assets/context_menu_panel-BJFuc76u.js": {
+  "last_url": "https://staging.dream-machine.elastic.dev/assets/context_menu_panel-BJFuc76u.js",
+  "sha256": "e1ce54629b05a37500cc",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-17 17:59:32 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://staging.dream-machine.elastic.dev/assets/form_control_layout-HASH.js": {
+  "last_url": "https://staging.dream-machine.elastic.dev/assets/form_control_layout-DFI4Y48W.js",
+  "sha256": "dc427f1bc41ba1c52f00",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-17 17:59:31 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://staging.dream-machine.elastic.dev/assets/article_category-DIjjsoWs.js": {
+  "last_url": "https://staging.dream-machine.elastic.dev/assets/article_category-DIjjsoWs.js",
+  "sha256": "dd1af00ac9e2780b46ac",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-17 17:59:31 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://staging.dream-machine.elastic.dev/assets/input_popover-t4xWJdH3.js": {
+  "last_url": "https://staging.dream-machine.elastic.dev/assets/input_popover-t4xWJdH3.js",
+  "sha256": "9e334f82f713150959b0",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-17 17:59:31 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://staging.dream-machine.elastic.dev/assets/MainPage-aTpoS_la.js": {
+  "last_url": "https://staging.dream-machine.elastic.dev/assets/MainPage-aTpoS_la.js",
+  "sha256": "0598366f5df2a73237b9",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-17 17:59:30 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://staging.dream-machine.elastic.dev/assets/flex_item-0WqEugph.js": {
+  "last_url": "https://staging.dream-machine.elastic.dev/assets/flex_item-0WqEugph.js",
+  "sha256": "3e06598cd4017167cc6d",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-17 17:59:30 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://staging.dream-machine.elastic.dev/assets/current_breakpoint_hook-CLXba057.js": {
+  "last_url": "https://staging.dream-machine.elastic.dev/assets/current_breakpoint_hook-CLXba057.js",
+  "sha256": "5036a3c09a8c7fa5ca76",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-17 17:59:30 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://staging.dream-machine.elastic.dev/assets/markdown_format-Ch3qdXcl.js": {
+  "last_url": "https://staging.dream-machine.elastic.dev/assets/markdown_format-Ch3qdXcl.js",
+  "sha256": "f60bc7ecc627ea56f4aa",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-17 17:59:30 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://staging.dream-machine.elastic.dev/assets/api-slice-CpD_TGcj.js": {
+  "last_url": "https://staging.dream-machine.elastic.dev/assets/api-slice-CpD_TGcj.js",
+  "sha256": "81c5badd20d9f350ca8d",
+  "routes": [
+   "/api/v1/deployments",
+   "/api/v1/serverless/projects/elasticsearch",
+   "/api/v1/serverless/projects/observability",
+   "/api/v1/serverless/projects/security",
+   "/api/v1/serverless/projects/vectordb"
+  ],
+  "graphql_ops": [],
+  "updated": "2026-12-17 17:59:29 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v28_swept": true
+ },
+ "https://staging.dream-machine.elastic.dev/assets/check_circle_fill-sBdtNJwD.js": {
+  "last_url": "https://staging.dream-machine.elastic.dev/assets/check_circle_fill-sBdtNJwD.js",
+  "sha256": "6e95c3ec472fd25822c8",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-17 17:59:28 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://staging.dream-machine.elastic.dev/assets/error_fill-BxMO9brs.js": {
+  "last_url": "https://staging.dream-machine.elastic.dev/assets/error_fill-BxMO9brs.js",
+  "sha256": "8c186ec7d38ddfecbc03",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-17 17:59:28 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://staging.dream-machine.elastic.dev/assets/empty-CdtHbhe4.js": {
+  "last_url": "https://staging.dream-machine.elastic.dev/assets/empty-CdtHbhe4.js",
+  "sha256": "8c8877eb5be1d1fb1b1f",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-17 17:59:28 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://staging.dream-machine.elastic.dev/assets/html_id_generator-CW2bMLE2.js": {
+  "last_url": "https://staging.dream-machine.elastic.dev/assets/html_id_generator-CW2bMLE2.js",
+  "sha256": "614142f48490381bdf0e",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-17 17:59:27 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://staging.dream-machine.elastic.dev/assets/emotion-react.browser.esm-GxwRtPPR.js": {
+  "last_url": "https://staging.dream-machine.elastic.dev/assets/emotion-react.browser.esm-GxwRtPPR.js",
+  "sha256": "8577c3c7505710a09c30",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-17 17:59:27 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://staging.dream-machine.elastic.dev/assets/rolldown-runtime-BCiCTKAo.js": {
+  "last_url": "https://staging.dream-machine.elastic.dev/assets/rolldown-runtime-BCiCTKAo.js",
+  "sha256": "f85e715d54a11fa37b77",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-17 17:59:27 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://staging.dream-machine.elastic.dev/assets/index-DtW6k_cD.js": {
+  "last_url": "https://staging.dream-machine.elastic.dev/assets/index-DtW6k_cD.js",
+  "sha256": "b767a0090b14a237e633",
+  "routes": [
+   "/api/search",
+   "/api/terms-of-service",
+   "/api/user/configure-session"
+  ],
+  "graphql_ops": [],
+  "updated": "2026-12-17 17:59:27 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v28_swept": true
+ },
  "https://vault-ci.dev.elastic.dev/ui/sw-registration-HASH.js": {
   "last_url": "https://vault-ci.dev.elastic.dev/ui/sw-registration-f3a9767d1ce8c36b5965a44aa57b3149.js",
   "sha256": "1161afb700c9d4944f22",
@@ -346,7 +975,7 @@
   "sha256": "68fbc9dae1e8cb196fbd",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-17 15:31:55 UTC",
+  "updated": "2026-12-17 18:00:00 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true
  },
@@ -409,7 +1038,7 @@
   "sha256": "1fa02af1365ca000166a",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-17 15:31:54 UTC",
+  "updated": "2026-12-17 18:00:00 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true
  },
@@ -418,7 +1047,7 @@
   "sha256": "b7698ec21083ee12ee6f",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-17 15:31:54 UTC",
+  "updated": "2026-12-17 18:00:00 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true
  },
@@ -427,7 +1056,7 @@
   "sha256": "b823c99128244e136bcd",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-17 15:31:54 UTC",
+  "updated": "2026-12-17 18:00:00 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true
  },
@@ -526,7 +1155,7 @@
    "/api/workflows/{param}/enrollments"
   ],
   "graphql_ops": [],
-  "updated": "2026-12-17 15:31:54 UTC",
+  "updated": "2026-12-17 18:00:00 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v28_swept": true
@@ -536,7 +1165,7 @@
   "sha256": "2774df0eac3ad330831c",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-17 15:31:53 UTC",
+  "updated": "2026-12-17 17:59:58 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true
  },
@@ -545,7 +1174,7 @@
   "sha256": "876bac663e11ca8f2950",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-17 15:31:53 UTC",
+  "updated": "2026-12-17 17:59:58 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true
  },
@@ -558,594 +1187,10 @@
    "/v1/traces"
   ],
   "graphql_ops": [],
-  "updated": "2026-12-17 15:31:53 UTC",
+  "updated": "2026-12-17 17:59:58 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v28_swept": true
- },
- "https://buy-test.elastic.co/sca-dev-kilimanjaro/javascript/shopping.js": {
-  "last_url": "https://buy-test.elastic.co/sca-dev-kilimanjaro/javascript/shopping.js?t=1643128272068",
-  "sha256": "c89dc792df4269285db8",
-  "routes": [
-   "/api/items"
-  ],
-  "graphql_ops": [],
-  "updated": "2026-12-17 17:04:04 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v28_swept": true
- },
- "https://buy-test.elastic.co/sca-dev-kilimanjaro/shopping-templates.js": {
-  "last_url": "https://buy-test.elastic.co/sca-dev-kilimanjaro/shopping-templates.js?t=1643128272068",
-  "sha256": "1d883cba5e335b7fe41c",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-17 17:04:04 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
- },
- "https://buy-test.elastic.co/sca-dev-kilimanjaro/languages/shopping_en_US.js": {
-  "last_url": "https://buy-test.elastic.co/sca-dev-kilimanjaro/languages/shopping_en_US.js?t=1643128272068",
-  "sha256": "008fbaa76bab932a7242",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-17 17:04:03 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
- },
- "https://buy-test.elastic.co/sca-dev-kilimanjaro/javascript/respond.min.js": {
-  "last_url": "https://buy-test.elastic.co/sca-dev-kilimanjaro/javascript/respond.min.js",
-  "sha256": "83a8807ef669fa70d0d9",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-17 17:04:03 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
- },
- "https://buy-test.elastic.co/sca-dev-kilimanjaro/javascript/html5shiv.min.js": {
-  "last_url": "https://buy-test.elastic.co/sca-dev-kilimanjaro/javascript/html5shiv.min.js",
-  "sha256": "e0eac80838c161f29e7c",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-17 17:04:03 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
- },
- "https://console.estccdn.com/autoops/public/assets/index-B6383l64.js": {
-  "last_url": "https://console.estccdn.com/autoops/public/assets/index-B6383l64.js",
-  "sha256": "0bee533ad5b69a6566d5",
-  "routes": [
-   "/api/accounts/deployments",
-   "/api/accounts/projects",
-   "/api/analyzer/analyses-types",
-   "/api/analyzer/customize",
-   "/api/analyzer/customize/default/analysis/{param}",
-   "/api/analyzer/customize/deployments/{param}/analysis/{param}",
-   "/api/analyzer/customize/reset/analysis/{param}",
-   "/api/analyzer/customize/{param}",
-   "/api/analyzer/dashboard",
-   "/api/analyzer/dashboard/events",
-   "/api/analyzer/deployments/{param}/analysis/{param}",
-   "/api/analyzer/deployments/{param}/closed-event-groups",
-   "/api/analyzer/deployments/{param}/closed-events",
-   "/api/analyzer/deployments/{param}/open-event-groups",
-   "/api/analyzer/deployments/{param}/open-events",
-   "/api/analyzer/deployments/{param}/v2/events-over-time",
-   "/api/analyzer/dismiss",
-   "/api/analyzer/dismiss-able",
-   "/api/analyzer/tools/templates/history/{param}",
-   "/api/analyzer/tools/templates/result/{param}",
-   "/api/installation-wizard/v1/organization/{param}/create-api-key",
-   "/api/installation-wizard/v1/organization/{param}/status",
-   "/api/monitoring/deployment-tier-performance/metrics/deployments/{param}",
-   "/api/monitoring/deployments/{param}/deployment-info/v2",
-   "/api/monitoring/deployments/{param}/index-node-data",
-   "/api/monitoring/deployments/{param}/index-nodes-rates",
-   "/api/monitoring/deployments/{param}/indices",
-   "/api/monitoring/deployments/{param}/nodes",
-   "/api/monitoring/metrics/deployments/{param}/v2",
-   "/api/monitoring/metrics/deployments/{param}/{param}",
-   "/api/monitoring/serverless/v1/projects/{param}/metrics",
-   "/api/monitoring/serverless/v1/projects/{param}/metrics-list",
-   "/api/monitoring/serverless/v1/projects/{param}/search-tier-settings",
-   "/api/monitoring/serverless/v1/projects/{param}/{param}/metrics",
-   "/api/notifier/endpoint",
-   "/api/notifier/endpoint/analysis",
-   "/api/notifier/endpoint/test",
-   "/api/notifier/endpoint/{param}",
-   "/api/notifier/filters",
-   "/api/notifier/filters/{param}",
-   "/api/notifier/notification-view/history",
-   "/api/notifier/notification-view/report",
-   "/api/signup/register/organization",
-   "/api/users/v2/permissions",
-   "/api/v1/saas/auth/_refresh",
-   "/api/v1/saas/user",
-   "/api/v1/user",
-   "/api/v1/users/auth/_refresh"
-  ],
-  "graphql_ops": [],
-  "updated": "2026-12-17 17:04:00 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
- },
- "https://console.estccdn.com/user/public/init.app.HASH.js": {
-  "last_url": "https://console.estccdn.com/user/public/init.app.fedae0fb950acd165c48.js",
-  "sha256": "c5206ce96ae68c71bf97",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-17 17:04:01 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
- },
- "https://staging.support-hub.elastic.dev/assets/form_control_layout-HASH.js": {
-  "last_url": "https://staging.support-hub.elastic.dev/assets/form_control_layout-DFI4Y48W.js",
-  "sha256": "dc427f1bc41ba1c52f00",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-17 17:03:56 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
- },
- "https://staging.support-hub.elastic.dev/assets/_list_item_layout-BSL4dw_F.js": {
-  "last_url": "https://staging.support-hub.elastic.dev/assets/_list_item_layout-BSL4dw_F.js",
-  "sha256": "3197db167c88f4223500",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-17 17:03:56 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
- },
- "https://staging.support-hub.elastic.dev/assets/screen_reader_live-DYt3HREH.js": {
-  "last_url": "https://staging.support-hub.elastic.dev/assets/screen_reader_live-DYt3HREH.js",
-  "sha256": "a5ef7df9071b8c59c2ea",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-17 17:03:56 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
- },
- "https://staging.support-hub.elastic.dev/assets/color_utils-CeRM8NWJ.js": {
-  "last_url": "https://staging.support-hub.elastic.dev/assets/color_utils-CeRM8NWJ.js",
-  "sha256": "ed06d3c25f5386ccc5ca",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-17 17:03:56 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
- },
- "https://staging.support-hub.elastic.dev/assets/context_menu_panel-BJFuc76u.js": {
-  "last_url": "https://staging.support-hub.elastic.dev/assets/context_menu_panel-BJFuc76u.js",
-  "sha256": "e1ce54629b05a37500cc",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-17 17:03:56 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
- },
- "https://staging.support-hub.elastic.dev/assets/_getPrototype-BNQuXy7c.js": {
-  "last_url": "https://staging.support-hub.elastic.dev/assets/_getPrototype-BNQuXy7c.js",
-  "sha256": "594ceba3d0342cad442a",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-17 17:03:57 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
- },
- "https://staging.support-hub.elastic.dev/assets/article_category-DIjjsoWs.js": {
-  "last_url": "https://staging.support-hub.elastic.dev/assets/article_category-DIjjsoWs.js",
-  "sha256": "dd1af00ac9e2780b46ac",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-17 17:03:56 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
- },
- "https://staging.support-hub.elastic.dev/assets/markdown_format-Ch3qdXcl.js": {
-  "last_url": "https://staging.support-hub.elastic.dev/assets/markdown_format-Ch3qdXcl.js",
-  "sha256": "f60bc7ecc627ea56f4aa",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-17 17:03:55 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
- },
- "https://staging.support-hub.elastic.dev/assets/current_breakpoint_hook-CLXba057.js": {
-  "last_url": "https://staging.support-hub.elastic.dev/assets/current_breakpoint_hook-CLXba057.js",
-  "sha256": "5036a3c09a8c7fa5ca76",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-17 17:03:55 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
- },
- "https://staging.support-hub.elastic.dev/assets/flex_item-0WqEugph.js": {
-  "last_url": "https://staging.support-hub.elastic.dev/assets/flex_item-0WqEugph.js",
-  "sha256": "3e06598cd4017167cc6d",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-17 17:03:56 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
- },
- "https://staging.support-hub.elastic.dev/assets/MainPage-aTpoS_la.js": {
-  "last_url": "https://staging.support-hub.elastic.dev/assets/MainPage-aTpoS_la.js",
-  "sha256": "0598366f5df2a73237b9",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-17 17:03:56 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
- },
- "https://staging.support-hub.elastic.dev/assets/input_popover-t4xWJdH3.js": {
-  "last_url": "https://staging.support-hub.elastic.dev/assets/input_popover-t4xWJdH3.js",
-  "sha256": "9e334f82f713150959b0",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-17 17:03:56 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
- },
- "https://staging.support-hub.elastic.dev/assets/api-slice-CpD_TGcj.js": {
-  "last_url": "https://staging.support-hub.elastic.dev/assets/api-slice-CpD_TGcj.js",
-  "sha256": "81c5badd20d9f350ca8d",
-  "routes": [
-   "/api/v1/deployments",
-   "/api/v1/serverless/projects/elasticsearch",
-   "/api/v1/serverless/projects/observability",
-   "/api/v1/serverless/projects/security",
-   "/api/v1/serverless/projects/vectordb"
-  ],
-  "graphql_ops": [],
-  "updated": "2026-12-17 17:03:55 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v28_swept": true
- },
- "https://staging.support-hub.elastic.dev/assets/check_circle_fill-sBdtNJwD.js": {
-  "last_url": "https://staging.support-hub.elastic.dev/assets/check_circle_fill-sBdtNJwD.js",
-  "sha256": "6e95c3ec472fd25822c8",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-17 17:03:53 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
- },
- "https://staging.support-hub.elastic.dev/assets/error_fill-BxMO9brs.js": {
-  "last_url": "https://staging.support-hub.elastic.dev/assets/error_fill-BxMO9brs.js",
-  "sha256": "8c186ec7d38ddfecbc03",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-17 17:03:53 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
- },
- "https://staging.support-hub.elastic.dev/assets/empty-CdtHbhe4.js": {
-  "last_url": "https://staging.support-hub.elastic.dev/assets/empty-CdtHbhe4.js",
-  "sha256": "8c8877eb5be1d1fb1b1f",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-17 17:03:53 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
- },
- "https://staging.support-hub.elastic.dev/assets/html_id_generator-CW2bMLE2.js": {
-  "last_url": "https://staging.support-hub.elastic.dev/assets/html_id_generator-CW2bMLE2.js",
-  "sha256": "614142f48490381bdf0e",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-17 17:03:53 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
- },
- "https://staging.support-hub.elastic.dev/assets/emotion-react.browser.esm-GxwRtPPR.js": {
-  "last_url": "https://staging.support-hub.elastic.dev/assets/emotion-react.browser.esm-GxwRtPPR.js",
-  "sha256": "8577c3c7505710a09c30",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-17 17:03:53 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
- },
- "https://staging.support-hub.elastic.dev/assets/rolldown-runtime-BCiCTKAo.js": {
-  "last_url": "https://staging.support-hub.elastic.dev/assets/rolldown-runtime-BCiCTKAo.js",
-  "sha256": "f85e715d54a11fa37b77",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-17 17:03:53 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
- },
- "https://staging.support-hub.elastic.dev/assets/index-DtW6k_cD.js": {
-  "last_url": "https://staging.support-hub.elastic.dev/assets/index-DtW6k_cD.js",
-  "sha256": "b767a0090b14a237e633",
-  "routes": [
-   "/api/search",
-   "/api/terms-of-service",
-   "/api/user/configure-session"
-  ],
-  "graphql_ops": [],
-  "updated": "2026-12-17 17:03:53 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v28_swept": true
- },
- "https://staging.dream-machine.elastic.dev/assets/_getPrototype-BNQuXy7c.js": {
-  "last_url": "https://staging.dream-machine.elastic.dev/assets/_getPrototype-BNQuXy7c.js",
-  "sha256": "594ceba3d0342cad442a",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-17 17:03:51 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
- },
- "https://staging.dream-machine.elastic.dev/assets/_list_item_layout-BSL4dw_F.js": {
-  "last_url": "https://staging.dream-machine.elastic.dev/assets/_list_item_layout-BSL4dw_F.js",
-  "sha256": "3197db167c88f4223500",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-17 17:03:51 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
- },
- "https://staging.dream-machine.elastic.dev/assets/screen_reader_live-DYt3HREH.js": {
-  "last_url": "https://staging.dream-machine.elastic.dev/assets/screen_reader_live-DYt3HREH.js",
-  "sha256": "a5ef7df9071b8c59c2ea",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-17 17:03:51 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
- },
- "https://staging.dream-machine.elastic.dev/assets/color_utils-CeRM8NWJ.js": {
-  "last_url": "https://staging.dream-machine.elastic.dev/assets/color_utils-CeRM8NWJ.js",
-  "sha256": "ed06d3c25f5386ccc5ca",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-17 17:03:51 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
- },
- "https://staging.dream-machine.elastic.dev/assets/context_menu_panel-BJFuc76u.js": {
-  "last_url": "https://staging.dream-machine.elastic.dev/assets/context_menu_panel-BJFuc76u.js",
-  "sha256": "e1ce54629b05a37500cc",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-17 17:03:51 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
- },
- "https://staging.dream-machine.elastic.dev/assets/form_control_layout-HASH.js": {
-  "last_url": "https://staging.dream-machine.elastic.dev/assets/form_control_layout-DFI4Y48W.js",
-  "sha256": "dc427f1bc41ba1c52f00",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-17 17:03:51 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
- },
- "https://staging.dream-machine.elastic.dev/assets/article_category-DIjjsoWs.js": {
-  "last_url": "https://staging.dream-machine.elastic.dev/assets/article_category-DIjjsoWs.js",
-  "sha256": "dd1af00ac9e2780b46ac",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-17 17:03:51 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
- },
- "https://staging.dream-machine.elastic.dev/assets/input_popover-t4xWJdH3.js": {
-  "last_url": "https://staging.dream-machine.elastic.dev/assets/input_popover-t4xWJdH3.js",
-  "sha256": "9e334f82f713150959b0",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-17 17:03:51 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
- },
- "https://staging.dream-machine.elastic.dev/assets/MainPage-aTpoS_la.js": {
-  "last_url": "https://staging.dream-machine.elastic.dev/assets/MainPage-aTpoS_la.js",
-  "sha256": "0598366f5df2a73237b9",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-17 17:03:50 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
- },
- "https://staging.dream-machine.elastic.dev/assets/flex_item-0WqEugph.js": {
-  "last_url": "https://staging.dream-machine.elastic.dev/assets/flex_item-0WqEugph.js",
-  "sha256": "3e06598cd4017167cc6d",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-17 17:03:50 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
- },
- "https://staging.dream-machine.elastic.dev/assets/current_breakpoint_hook-CLXba057.js": {
-  "last_url": "https://staging.dream-machine.elastic.dev/assets/current_breakpoint_hook-CLXba057.js",
-  "sha256": "5036a3c09a8c7fa5ca76",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-17 17:03:50 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
- },
- "https://staging.dream-machine.elastic.dev/assets/markdown_format-Ch3qdXcl.js": {
-  "last_url": "https://staging.dream-machine.elastic.dev/assets/markdown_format-Ch3qdXcl.js",
-  "sha256": "f60bc7ecc627ea56f4aa",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-17 17:03:50 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
- },
- "https://staging.dream-machine.elastic.dev/assets/api-slice-CpD_TGcj.js": {
-  "last_url": "https://staging.dream-machine.elastic.dev/assets/api-slice-CpD_TGcj.js",
-  "sha256": "81c5badd20d9f350ca8d",
-  "routes": [
-   "/api/v1/deployments",
-   "/api/v1/serverless/projects/elasticsearch",
-   "/api/v1/serverless/projects/observability",
-   "/api/v1/serverless/projects/security",
-   "/api/v1/serverless/projects/vectordb"
-  ],
-  "graphql_ops": [],
-  "updated": "2026-12-17 17:03:49 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v28_swept": true
- },
- "https://staging.dream-machine.elastic.dev/assets/check_circle_fill-sBdtNJwD.js": {
-  "last_url": "https://staging.dream-machine.elastic.dev/assets/check_circle_fill-sBdtNJwD.js",
-  "sha256": "6e95c3ec472fd25822c8",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-17 17:03:48 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
- },
- "https://staging.dream-machine.elastic.dev/assets/error_fill-BxMO9brs.js": {
-  "last_url": "https://staging.dream-machine.elastic.dev/assets/error_fill-BxMO9brs.js",
-  "sha256": "8c186ec7d38ddfecbc03",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-17 17:03:48 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
- },
- "https://staging.dream-machine.elastic.dev/assets/empty-CdtHbhe4.js": {
-  "last_url": "https://staging.dream-machine.elastic.dev/assets/empty-CdtHbhe4.js",
-  "sha256": "8c8877eb5be1d1fb1b1f",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-17 17:03:48 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
- },
- "https://staging.dream-machine.elastic.dev/assets/html_id_generator-CW2bMLE2.js": {
-  "last_url": "https://staging.dream-machine.elastic.dev/assets/html_id_generator-CW2bMLE2.js",
-  "sha256": "614142f48490381bdf0e",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-17 17:03:48 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
- },
- "https://staging.dream-machine.elastic.dev/assets/emotion-react.browser.esm-GxwRtPPR.js": {
-  "last_url": "https://staging.dream-machine.elastic.dev/assets/emotion-react.browser.esm-GxwRtPPR.js",
-  "sha256": "8577c3c7505710a09c30",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-17 17:03:48 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
- },
- "https://staging.dream-machine.elastic.dev/assets/rolldown-runtime-BCiCTKAo.js": {
-  "last_url": "https://staging.dream-machine.elastic.dev/assets/rolldown-runtime-BCiCTKAo.js",
-  "sha256": "f85e715d54a11fa37b77",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-17 17:03:48 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
- },
- "https://staging.dream-machine.elastic.dev/assets/index-DtW6k_cD.js": {
-  "last_url": "https://staging.dream-machine.elastic.dev/assets/index-DtW6k_cD.js",
-  "sha256": "b767a0090b14a237e633",
-  "routes": [
-   "/api/search",
-   "/api/terms-of-service",
-   "/api/user/configure-session"
-  ],
-  "graphql_ops": [],
-  "updated": "2026-12-17 17:03:47 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v28_swept": true
- },
- "https://watch-staging.app.elastic.dev/assets/index-CfIStTS7.js": {
-  "last_url": "https://watch-staging.app.elastic.dev/assets/index-CfIStTS7.js",
-  "sha256": "b9d82c41ce654e5b0b7d",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-17 17:03:58 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
- },
- "https://pulsar.hub-staging.elastic.dev/assets/preload-helper-DX_PzLxw.js": {
-  "last_url": "https://pulsar.hub-staging.elastic.dev/assets/preload-helper-DX_PzLxw.js",
-  "sha256": "b0ad993dc7d4bb3214fd",
-  "routes": [
-   "/api/config",
-   "/api/events"
-  ],
-  "graphql_ops": [],
-  "updated": "2026-12-17 17:03:57 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v28_swept": true
- },
- "https://pulsar.hub-staging.elastic.dev/assets/metrics-api-B5qGkNw4.js": {
-  "last_url": "https://pulsar.hub-staging.elastic.dev/assets/metrics-api-B5qGkNw4.js",
-  "sha256": "5a317ad152811c120d66",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-17 17:03:57 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
- },
- "https://pulsar.hub-staging.elastic.dev/assets/react--_SQtVtf.js": {
-  "last_url": "https://pulsar.hub-staging.elastic.dev/assets/react--_SQtVtf.js",
-  "sha256": "645950c7fc69a0402dcc",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-17 17:03:57 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
- },
- "https://pulsar.hub-staging.elastic.dev/assets/rolldown-runtime-DJdMvP4l.js": {
-  "last_url": "https://pulsar.hub-staging.elastic.dev/assets/rolldown-runtime-DJdMvP4l.js",
-  "sha256": "92521f76850ecd52b864",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-17 17:03:57 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
- },
- "https://pulsar.hub-staging.elastic.dev/assets/index-_i3T_My-.js": {
-  "last_url": "https://pulsar.hub-staging.elastic.dev/assets/index-_i3T_My-.js",
-  "sha256": "f27a8d4429048932b8de",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-17 17:03:57 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
- },
- "https://partnercredentials.elastic.co/assets/js/unsupported-browser.js": {
-  "last_url": "https://partnercredentials.elastic.co/assets/js/unsupported-browser.js",
-  "sha256": "0e8d8029a54865d20962",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-17 17:04:01 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
- },
- "https://partnercredentials.elastic.co/assets/js/google-api-config.js": {
-  "last_url": "https://partnercredentials.elastic.co/assets/js/google-api-config.js",
-  "sha256": "9e3ad3c04da564a1acaa",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-17 17:04:01 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
- },
- "https://partnercredentials.elastic.co/assets/js/prerender-flags.js": {
-  "last_url": "https://partnercredentials.elastic.co/assets/js/prerender-flags.js",
-  "sha256": "63352d4178f9f016ee59",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-17 17:04:01 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
  },
  "https://pulsar.hub.elastic.dev/assets/rolldown-runtime-DJdMvP4l.js": {
   "last_url": "https://pulsar.hub.elastic.dev/assets/rolldown-runtime-DJdMvP4l.js",
@@ -4001,50 +4046,5 @@
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v28_swept": true
- },
- "https://docs-edge.elastic.dev/docs/_static/chunk-waf-DNB7my-5.js": {
-  "last_url": "https://docs-edge.elastic.dev/docs/_static/chunk-waf-DNB7my-5.js",
-  "sha256": "db4f24813bd44eb6bd4a",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-17 02:35:00 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
- },
- "https://docs-edge.elastic.dev/docs/_static/chunk-text-BBXIjcyU.js": {
-  "last_url": "https://docs-edge.elastic.dev/docs/_static/chunk-text-BBXIjcyU.js",
-  "sha256": "a0ed41c3d4ca5015def6",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-17 02:35:00 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
- },
- "https://docs-edge.elastic.dev/docs/_static/chunk-link-bExH-Cb5.js": {
-  "last_url": "https://docs-edge.elastic.dev/docs/_static/chunk-link-bExH-Cb5.js",
-  "sha256": "8c88c62880db36c9a655",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-17 02:35:00 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
- },
- "https://docs-edge.elastic.dev/docs/_static/chunk-trace-api-Cbw7KDpD.js": {
-  "last_url": "https://docs-edge.elastic.dev/docs/_static/chunk-trace-api-Cbw7KDpD.js",
-  "sha256": "6795711c605f60aff71d",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-17 02:34:59 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
- },
- "https://docs-edge.elastic.dev/docs/_static/chunk-context-api-d95oGe5N.js": {
-  "last_url": "https://docs-edge.elastic.dev/docs/_static/chunk-context-api-d95oGe5N.js",
-  "sha256": "fe42f61e35a5a193b014",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-17 02:34:59 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
  }
 }
