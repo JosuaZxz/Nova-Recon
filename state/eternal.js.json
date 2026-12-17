@@ -153,7 +153,7 @@
   "sha256": "8181ef8909b65b8d602e",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-17 07:31:16 UTC",
+  "updated": "2026-12-17 08:57:22 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true
  },
@@ -216,7 +216,7 @@
   "sha256": "c7b843bc2bba461110e5",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-17 07:31:16 UTC",
+  "updated": "2026-12-17 08:57:22 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true
  },
@@ -234,7 +234,7 @@
   "sha256": "c006f86c197edfe86e7b",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-17 07:31:16 UTC",
+  "updated": "2026-12-17 08:57:22 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true
  },
@@ -243,7 +243,7 @@
   "sha256": "2ef2c2b3ce14990ba82b",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-17 07:31:17 UTC",
+  "updated": "2026-12-17 08:57:22 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true
  },
@@ -252,7 +252,7 @@
   "sha256": "20292294f3b221e0ecc1",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-17 07:31:17 UTC",
+  "updated": "2026-12-17 08:57:22 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true
  },
@@ -261,7 +261,7 @@
   "sha256": "372b382961a0782678ce",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-17 07:31:17 UTC",
+  "updated": "2026-12-17 08:57:22 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true
  },
@@ -270,7 +270,7 @@
   "sha256": "7b219e0ceb12b713287f",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-17 07:31:17 UTC",
+  "updated": "2026-12-17 08:57:22 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true
  },
@@ -1381,14 +1381,18 @@
   "sha256": "c5cf4d12c55df735b155",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-08 11:41:42 UTC"
+  "updated": "2026-12-17 08:57:00 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
  },
  "https://clo1-phoenix-retail.grofers.com/v2/config.js": {
   "last_url": "https://clo1-phoenix-retail.grofers.com/v2/config.js",
   "sha256": "8ce8c7919e2e92c20ad1",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-08 11:41:43 UTC"
+  "updated": "2026-12-17 08:57:01 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
  },
  "https://fleet-partner.zomans.com/assets/index-BtGApiYr.js": {
   "last_url": "https://fleet-partner.zomans.com/assets/index-BtGApiYr.js",
@@ -1416,10 +1420,21 @@
  },
  "https://dashboard.runnr.in/assets/index-DyxoS4RB.js": {
   "last_url": "https://dashboard.runnr.in/assets/index-DyxoS4RB.js",
-  "sha256": "5a6252a447c92b54f90a",
-  "routes": [],
+  "sha256": "92c102889729a9a61468",
+  "routes": [
+   "/v2/fleet-coach",
+   "/v2/fleet-coach-app-releases",
+   "/v2/fleet-coach-bulk-upload",
+   "/v2/fleet-coach-driver-mapping",
+   "/v2/fleet-coach-store-mapping-bulk-upload",
+   "/v2/fleet-coach-task",
+   "/v2/fleet-coach/:id"
+  ],
   "graphql_ops": [],
-  "updated": "2026-12-13 14:01:21 UTC"
+  "updated": "2026-12-17 08:57:05 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v28_swept": true
  },
  "https://fleet-partner.zomans.com/assets/index-Bic2bUEd.js": {
   "last_url": "https://fleet-partner.zomans.com/assets/index-Bic2bUEd.js",
@@ -1435,11 +1450,21 @@
  },
  "https://dashboard.runnr.in/assets/index-C9Yq0nU-.js": {
   "last_url": "https://dashboard.runnr.in/assets/index-C9Yq0nU-.js",
-  "sha256": "ddada7bdf9c3b1a4aaa3",
-  "routes": [],
+  "sha256": "a66e38ad52641f361ffa",
+  "routes": [
+   "/v2/fleet-coach",
+   "/v2/fleet-coach-app-releases",
+   "/v2/fleet-coach-bulk-upload",
+   "/v2/fleet-coach-driver-mapping",
+   "/v2/fleet-coach-store-mapping-bulk-upload",
+   "/v2/fleet-coach-task",
+   "/v2/fleet-coach/:id"
+  ],
   "graphql_ops": [],
-  "updated": "2026-12-15 02:57:06 UTC",
-  "v47_js_audited": true
+  "updated": "2026-12-17 08:57:15 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v28_swept": true
  },
  "https://forms.eternal.com/assets/index-B7pR0EB3.js": {
   "last_url": "https://forms.eternal.com/assets/index-B7pR0EB3.js",
@@ -1669,6 +1694,33 @@
   "routes": [],
   "graphql_ops": [],
   "updated": "2026-12-17 07:33:12 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://dashboard.runnr.in/assets/DetailPage-UBKrBgNM.js": {
+  "last_url": "https://dashboard.runnr.in/assets/DetailPage-UBKrBgNM.js",
+  "sha256": "c494b85a4cd5802500fb",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-17 08:57:25 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://dashboard.runnr.in/assets/ListingPage-CotBYV6l.js": {
+  "last_url": "https://dashboard.runnr.in/assets/ListingPage-CotBYV6l.js",
+  "sha256": "c5e4cbf757e2ebebb8e4",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-17 08:57:31 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://dashboard.runnr.in/assets/ListingPage-BZYpeI4F.js": {
+  "last_url": "https://dashboard.runnr.in/assets/ListingPage-BZYpeI4F.js",
+  "sha256": "97f27f2074b36931b24d",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-17 08:57:32 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true
  }
