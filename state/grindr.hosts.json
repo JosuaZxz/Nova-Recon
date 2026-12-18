@@ -3,7 +3,7 @@
  "_last_wayback_date": "2026-12-18",
  "_last_passive_date": "2026-12-18",
  "_last_scope_hash": "9873354a66538fab",
- "_seed_offset": 13103,
+ "_seed_offset": 13107,
  "founding-member-hampton.dev2.grindr.io": {
   "url": "https://founding-member-hampton.dev2.grindr.io/",
   "http_status": 200,
@@ -38,7 +38,9 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-18 05:58:31 UTC"
+  "last_checked": "2026-12-18 09:03:22 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "apii.api.grindr.com": {
   "url": "http://apii.api.grindr.com/",
@@ -7752,56 +7754,6 @@
   "v42_audited": true,
   "v47_audited": true
  },
- "web-stage.grindr.com": {
-  "url": "https://web-stage.grindr.com/",
-  "http_status": 302,
-  "title": "302 Found",
-  "redirect": "https://www.grindr.com/",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-18 05:58:31 UTC"
- },
- "www-stage.grindr.com": {
-  "url": "https://www-stage.grindr.com/",
-  "http_status": 301,
-  "title": "301 Moved Permanently",
-  "redirect": "https://www.grindr.com/",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-18 05:58:31 UTC"
- },
- "traefik-proxy-blue-public.dev2.grindr.io": {
-  "url": "https://traefik-proxy-blue-public.dev2.grindr.io/",
-  "http_status": 404,
-  "title": "",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-18 05:58:31 UTC"
- },
- "legal-agreements.dev2.grindr.io": {
-  "url": "https://legal-agreements.dev2.grindr.io/",
-  "http_status": 403,
-  "title": "",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-18 05:58:31 UTC"
- },
- "legal-agreements-dev.grindr.com": {
-  "url": "https://legal-agreements-dev.grindr.com/",
-  "http_status": 403,
-  "title": "",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-18 05:58:31 UTC"
- },
  "metadata.grindr.com": {
   "url": "http://metadata.grindr.com/",
   "http_status": 403,
@@ -7826,6 +7778,80 @@
   "v42_audited": true,
   "v47_audited": true
  },
+ "web-stage.grindr.com": {
+  "url": "https://web-stage.grindr.com/",
+  "http_status": 302,
+  "title": "302 Found",
+  "redirect": "https://www.grindr.com/",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-18 09:03:22 UTC"
+ },
+ "www-stage.grindr.com": {
+  "url": "https://www-stage.grindr.com/",
+  "http_status": 301,
+  "title": "301 Moved Permanently",
+  "redirect": "https://www.grindr.com/",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-18 09:03:22 UTC"
+ },
+ "traefik-proxy-blue-public.dev2.grindr.io": {
+  "url": "https://traefik-proxy-blue-public.dev2.grindr.io/",
+  "http_status": 404,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-18 09:03:22 UTC"
+ },
+ "legal-agreements.dev2.grindr.io": {
+  "url": "https://legal-agreements.dev2.grindr.io/",
+  "http_status": 403,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-18 09:03:22 UTC"
+ },
+ "legal-agreements-dev.grindr.com": {
+  "url": "https://legal-agreements-dev.grindr.com/",
+  "http_status": 403,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-18 09:03:22 UTC"
+ },
+ "git-cop.grindr.com": {
+  "url": "http://git-cop.grindr.com/",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-18 09:03:11 UTC",
+  "v42_audited": true,
+  "v47_audited": true
+ },
+ "devtest.grindr.com": {
+  "url": "http://devtest.grindr.com/",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-18 09:03:11 UTC",
+  "v42_audited": true,
+  "v47_audited": true
+ },
  "www.kindr.grindr.com": {
   "url": "https://www.kindr.grindr.com/",
   "http_status": 200,
@@ -7834,7 +7860,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-04 17:16:50 UTC"
+  "last_checked": "2026-12-18 09:03:22 UTC"
  },
  "www.grindr.com": {
   "url": "https://www.grindr.com/",
@@ -7846,7 +7872,9 @@
   ],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-05 10:40:35 UTC"
+  "last_checked": "2026-12-18 09:03:22 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "www.investors.grindr.com": {
   "url": "https://investors.grindr.com/overview/default.aspx",
@@ -7856,7 +7884,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-06 15:35:31 UTC"
+  "last_checked": "2026-12-18 09:03:22 UTC"
  },
  "edge.grindr.com": {
   "url": "https://edge.grindr.com/",
@@ -7866,7 +7894,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-06 15:35:31 UTC"
+  "last_checked": "2026-12-18 09:03:22 UTC"
  },
  "www.blog.grindr.com": {
   "url": "https://blog.grindr.com/",
@@ -7876,7 +7904,9 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-07 04:26:24 UTC"
+  "last_checked": "2026-12-18 09:03:22 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "founding-member.grindr.com": {
   "url": "https://founding-member.grindr.com/",
@@ -7901,7 +7931,9 @@
   ],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-07 04:26:24 UTC"
+  "last_checked": "2026-12-18 09:03:22 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "founding-member-store.grindr.com": {
   "url": "https://founding-member-store.grindr.com/",
@@ -7911,7 +7943,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-07 04:26:24 UTC"
+  "last_checked": "2026-12-18 09:03:22 UTC"
  },
  "hub.grindr.com": {
   "url": "https://hub.grindr.com/",
@@ -7924,7 +7956,9 @@
   ],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-07 08:56:08 UTC"
+  "last_checked": "2026-12-18 09:03:22 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "founding-member-hampton.grindr.com": {
   "url": "https://founding-member-hampton.grindr.com/",
@@ -7948,7 +7982,7 @@
   ],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-07 08:56:08 UTC"
+  "last_checked": "2026-12-18 09:03:22 UTC"
  },
  "unwrapped.grindr.com": {
   "url": "https://unwrapped.grindr.com/",
@@ -7956,6 +7990,9 @@
   "title": "Grindr Unwrapped",
   "redirect": "",
   "scripts": [
+   "https://unwrapped.grindr.com/_next/static/chunks/130hk7hhcneuu.js",
+   "https://unwrapped.grindr.com/_next/static/chunks/1xi7arckjredv.js",
+   "https://unwrapped.grindr.com/_next/static/chunks/3lbm-r_1xmrrq.js",
    "https://unwrapped.grindr.com/unwrapped-2026/_next/static/chunks/0cz1d0mv5g_q7.js",
    "https://unwrapped.grindr.com/unwrapped-2026/_next/static/chunks/0eql2ezbe_aqx.js",
    "https://unwrapped.grindr.com/unwrapped-2026/_next/static/chunks/0go_-av9lov0u.js",
@@ -7968,7 +8005,9 @@
   ],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-07 12:47:16 UTC"
+  "last_checked": "2026-12-18 09:03:22 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "trust.grindr.com": {
   "url": "https://trust.grindr.com/en-US/",
@@ -7976,11 +8015,12 @@
   "title": "Home | Trust Center",
   "redirect": "https://trust.grindr.com/en-US/",
   "scripts": [
+   "https://trust.grindr.com/chunk-fv16jVR0.js",
    "https://trust.grindr.com/en-US/assets/scripts/config.js?v=${Date.now()}"
   ],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-07 12:47:16 UTC"
+  "last_checked": "2026-12-18 09:03:22 UTC"
  },
  "hackerhouse.grindr.com": {
   "url": "https://hackerhouse.grindr.com/",
@@ -7988,11 +8028,14 @@
   "title": "Grindr Ski Hacker House · Deer Valley",
   "redirect": "",
   "scripts": [
-   "https://hackerhouse.grindr.com/_vercel/insights/script.js"
+   "https://hackerhouse.grindr.com/_vercel/insights/script.js",
+   "https://hackerhouse.grindr.com/utm.js"
   ],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-08 23:54:43 UTC"
+  "last_checked": "2026-12-18 09:03:22 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "web.grindr.com": {
   "url": "https://web.grindr.com/",
@@ -8028,596 +8071,6 @@
   "interesting": false,
   "last_checked": "2026-12-03 07:28:47 UTC"
  },
- "chrysalispq.grindr.com": {
-  "url": "http://chrysalispq.grindr.com/",
-  "http_status": 403,
-  "title": "ERROR: The request could not be satisfied",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2026-12-18 05:58:31 UTC",
-  "v42_audited": true,
-  "v47_audited": true
- },
- "handy.grindr.com": {
-  "url": "http://handy.grindr.com/",
-  "http_status": 403,
-  "title": "ERROR: The request could not be satisfied",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2026-12-18 05:58:31 UTC",
-  "v42_audited": true,
-  "v47_audited": true
- },
- "elvisg.grindr.com": {
-  "url": "http://elvisg.grindr.com/",
-  "http_status": 403,
-  "title": "ERROR: The request could not be satisfied",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2026-12-18 05:58:31 UTC",
-  "v42_audited": true,
-  "v47_audited": true
- },
- "certs7.grindr.com": {
-  "url": "http://certs7.grindr.com/",
-  "http_status": 403,
-  "title": "ERROR: The request could not be satisfied",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2026-12-18 05:58:31 UTC",
-  "v42_audited": true,
-  "v47_audited": true
- },
- "autonomousq.grindr.com": {
-  "url": "http://autonomousq.grindr.com/",
-  "http_status": 403,
-  "title": "ERROR: The request could not be satisfied",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2026-12-18 05:58:31 UTC",
-  "v42_audited": true,
-  "v47_audited": true
- },
- "nativebase.grindr.com": {
-  "url": "http://nativebase.grindr.com/",
-  "http_status": 403,
-  "title": "ERROR: The request could not be satisfied",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2026-12-18 05:58:31 UTC",
-  "v42_audited": true,
-  "v47_audited": true
- },
- "abel.grindr.com": {
-  "url": "http://abel.grindr.com/",
-  "http_status": 403,
-  "title": "ERROR: The request could not be satisfied",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2026-12-18 05:58:31 UTC",
-  "v42_audited": true,
-  "v47_audited": true
- },
- "kubernetes-network-policy-recipes.grindr.com": {
-  "url": "http://kubernetes-network-policy-recipes.grindr.com/",
-  "http_status": 403,
-  "title": "ERROR: The request could not be satisfied",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2026-12-18 05:58:31 UTC",
-  "v42_audited": true,
-  "v47_audited": true
- },
- "find-sec-bugs.grindr.com": {
-  "url": "http://find-sec-bugs.grindr.com/",
-  "http_status": 403,
-  "title": "ERROR: The request could not be satisfied",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2026-12-18 05:58:31 UTC",
-  "v42_audited": true,
-  "v47_audited": true
- },
- "gea.grindr.com": {
-  "url": "http://gea.grindr.com/",
-  "http_status": 403,
-  "title": "ERROR: The request could not be satisfied",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2026-12-18 05:58:31 UTC",
-  "v42_audited": true,
-  "v47_audited": true
- },
- "sis.grindr.com": {
-  "url": "http://sis.grindr.com/",
-  "http_status": 403,
-  "title": "ERROR: The request could not be satisfied",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2026-12-18 05:58:31 UTC",
-  "v42_audited": true,
-  "v47_audited": true
- },
- "www-assets-prodi.grindr.com": {
-  "url": "http://www-assets-prodi.grindr.com/",
-  "http_status": 403,
-  "title": "ERROR: The request could not be satisfied",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2026-12-18 05:58:31 UTC",
-  "v42_audited": true,
-  "v47_audited": true
- },
- "gaz.grindr.com": {
-  "url": "http://gaz.grindr.com/",
-  "http_status": 403,
-  "title": "ERROR: The request could not be satisfied",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2026-12-18 05:58:31 UTC",
-  "v42_audited": true,
-  "v47_audited": true
- },
- "camerakit.grindr.com": {
-  "url": "http://camerakit.grindr.com/",
-  "http_status": 403,
-  "title": "ERROR: The request could not be satisfied",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2026-12-18 05:58:31 UTC",
-  "v42_audited": true,
-  "v47_audited": true
- },
- "graylogk.grindr.com": {
-  "url": "http://graylogk.grindr.com/",
-  "http_status": 403,
-  "title": "ERROR: The request could not be satisfied",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2026-12-18 05:58:31 UTC",
-  "v42_audited": true,
-  "v47_audited": true
- },
- "flixel-monkey.grindr.com": {
-  "url": "http://flixel-monkey.grindr.com/",
-  "http_status": 403,
-  "title": "ERROR: The request could not be satisfied",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2026-12-18 05:58:31 UTC",
-  "v42_audited": true,
-  "v47_audited": true
- },
- "archivosc.grindr.com": {
-  "url": "http://archivosc.grindr.com/",
-  "http_status": 403,
-  "title": "ERROR: The request could not be satisfied",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2026-12-18 05:58:31 UTC",
-  "v42_audited": true,
-  "v47_audited": true
- },
- "fluokittenq.grindr.com": {
-  "url": "http://fluokittenq.grindr.com/",
-  "http_status": 403,
-  "title": "ERROR: The request could not be satisfied",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2026-12-18 05:58:31 UTC",
-  "v42_audited": true,
-  "v47_audited": true
- },
- "cafetownsend.grindr.com": {
-  "url": "http://cafetownsend.grindr.com/",
-  "http_status": 403,
-  "title": "ERROR: The request could not be satisfied",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2026-12-18 05:58:31 UTC",
-  "v42_audited": true,
-  "v47_audited": true
- },
- "australia.grindr.com": {
-  "url": "http://australia.grindr.com/",
-  "http_status": 403,
-  "title": "ERROR: The request could not be satisfied",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2026-12-18 05:58:31 UTC",
-  "v42_audited": true,
-  "v47_audited": true
- },
- "spine.grindr.com": {
-  "url": "http://spine.grindr.com/",
-  "http_status": 403,
-  "title": "ERROR: The request could not be satisfied",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2026-12-18 05:58:31 UTC",
-  "v42_audited": true,
-  "v47_audited": true
- },
- "calendarview.grindr.com": {
-  "url": "http://calendarview.grindr.com/",
-  "http_status": 403,
-  "title": "ERROR: The request could not be satisfied",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2026-12-18 05:58:31 UTC",
-  "v42_audited": true,
-  "v47_audited": true
- },
- "bashsupport.grindr.com": {
-  "url": "http://bashsupport.grindr.com/",
-  "http_status": 403,
-  "title": "ERROR: The request could not be satisfied",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2026-12-18 05:58:31 UTC",
-  "v42_audited": true,
-  "v47_audited": true
- },
- "alterwinda.grindr.com": {
-  "url": "http://alterwinda.grindr.com/",
-  "http_status": 403,
-  "title": "ERROR: The request could not be satisfied",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2026-12-18 05:58:31 UTC"
- },
- "fap.grindr.com": {
-  "url": "http://fap.grindr.com/",
-  "http_status": 403,
-  "title": "ERROR: The request could not be satisfied",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2026-12-18 05:58:31 UTC"
- },
- "offer.grindr.com": {
-  "url": "http://offer.grindr.com/",
-  "http_status": 403,
-  "title": "ERROR: The request could not be satisfied",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2026-12-18 05:58:31 UTC"
- },
- "bittorrent.grindr.com": {
-  "url": "http://bittorrent.grindr.com/",
-  "http_status": 403,
-  "title": "ERROR: The request could not be satisfied",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2026-12-18 05:58:31 UTC",
-  "v42_audited": true,
-  "v47_audited": true
- },
- "ninja.grindr.com": {
-  "url": "http://ninja.grindr.com/",
-  "http_status": 403,
-  "title": "ERROR: The request could not be satisfied",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2026-12-18 05:58:31 UTC",
-  "v42_audited": true,
-  "v47_audited": true
- },
- "nodejs-system-sleep.grindr.com": {
-  "url": "http://nodejs-system-sleep.grindr.com/",
-  "http_status": 403,
-  "title": "ERROR: The request could not be satisfied",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2026-12-18 05:58:31 UTC"
- },
- "chromecastq.grindr.com": {
-  "url": "http://chromecastq.grindr.com/",
-  "http_status": 403,
-  "title": "ERROR: The request could not be satisfied",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2026-12-18 05:58:31 UTC"
- },
- "neo.grindr.com": {
-  "url": "http://neo.grindr.com/",
-  "http_status": 403,
-  "title": "ERROR: The request could not be satisfied",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2026-12-18 05:58:31 UTC"
- },
- "bootstrap-material-design.grindr.com": {
-  "url": "http://bootstrap-material-design.grindr.com/",
-  "http_status": 403,
-  "title": "ERROR: The request could not be satisfied",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2026-12-18 05:58:31 UTC"
- },
- "cdl.grindr.com": {
-  "url": "http://cdl.grindr.com/",
-  "http_status": 403,
-  "title": "ERROR: The request could not be satisfied",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2026-12-18 05:58:31 UTC"
- },
- "citroenk.grindr.com": {
-  "url": "http://citroenk.grindr.com/",
-  "http_status": 403,
-  "title": "ERROR: The request could not be satisfied",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2026-12-18 05:58:31 UTC"
- },
- "bubble.grindr.com": {
-  "url": "http://bubble.grindr.com/",
-  "http_status": 403,
-  "title": "ERROR: The request could not be satisfied",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2026-12-18 05:58:31 UTC"
- },
- "communications.grindr.com": {
-  "url": "http://communications.grindr.com/",
-  "http_status": 403,
-  "title": "ERROR: The request could not be satisfied",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2026-12-18 05:58:31 UTC"
- },
- "bmw.grindr.com": {
-  "url": "http://bmw.grindr.com/",
-  "http_status": 403,
-  "title": "ERROR: The request could not be satisfied",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2026-12-18 05:58:31 UTC"
- },
- "renwen.grindr.com": {
-  "url": "http://renwen.grindr.com/",
-  "http_status": 403,
-  "title": "ERROR: The request could not be satisfied",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2026-12-18 05:58:31 UTC"
- },
- "bellatrix.grindr.com": {
-  "url": "http://bellatrix.grindr.com/",
-  "http_status": 403,
-  "title": "ERROR: The request could not be satisfied",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2026-12-18 05:58:31 UTC"
- },
- "www.betweenthecheeks.grindr.com": {
-  "url": "http://www.betweenthecheeks.grindr.com/",
-  "http_status": 403,
-  "title": "ERROR: The request could not be satisfied",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2026-12-18 05:58:31 UTC"
- },
- "resources-front-end-beginner.grindr.com": {
-  "url": "http://resources-front-end-beginner.grindr.com/",
-  "http_status": 403,
-  "title": "ERROR: The request could not be satisfied",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2026-12-18 05:58:31 UTC"
- },
- "c-sharp-algorithms.grindr.com": {
-  "url": "http://c-sharp-algorithms.grindr.com/",
-  "http_status": 403,
-  "title": "ERROR: The request could not be satisfied",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2026-12-18 05:58:31 UTC"
- },
- "guia.grindr.com": {
-  "url": "http://guia.grindr.com/",
-  "http_status": 403,
-  "title": "ERROR: The request could not be satisfied",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2026-12-18 05:58:31 UTC"
- },
- "pts.grindr.com": {
-  "url": "http://pts.grindr.com/",
-  "http_status": 403,
-  "title": "ERROR: The request could not be satisfied",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2026-12-18 05:58:31 UTC"
- },
- "fresh.grindr.com": {
-  "url": "http://fresh.grindr.com/",
-  "http_status": 403,
-  "title": "ERROR: The request could not be satisfied",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2026-12-18 05:58:31 UTC"
- },
- "o3.e.grindr.com": {
-  "url": "http://o3.e.grindr.com/",
-  "http_status": 403,
-  "title": "ERROR: The request could not be satisfied",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2026-12-18 05:58:31 UTC"
- },
- "7nbfc.grindr.com": {
-  "url": "http://7nbfc.grindr.com/",
-  "http_status": 403,
-  "title": "ERROR: The request could not be satisfied",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2026-12-18 05:58:31 UTC"
- },
- "fred.grindr.com": {
-  "url": "http://fred.grindr.com/",
-  "http_status": 403,
-  "title": "ERROR: The request could not be satisfied",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2026-12-18 05:58:31 UTC"
- },
- "applicationy.python.grindr.com": {
-  "url": "http://applicationy.python.grindr.com/",
-  "http_status": 403,
-  "title": "ERROR: The request could not be satisfied",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2026-12-18 05:58:31 UTC"
- },
- "consulting.grindr.com": {
-  "url": "http://consulting.grindr.com/",
-  "http_status": 403,
-  "title": "ERROR: The request could not be satisfied",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2026-12-18 05:58:31 UTC"
- },
- "supply.grindr.com": {
-  "url": "http://supply.grindr.com/",
-  "http_status": 403,
-  "title": "ERROR: The request could not be satisfied",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2026-12-18 05:58:31 UTC"
- },
- "assets1q.grindr.com": {
-  "url": "http://assets1q.grindr.com/",
-  "http_status": 403,
-  "title": "ERROR: The request could not be satisfied",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2026-12-18 05:58:31 UTC"
- },
- "awesome-project-ideasg.grindr.com": {
-  "url": "http://awesome-project-ideasg.grindr.com/",
-  "http_status": 403,
-  "title": "ERROR: The request could not be satisfied",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2026-12-18 05:58:31 UTC"
- },
- "nas2.grindr.com": {
-  "url": "http://nas2.grindr.com/",
-  "http_status": 403,
-  "title": "ERROR: The request could not be satisfied",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2026-12-18 05:58:31 UTC"
- },
  "awesome-coreml-models.grindr.com": {
   "url": "http://awesome-coreml-models.grindr.com/",
   "http_status": 403,
@@ -8626,7 +8079,9 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-04 14:26:43 UTC"
+  "last_checked": "2026-12-18 09:03:22 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "cc2.grindr.com": {
   "url": "http://cc2.grindr.com/",
@@ -8636,7 +8091,9 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-04 14:26:43 UTC"
+  "last_checked": "2026-12-18 09:03:22 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "practices.grindr.com": {
   "url": "http://practices.grindr.com/",
@@ -8646,7 +8103,9 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-04 14:26:43 UTC"
+  "last_checked": "2026-12-18 09:03:22 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "conrod.grindr.com": {
   "url": "http://conrod.grindr.com/",
@@ -8656,7 +8115,9 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-04 14:26:43 UTC"
+  "last_checked": "2026-12-18 09:03:22 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "hexo-themeq.grindr.com": {
   "url": "http://hexo-themeq.grindr.com/",
@@ -14999,7 +14460,9 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-15 03:15:34 UTC"
+  "last_checked": "2026-12-18 09:03:22 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "arch.grindr.com": {
   "url": "http://arch.grindr.com/",
@@ -15009,7 +14472,9 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-15 03:15:34 UTC"
+  "last_checked": "2026-12-18 09:03:22 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "fetch-plusq.grindr.com": {
   "url": "http://fetch-plusq.grindr.com/",
@@ -15019,7 +14484,9 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-15 03:15:34 UTC"
+  "last_checked": "2026-12-18 09:03:22 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "discussionsi.grindr.com": {
   "url": "http://discussionsi.grindr.com/",
@@ -15029,7 +14496,9 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-15 03:15:34 UTC"
+  "last_checked": "2026-12-18 09:03:22 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "gloria.grindr.com": {
   "url": "http://gloria.grindr.com/",
@@ -15039,7 +14508,9 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-15 03:15:34 UTC"
+  "last_checked": "2026-12-18 09:03:22 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "defmathk.grindr.com": {
   "url": "http://defmathk.grindr.com/",
@@ -15049,7 +14520,9 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-15 03:15:34 UTC"
+  "last_checked": "2026-12-18 09:03:22 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "docker-compose.grindr.com": {
   "url": "http://docker-compose.grindr.com/",
@@ -15059,7 +14532,9 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-15 03:15:34 UTC"
+  "last_checked": "2026-12-18 09:03:22 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "residence.grindr.com": {
   "url": "http://residence.grindr.com/",
@@ -15069,7 +14544,9 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-15 03:15:34 UTC"
+  "last_checked": "2026-12-18 09:03:22 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "apogee.grindr.com": {
   "url": "http://apogee.grindr.com/",
@@ -15079,7 +14556,9 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-15 03:15:34 UTC"
+  "last_checked": "2026-12-18 09:03:22 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "links.gayborhood.grindr.com": {
   "url": "https://links.gayborhood.grindr.com/",
@@ -15099,7 +14578,9 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-15 03:15:34 UTC"
+  "last_checked": "2026-12-18 09:03:22 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "fluxible.grindr.com": {
   "url": "http://fluxible.grindr.com/",
@@ -15109,7 +14590,9 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-15 03:15:34 UTC"
+  "last_checked": "2026-12-18 09:03:22 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "fund.grindr.com": {
   "url": "http://fund.grindr.com/",
@@ -15119,7 +14602,9 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-15 03:15:34 UTC"
+  "last_checked": "2026-12-18 09:03:22 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "chat4.grindr.com": {
   "url": "http://chat4.grindr.com/",
@@ -17549,7 +17034,9 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-15 03:38:23 UTC"
+  "last_checked": "2026-12-18 09:03:22 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "cas1.grindr.com": {
   "url": "http://cas1.grindr.com/",
@@ -17559,7 +17046,9 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-15 03:38:23 UTC"
+  "last_checked": "2026-12-18 09:03:22 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "tt.grindr.com": {
   "url": "http://tt.grindr.com/",
@@ -17569,7 +17058,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-15 03:38:23 UTC"
+  "last_checked": "2026-12-18 09:03:22 UTC"
  },
  "snippets.grindr.com": {
   "url": "http://snippets.grindr.com/",
@@ -17579,7 +17068,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-15 03:38:23 UTC"
+  "last_checked": "2026-12-18 09:03:22 UTC"
  },
  "android-architecture-components.grindr.com": {
   "url": "http://android-architecture-components.grindr.com/",
@@ -17589,7 +17078,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-15 03:38:23 UTC"
+  "last_checked": "2026-12-18 09:03:22 UTC"
  },
  "proj.grindr.com": {
   "url": "http://proj.grindr.com/",
@@ -17599,7 +17088,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-15 03:38:23 UTC"
+  "last_checked": "2026-12-18 09:03:22 UTC"
  },
  "grindr.ioio.grindr.com": {
   "url": "http://grindr.ioio.grindr.com/",
@@ -17609,7 +17098,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-15 03:38:23 UTC"
+  "last_checked": "2026-12-18 09:03:22 UTC"
  },
  "casino.grindr.com": {
   "url": "http://casino.grindr.com/",
@@ -17619,7 +17108,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-15 03:38:23 UTC"
+  "last_checked": "2026-12-18 09:03:22 UTC"
  },
  "business.grindr.com": {
   "url": "http://business.grindr.com/",
@@ -17629,7 +17118,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-15 03:38:23 UTC"
+  "last_checked": "2026-12-18 09:03:22 UTC"
  },
  "www.cdns.grindr.com": {
   "url": "http://www.cdns.grindr.com/",
@@ -17639,7 +17128,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-15 03:38:23 UTC"
+  "last_checked": "2026-12-18 09:03:22 UTC"
  },
  "intro.grindr.com": {
   "url": "http://intro.grindr.com/",
@@ -17649,7 +17138,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-15 03:38:23 UTC"
+  "last_checked": "2026-12-18 09:03:22 UTC"
  },
  "utility.grindr.com": {
   "url": "http://utility.grindr.com/",
@@ -17659,7 +17148,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-15 03:38:23 UTC"
+  "last_checked": "2026-12-18 09:03:22 UTC"
  },
  "hasteg.grindr.com": {
   "url": "http://hasteg.grindr.com/",
@@ -17669,7 +17158,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-15 03:38:23 UTC"
+  "last_checked": "2026-12-18 09:03:22 UTC"
  },
  "qljdzs0onjbpgixdr6z14kpntbxhfyw2qslameif.grindr.com": {
   "url": "http://qljdzs0onjbpgixdr6z14kpntbxhfyw2qslameif.grindr.com/",
@@ -17679,7 +17168,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-15 03:38:23 UTC"
+  "last_checked": "2026-12-18 09:03:22 UTC"
  },
  "flexm.css.grindr.com": {
   "url": "http://flexm.css.grindr.com/",
@@ -17689,7 +17178,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-15 03:38:23 UTC"
+  "last_checked": "2026-12-18 09:03:22 UTC"
  },
  "emploi.grindr.com": {
   "url": "http://emploi.grindr.com/",
@@ -17699,7 +17188,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-15 03:38:23 UTC"
+  "last_checked": "2026-12-18 09:03:22 UTC"
  },
  "diracg.grindr.com": {
   "url": "http://diracg.grindr.com/",
@@ -17709,7 +17198,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-15 03:38:23 UTC"
+  "last_checked": "2026-12-18 09:03:22 UTC"
  },
  "exo.grindr.com": {
   "url": "http://exo.grindr.com/",
@@ -20117,7 +19606,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-15 14:44:16 UTC"
+  "last_checked": "2026-12-18 09:03:22 UTC"
  },
  "mx22.grindr.com": {
   "url": "http://mx22.grindr.com/",
@@ -20127,7 +19616,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-15 14:44:16 UTC"
+  "last_checked": "2026-12-18 09:03:22 UTC"
  },
  "ansible-role-postfixe.grindr.com": {
   "url": "http://ansible-role-postfixe.grindr.com/",
@@ -20137,7 +19626,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-15 14:44:16 UTC"
+  "last_checked": "2026-12-18 09:03:22 UTC"
  },
  "calgaryk.grindr.com": {
   "url": "http://calgaryk.grindr.com/",
@@ -20147,7 +19636,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-15 14:44:16 UTC"
+  "last_checked": "2026-12-18 09:03:22 UTC"
  },
  "emeeting.grindr.com": {
   "url": "http://emeeting.grindr.com/",
@@ -20157,7 +19646,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-15 14:44:16 UTC"
+  "last_checked": "2026-12-18 09:03:22 UTC"
  },
  "oma.grindr.com": {
   "url": "http://oma.grindr.com/",
@@ -20167,7 +19656,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-15 14:44:16 UTC"
+  "last_checked": "2026-12-18 09:03:22 UTC"
  },
  "bookshop.grindr.com": {
   "url": "http://bookshop.grindr.com/",
@@ -20177,7 +19666,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-15 14:44:16 UTC"
+  "last_checked": "2026-12-18 09:03:22 UTC"
  },
  "cnode.grindr.com": {
   "url": "http://cnode.grindr.com/",
@@ -20187,7 +19676,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-15 14:44:16 UTC"
+  "last_checked": "2026-12-18 09:03:22 UTC"
  },
  "django-celery-email.grindr.com": {
   "url": "http://django-celery-email.grindr.com/",
@@ -20197,7 +19686,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-15 14:44:16 UTC"
+  "last_checked": "2026-12-18 09:03:22 UTC"
  },
  "smtp.lite.grindr.com": {
   "url": "http://smtp.lite.grindr.com/",
@@ -28658,5 +28147,575 @@
   "catchall": false,
   "interesting": false,
   "last_checked": "2026-12-18 05:10:05 UTC"
+ },
+ "chrysalispq.grindr.com": {
+  "url": "http://chrysalispq.grindr.com/",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-18 05:58:31 UTC",
+  "v42_audited": true,
+  "v47_audited": true
+ },
+ "handy.grindr.com": {
+  "url": "http://handy.grindr.com/",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-18 05:58:31 UTC",
+  "v42_audited": true,
+  "v47_audited": true
+ },
+ "elvisg.grindr.com": {
+  "url": "http://elvisg.grindr.com/",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-18 05:58:31 UTC",
+  "v42_audited": true,
+  "v47_audited": true
+ },
+ "certs7.grindr.com": {
+  "url": "http://certs7.grindr.com/",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-18 05:58:31 UTC",
+  "v42_audited": true,
+  "v47_audited": true
+ },
+ "autonomousq.grindr.com": {
+  "url": "http://autonomousq.grindr.com/",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-18 05:58:31 UTC",
+  "v42_audited": true,
+  "v47_audited": true
+ },
+ "nativebase.grindr.com": {
+  "url": "http://nativebase.grindr.com/",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-18 05:58:31 UTC",
+  "v42_audited": true,
+  "v47_audited": true
+ },
+ "abel.grindr.com": {
+  "url": "http://abel.grindr.com/",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-18 05:58:31 UTC",
+  "v42_audited": true,
+  "v47_audited": true
+ },
+ "kubernetes-network-policy-recipes.grindr.com": {
+  "url": "http://kubernetes-network-policy-recipes.grindr.com/",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-18 05:58:31 UTC",
+  "v42_audited": true,
+  "v47_audited": true
+ },
+ "find-sec-bugs.grindr.com": {
+  "url": "http://find-sec-bugs.grindr.com/",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-18 05:58:31 UTC",
+  "v42_audited": true,
+  "v47_audited": true
+ },
+ "gea.grindr.com": {
+  "url": "http://gea.grindr.com/",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-18 05:58:31 UTC",
+  "v42_audited": true,
+  "v47_audited": true
+ },
+ "sis.grindr.com": {
+  "url": "http://sis.grindr.com/",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-18 05:58:31 UTC",
+  "v42_audited": true,
+  "v47_audited": true
+ },
+ "www-assets-prodi.grindr.com": {
+  "url": "http://www-assets-prodi.grindr.com/",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-18 05:58:31 UTC",
+  "v42_audited": true,
+  "v47_audited": true
+ },
+ "gaz.grindr.com": {
+  "url": "http://gaz.grindr.com/",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-18 05:58:31 UTC",
+  "v42_audited": true,
+  "v47_audited": true
+ },
+ "camerakit.grindr.com": {
+  "url": "http://camerakit.grindr.com/",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-18 05:58:31 UTC",
+  "v42_audited": true,
+  "v47_audited": true
+ },
+ "graylogk.grindr.com": {
+  "url": "http://graylogk.grindr.com/",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-18 05:58:31 UTC",
+  "v42_audited": true,
+  "v47_audited": true
+ },
+ "flixel-monkey.grindr.com": {
+  "url": "http://flixel-monkey.grindr.com/",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-18 05:58:31 UTC",
+  "v42_audited": true,
+  "v47_audited": true
+ },
+ "archivosc.grindr.com": {
+  "url": "http://archivosc.grindr.com/",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-18 05:58:31 UTC",
+  "v42_audited": true,
+  "v47_audited": true
+ },
+ "fluokittenq.grindr.com": {
+  "url": "http://fluokittenq.grindr.com/",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-18 05:58:31 UTC",
+  "v42_audited": true,
+  "v47_audited": true
+ },
+ "cafetownsend.grindr.com": {
+  "url": "http://cafetownsend.grindr.com/",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-18 05:58:31 UTC",
+  "v42_audited": true,
+  "v47_audited": true
+ },
+ "australia.grindr.com": {
+  "url": "http://australia.grindr.com/",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-18 05:58:31 UTC",
+  "v42_audited": true,
+  "v47_audited": true
+ },
+ "spine.grindr.com": {
+  "url": "http://spine.grindr.com/",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-18 05:58:31 UTC",
+  "v42_audited": true,
+  "v47_audited": true
+ },
+ "calendarview.grindr.com": {
+  "url": "http://calendarview.grindr.com/",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-18 05:58:31 UTC",
+  "v42_audited": true,
+  "v47_audited": true
+ },
+ "bashsupport.grindr.com": {
+  "url": "http://bashsupport.grindr.com/",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-18 05:58:31 UTC",
+  "v42_audited": true,
+  "v47_audited": true
+ },
+ "alterwinda.grindr.com": {
+  "url": "http://alterwinda.grindr.com/",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-18 05:58:31 UTC"
+ },
+ "fap.grindr.com": {
+  "url": "http://fap.grindr.com/",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-18 05:58:31 UTC"
+ },
+ "offer.grindr.com": {
+  "url": "http://offer.grindr.com/",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-18 05:58:31 UTC"
+ },
+ "bittorrent.grindr.com": {
+  "url": "http://bittorrent.grindr.com/",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-18 05:58:31 UTC",
+  "v42_audited": true,
+  "v47_audited": true
+ },
+ "ninja.grindr.com": {
+  "url": "http://ninja.grindr.com/",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-18 05:58:31 UTC",
+  "v42_audited": true,
+  "v47_audited": true
+ },
+ "nodejs-system-sleep.grindr.com": {
+  "url": "http://nodejs-system-sleep.grindr.com/",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-18 05:58:31 UTC"
+ },
+ "chromecastq.grindr.com": {
+  "url": "http://chromecastq.grindr.com/",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-18 05:58:31 UTC"
+ },
+ "neo.grindr.com": {
+  "url": "http://neo.grindr.com/",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-18 05:58:31 UTC"
+ },
+ "bootstrap-material-design.grindr.com": {
+  "url": "http://bootstrap-material-design.grindr.com/",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-18 05:58:31 UTC"
+ },
+ "cdl.grindr.com": {
+  "url": "http://cdl.grindr.com/",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-18 05:58:31 UTC"
+ },
+ "citroenk.grindr.com": {
+  "url": "http://citroenk.grindr.com/",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-18 05:58:31 UTC"
+ },
+ "bubble.grindr.com": {
+  "url": "http://bubble.grindr.com/",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-18 05:58:31 UTC"
+ },
+ "communications.grindr.com": {
+  "url": "http://communications.grindr.com/",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-18 05:58:31 UTC"
+ },
+ "bmw.grindr.com": {
+  "url": "http://bmw.grindr.com/",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-18 05:58:31 UTC"
+ },
+ "renwen.grindr.com": {
+  "url": "http://renwen.grindr.com/",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-18 05:58:31 UTC"
+ },
+ "bellatrix.grindr.com": {
+  "url": "http://bellatrix.grindr.com/",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-18 05:58:31 UTC"
+ },
+ "www.betweenthecheeks.grindr.com": {
+  "url": "http://www.betweenthecheeks.grindr.com/",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-18 05:58:31 UTC"
+ },
+ "resources-front-end-beginner.grindr.com": {
+  "url": "http://resources-front-end-beginner.grindr.com/",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-18 05:58:31 UTC"
+ },
+ "c-sharp-algorithms.grindr.com": {
+  "url": "http://c-sharp-algorithms.grindr.com/",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-18 05:58:31 UTC"
+ },
+ "guia.grindr.com": {
+  "url": "http://guia.grindr.com/",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-18 05:58:31 UTC"
+ },
+ "pts.grindr.com": {
+  "url": "http://pts.grindr.com/",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-18 05:58:31 UTC"
+ },
+ "fresh.grindr.com": {
+  "url": "http://fresh.grindr.com/",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-18 05:58:31 UTC"
+ },
+ "o3.e.grindr.com": {
+  "url": "http://o3.e.grindr.com/",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-18 05:58:31 UTC"
+ },
+ "7nbfc.grindr.com": {
+  "url": "http://7nbfc.grindr.com/",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-18 05:58:31 UTC"
+ },
+ "fred.grindr.com": {
+  "url": "http://fred.grindr.com/",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-18 05:58:31 UTC"
+ },
+ "applicationy.python.grindr.com": {
+  "url": "http://applicationy.python.grindr.com/",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-18 05:58:31 UTC"
+ },
+ "consulting.grindr.com": {
+  "url": "http://consulting.grindr.com/",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-18 05:58:31 UTC"
+ },
+ "supply.grindr.com": {
+  "url": "http://supply.grindr.com/",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-18 05:58:31 UTC"
+ },
+ "assets1q.grindr.com": {
+  "url": "http://assets1q.grindr.com/",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-18 05:58:31 UTC"
  }
 }
