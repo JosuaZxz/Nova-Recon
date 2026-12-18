@@ -58,7 +58,7 @@
   "sha256": "dbe0c89c2e23858c5418",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-18 18:29:49 UTC",
+  "updated": "2026-12-18 19:52:40 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true
  },
@@ -78,10 +78,10 @@
  },
  "https://certification.floqast.app/static/js/main.HASH.js": {
   "last_url": "https://certification.floqast.app/static/js/main.bc4d96ea.js",
-  "sha256": "164e7b8040ce9b23f07a",
+  "sha256": "d49179c352668973e3bd",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-18 18:29:54 UTC",
+  "updated": "2026-12-18 19:52:45 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true
  },
@@ -90,7 +90,7 @@
   "sha256": "1cbcd64a99ed4520b149",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-18 18:29:25 UTC",
+  "updated": "2026-12-18 19:52:08 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true
  },
@@ -99,16 +99,16 @@
   "sha256": "41f29d6d83b82530152a",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-18 18:29:25 UTC",
+  "updated": "2026-12-18 19:52:08 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true
  },
  "https://collaborate.floqast.app/static/js/2.HASH.chunk.js": {
   "last_url": "https://collaborate.floqast.app/static/js/2.fb729f5f.chunk.js",
-  "sha256": "2d07522c8338542c8af3",
+  "sha256": "7cf85c5413ed24875d6d",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-18 18:29:51 UTC",
+  "updated": "2026-12-18 19:52:42 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true
  },
@@ -117,7 +117,7 @@
   "sha256": "d79d0dcf6dd60084527d",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-18 18:29:53 UTC",
+  "updated": "2026-12-18 19:52:44 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true
  },
@@ -233,23 +233,23 @@
    "/v1/metrics/usage/beacon"
   ],
   "graphql_ops": [],
-  "updated": "2026-12-18 18:29:58 UTC",
+  "updated": "2026-12-18 19:52:49 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v28_swept": true
  },
  "https://certification.au.floqast.app/static/js/main.HASH.js": {
   "last_url": "https://certification.au.floqast.app/static/js/main.24513029.js",
-  "sha256": "a447fed752d6ba712854",
+  "sha256": "a366a07213cef53b93dd",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-18 18:30:00 UTC",
+  "updated": "2026-12-18 19:52:50 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true
  },
  "https://admin.floqast.app/assets/index-CJzq0tYY.js": {
   "last_url": "https://admin.floqast.app/assets/index-CJzq0tYY.js",
-  "sha256": "281570b9066cc0485fb4",
+  "sha256": "e80ce23f1a5ba8c27c45",
   "routes": [
    "/admin/audit",
    "/admin/audit-log",
@@ -274,7 +274,7 @@
    "/auth/setup-token"
   ],
   "graphql_ops": [],
-  "updated": "2026-12-18 18:29:46 UTC",
+  "updated": "2026-12-18 19:52:37 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true
  },
@@ -331,5 +331,52 @@
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v28_swept": true
+ },
+ "https://services.qa02.floqast.engineering/client-hub/static/js/2.HASH.chunk.js": {
+  "last_url": "https://services.qa02.floqast.engineering/client-hub/static/js/2.3655b3a3.chunk.js",
+  "sha256": "f301de6d8a3c8b8564fb",
+  "routes": [],
+  "graphql_ops": [
+   "IntrospectionQuery"
+  ],
+  "updated": "2026-12-18 19:51:50 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://services.qa02.floqast.engineering/client-hub/static/js/main.HASH.chunk.js": {
+  "last_url": "https://services.qa02.floqast.engineering/client-hub/static/js/main.f688c618.chunk.js",
+  "sha256": "d63e45e467028041a8d2",
+  "routes": [
+   "/api/authentication/tlc/mfa/settings",
+   "/api/socket/authenticate",
+   "/api/third-party-config",
+   "/api/user/expired",
+   "/api/users/me",
+   "/api/users/me/initial-client-state",
+   "/api/users/me/jwt",
+   "/api/users/password",
+   "/api/users/signout",
+   "/auth/auth_service/v1/login-redirect",
+   "/auth/auth_service/v1/mfa/tlc/settings",
+   "/auth/auth_service/v1/third-party-config",
+   "/auth/auth_service/v1/users/change-password",
+   "/v1/alerts",
+   "/v1/alerts/{param}/dismiss",
+   "/v1/socket/authenticate"
+  ],
+  "graphql_ops": [],
+  "updated": "2026-12-18 19:51:55 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v28_swept": true
+ },
+ "https://services.qa02.floqast.engineering/client-hub/static/js/runtime-main.HASH.js": {
+  "last_url": "https://services.qa02.floqast.engineering/client-hub/static/js/runtime-main.8fb32d28.js",
+  "sha256": "ebd7eb9679b095e244cd",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-18 19:52:06 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
  }
 }
