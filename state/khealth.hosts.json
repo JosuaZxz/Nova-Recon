@@ -5,13 +5,15 @@
  "_last_scope_hash": "a2c72d415a8238b6",
  "app.mayo.khealth.com": {
   "url": "https://app.mayo.khealth.com/",
-  "http_status": 307,
-  "title": "",
-  "redirect": "https://app.mayo.khealth.com/signin?return-url=%2F",
+  "http_status": 403,
+  "title": "Attention Required! | Cloudflare",
+  "redirect": "",
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 02:35:50 UTC"
+  "last_checked": "2026-12-19 08:20:36 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "registry.gitlab.khealth.com": {
   "url": "https://registry.gitlab.khealth.com/",
@@ -27,33 +29,39 @@
  },
  "app.k-test.mayo.khealth.com": {
   "url": "https://app.k-test.mayo.khealth.com/",
-  "http_status": 307,
-  "title": "",
-  "redirect": "https://app.k-test.mayo.khealth.com/signin?return-url=%2F",
+  "http_status": 403,
+  "title": "Attention Required! | Cloudflare",
+  "redirect": "",
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 02:35:50 UTC"
+  "last_checked": "2026-12-19 08:20:36 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "api.khealth.com": {
   "url": "https://api.khealth.com/",
-  "http_status": 404,
-  "title": "",
+  "http_status": 403,
+  "title": "Attention Required! | Cloudflare",
   "redirect": "",
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 02:35:50 UTC"
+  "last_checked": "2026-12-19 08:20:36 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "payme-webhook-service.khealth.com": {
   "url": "https://payme-webhook-service.khealth.com/",
-  "http_status": 525,
-  "title": "",
+  "http_status": 403,
+  "title": "Attention Required! | Cloudflare",
   "redirect": "",
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 02:35:50 UTC"
+  "last_checked": "2026-12-19 08:20:36 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "clinical-automation-portal.khealth.com": {
   "url": "https://clinical-automation-portal.khealth.com/",
@@ -75,7 +83,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 02:35:50 UTC"
+  "last_checked": "2026-12-19 08:20:36 UTC"
  },
  "datalake-service.khealth.com": {
   "url": "https://datalake-service.khealth.com/",
@@ -103,13 +111,15 @@
  },
  "auth.khealth.com": {
   "url": "https://auth.khealth.com/",
-  "http_status": 301,
-  "title": "301 Moved Permanently",
-  "redirect": "https://khealth.com",
+  "http_status": 403,
+  "title": "Just a moment...",
+  "redirect": "",
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 02:35:50 UTC"
+  "last_checked": "2026-12-19 08:20:36 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "api-akeyless.infra.khealth.com": {
   "url": "https://api-akeyless.infra.khealth.com/",
@@ -131,7 +141,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 02:35:50 UTC"
+  "last_checked": "2026-12-19 08:20:36 UTC"
  },
  "accounts.khealth.com": {
   "url": "https://accounts.khealth.com/",
@@ -159,13 +169,15 @@
  },
  "salesforce-portal.khealth.com": {
   "url": "https://salesforce-portal.khealth.com/",
-  "http_status": 525,
-  "title": "",
+  "http_status": 403,
+  "title": "Attention Required! | Cloudflare",
   "redirect": "",
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 02:35:50 UTC"
+  "last_checked": "2026-12-19 08:20:36 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "internal-tv-dashboards.khealth.com": {
   "url": "https://internal-tv-dashboards.khealth.com/",
@@ -571,13 +583,13 @@
  },
  "ai-gateway.khealth.com": {
   "url": "https://ai-gateway.khealth.com/",
-  "http_status": 401,
-  "title": "",
+  "http_status": 403,
+  "title": "Attention Required! | Cloudflare",
   "redirect": "",
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-05 00:17:01 UTC"
+  "last_checked": "2026-12-19 08:20:36 UTC"
  },
  "kpic.khealth.com": {
   "url": "https://kpic.khealth.com/",
@@ -607,17 +619,17 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-05 00:17:01 UTC"
+  "last_checked": "2026-12-19 08:20:36 UTC"
  },
  "conf-akeyless.infra.khealth.com": {
   "url": "https://conf-akeyless.infra.khealth.com/",
   "http_status": 403,
-  "title": "403 Forbidden",
+  "title": "Attention Required! | Cloudflare",
   "redirect": "",
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-05 00:17:01 UTC"
+  "last_checked": "2026-12-19 08:20:36 UTC"
  },
  "ai-proxy.khealth.com": {
   "url": "https://ai-proxy.khealth.com/",
@@ -632,12 +644,12 @@
  "pgboss.k-code-agent.khealth.com": {
   "url": "https://pgboss.k-code-agent.khealth.com/",
   "http_status": 403,
-  "title": "403 Forbidden",
+  "title": "Attention Required! | Cloudflare",
   "redirect": "",
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-05 00:17:01 UTC"
+  "last_checked": "2026-12-19 08:20:36 UTC"
  },
  "app.khealth.com": {
   "url": "https://app.khealth.com/",
@@ -742,22 +754,22 @@
  "featurestore.khealth.com": {
   "url": "https://featurestore.khealth.com/",
   "http_status": 403,
-  "title": "403 Forbidden",
+  "title": "Attention Required! | Cloudflare",
   "redirect": "",
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-05 00:17:01 UTC"
+  "last_checked": "2026-12-19 08:20:36 UTC"
  },
  "google-services-proxy.khealth.com": {
   "url": "https://google-services-proxy.khealth.com/",
   "http_status": 403,
-  "title": "403 Forbidden",
+  "title": "Attention Required! | Cloudflare",
   "redirect": "",
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-05 00:17:01 UTC"
+  "last_checked": "2026-12-19 08:20:36 UTC"
  },
  "khealth.com": {
   "url": "https://www.khealth.com/",
@@ -771,64 +783,33 @@
  },
  "chimera.khealth.com": {
   "url": "https://chimera.khealth.com/",
-  "http_status": 401,
-  "title": "401 Authorization Required",
+  "http_status": 403,
+  "title": "Attention Required! | Cloudflare",
   "redirect": "",
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-05 00:17:01 UTC"
+  "last_checked": "2026-12-19 08:20:36 UTC"
  },
  "workflows.infra.khealth.com": {
   "url": "https://workflows.infra.khealth.com/",
   "http_status": 403,
-  "title": "403 Forbidden",
+  "title": "Attention Required! | Cloudflare",
   "redirect": "",
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-05 00:17:01 UTC"
+  "last_checked": "2026-12-19 08:20:36 UTC"
  },
  "wiki.khealth.com": {
   "url": "https://wiki.khealth.com/",
-  "http_status": 200,
-  "title": "Outline",
+  "http_status": 403,
+  "title": "Attention Required! | Cloudflare",
   "redirect": "",
-  "scripts": [
-   "https://wiki.khealth.com/static/assets/Actions.BPZ4J8lx.js",
-   "https://wiki.khealth.com/static/assets/ApiClient.DdA8K-kh.js",
-   "https://wiki.khealth.com/static/assets/Button.Dn2yhYdl.js",
-   "https://wiki.khealth.com/static/assets/CommentThread.CvNtXeTZ.js",
-   "https://wiki.khealth.com/static/assets/CopyToClipboard.-F7A7PaG.js",
-   "https://wiki.khealth.com/static/assets/DelayedMount.Dm6NJT7P.js",
-   "https://wiki.khealth.com/static/assets/Desktop.CBugvnQ6.js",
-   "https://wiki.khealth.com/static/assets/DialogContext.J-mQ3bZK.js",
-   "https://wiki.khealth.com/static/assets/DocumentContext.CLiVrKwR.js",
-   "https://wiki.khealth.com/static/assets/EditorStyleHelper.BlX_eKzd.js",
-   "https://wiki.khealth.com/static/assets/Empty.HWmH4ibz.js",
-   "https://wiki.khealth.com/static/assets/ErrorBoundary.2y-E2Bsl.js",
-   "https://wiki.khealth.com/static/assets/Fade.BNb0Hol3.js",
-   "https://wiki.khealth.com/static/assets/Flex.C_tgIZ1d.js",
-   "https://wiki.khealth.com/static/assets/HStack.CgOm1j6Y.js",
-   "https://wiki.khealth.com/static/assets/KeyboardShortcuts.DQzOgoEg.js",
-   "https://wiki.khealth.com/static/assets/LoadingIndicator.D73sFwlg.js",
-   "https://wiki.khealth.com/static/assets/Logger.DUBH4aH8.js",
-   "https://wiki.khealth.com/static/assets/NudeButton.DpObIPYE.js",
-   "https://wiki.khealth.com/static/assets/PluginManager.zcoQnQ7s.js",
-   "https://wiki.khealth.com/static/assets/Portal.CYIpo6kf.js",
-   "https://wiki.khealth.com/static/assets/ProfiledRoute.CnkhhH1p.js",
-   "https://wiki.khealth.com/static/assets/Scrollable.C4TlWd0j.js",
-   "https://wiki.khealth.com/static/assets/SigningIn.DKd-HH5p.js",
-   "https://wiki.khealth.com/static/assets/Styles.g4e8MM8z.js",
-   "https://wiki.khealth.com/static/assets/Tooltip.k_kibzKd.js",
-   "https://wiki.khealth.com/static/assets/breakpoint.B-QRopgu.js",
-   "https://wiki.khealth.com/static/assets/color.C2Tmkk-4.js",
-   "https://wiki.khealth.com/static/assets/constants.DROHjkLD.js",
-   "https://wiki.khealth.com/static/assets/date.BEew0l4t.js"
-  ],
-  "catchall": true,
+  "scripts": [],
+  "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-05 00:17:01 UTC"
+  "last_checked": "2026-12-19 08:20:36 UTC"
  },
  "9828759.m.khealth.com": {
   "url": "http://9828759.m.khealth.com/",
@@ -861,84 +842,96 @@
   "last_checked": "2026-12-01 04:24:31 UTC"
  },
  "1p-scim.khealth.com": {
-  "url": "https://1p-scim.khealth.com/app/",
-  "http_status": 200,
-  "title": "1Password SCIM bridge",
-  "redirect": "https://1p-scim.khealth.com/app/",
+  "url": "https://1p-scim.khealth.com/",
+  "http_status": 403,
+  "title": "Attention Required! | Cloudflare",
+  "redirect": "",
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-05 00:17:01 UTC"
+  "last_checked": "2026-12-19 08:20:36 UTC"
  },
  "staging.khealth-test.com": {
   "url": "https://staging.khealth-test.com/",
-  "http_status": 404,
-  "title": "404 - Unknown site",
+  "http_status": 403,
+  "title": "Attention Required! | Cloudflare",
   "redirect": "",
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 02:35:50 UTC"
+  "last_checked": "2026-12-19 08:20:36 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "k-dev.khealth-test.com": {
   "url": "https://k-dev.khealth-test.com/",
-  "http_status": 525,
-  "title": "khealth-test.com | 525: SSL handshake failed",
+  "http_status": 403,
+  "title": "Attention Required! | Cloudflare",
   "redirect": "",
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 02:35:50 UTC"
+  "last_checked": "2026-12-19 08:20:36 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "devs.khealth-test.com": {
   "url": "https://devs.khealth-test.com/",
-  "http_status": 525,
-  "title": "khealth-test.com | 525: SSL handshake failed",
+  "http_status": 403,
+  "title": "Attention Required! | Cloudflare",
   "redirect": "",
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 02:35:50 UTC"
+  "last_checked": "2026-12-19 08:20:36 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "www.cape-assistant.k-test.khealth-test.com": {
   "url": "http://www.cape-assistant.k-test.khealth-test.com/",
-  "http_status": 404,
-  "title": "404 Not Found",
+  "http_status": 403,
+  "title": "Attention Required! | Cloudflare",
   "redirect": "",
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 02:35:50 UTC"
+  "last_checked": "2026-12-19 08:20:36 UTC"
  },
  "cape-assistantg.k-test.khealth-test.com": {
   "url": "https://cape-assistantg.k-test.khealth-test.com/",
-  "http_status": 525,
-  "title": "khealth-test.com | 525: SSL handshake failed",
+  "http_status": 403,
+  "title": "Attention Required! | Cloudflare",
   "redirect": "",
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 02:35:50 UTC"
+  "last_checked": "2026-12-19 08:20:36 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "internal.k-test.khealth-test.com": {
   "url": "https://internal.k-test.khealth-test.com/",
-  "http_status": 525,
-  "title": "khealth-test.com | 525: SSL handshake failed",
+  "http_status": 403,
+  "title": "Attention Required! | Cloudflare",
   "redirect": "",
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 02:35:50 UTC"
+  "last_checked": "2026-12-19 08:20:36 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "www.api-akeyless.infra-np.khealth-test.com": {
   "url": "http://www.api-akeyless.infra-np.khealth-test.com/",
-  "http_status": 404,
-  "title": "404 Not Found",
+  "http_status": 403,
+  "title": "Attention Required! | Cloudflare",
   "redirect": "",
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 02:35:50 UTC"
+  "last_checked": "2026-12-19 08:20:36 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "app.k-test.hhc247.org": {
   "url": "https://app.k-test.hhc247.org/",
@@ -974,23 +967,27 @@
  },
  "www.auth.khealth-test.com": {
   "url": "http://www.auth.khealth-test.com/",
-  "http_status": 404,
-  "title": "404 Not Found",
+  "http_status": 403,
+  "title": "Attention Required! | Cloudflare",
   "redirect": "",
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 02:35:50 UTC"
+  "last_checked": "2026-12-19 08:20:36 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "mail.k-test.khealth-test.com": {
   "url": "https://mail.k-test.khealth-test.com/",
-  "http_status": 525,
-  "title": "khealth-test.com | 525: SSL handshake failed",
+  "http_status": 403,
+  "title": "Attention Required! | Cloudflare",
   "redirect": "",
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 02:35:50 UTC"
+  "last_checked": "2026-12-19 08:20:36 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "app.k-dev.khealth-test.com": {
   "url": "https://app.k-dev.khealth-test.com/",
@@ -1046,23 +1043,25 @@
  },
  "internal.k-dev.khealth-test.com": {
   "url": "https://internal.k-dev.khealth-test.com/",
-  "http_status": 525,
-  "title": "khealth-test.com | 525: SSL handshake failed",
+  "http_status": 403,
+  "title": "Attention Required! | Cloudflare",
   "redirect": "",
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 02:35:50 UTC"
+  "last_checked": "2026-12-19 08:20:36 UTC"
  },
  "www.wildcard.k-test.khealth-test.com": {
   "url": "http://www.wildcard.k-test.khealth-test.com/",
-  "http_status": 404,
-  "title": "404 Not Found",
+  "http_status": 403,
+  "title": "Attention Required! | Cloudflare",
   "redirect": "",
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 02:35:50 UTC"
+  "last_checked": "2026-12-19 08:20:36 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "clinic.k-test.mgbcareconnect.org": {
   "url": "https://clinic.k-test.mgbcareconnect.org/",
@@ -1086,43 +1085,51 @@
  },
  "dev.khealth-test.com": {
   "url": "https://dev.khealth-test.com/",
-  "http_status": 404,
-  "title": "404 - Unknown site",
+  "http_status": 403,
+  "title": "Attention Required! | Cloudflare",
   "redirect": "",
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 02:35:50 UTC"
+  "last_checked": "2026-12-19 08:20:36 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "mail.k-dev.khealth-test.com": {
   "url": "https://mail.k-dev.khealth-test.com/",
-  "http_status": 525,
-  "title": "khealth-test.com | 525: SSL handshake failed",
+  "http_status": 403,
+  "title": "Attention Required! | Cloudflare",
   "redirect": "",
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 02:35:50 UTC"
+  "last_checked": "2026-12-19 08:20:36 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "wildcard.k-dev.khealth-test.com": {
   "url": "https://wildcard.k-dev.khealth-test.com/",
-  "http_status": 525,
-  "title": "khealth-test.com | 525: SSL handshake failed",
+  "http_status": 403,
+  "title": "Attention Required! | Cloudflare",
   "redirect": "",
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 02:35:50 UTC"
+  "last_checked": "2026-12-19 08:20:36 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "cape-assistant.k-test.khealth-test.com": {
   "url": "https://cape-assistant.k-test.khealth-test.com/",
-  "http_status": 525,
-  "title": "khealth-test.com | 525: SSL handshake failed",
+  "http_status": 403,
+  "title": "Attention Required! | Cloudflare",
   "redirect": "",
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 02:35:50 UTC"
+  "last_checked": "2026-12-19 08:20:36 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "app.k-test.novanthealthvirtualprimarycare.org": {
   "url": "https://app.k-test.novanthealthvirtualprimarycare.org/",
@@ -1136,33 +1143,39 @@
  },
  "wildcard.k-test.khealth-test.com": {
   "url": "https://wildcard.k-test.khealth-test.com/",
-  "http_status": 525,
-  "title": "khealth-test.com | 525: SSL handshake failed",
+  "http_status": 403,
+  "title": "Attention Required! | Cloudflare",
   "redirect": "",
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 02:35:50 UTC"
+  "last_checked": "2026-12-19 08:20:36 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "k-dev7.khealth-test.com": {
   "url": "https://k-dev7.khealth-test.com/",
-  "http_status": 525,
-  "title": "khealth-test.com | 525: SSL handshake failed",
+  "http_status": 403,
+  "title": "Attention Required! | Cloudflare",
   "redirect": "",
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 02:35:50 UTC"
+  "last_checked": "2026-12-19 08:20:36 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "test-app.k-dev.khealth-test.com": {
   "url": "https://test-app.k-dev.khealth-test.com/",
-  "http_status": 525,
-  "title": "khealth-test.com | 525: SSL handshake failed",
+  "http_status": 403,
+  "title": "Attention Required! | Cloudflare",
   "redirect": "",
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 02:35:50 UTC"
+  "last_checked": "2026-12-19 08:20:36 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "auth.k-test.northwellprimarycarenow.com": {
   "url": "https://auth.k-test.northwellprimarycarenow.com/",
@@ -1186,13 +1199,15 @@
  },
  "medical-conversation-api.k-test.khealth-test.com": {
   "url": "https://medical-conversation-api.k-test.khealth-test.com/",
-  "http_status": 525,
-  "title": "khealth-test.com | 525: SSL handshake failed",
+  "http_status": 403,
+  "title": "Attention Required! | Cloudflare",
   "redirect": "",
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 02:35:50 UTC"
+  "last_checked": "2026-12-19 08:20:36 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "clinic.k-test.novanthealthvirtualprimarycare.org": {
   "url": "https://clinic.k-test.novanthealthvirtualprimarycare.org/",
@@ -1206,13 +1221,13 @@
  },
  "www.k-dev.khealth-test.com": {
   "url": "https://www.k-dev.khealth-test.com/",
-  "http_status": 525,
-  "title": "khealth-test.com | 525: SSL handshake failed",
+  "http_status": 403,
+  "title": "Attention Required! | Cloudflare",
   "redirect": "",
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 02:35:50 UTC"
+  "last_checked": "2026-12-19 08:20:36 UTC"
  },
  "clinic.k-test.primarycareondemand.mayoclinic.org": {
   "url": "https://clinic.k-test.primarycareondemand.mayoclinic.org/",
@@ -1236,23 +1251,23 @@
  },
  "k-test.khealth-test.com": {
   "url": "https://k-test.khealth-test.com/",
-  "http_status": 525,
-  "title": "khealth-test.com | 525: SSL handshake failed",
+  "http_status": 403,
+  "title": "Attention Required! | Cloudflare",
   "redirect": "",
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 02:35:50 UTC"
+  "last_checked": "2026-12-19 08:20:36 UTC"
  },
  "auth.khealth-test.com": {
   "url": "https://auth.khealth-test.com/",
-  "http_status": 404,
-  "title": "404 Not Found",
+  "http_status": 403,
+  "title": "Attention Required! | Cloudflare",
   "redirect": "",
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 02:35:50 UTC"
+  "last_checked": "2026-12-19 08:20:36 UTC"
  },
  "app.k-test.primarycareondemand.mayoclinic.org": {
   "url": "https://app.k-test.primarycareondemand.mayoclinic.org/",
@@ -1266,23 +1281,27 @@
  },
  "k-staging.khealth-test.com": {
   "url": "https://k-staging.khealth-test.com/",
-  "http_status": 525,
-  "title": "khealth-test.com | 525: SSL handshake failed",
+  "http_status": 403,
+  "title": "Attention Required! | Cloudflare",
   "redirect": "",
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 02:35:50 UTC"
+  "last_checked": "2026-12-19 08:20:36 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "api-akeylesso.khealth-test.com": {
   "url": "https://api-akeylesso.khealth-test.com/",
-  "http_status": 525,
-  "title": "khealth-test.com | 525: SSL handshake failed",
+  "http_status": 403,
+  "title": "Attention Required! | Cloudflare",
   "redirect": "",
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 02:35:50 UTC"
+  "last_checked": "2026-12-19 08:20:36 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "app.k-test.uvahealthpcod.org": {
   "url": "https://app.k-test.uvahealthpcod.org/",
@@ -1296,33 +1315,33 @@
  },
  "internalc.k-dev.khealth-test.com": {
   "url": "https://internalc.k-dev.khealth-test.com/",
-  "http_status": 525,
-  "title": "khealth-test.com | 525: SSL handshake failed",
+  "http_status": 403,
+  "title": "Attention Required! | Cloudflare",
   "redirect": "",
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 02:35:50 UTC"
+  "last_checked": "2026-12-19 08:20:36 UTC"
  },
  "api-akeyless.khealth-test.com": {
   "url": "https://api-akeyless.khealth-test.com/",
-  "http_status": 525,
-  "title": "khealth-test.com | 525: SSL handshake failed",
+  "http_status": 403,
+  "title": "Attention Required! | Cloudflare",
   "redirect": "",
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 02:35:50 UTC"
+  "last_checked": "2026-12-19 08:20:36 UTC"
  },
  "internal.khealth-test.com": {
   "url": "https://internal.khealth-test.com/",
-  "http_status": 525,
-  "title": "khealth-test.com | 525: SSL handshake failed",
+  "http_status": 403,
+  "title": "Attention Required! | Cloudflare",
   "redirect": "",
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 02:35:50 UTC"
+  "last_checked": "2026-12-19 08:20:36 UTC"
  },
  "registry.gitlab.khealth-test.com": {
   "url": "https://registry.gitlab.khealth-test.com/",
@@ -1368,23 +1387,23 @@
  },
  "test-app.k-staging.khealth-test.com": {
   "url": "http://test-app.k-staging.khealth-test.com/",
-  "http_status": 404,
-  "title": "404 Not Found",
+  "http_status": 403,
+  "title": "Attention Required! | Cloudflare",
   "redirect": "",
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 02:35:50 UTC"
+  "last_checked": "2026-12-19 08:20:36 UTC"
  },
  "medical-conversation-apiu.k-test.khealth-test.com": {
   "url": "https://medical-conversation-apiu.k-test.khealth-test.com/",
-  "http_status": 525,
-  "title": "khealth-test.com | 525: SSL handshake failed",
+  "http_status": 403,
+  "title": "Attention Required! | Cloudflare",
   "redirect": "",
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 02:35:50 UTC"
+  "last_checked": "2026-12-19 08:20:36 UTC"
  },
  "patientgpt.k-test.primarycareondemand.mayoclinic.org": {
   "url": "https://patientgpt.k-test.primarycareondemand.mayoclinic.org/",
@@ -1429,23 +1448,23 @@
  },
  "www.k-test.khealth-test.com": {
   "url": "https://www.k-test.khealth-test.com/",
-  "http_status": 525,
-  "title": "khealth-test.com | 525: SSL handshake failed",
+  "http_status": 403,
+  "title": "Attention Required! | Cloudflare",
   "redirect": "",
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 02:35:50 UTC"
+  "last_checked": "2026-12-19 08:20:36 UTC"
  },
  "www.wildcard.k-dev.khealth-test.com": {
   "url": "http://www.wildcard.k-dev.khealth-test.com/",
-  "http_status": 404,
-  "title": "404 Not Found",
+  "http_status": 403,
+  "title": "Attention Required! | Cloudflare",
   "redirect": "",
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 02:35:50 UTC"
+  "last_checked": "2026-12-19 08:20:36 UTC"
  },
  "clinic.k-test.hmh247.org": {
   "url": "https://clinic.k-test.hmh247.org/",
@@ -1469,13 +1488,13 @@
  },
  "api-akeyless.infra-np.khealth-test.com": {
   "url": "http://api-akeyless.infra-np.khealth-test.com/",
-  "http_status": 404,
-  "title": "404 Not Found",
+  "http_status": 403,
+  "title": "Attention Required! | Cloudflare",
   "redirect": "",
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 02:35:50 UTC"
+  "last_checked": "2026-12-19 08:20:36 UTC"
  },
  "app.k-test.atlantichealthvirtualcare.org": {
   "url": "https://app.k-test.atlantichealthvirtualcare.org/",
@@ -1489,23 +1508,23 @@
  },
  "www.api-akeyless.khealth-test.com": {
   "url": "http://www.api-akeyless.khealth-test.com/",
-  "http_status": 404,
-  "title": "404 Not Found",
+  "http_status": 403,
+  "title": "Attention Required! | Cloudflare",
   "redirect": "",
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 02:35:50 UTC"
+  "last_checked": "2026-12-19 08:20:36 UTC"
  },
  "internalw.k-test.khealth-test.com": {
   "url": "https://internalw.k-test.khealth-test.com/",
-  "http_status": 525,
-  "title": "khealth-test.com | 525: SSL handshake failed",
+  "http_status": 403,
+  "title": "Attention Required! | Cloudflare",
   "redirect": "",
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 02:35:50 UTC"
+  "last_checked": "2026-12-19 08:20:36 UTC"
  },
  "app.k-test.csconnect.org": {
   "url": "https://app.k-test.csconnect.org/",
@@ -1525,7 +1544,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-07 04:15:25 UTC"
+  "last_checked": "2026-12-19 08:20:36 UTC"
  },
  "clinic.k-test.csconnect.org": {
   "url": "https://clinic.k-test.csconnect.org/",
@@ -1649,29 +1668,13 @@
  },
  "marketing-app-mayo.khealth-test.com": {
   "url": "https://marketing-app-mayo.khealth-test.com/",
-  "http_status": 200,
-  "title": "Mayo Clinic - Primary Care On Demand",
+  "http_status": 403,
+  "title": "Attention Required! | Cloudflare",
   "redirect": "",
-  "scripts": [
-   "https://marketing-app-mayo.khealth-test.com/_next/static/chunks/07evlg01i364h.js",
-   "https://marketing-app-mayo.khealth-test.com/_next/static/chunks/0cz1d0mv5g_q7.js",
-   "https://marketing-app-mayo.khealth-test.com/_next/static/chunks/0o3f8u3al1zmy.js",
-   "https://marketing-app-mayo.khealth-test.com/_next/static/chunks/0p2d3aq158_xb.js",
-   "https://marketing-app-mayo.khealth-test.com/_next/static/chunks/19asn8ss2k-j-.js",
-   "https://marketing-app-mayo.khealth-test.com/_next/static/chunks/1kexj4s7oxhs2.js",
-   "https://marketing-app-mayo.khealth-test.com/_next/static/chunks/25pdlb9_3gb-8.js",
-   "https://marketing-app-mayo.khealth-test.com/_next/static/chunks/285izlmb1vghe.js",
-   "https://marketing-app-mayo.khealth-test.com/_next/static/chunks/2c-05kkeu9_zj.js",
-   "https://marketing-app-mayo.khealth-test.com/_next/static/chunks/2c02_p5pbpttu.js",
-   "https://marketing-app-mayo.khealth-test.com/_next/static/chunks/2gjaf_pybs_85.js",
-   "https://marketing-app-mayo.khealth-test.com/_next/static/chunks/2rzy9k2o0-oje.js",
-   "https://marketing-app-mayo.khealth-test.com/_next/static/chunks/37zkbrcz-_v42.js",
-   "https://marketing-app-mayo.khealth-test.com/_next/static/chunks/3grpc2kpoqvft.js",
-   "https://marketing-app-mayo.khealth-test.com/_next/static/chunks/turbopack-3-ry682tkyiqk.js"
-  ],
+  "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-07 04:15:25 UTC"
+  "last_checked": "2026-12-19 08:20:36 UTC"
  },
  "help.csconnect.org": {
   "url": "https://help.csconnect.org/",
@@ -1886,29 +1889,13 @@
  },
  "marketing-app-hhc.khealth-test.com": {
   "url": "https://marketing-app-hhc.khealth-test.com/",
-  "http_status": 200,
-  "title": "HHC 24/7 - Virtual Primary Care",
+  "http_status": 403,
+  "title": "Attention Required! | Cloudflare",
   "redirect": "",
-  "scripts": [
-   "https://marketing-app-hhc.khealth-test.com/_next/static/chunks/07evlg01i364h.js",
-   "https://marketing-app-hhc.khealth-test.com/_next/static/chunks/0cz1d0mv5g_q7.js",
-   "https://marketing-app-hhc.khealth-test.com/_next/static/chunks/0o3f8u3al1zmy.js",
-   "https://marketing-app-hhc.khealth-test.com/_next/static/chunks/0p2d3aq158_xb.js",
-   "https://marketing-app-hhc.khealth-test.com/_next/static/chunks/19asn8ss2k-j-.js",
-   "https://marketing-app-hhc.khealth-test.com/_next/static/chunks/1kexj4s7oxhs2.js",
-   "https://marketing-app-hhc.khealth-test.com/_next/static/chunks/25pdlb9_3gb-8.js",
-   "https://marketing-app-hhc.khealth-test.com/_next/static/chunks/285izlmb1vghe.js",
-   "https://marketing-app-hhc.khealth-test.com/_next/static/chunks/2c-05kkeu9_zj.js",
-   "https://marketing-app-hhc.khealth-test.com/_next/static/chunks/2c02_p5pbpttu.js",
-   "https://marketing-app-hhc.khealth-test.com/_next/static/chunks/2gjaf_pybs_85.js",
-   "https://marketing-app-hhc.khealth-test.com/_next/static/chunks/2rzy9k2o0-oje.js",
-   "https://marketing-app-hhc.khealth-test.com/_next/static/chunks/37zkbrcz-_v42.js",
-   "https://marketing-app-hhc.khealth-test.com/_next/static/chunks/3grpc2kpoqvft.js",
-   "https://marketing-app-hhc.khealth-test.com/_next/static/chunks/turbopack-3-ry682tkyiqk.js"
-  ],
+  "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-07 04:15:25 UTC"
+  "last_checked": "2026-12-19 08:20:36 UTC"
  },
  "ui-akeylessc.khealth-test.com": {
   "url": "https://ui-akeylessc.khealth-test.com/",
@@ -1942,29 +1929,13 @@
  },
  "marketing-app-mgb.khealth-test.com": {
   "url": "https://marketing-app-mgb.khealth-test.com/",
-  "http_status": 200,
-  "title": "MGB Care Connect - 24/7 Virtual Primary Care",
+  "http_status": 403,
+  "title": "Attention Required! | Cloudflare",
   "redirect": "",
-  "scripts": [
-   "https://marketing-app-mgb.khealth-test.com/_next/static/chunks/07evlg01i364h.js",
-   "https://marketing-app-mgb.khealth-test.com/_next/static/chunks/0cz1d0mv5g_q7.js",
-   "https://marketing-app-mgb.khealth-test.com/_next/static/chunks/0o3f8u3al1zmy.js",
-   "https://marketing-app-mgb.khealth-test.com/_next/static/chunks/0p2d3aq158_xb.js",
-   "https://marketing-app-mgb.khealth-test.com/_next/static/chunks/19asn8ss2k-j-.js",
-   "https://marketing-app-mgb.khealth-test.com/_next/static/chunks/1kexj4s7oxhs2.js",
-   "https://marketing-app-mgb.khealth-test.com/_next/static/chunks/25pdlb9_3gb-8.js",
-   "https://marketing-app-mgb.khealth-test.com/_next/static/chunks/285izlmb1vghe.js",
-   "https://marketing-app-mgb.khealth-test.com/_next/static/chunks/2c-05kkeu9_zj.js",
-   "https://marketing-app-mgb.khealth-test.com/_next/static/chunks/2c02_p5pbpttu.js",
-   "https://marketing-app-mgb.khealth-test.com/_next/static/chunks/2gjaf_pybs_85.js",
-   "https://marketing-app-mgb.khealth-test.com/_next/static/chunks/2rzy9k2o0-oje.js",
-   "https://marketing-app-mgb.khealth-test.com/_next/static/chunks/37zkbrcz-_v42.js",
-   "https://marketing-app-mgb.khealth-test.com/_next/static/chunks/3grpc2kpoqvft.js",
-   "https://marketing-app-mgb.khealth-test.com/_next/static/chunks/turbopack-3-ry682tkyiqk.js"
-  ],
+  "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-07 04:15:25 UTC"
+  "last_checked": "2026-12-19 08:20:36 UTC"
  },
  "rest-akeyless.khealth-test.com": {
   "url": "https://rest-akeyless.khealth-test.com/",
@@ -2020,7 +1991,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-07 04:15:25 UTC"
+  "last_checked": "2026-12-19 08:20:36 UTC"
  },
  "clinic.uvahealthpcod.org": {
   "url": "https://clinic.uvahealthpcod.org/",
@@ -2298,7 +2269,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-07 04:15:25 UTC"
+  "last_checked": "2026-12-19 08:20:36 UTC"
  },
  "app.csconnect.org": {
   "url": "https://app.csconnect.org/",
@@ -2312,13 +2283,13 @@
  },
  "static.khealth-test.com": {
   "url": "https://static.khealth-test.com/",
-  "http_status": 200,
-  "title": "Khealth Static",
+  "http_status": 403,
+  "title": "Attention Required! | Cloudflare",
   "redirect": "",
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-07 04:15:25 UTC"
+  "last_checked": "2026-12-19 08:20:36 UTC"
  },
  "patientgpt.pennmedicine.connect-visit.com": {
   "url": "https://patientgpt.pennmedicine.connect-visit.com/",
@@ -2372,29 +2343,13 @@
  },
  "marketing-app-northwell.khealth-test.com": {
   "url": "https://marketing-app-northwell.khealth-test.com/",
-  "http_status": 200,
-  "title": "Northwell Health Primary Care Now",
+  "http_status": 403,
+  "title": "Attention Required! | Cloudflare",
   "redirect": "",
-  "scripts": [
-   "https://marketing-app-northwell.khealth-test.com/_next/static/chunks/07evlg01i364h.js",
-   "https://marketing-app-northwell.khealth-test.com/_next/static/chunks/0cz1d0mv5g_q7.js",
-   "https://marketing-app-northwell.khealth-test.com/_next/static/chunks/0o3f8u3al1zmy.js",
-   "https://marketing-app-northwell.khealth-test.com/_next/static/chunks/0p2d3aq158_xb.js",
-   "https://marketing-app-northwell.khealth-test.com/_next/static/chunks/19asn8ss2k-j-.js",
-   "https://marketing-app-northwell.khealth-test.com/_next/static/chunks/1kexj4s7oxhs2.js",
-   "https://marketing-app-northwell.khealth-test.com/_next/static/chunks/25pdlb9_3gb-8.js",
-   "https://marketing-app-northwell.khealth-test.com/_next/static/chunks/285izlmb1vghe.js",
-   "https://marketing-app-northwell.khealth-test.com/_next/static/chunks/2c-05kkeu9_zj.js",
-   "https://marketing-app-northwell.khealth-test.com/_next/static/chunks/2c02_p5pbpttu.js",
-   "https://marketing-app-northwell.khealth-test.com/_next/static/chunks/2gjaf_pybs_85.js",
-   "https://marketing-app-northwell.khealth-test.com/_next/static/chunks/2rzy9k2o0-oje.js",
-   "https://marketing-app-northwell.khealth-test.com/_next/static/chunks/37zkbrcz-_v42.js",
-   "https://marketing-app-northwell.khealth-test.com/_next/static/chunks/3grpc2kpoqvft.js",
-   "https://marketing-app-northwell.khealth-test.com/_next/static/chunks/turbopack-3-ry682tkyiqk.js"
-  ],
+  "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-07 04:15:25 UTC"
+  "last_checked": "2026-12-19 08:20:36 UTC"
  },
  "www.conf-akeyless.khealth-test.com": {
   "url": "http://www.conf-akeyless.khealth-test.com/",
@@ -2899,6 +2854,18 @@
   "catchall": false,
   "interesting": true,
   "last_checked": "2026-12-19 00:32:21 UTC",
+  "v42_audited": true,
+  "v47_audited": true
+ },
+ "ptgpt.khealth.com": {
+  "url": "https://ptgpt.khealth.com/",
+  "http_status": 403,
+  "title": "Attention Required! | Cloudflare",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-19 08:20:31 UTC",
   "v42_audited": true,
   "v47_audited": true
  }
