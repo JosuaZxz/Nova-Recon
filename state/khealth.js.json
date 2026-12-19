@@ -1,4 +1,380 @@
 {
+ "https://patient-gpt-demo.khealth-test.com/_next/static/chunks/05dmqr91uaso5.js": {
+  "last_url": "https://patient-gpt-demo.khealth-test.com/_next/static/chunks/05dmqr91uaso5.js",
+  "sha256": "b711eb4da92d34194dca",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-19 02:35:37 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://patient-gpt-demo.khealth-test.com/_next/static/chunks/3i-ere87d1bbq.js": {
+  "last_url": "https://patient-gpt-demo.khealth-test.com/_next/static/chunks/3i-ere87d1bbq.js",
+  "sha256": "c0daf8a9fc14e2bbd842",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-19 02:35:37 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://patient-gpt-demo.khealth-test.com/_next/static/chunks/3ka5syrzj81rb.js": {
+  "last_url": "https://patient-gpt-demo.khealth-test.com/_next/static/chunks/3ka5syrzj81rb.js",
+  "sha256": "ee1e3fc2fbee372c3cb8",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-19 02:35:37 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://patient-gpt-demo.khealth-test.com/_next/static/chunks/turbopack-18_5df4vs6w4n.js": {
+  "last_url": "https://patient-gpt-demo.khealth-test.com/_next/static/chunks/turbopack-18_5df4vs6w4n.js",
+  "sha256": "a17a9d57e14035e3d32a",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-19 02:35:37 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://marketing-app-khealth.khealth-test.com/_next/static/chunks/37zkbrcz-_v42.js": {
+  "last_url": "https://marketing-app-khealth.khealth-test.com/_next/static/chunks/37zkbrcz-_v42.js",
+  "sha256": "961f4ddf16f454b81d7c",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-19 02:35:36 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://marketing-app-khealth.khealth-test.com/_next/static/chunks/3grpc2kpoqvft.js": {
+  "last_url": "https://marketing-app-khealth.khealth-test.com/_next/static/chunks/3grpc2kpoqvft.js",
+  "sha256": "8ae823a5bc7aa3051aac",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-19 02:35:36 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://patient-gpt-demo.khealth-test.com/_next/static/chunks/0-_h581av9dsd.js": {
+  "last_url": "https://patient-gpt-demo.khealth-test.com/_next/static/chunks/0-_h581av9dsd.js",
+  "sha256": "6832aa650ffbbea4fe8a",
+  "routes": [
+   "/api/graphql"
+  ],
+  "graphql_ops": [],
+  "updated": "2026-12-19 02:35:36 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v28_swept": true
+ },
+ "https://marketing-app-khealth.khealth-test.com/_next/static/chunks/2rzy9k2o0-oje.js": {
+  "last_url": "https://marketing-app-khealth.khealth-test.com/_next/static/chunks/2rzy9k2o0-oje.js",
+  "sha256": "8085ec49214bcb5ffdac",
+  "routes": [
+   "/api/v2/algolia/diff",
+   "/api/v2/algolia/update-sandbox-indexes",
+   "/api/v2/algolia/{index}/query",
+   "/api/v2/allergies",
+   "/api/v2/allergies/codes-to-allergy-map",
+   "/api/v2/allergies/update-algolia-index/{env}",
+   "/api/v2/attribute-values",
+   "/api/v2/attributes",
+   "/api/v2/changelog",
+   "/api/v2/conditions",
+   "/api/v2/conditions/icd",
+   "/api/v2/conditions/icd-to-k-condition-map",
+   "/api/v2/conditions/update-algolia-index/{env}",
+   "/api/v2/general-intents",
+   "/api/v2/imaging",
+   "/api/v2/intents",
+   "/api/v2/intents/update-algolia-index/{env}",
+   "/api/v2/lab-orders",
+   "/api/v2/labs",
+   "/api/v2/labs/find-extended",
+   "/api/v2/medications-alerts",
+   "/api/v2/medications/conditions-map",
+   "/api/v2/medications/conditions-map-v2",
+   "/api/v2/medications/patients",
+   "/api/v2/medications/providers",
+   "/api/v2/medications/providers/rxnorm-to-medication-map",
+   "/api/v2/medications/rx-norm-to-k-conditions-map",
+   "/api/v2/metadata",
+   "/api/v2/metadata/list",
+   "/api/v2/metadata/{key}",
+   "/api/v2/procedures/patients",
+   "/api/v2/procedures/patients/update-algolia-index/{env}",
+   "/api/v2/procedures/providers",
+   "/api/v2/referrals",
+   "/api/v2/rxnorm-alerts",
+   "/api/v2/savs",
+   "/api/v2/symptoms",
+   "/api/v2/symptoms/update-algolia-index/{env}",
+   "/api/v2/treatment-plans",
+   "/api/v2/treatment-plans/imaging/{id}",
+   "/api/v2/treatment-plans/lab-orders/{id}",
+   "/api/v2/treatment-plans/referrals/{id}",
+   "/api/v2/treatment-plans/{id}",
+   "/api/v2/treatment-plans/{id}/medications/{rxnorm}",
+   "/api/v2/treatment-plans/{treatmentPlanId}/imaging",
+   "/api/v2/treatment-plans/{treatmentPlanId}/lab-orders",
+   "/api/v2/treatment-plans/{treatmentPlanId}/medications",
+   "/api/v2/treatment-plans/{treatmentPlanId}/medications/batch",
+   "/api/v2/treatment-plans/{treatmentPlanId}/medications/{rxnorm}",
+   "/api/v2/treatment-plans/{treatmentPlanId}/medications/{rxnorm}/regimens",
+   "/api/v2/treatment-plans/{treatmentPlanId}/medications/{rxnorm}/regimens/{regimenId}",
+   "/api/v2/treatment-plans/{treatmentPlanId}/referrals",
+   "/api/v2/webhooks/contentful"
+  ],
+  "graphql_ops": [],
+  "updated": "2026-12-19 02:35:34 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v28_swept": true
+ },
+ "https://marketing-app-khealth.khealth-test.com/_next/static/chunks/2c02_p5pbpttu.js": {
+  "last_url": "https://marketing-app-khealth.khealth-test.com/_next/static/chunks/2c02_p5pbpttu.js",
+  "sha256": "c9d4b7a8f6f78dea2bbb",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-19 02:35:33 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://marketing-app-khealth.khealth-test.com/_next/static/chunks/2gjaf_pybs_85.js": {
+  "last_url": "https://marketing-app-khealth.khealth-test.com/_next/static/chunks/2gjaf_pybs_85.js",
+  "sha256": "8392d9d41b62ec06a3c4",
+  "routes": [
+   "/v1/projects/"
+  ],
+  "graphql_ops": [],
+  "updated": "2026-12-19 02:35:33 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v28_swept": true
+ },
+ "https://marketing-app-khealth.khealth-test.com/_next/static/chunks/0cz1d0mv5g_q7.js": {
+  "last_url": "https://marketing-app-khealth.khealth-test.com/_next/static/chunks/0cz1d0mv5g_q7.js",
+  "sha256": "0973c1d64c88adc8e3c9",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-19 02:35:32 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://marketing-app-khealth.khealth-test.com/_next/static/chunks/0o3f8u3al1zmy.js": {
+  "last_url": "https://marketing-app-khealth.khealth-test.com/_next/static/chunks/0o3f8u3al1zmy.js",
+  "sha256": "eaaf562f9391ced87d0d",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-19 02:35:32 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://marketing-app-khealth.khealth-test.com/_next/static/chunks/0p2d3aq158_xb.js": {
+  "last_url": "https://marketing-app-khealth.khealth-test.com/_next/static/chunks/0p2d3aq158_xb.js",
+  "sha256": "8521e1befff507b9c988",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-19 02:35:32 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://marketing-app-khealth.khealth-test.com/_next/static/chunks/25pdlb9_3gb-8.js": {
+  "last_url": "https://marketing-app-khealth.khealth-test.com/_next/static/chunks/25pdlb9_3gb-8.js",
+  "sha256": "cd2d186b63343aedb37f",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-19 02:35:32 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://marketing-app-khealth.khealth-test.com/_next/static/chunks/285izlmb1vghe.js": {
+  "last_url": "https://marketing-app-khealth.khealth-test.com/_next/static/chunks/285izlmb1vghe.js",
+  "sha256": "bf86fab942fe42098b07",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-19 02:35:32 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://marketing-app-khealth.khealth-test.com/_next/static/chunks/2c-05kkeu9_zj.js": {
+  "last_url": "https://marketing-app-khealth.khealth-test.com/_next/static/chunks/2c-05kkeu9_zj.js",
+  "sha256": "ac4464f0ce2b76bea0fa",
+  "routes": [
+   "/v1/logs",
+   "/v1/metrics",
+   "/v1/traces"
+  ],
+  "graphql_ops": [],
+  "updated": "2026-12-19 02:35:32 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v28_swept": true
+ },
+ "https://marketing-app-hmh.khealth-test.com/_next/static/chunks/turbopack-3-ry682tkyiqk.js": {
+  "last_url": "https://marketing-app-hmh.khealth-test.com/_next/static/chunks/turbopack-3-ry682tkyiqk.js",
+  "sha256": "8bbb58cbfd4633c1d828",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-19 02:35:31 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://marketing-app-khealth.khealth-test.com/_next/static/chunks/07evlg01i364h.js": {
+  "last_url": "https://marketing-app-khealth.khealth-test.com/_next/static/chunks/07evlg01i364h.js",
+  "sha256": "3058233b7cf5def19555",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-19 02:35:31 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://marketing-app-hmh.khealth-test.com/_next/static/chunks/37zkbrcz-_v42.js": {
+  "last_url": "https://marketing-app-hmh.khealth-test.com/_next/static/chunks/37zkbrcz-_v42.js",
+  "sha256": "961f4ddf16f454b81d7c",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-19 02:35:30 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://marketing-app-hmh.khealth-test.com/_next/static/chunks/3grpc2kpoqvft.js": {
+  "last_url": "https://marketing-app-hmh.khealth-test.com/_next/static/chunks/3grpc2kpoqvft.js",
+  "sha256": "8ae823a5bc7aa3051aac",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-19 02:35:30 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://marketing-app-hhc.khealth-test.com/_next/static/chunks/turbopack-3-ry682tkyiqk.js": {
+  "last_url": "https://marketing-app-hhc.khealth-test.com/_next/static/chunks/turbopack-3-ry682tkyiqk.js",
+  "sha256": "8bbb58cbfd4633c1d828",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-19 02:35:29 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://marketing-app-hhc.khealth-test.com/_next/static/chunks/2rzy9k2o0-oje.js": {
+  "last_url": "https://marketing-app-hhc.khealth-test.com/_next/static/chunks/2rzy9k2o0-oje.js",
+  "sha256": "8085ec49214bcb5ffdac",
+  "routes": [
+   "/api/v2/algolia/diff",
+   "/api/v2/algolia/update-sandbox-indexes",
+   "/api/v2/algolia/{index}/query",
+   "/api/v2/allergies",
+   "/api/v2/allergies/codes-to-allergy-map",
+   "/api/v2/allergies/update-algolia-index/{env}",
+   "/api/v2/attribute-values",
+   "/api/v2/attributes",
+   "/api/v2/changelog",
+   "/api/v2/conditions",
+   "/api/v2/conditions/icd",
+   "/api/v2/conditions/icd-to-k-condition-map",
+   "/api/v2/conditions/update-algolia-index/{env}",
+   "/api/v2/general-intents",
+   "/api/v2/imaging",
+   "/api/v2/intents",
+   "/api/v2/intents/update-algolia-index/{env}",
+   "/api/v2/lab-orders",
+   "/api/v2/labs",
+   "/api/v2/labs/find-extended",
+   "/api/v2/medications-alerts",
+   "/api/v2/medications/conditions-map",
+   "/api/v2/medications/conditions-map-v2",
+   "/api/v2/medications/patients",
+   "/api/v2/medications/providers",
+   "/api/v2/medications/providers/rxnorm-to-medication-map",
+   "/api/v2/medications/rx-norm-to-k-conditions-map",
+   "/api/v2/metadata",
+   "/api/v2/metadata/list",
+   "/api/v2/metadata/{key}",
+   "/api/v2/procedures/patients",
+   "/api/v2/procedures/patients/update-algolia-index/{env}",
+   "/api/v2/procedures/providers",
+   "/api/v2/referrals",
+   "/api/v2/rxnorm-alerts",
+   "/api/v2/savs",
+   "/api/v2/symptoms",
+   "/api/v2/symptoms/update-algolia-index/{env}",
+   "/api/v2/treatment-plans",
+   "/api/v2/treatment-plans/imaging/{id}",
+   "/api/v2/treatment-plans/lab-orders/{id}",
+   "/api/v2/treatment-plans/referrals/{id}",
+   "/api/v2/treatment-plans/{id}",
+   "/api/v2/treatment-plans/{id}/medications/{rxnorm}",
+   "/api/v2/treatment-plans/{treatmentPlanId}/imaging",
+   "/api/v2/treatment-plans/{treatmentPlanId}/lab-orders",
+   "/api/v2/treatment-plans/{treatmentPlanId}/medications",
+   "/api/v2/treatment-plans/{treatmentPlanId}/medications/batch",
+   "/api/v2/treatment-plans/{treatmentPlanId}/medications/{rxnorm}",
+   "/api/v2/treatment-plans/{treatmentPlanId}/medications/{rxnorm}/regimens",
+   "/api/v2/treatment-plans/{treatmentPlanId}/medications/{rxnorm}/regimens/{regimenId}",
+   "/api/v2/treatment-plans/{treatmentPlanId}/referrals",
+   "/api/v2/webhooks/contentful"
+  ],
+  "graphql_ops": [],
+  "updated": "2026-12-19 02:35:26 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v28_swept": true
+ },
+ "https://marketing-app-hhc.khealth-test.com/_next/static/chunks/2gjaf_pybs_85.js": {
+  "last_url": "https://marketing-app-hhc.khealth-test.com/_next/static/chunks/2gjaf_pybs_85.js",
+  "sha256": "8392d9d41b62ec06a3c4",
+  "routes": [
+   "/v1/projects/"
+  ],
+  "graphql_ops": [],
+  "updated": "2026-12-19 02:35:24 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v28_swept": true
+ },
+ "https://marketing-app-hhc.khealth-test.com/_next/static/chunks/2c02_p5pbpttu.js": {
+  "last_url": "https://marketing-app-hhc.khealth-test.com/_next/static/chunks/2c02_p5pbpttu.js",
+  "sha256": "c9d4b7a8f6f78dea2bbb",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-19 02:35:23 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://marketing-app-hhc.khealth-test.com/_next/static/chunks/285izlmb1vghe.js": {
+  "last_url": "https://marketing-app-hhc.khealth-test.com/_next/static/chunks/285izlmb1vghe.js",
+  "sha256": "bf86fab942fe42098b07",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-19 02:35:22 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://marketing-app-hhc.khealth-test.com/_next/static/chunks/0p2d3aq158_xb.js": {
+  "last_url": "https://marketing-app-hhc.khealth-test.com/_next/static/chunks/0p2d3aq158_xb.js",
+  "sha256": "8521e1befff507b9c988",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-19 02:35:19 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://marketing-app-hhc.khealth-test.com/_next/static/chunks/0o3f8u3al1zmy.js": {
+  "last_url": "https://marketing-app-hhc.khealth-test.com/_next/static/chunks/0o3f8u3al1zmy.js",
+  "sha256": "eaaf562f9391ced87d0d",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-19 02:35:18 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://marketing-app-hhc.khealth-test.com/_next/static/chunks/0cz1d0mv5g_q7.js": {
+  "last_url": "https://marketing-app-hhc.khealth-test.com/_next/static/chunks/0cz1d0mv5g_q7.js",
+  "sha256": "0973c1d64c88adc8e3c9",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-19 02:35:16 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
  "https://patient-gpt-demo.khealth-test.com/_next/static/chunks/39omrj1k0t56p.js": {
   "last_url": "https://patient-gpt-demo.khealth-test.com/_next/static/chunks/39omrj1k0t56p.js",
   "sha256": "1e03b00197ecfee7ebec",
@@ -297,7 +673,8 @@
   ],
   "updated": "2026-12-19 01:33:31 UTC",
   "v47_js_audited": true,
-  "v48_js_audited": true
+  "v48_js_audited": true,
+  "v28_swept": true
  },
  "https://patient-gpt-demo.khealth-test.com/_next/static/chunks/16plx4w_f5fiy.js": {
   "last_url": "https://patient-gpt-demo.khealth-test.com/_next/static/chunks/16plx4w_f5fiy.js",
@@ -552,7 +929,8 @@
   "graphql_ops": [],
   "updated": "2026-12-19 01:33:20 UTC",
   "v47_js_audited": true,
-  "v48_js_audited": true
+  "v48_js_audited": true,
+  "v28_swept": true
  },
  "https://marketing-app-northwell.khealth-test.com/_next/static/chunks/2c02_p5pbpttu.js": {
   "last_url": "https://marketing-app-northwell.khealth-test.com/_next/static/chunks/2c02_p5pbpttu.js",
@@ -654,7 +1032,7 @@
   "sha256": "0973c1d64c88adc8e3c9",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-19 01:33:05 UTC",
+  "updated": "2026-12-19 02:37:14 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true
  },
@@ -2644,7 +3022,8 @@
   "graphql_ops": [],
   "updated": "2026-12-18 21:12:59 UTC",
   "v47_js_audited": true,
-  "v48_js_audited": true
+  "v48_js_audited": true,
+  "v28_swept": true
  },
  "https://www.hmh247.org/_next/static/chunks/2rzy9k2o0-oje.js": {
   "last_url": "https://www.hmh247.org/_next/static/chunks/2rzy9k2o0-oje.js",
@@ -3083,7 +3462,8 @@
   ],
   "updated": "2026-12-18 21:12:53 UTC",
   "v47_js_audited": true,
-  "v48_js_audited": true
+  "v48_js_audited": true,
+  "v28_swept": true
  },
  "https://patientgpt.novanthealthvirtualprimarycare.org/_next/static/chunks/1v4gigjtmevd8.js": {
   "last_url": "https://patientgpt.novanthealthvirtualprimarycare.org/_next/static/chunks/1v4gigjtmevd8.js",
@@ -3434,7 +3814,8 @@
   "graphql_ops": [],
   "updated": "2026-12-18 21:12:45 UTC",
   "v47_js_audited": true,
-  "v48_js_audited": true
+  "v48_js_audited": true,
+  "v28_swept": true
  },
  "https://patientgpt.k-test.northwellprimarycarenow.com/_next/static/chunks/0s9q1eh_79uzt.js": {
   "last_url": "https://patientgpt.k-test.northwellprimarycarenow.com/_next/static/chunks/0s9q1eh_79uzt.js",
@@ -3768,7 +4149,8 @@
   ],
   "updated": "2026-12-18 21:12:40 UTC",
   "v47_js_audited": true,
-  "v48_js_audited": true
+  "v48_js_audited": true,
+  "v28_swept": true
  },
  "https://patientgpt.hhc247.org/_next/static/chunks/1cm3wzxm5a-yd.js": {
   "last_url": "https://patientgpt.hhc247.org/_next/static/chunks/1cm3wzxm5a-yd.js",
@@ -4009,381 +4391,5 @@
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v28_swept": true
- },
- "https://www.primarycareondemand.mayoclinic.org/_next/static/chunks/2rzy9k2o0-oje.js": {
-  "last_url": "https://www.primarycareondemand.mayoclinic.org/_next/static/chunks/2rzy9k2o0-oje.js",
-  "sha256": "8085ec49214bcb5ffdac",
-  "routes": [
-   "/api/v2/algolia/diff",
-   "/api/v2/algolia/update-sandbox-indexes",
-   "/api/v2/algolia/{index}/query",
-   "/api/v2/allergies",
-   "/api/v2/allergies/codes-to-allergy-map",
-   "/api/v2/allergies/update-algolia-index/{env}",
-   "/api/v2/attribute-values",
-   "/api/v2/attributes",
-   "/api/v2/changelog",
-   "/api/v2/conditions",
-   "/api/v2/conditions/icd",
-   "/api/v2/conditions/icd-to-k-condition-map",
-   "/api/v2/conditions/update-algolia-index/{env}",
-   "/api/v2/general-intents",
-   "/api/v2/imaging",
-   "/api/v2/intents",
-   "/api/v2/intents/update-algolia-index/{env}",
-   "/api/v2/lab-orders",
-   "/api/v2/labs",
-   "/api/v2/labs/find-extended",
-   "/api/v2/medications-alerts",
-   "/api/v2/medications/conditions-map",
-   "/api/v2/medications/conditions-map-v2",
-   "/api/v2/medications/patients",
-   "/api/v2/medications/providers",
-   "/api/v2/medications/providers/rxnorm-to-medication-map",
-   "/api/v2/medications/rx-norm-to-k-conditions-map",
-   "/api/v2/metadata",
-   "/api/v2/metadata/list",
-   "/api/v2/metadata/{key}",
-   "/api/v2/procedures/patients",
-   "/api/v2/procedures/patients/update-algolia-index/{env}",
-   "/api/v2/procedures/providers",
-   "/api/v2/referrals",
-   "/api/v2/rxnorm-alerts",
-   "/api/v2/savs",
-   "/api/v2/symptoms",
-   "/api/v2/symptoms/update-algolia-index/{env}",
-   "/api/v2/treatment-plans",
-   "/api/v2/treatment-plans/imaging/{id}",
-   "/api/v2/treatment-plans/lab-orders/{id}",
-   "/api/v2/treatment-plans/referrals/{id}",
-   "/api/v2/treatment-plans/{id}",
-   "/api/v2/treatment-plans/{id}/medications/{rxnorm}",
-   "/api/v2/treatment-plans/{treatmentPlanId}/imaging",
-   "/api/v2/treatment-plans/{treatmentPlanId}/lab-orders",
-   "/api/v2/treatment-plans/{treatmentPlanId}/medications",
-   "/api/v2/treatment-plans/{treatmentPlanId}/medications/batch",
-   "/api/v2/treatment-plans/{treatmentPlanId}/medications/{rxnorm}",
-   "/api/v2/treatment-plans/{treatmentPlanId}/medications/{rxnorm}/regimens",
-   "/api/v2/treatment-plans/{treatmentPlanId}/medications/{rxnorm}/regimens/{regimenId}",
-   "/api/v2/treatment-plans/{treatmentPlanId}/referrals",
-   "/api/v2/webhooks/contentful"
-  ],
-  "graphql_ops": [],
-  "updated": "2026-12-18 21:12:33 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v28_swept": true
- },
- "https://www.primarycareondemand.mayoclinic.org/_next/static/chunks/0o3f8u3al1zmy.js": {
-  "last_url": "https://www.primarycareondemand.mayoclinic.org/_next/static/chunks/0o3f8u3al1zmy.js",
-  "sha256": "eaaf562f9391ced87d0d",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-18 21:12:32 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
- },
- "https://www.primarycareondemand.mayoclinic.org/_next/static/chunks/0p2d3aq158_xb.js": {
-  "last_url": "https://www.primarycareondemand.mayoclinic.org/_next/static/chunks/0p2d3aq158_xb.js",
-  "sha256": "8521e1befff507b9c988",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-18 21:12:32 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
- },
- "https://www.primarycareondemand.mayoclinic.org/_next/static/chunks/19asn8ss2k-j-.js": {
-  "last_url": "https://www.primarycareondemand.mayoclinic.org/_next/static/chunks/19asn8ss2k-j-.js",
-  "sha256": "aabc0c2406a6185f5cfa",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-18 21:12:32 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
- },
- "https://www.primarycareondemand.mayoclinic.org/_next/static/chunks/1kexj4s7oxhs2.js": {
-  "last_url": "https://www.primarycareondemand.mayoclinic.org/_next/static/chunks/1kexj4s7oxhs2.js",
-  "sha256": "a4f6edb820f191c217eb",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-18 21:12:32 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
- },
- "https://www.primarycareondemand.mayoclinic.org/_next/static/chunks/25pdlb9_3gb-8.js": {
-  "last_url": "https://www.primarycareondemand.mayoclinic.org/_next/static/chunks/25pdlb9_3gb-8.js",
-  "sha256": "cd2d186b63343aedb37f",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-18 21:12:32 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
- },
- "https://www.primarycareondemand.mayoclinic.org/_next/static/chunks/285izlmb1vghe.js": {
-  "last_url": "https://www.primarycareondemand.mayoclinic.org/_next/static/chunks/285izlmb1vghe.js",
-  "sha256": "bf86fab942fe42098b07",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-18 21:12:32 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
- },
- "https://www.primarycareondemand.mayoclinic.org/_next/static/chunks/2c-05kkeu9_zj.js": {
-  "last_url": "https://www.primarycareondemand.mayoclinic.org/_next/static/chunks/2c-05kkeu9_zj.js",
-  "sha256": "ac4464f0ce2b76bea0fa",
-  "routes": [
-   "/v1/logs",
-   "/v1/metrics",
-   "/v1/traces"
-  ],
-  "graphql_ops": [],
-  "updated": "2026-12-18 21:12:32 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v28_swept": true
- },
- "https://www.primarycareondemand.mayoclinic.org/_next/static/chunks/2c02_p5pbpttu.js": {
-  "last_url": "https://www.primarycareondemand.mayoclinic.org/_next/static/chunks/2c02_p5pbpttu.js",
-  "sha256": "c9d4b7a8f6f78dea2bbb",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-18 21:12:32 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
- },
- "https://www.primarycareondemand.mayoclinic.org/_next/static/chunks/2gjaf_pybs_85.js": {
-  "last_url": "https://www.primarycareondemand.mayoclinic.org/_next/static/chunks/2gjaf_pybs_85.js",
-  "sha256": "8392d9d41b62ec06a3c4",
-  "routes": [
-   "/v1/projects/"
-  ],
-  "graphql_ops": [],
-  "updated": "2026-12-18 21:12:32 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
- },
- "https://marketing-app-mgb.khealth-test.com/_next/static/chunks/37zkbrcz-_v42.js": {
-  "last_url": "https://marketing-app-mgb.khealth-test.com/_next/static/chunks/37zkbrcz-_v42.js",
-  "sha256": "961f4ddf16f454b81d7c",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-18 21:12:31 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
- },
- "https://marketing-app-mgb.khealth-test.com/_next/static/chunks/3grpc2kpoqvft.js": {
-  "last_url": "https://marketing-app-mgb.khealth-test.com/_next/static/chunks/3grpc2kpoqvft.js",
-  "sha256": "8ae823a5bc7aa3051aac",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-18 21:12:31 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
- },
- "https://marketing-app-mgb.khealth-test.com/_next/static/chunks/turbopack-3-ry682tkyiqk.js": {
-  "last_url": "https://marketing-app-mgb.khealth-test.com/_next/static/chunks/turbopack-3-ry682tkyiqk.js",
-  "sha256": "8bbb58cbfd4633c1d828",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-18 21:12:31 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
- },
- "https://www.primarycareondemand.mayoclinic.org/_next/static/chunks/07evlg01i364h.js": {
-  "last_url": "https://www.primarycareondemand.mayoclinic.org/_next/static/chunks/07evlg01i364h.js",
-  "sha256": "3058233b7cf5def19555",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-18 21:12:31 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
- },
- "https://www.primarycareondemand.mayoclinic.org/_next/static/chunks/0cz1d0mv5g_q7.js": {
-  "last_url": "https://www.primarycareondemand.mayoclinic.org/_next/static/chunks/0cz1d0mv5g_q7.js",
-  "sha256": "0973c1d64c88adc8e3c9",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-18 21:12:31 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
- },
- "https://marketing-app-mgb.khealth-test.com/_next/static/chunks/2rzy9k2o0-oje.js": {
-  "last_url": "https://marketing-app-mgb.khealth-test.com/_next/static/chunks/2rzy9k2o0-oje.js",
-  "sha256": "8085ec49214bcb5ffdac",
-  "routes": [
-   "/api/v2/algolia/diff",
-   "/api/v2/algolia/update-sandbox-indexes",
-   "/api/v2/algolia/{index}/query",
-   "/api/v2/allergies",
-   "/api/v2/allergies/codes-to-allergy-map",
-   "/api/v2/allergies/update-algolia-index/{env}",
-   "/api/v2/attribute-values",
-   "/api/v2/attributes",
-   "/api/v2/changelog",
-   "/api/v2/conditions",
-   "/api/v2/conditions/icd",
-   "/api/v2/conditions/icd-to-k-condition-map",
-   "/api/v2/conditions/update-algolia-index/{env}",
-   "/api/v2/general-intents",
-   "/api/v2/imaging",
-   "/api/v2/intents",
-   "/api/v2/intents/update-algolia-index/{env}",
-   "/api/v2/lab-orders",
-   "/api/v2/labs",
-   "/api/v2/labs/find-extended",
-   "/api/v2/medications-alerts",
-   "/api/v2/medications/conditions-map",
-   "/api/v2/medications/conditions-map-v2",
-   "/api/v2/medications/patients",
-   "/api/v2/medications/providers",
-   "/api/v2/medications/providers/rxnorm-to-medication-map",
-   "/api/v2/medications/rx-norm-to-k-conditions-map",
-   "/api/v2/metadata",
-   "/api/v2/metadata/list",
-   "/api/v2/metadata/{key}",
-   "/api/v2/procedures/patients",
-   "/api/v2/procedures/patients/update-algolia-index/{env}",
-   "/api/v2/procedures/providers",
-   "/api/v2/referrals",
-   "/api/v2/rxnorm-alerts",
-   "/api/v2/savs",
-   "/api/v2/symptoms",
-   "/api/v2/symptoms/update-algolia-index/{env}",
-   "/api/v2/treatment-plans",
-   "/api/v2/treatment-plans/imaging/{id}",
-   "/api/v2/treatment-plans/lab-orders/{id}",
-   "/api/v2/treatment-plans/referrals/{id}",
-   "/api/v2/treatment-plans/{id}",
-   "/api/v2/treatment-plans/{id}/medications/{rxnorm}",
-   "/api/v2/treatment-plans/{treatmentPlanId}/imaging",
-   "/api/v2/treatment-plans/{treatmentPlanId}/lab-orders",
-   "/api/v2/treatment-plans/{treatmentPlanId}/medications",
-   "/api/v2/treatment-plans/{treatmentPlanId}/medications/batch",
-   "/api/v2/treatment-plans/{treatmentPlanId}/medications/{rxnorm}",
-   "/api/v2/treatment-plans/{treatmentPlanId}/medications/{rxnorm}/regimens",
-   "/api/v2/treatment-plans/{treatmentPlanId}/medications/{rxnorm}/regimens/{regimenId}",
-   "/api/v2/treatment-plans/{treatmentPlanId}/referrals",
-   "/api/v2/webhooks/contentful"
-  ],
-  "graphql_ops": [],
-  "updated": "2026-12-18 21:12:30 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v28_swept": true
- },
- "https://marketing-app-mgb.khealth-test.com/_next/static/chunks/0p2d3aq158_xb.js": {
-  "last_url": "https://marketing-app-mgb.khealth-test.com/_next/static/chunks/0p2d3aq158_xb.js",
-  "sha256": "8521e1befff507b9c988",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-18 21:12:29 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
- },
- "https://marketing-app-mgb.khealth-test.com/_next/static/chunks/19asn8ss2k-j-.js": {
-  "last_url": "https://marketing-app-mgb.khealth-test.com/_next/static/chunks/19asn8ss2k-j-.js",
-  "sha256": "aabc0c2406a6185f5cfa",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-18 21:12:29 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
- },
- "https://marketing-app-mgb.khealth-test.com/_next/static/chunks/1kexj4s7oxhs2.js": {
-  "last_url": "https://marketing-app-mgb.khealth-test.com/_next/static/chunks/1kexj4s7oxhs2.js",
-  "sha256": "a4f6edb820f191c217eb",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-18 21:12:29 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
- },
- "https://marketing-app-mgb.khealth-test.com/_next/static/chunks/25pdlb9_3gb-8.js": {
-  "last_url": "https://marketing-app-mgb.khealth-test.com/_next/static/chunks/25pdlb9_3gb-8.js",
-  "sha256": "cd2d186b63343aedb37f",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-18 21:12:29 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
- },
- "https://marketing-app-mgb.khealth-test.com/_next/static/chunks/285izlmb1vghe.js": {
-  "last_url": "https://marketing-app-mgb.khealth-test.com/_next/static/chunks/285izlmb1vghe.js",
-  "sha256": "bf86fab942fe42098b07",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-18 21:12:29 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
- },
- "https://marketing-app-mgb.khealth-test.com/_next/static/chunks/2c-05kkeu9_zj.js": {
-  "last_url": "https://marketing-app-mgb.khealth-test.com/_next/static/chunks/2c-05kkeu9_zj.js",
-  "sha256": "ac4464f0ce2b76bea0fa",
-  "routes": [
-   "/v1/logs",
-   "/v1/metrics",
-   "/v1/traces"
-  ],
-  "graphql_ops": [],
-  "updated": "2026-12-18 21:12:29 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v28_swept": true
- },
- "https://marketing-app-mgb.khealth-test.com/_next/static/chunks/2c02_p5pbpttu.js": {
-  "last_url": "https://marketing-app-mgb.khealth-test.com/_next/static/chunks/2c02_p5pbpttu.js",
-  "sha256": "c9d4b7a8f6f78dea2bbb",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-18 21:12:29 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
- },
- "https://marketing-app-mgb.khealth-test.com/_next/static/chunks/2gjaf_pybs_85.js": {
-  "last_url": "https://marketing-app-mgb.khealth-test.com/_next/static/chunks/2gjaf_pybs_85.js",
-  "sha256": "8392d9d41b62ec06a3c4",
-  "routes": [
-   "/v1/projects/"
-  ],
-  "graphql_ops": [],
-  "updated": "2026-12-18 21:12:29 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
- },
- "https://marketing-app-mgb.khealth-test.com/_next/static/chunks/07evlg01i364h.js": {
-  "last_url": "https://marketing-app-mgb.khealth-test.com/_next/static/chunks/07evlg01i364h.js",
-  "sha256": "3058233b7cf5def19555",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-18 21:12:28 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
- },
- "https://marketing-app-mgb.khealth-test.com/_next/static/chunks/0cz1d0mv5g_q7.js": {
-  "last_url": "https://marketing-app-mgb.khealth-test.com/_next/static/chunks/0cz1d0mv5g_q7.js",
-  "sha256": "0973c1d64c88adc8e3c9",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-18 21:12:28 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
- },
- "https://marketing-app-mgb.khealth-test.com/_next/static/chunks/0o3f8u3al1zmy.js": {
-  "last_url": "https://marketing-app-mgb.khealth-test.com/_next/static/chunks/0o3f8u3al1zmy.js",
-  "sha256": "eaaf562f9391ced87d0d",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-18 21:12:28 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
- },
- "https://marketing-app-hhc.khealth-test.com/_next/static/chunks/37zkbrcz-_v42.js": {
-  "last_url": "https://marketing-app-hhc.khealth-test.com/_next/static/chunks/37zkbrcz-_v42.js",
-  "sha256": "961f4ddf16f454b81d7c",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-18 21:12:27 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
  }
 }
