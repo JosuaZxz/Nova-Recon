@@ -53,7 +53,7 @@
  },
  "_last_passive_date": "2026-12-19",
  "_last_scope_hash": "3bf14474d15eee08",
- "_seed_offset": 21733,
+ "_seed_offset": 21800,
  "_etcd-server-ssl.vhx.tv": {
   "url": "http://_etcd-server-ssl.vhx.tv/",
   "http_status": 429,
@@ -3020,7 +3020,19 @@
   ],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-19 19:39:28 UTC"
+  "last_checked": "2026-12-19 22:36:41 UTC"
+ },
+ "afrotv2.vhx.tv": {
+  "url": "https://afrotv2.vhx.tv/",
+  "http_status": 200,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-19 22:36:41 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "live-dev-tls.cloud.vimeo.com": {
   "url": "https://live-dev-tls.cloud.vimeo.com/",
@@ -3561,1186 +3573,6 @@
   "last_checked": "2026-12-14 06:39:27 UTC",
   "v42_audited": true
  },
- "wordonfiredigital.vhx.tv": {
-  "url": "https://wordonfiredigital.vhx.tv/",
-  "http_status": 301,
-  "title": "",
-  "redirect": "https://www.wofdigital.org/",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-19 19:02:12 UTC"
- },
- "news.vhx.tv": {
-  "url": "https://news.vhx.tv/",
-  "http_status": 404,
-  "title": "Not Found (404)",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-19 19:02:12 UTC"
- },
- "nakednewsuncovered-dns2.vhx.tv": {
-  "url": "https://nakednewsuncovered-dns2.vhx.tv/",
-  "http_status": 404,
-  "title": "Not Found (404)",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-19 19:02:12 UTC"
- },
- "live-api.cloud.vimeo.com": {
-  "url": "https://live-api.cloud.vimeo.com/",
-  "http_status": 404,
-  "title": "",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-19 19:02:12 UTC"
- },
- "jazzbluestv1.vhx.tv": {
-  "url": "https://jazzbluestv1.vhx.tv/",
-  "http_status": 301,
-  "title": "",
-  "redirect": "https://www.jazzandblues.tv/",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-19 19:02:12 UTC"
- },
- "autilityponeocovid19-sadev.vhx.tv": {
-  "url": "https://autilityponeocovid19-sadev.vhx.tv/",
-  "http_status": 404,
-  "title": "Not Found (404)",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-19 19:02:12 UTC"
- },
- "videoapi-artax-us-west1.cloud.vimeo.com": {
-  "url": "https://videoapi-artax-us-west1.cloud.vimeo.com/",
-  "http_status": 404,
-  "title": "",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-19 19:02:12 UTC"
- },
- "api.magisto.com": {
-  "url": "https://api.magisto.com/",
-  "http_status": 301,
-  "title": "",
-  "redirect": "https://vimeo.com/video-editor?utm_source=magisto&utm_medium=redirect&utm_campaign=migration",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-19 19:02:12 UTC"
- },
- "thezvirusportal.vhx.tv": {
-  "url": "https://thezvirusportal.vhx.tv/",
-  "http_status": 404,
-  "title": "Not Found (404)",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-19 19:02:12 UTC"
- },
- "btfdigitalstudios.vhx.tv": {
-  "url": "https://btfdigitalstudios.vhx.tv/",
-  "http_status": 404,
-  "title": "Not Found (404)",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-19 19:02:12 UTC"
- },
- "elastic.vhx.tv": {
-  "url": "https://elastic.vhx.tv/",
-  "http_status": 404,
-  "title": "Not Found (404)",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-19 19:02:12 UTC"
- },
- "dev-cofiles.vhx.tv": {
-  "url": "https://dev-cofiles.vhx.tv/",
-  "http_status": 404,
-  "title": "Not Found (404)",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-19 19:02:12 UTC"
- },
- "nakednewsuncovered-cloud.vhx.tv": {
-  "url": "https://nakednewsuncovered-cloud.vhx.tv/",
-  "http_status": 404,
-  "title": "Not Found (404)",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-19 19:02:12 UTC"
- },
- "sslvpn.vhx.tv": {
-  "url": "https://sslvpn.vhx.tv/",
-  "http_status": 404,
-  "title": "Not Found (404)",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-19 19:02:12 UTC"
- },
- "3aapi.vhx.tv": {
-  "url": "https://3aapi.vhx.tv/",
-  "http_status": 404,
-  "title": "Not Found (404)",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-19 19:02:12 UTC"
- },
- "beta.vhx.tv": {
-  "url": "https://beta.vhx.tv/",
-  "http_status": 404,
-  "title": "Not Found (404)",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-19 19:02:12 UTC"
- },
- "nakednewsuncoveredm.vhx.tv": {
-  "url": "https://nakednewsuncoveredm.vhx.tv/",
-  "http_status": 404,
-  "title": "Not Found (404)",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-19 19:02:12 UTC"
- },
- "clydevision.vhx.tv": {
-  "url": "https://clydevision.vhx.tv/",
-  "http_status": 301,
-  "title": "",
-  "redirect": "https://www.clydevisionfilms.com/",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-19 19:02:12 UTC"
- },
- "beingprezseriesc.vhx.tv": {
-  "url": "https://beingprezseriesc.vhx.tv/",
-  "http_status": 404,
-  "title": "Not Found (404)",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-19 19:02:12 UTC"
- },
- "authorizationa.vhx.tv": {
-  "url": "https://authorizationa.vhx.tv/",
-  "http_status": 404,
-  "title": "Not Found (404)",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-19 19:02:12 UTC"
- },
- "dash-ingest.cloud.vimeo.com": {
-  "url": "https://dash-ingest.cloud.vimeo.com/",
-  "http_status": 404,
-  "title": "",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-19 19:02:12 UTC"
- },
- "mx01-nakednewsuncovered.vhx.tv": {
-  "url": "https://mx01-nakednewsuncovered.vhx.tv/",
-  "http_status": 404,
-  "title": "Not Found (404)",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-19 19:02:12 UTC"
- },
- "akamai-ds-staging-vimeo-live.cloud.vimeo.com": {
-  "url": "https://akamai-ds-staging-vimeo-live.cloud.vimeo.com/",
-  "http_status": 404,
-  "title": "",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-19 19:02:12 UTC"
- },
- "dev.starlord.vimeo.com": {
-  "url": "https://dev.starlord.vimeo.com/",
-  "http_status": 415,
-  "title": "",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-19 19:02:12 UTC"
- },
- "watchinsighttv9.vhx.tv": {
-  "url": "https://watchinsighttv9.vhx.tv/",
-  "http_status": 404,
-  "title": "Not Found (404)",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-19 19:02:12 UTC"
- },
- "public.live-api.cloud.vimeo.com": {
-  "url": "https://public.live-api.cloud.vimeo.com/",
-  "http_status": 404,
-  "title": "",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-19 19:02:12 UTC"
- },
- "admin-api.venues.vimeo.com": {
-  "url": "https://admin-api.venues.vimeo.com/",
-  "http_status": 502,
-  "title": "Vimeo / Something went wrong",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-19 19:02:12 UTC"
- },
- "betty-dev.cloud.vimeo.com": {
-  "url": "https://betty-dev.cloud.vimeo.com/",
-  "http_status": 404,
-  "title": "",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-19 19:02:12 UTC"
- },
- "bk-premium.vhx.tv": {
-  "url": "https://bk-premium.vhx.tv/",
-  "http_status": 404,
-  "title": "Not Found (404)",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-19 19:02:12 UTC"
- },
- "portal-sa.vhx.tv": {
-  "url": "https://portal-sa.vhx.tv/",
-  "http_status": 404,
-  "title": "Not Found (404)",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-19 19:02:12 UTC"
- },
- "httpswawotv3vhxtv1.vhx.tv": {
-  "url": "https://httpswawotv3vhxtv1.vhx.tv/",
-  "http_status": 404,
-  "title": "Not Found (404)",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-19 19:02:12 UTC"
- },
- "nakednewsuncovered-ftp.vhx.tv": {
-  "url": "https://nakednewsuncovered-ftp.vhx.tv/",
-  "http_status": 404,
-  "title": "Not Found (404)",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-19 19:02:12 UTC"
- },
- "nakednewsuncovered-app.vhx.tv": {
-  "url": "https://nakednewsuncovered-app.vhx.tv/",
-  "http_status": 404,
-  "title": "Not Found (404)",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-19 19:02:12 UTC"
- },
- "ftp-nakednewsuncoveredu.vhx.tv": {
-  "url": "https://ftp-nakednewsuncoveredu.vhx.tv/",
-  "http_status": 404,
-  "title": "Not Found (404)",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-19 19:02:12 UTC"
- },
- "onlinewellnessexperience.vhx.tv": {
-  "url": "https://onlinewellnessexperience.vhx.tv/",
-  "http_status": 301,
-  "title": "",
-  "redirect": "https://online.adzenturesyoga.com/",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-19 19:02:12 UTC"
- },
- "thespacetv2.vhx.tv": {
-  "url": "https://thespacetv2.vhx.tv/",
-  "http_status": 301,
-  "title": "",
-  "redirect": "https://www.thespace.tv/",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-19 19:02:12 UTC"
- },
- "chuncensored-stagingy.vhx.tv": {
-  "url": "https://chuncensored-stagingy.vhx.tv/",
-  "http_status": 404,
-  "title": "Not Found (404)",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-19 19:02:12 UTC"
- },
- "abundancedigital1.vhx.tv": {
-  "url": "https://abundancedigital1.vhx.tv/",
-  "http_status": 301,
-  "title": "",
-  "redirect": "https://members.su.org/",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-19 19:02:12 UTC"
- },
- "skitv2.vhx.tv": {
-  "url": "https://skitv2.vhx.tv/",
-  "http_status": 404,
-  "title": "Not Found (404)",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-19 19:02:12 UTC"
- },
- "boatv3601.vhx.tv": {
-  "url": "https://boatv3601.vhx.tv/",
-  "http_status": 404,
-  "title": "Not Found (404)",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-19 19:02:12 UTC"
- },
- "manilowtv9.vhx.tv": {
-  "url": "https://manilowtv9.vhx.tv/",
-  "http_status": 404,
-  "title": "Not Found (404)",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-19 19:02:12 UTC"
- },
- "gws-dev.vhx.tv": {
-  "url": "https://gws-dev.vhx.tv/",
-  "http_status": 404,
-  "title": "Not Found (404)",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-19 19:02:12 UTC"
- },
- "cpanel.vhx.tv": {
-  "url": "https://cpanel.vhx.tv/",
-  "http_status": 404,
-  "title": "Not Found (404)",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-19 19:02:12 UTC"
- },
- "cocosonneautobiografischesundhochsensibilittq.vhx.tv": {
-  "url": "https://cocosonneautobiografischesundhochsensibilittq.vhx.tv/",
-  "http_status": 404,
-  "title": "Not Found (404)",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-19 19:02:12 UTC"
- },
- "ciotest.vhx.tv": {
-  "url": "https://ciotest.vhx.tv/",
-  "http_status": 404,
-  "title": "Not Found (404)",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-19 19:02:12 UTC"
- },
- "devsa.vhx.tv": {
-  "url": "https://devsa.vhx.tv/",
-  "http_status": 404,
-  "title": "Not Found (404)",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-19 19:02:12 UTC"
- },
- "cassowarya.vhx.tv": {
-  "url": "https://cassowarya.vhx.tv/",
-  "http_status": 404,
-  "title": "Not Found (404)",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-19 19:02:12 UTC"
- },
- "peacecorpsfilm.vhx.tv": {
-  "url": "https://peacecorpsfilm.vhx.tv/",
-  "http_status": 404,
-  "title": "Not Found (404)",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-19 19:02:12 UTC"
- },
- "preprod.vhx.tv": {
-  "url": "https://preprod.vhx.tv/",
-  "http_status": 404,
-  "title": "Not Found (404)",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-19 19:02:12 UTC"
- },
- "guitarlessonvideos.vhx.tv": {
-  "url": "https://guitarlessonvideos.vhx.tv/",
-  "http_status": 404,
-  "title": "Not Found (404)",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-19 19:02:12 UTC"
- },
- "preview.vhx.tv": {
-  "url": "https://preview.vhx.tv/",
-  "http_status": 404,
-  "title": "Not Found (404)",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-19 19:02:12 UTC"
- },
- "ks-invoice-api.vhx.tv": {
-  "url": "https://ks-invoice-api.vhx.tv/",
-  "http_status": 404,
-  "title": "Not Found (404)",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-19 19:02:12 UTC"
- },
- "videoapi-cdn.vimeo.com": {
-  "url": "https://videoapi-cdn.vimeo.com/",
-  "http_status": 404,
-  "title": "",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-19 19:02:12 UTC"
- },
- "git.vhx.tv": {
-  "url": "https://git.vhx.tv/",
-  "http_status": 404,
-  "title": "Not Found (404)",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-19 19:02:12 UTC"
- },
- "alwayslatetv1.vhx.tv": {
-  "url": "https://alwayslatetv1.vhx.tv/",
-  "http_status": 404,
-  "title": "Not Found (404)",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-19 19:02:12 UTC"
- },
- "anewday1.vhx.tv": {
-  "url": "https://anewday1.vhx.tv/",
-  "http_status": 404,
-  "title": "Not Found (404)",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-19 19:02:12 UTC"
- },
- "nakednewsuncovered-forum.vhx.tv": {
-  "url": "https://nakednewsuncovered-forum.vhx.tv/",
-  "http_status": 404,
-  "title": "Not Found (404)",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-19 19:02:12 UTC"
- },
- "componeocovidevdemonwww.sa.vhx.tv": {
-  "url": "http://componeocovidevdemonwww.sa.vhx.tv/",
-  "http_status": 429,
-  "title": "Just a moment...",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-19 19:02:12 UTC"
- },
- "knowledgemanagement.vhx.tv": {
-  "url": "https://knowledgemanagement.vhx.tv/",
-  "http_status": 404,
-  "title": "Not Found (404)",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-19 19:02:12 UTC"
- },
- "ipv6.vhx.tv": {
-  "url": "https://ipv6.vhx.tv/",
-  "http_status": 404,
-  "title": "Not Found (404)",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-19 19:39:28 UTC"
- },
- "ks-order-api.vhx.tv": {
-  "url": "https://ks-order-api.vhx.tv/",
-  "http_status": 404,
-  "title": "Not Found (404)",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-19 19:39:28 UTC"
- },
- "api-autilityponeocovid19-sa.vhx.tv": {
-  "url": "https://api-autilityponeocovid19-sa.vhx.tv/",
-  "http_status": 404,
-  "title": "Not Found (404)",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-19 19:39:28 UTC"
- },
- "2019componeocovidevdemon.sa.vhx.tv": {
-  "url": "http://2019componeocovidevdemon.sa.vhx.tv/",
-  "http_status": 429,
-  "title": "Just a moment...",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-19 19:39:28 UTC"
- },
- "vpn.thezvirus.vhx.tv": {
-  "url": "http://vpn.thezvirus.vhx.tv/",
-  "http_status": 429,
-  "title": "Just a moment...",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-19 19:39:28 UTC"
- },
- "nakednewsuncovered-ns1.vhx.tv": {
-  "url": "https://nakednewsuncovered-ns1.vhx.tv/",
-  "http_status": 404,
-  "title": "Not Found (404)",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-19 19:39:28 UTC"
- },
- "paywatch.vhx.tv": {
-  "url": "https://paywatch.vhx.tv/",
-  "http_status": 301,
-  "title": "",
-  "redirect": "https://www.pay.watch/",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-19 19:39:28 UTC"
- },
- "smartphonepay.vhx.tv": {
-  "url": "https://smartphonepay.vhx.tv/",
-  "http_status": 404,
-  "title": "Not Found (404)",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-19 19:39:28 UTC"
- },
- "vtrctv1vhxtv.vhx.tv": {
-  "url": "https://vtrctv1vhxtv.vhx.tv/",
-  "http_status": 301,
-  "title": "",
-  "redirect": "https://www.vtrc.tv/",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-19 19:39:28 UTC"
- },
- "pressplay.vhx.tv": {
-  "url": "https://pressplay.vhx.tv/",
-  "http_status": 404,
-  "title": "Not Found (404)",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-19 19:39:28 UTC"
- },
- "dns2nakednewsuncovereds.vhx.tv": {
-  "url": "https://dns2nakednewsuncovereds.vhx.tv/",
-  "http_status": 404,
-  "title": "Not Found (404)",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-19 19:39:28 UTC"
- },
- "befitdev.vhx.tv": {
-  "url": "https://befitdev.vhx.tv/",
-  "http_status": 404,
-  "title": "Not Found (404)",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-19 19:39:28 UTC"
- },
- "dogbegonew.vhx.tv": {
-  "url": "https://dogbegonew.vhx.tv/",
-  "http_status": 404,
-  "title": "Not Found (404)",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-19 19:39:28 UTC"
- },
- "bohemiathelifeofanewyorkcitypoet.vhx.tv": {
-  "url": "https://bohemiathelifeofanewyorkcitypoet.vhx.tv/",
-  "http_status": 404,
-  "title": "Not Found (404)",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-19 19:39:28 UTC"
- },
- "dev-sa.vhx.tv": {
-  "url": "https://dev-sa.vhx.tv/",
-  "http_status": 404,
-  "title": "Not Found (404)",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-19 19:39:28 UTC"
- },
- "hostnakednewsuncovered.vhx.tv": {
-  "url": "https://hostnakednewsuncovered.vhx.tv/",
-  "http_status": 404,
-  "title": "Not Found (404)",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-19 19:39:28 UTC"
- },
- "hitv2.vhx.tv": {
-  "url": "https://hitv2.vhx.tv/",
-  "http_status": 301,
-  "title": "",
-  "redirect": "https://www.indiechannel.tv/",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-19 19:39:28 UTC"
- },
- "componeocovidevdemonmailserver.vhx.tv": {
-  "url": "https://componeocovidevdemonmailserver.vhx.tv/",
-  "http_status": 404,
-  "title": "Not Found (404)",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-19 19:39:28 UTC"
- },
- "digitalcommerceforthenewdecade1y.vhx.tv": {
-  "url": "https://digitalcommerceforthenewdecade1y.vhx.tv/",
-  "http_status": 404,
-  "title": "Not Found (404)",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-19 19:39:28 UTC"
- },
- "nakednewsuncovered-mx7.vhx.tv": {
-  "url": "https://nakednewsuncovered-mx7.vhx.tv/",
-  "http_status": 404,
-  "title": "Not Found (404)",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-19 19:39:28 UTC"
- },
- "live-yoda-dev.cloud.vimeo.com": {
-  "url": "https://live-yoda-dev.cloud.vimeo.com/",
-  "http_status": 302,
-  "title": "",
-  "redirect": "https://accounts.google.com/o/oauth2/v2/auth?client_id=369001918367-t5qrahnqdaasaifvk6akpqkpjk9vli58.apps.googleusercontent.com&response_type=code&scope=openid+email&redirect_uri=https://iap.googleapi",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-19 19:39:28 UTC"
- },
- "formed-staging.vhx.tv": {
-  "url": "https://formed-staging.vhx.tv/",
-  "http_status": 301,
-  "title": "",
-  "redirect": "https://app.stage.formed.org/app/browse",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-19 19:39:28 UTC"
- },
- "lmodtest.vhx.tv": {
-  "url": "https://lmodtest.vhx.tv/",
-  "http_status": 301,
-  "title": "",
-  "redirect": "https://watch.lmplus-test.com/",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-19 19:39:28 UTC"
- },
- "formed-staging1.vhx.tv": {
-  "url": "https://formed-staging1.vhx.tv/",
-  "http_status": 404,
-  "title": "Not Found (404)",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-19 19:39:28 UTC"
- },
- "premierone.vhx.tv": {
-  "url": "https://premierone.vhx.tv/",
-  "http_status": 301,
-  "title": "",
-  "redirect": "https://live.premier-one.com/",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-19 19:39:28 UTC"
- },
- "nakednewsuncoveredweb.vhx.tv": {
-  "url": "https://nakednewsuncoveredweb.vhx.tv/",
-  "http_status": 404,
-  "title": "Not Found (404)",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-19 19:39:28 UTC"
- },
- "nakednewsuncovered-mail.vhx.tv": {
-  "url": "https://nakednewsuncovered-mail.vhx.tv/",
-  "http_status": 404,
-  "title": "Not Found (404)",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-19 19:39:28 UTC"
- },
- "test38.vhx.tv": {
-  "url": "https://test38.vhx.tv/",
-  "http_status": 404,
-  "title": "Not Found (404)",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-19 19:39:28 UTC"
- },
- "digitalvirus.vhx.tv": {
-  "url": "https://digitalvirus.vhx.tv/",
-  "http_status": 404,
-  "title": "Not Found (404)",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-19 19:39:28 UTC"
- },
- "cinemapipocaemcasa.vhx.tv": {
-  "url": "https://cinemapipocaemcasa.vhx.tv/",
-  "http_status": 404,
-  "title": "Not Found (404)",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-19 19:39:28 UTC"
- },
- "apexpredator.vhx.tv": {
-  "url": "https://apexpredator.vhx.tv/",
-  "http_status": 301,
-  "title": "",
-  "redirect": "https://www.apexpredator.tv/",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-19 19:39:28 UTC"
- },
- "loyolapress3.vhx.tv": {
-  "url": "https://loyolapress3.vhx.tv/",
-  "http_status": 404,
-  "title": "Not Found (404)",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-19 19:39:28 UTC"
- },
- "akamai-test.vhx.tv": {
-  "url": "https://akamai-test.vhx.tv/",
-  "http_status": 404,
-  "title": "Not Found (404)",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-19 19:39:28 UTC"
- },
- "login.vhx.tv": {
-  "url": "https://login.vhx.tv/",
-  "http_status": 301,
-  "title": "",
-  "redirect": "https://vimeo.com/ott/",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-19 19:39:28 UTC"
- },
- "nakednewsuncovered-server.vhx.tv": {
-  "url": "https://nakednewsuncovered-server.vhx.tv/",
-  "http_status": 404,
-  "title": "Not Found (404)",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-19 19:39:28 UTC"
- },
- "secure-nakednewsuncovered.vhx.tv": {
-  "url": "https://secure-nakednewsuncovered.vhx.tv/",
-  "http_status": 404,
-  "title": "Not Found (404)",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-19 19:39:28 UTC"
- },
- "ks-program-api.vhx.tv": {
-  "url": "https://ks-program-api.vhx.tv/",
-  "http_status": 404,
-  "title": "Not Found (404)",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-19 19:39:28 UTC"
- },
- "apiautilityponeocovid19-sa.vhx.tv": {
-  "url": "https://apiautilityponeocovid19-sa.vhx.tv/",
-  "http_status": 404,
-  "title": "Not Found (404)",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-19 19:39:28 UTC"
- },
- "nakednewsuncovered-secure.vhx.tv": {
-  "url": "https://nakednewsuncovered-secure.vhx.tv/",
-  "http_status": 404,
-  "title": "Not Found (404)",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-19 19:39:28 UTC"
- },
- "mohagrafik.vhx.tv": {
-  "url": "https://mohagrafik.vhx.tv/",
-  "http_status": 404,
-  "title": "Not Found (404)",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-19 19:39:28 UTC"
- },
- "godsgreatesthits.vhx.tv": {
-  "url": "https://godsgreatesthits.vhx.tv/",
-  "http_status": 404,
-  "title": "Not Found (404)",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-19 19:39:28 UTC"
- },
- "bbsnakednewsuncoveredhgn.vhx.tv": {
-  "url": "https://bbsnakednewsuncoveredhgn.vhx.tv/",
-  "http_status": 404,
-  "title": "Not Found (404)",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-19 19:39:28 UTC"
- },
- "savpn.vhx.tv": {
-  "url": "https://savpn.vhx.tv/",
-  "http_status": 404,
-  "title": "Not Found (404)",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-19 19:39:28 UTC"
- },
- "cheeranddanceportali.vhx.tv": {
-  "url": "https://cheeranddanceportali.vhx.tv/",
-  "http_status": 404,
-  "title": "Not Found (404)",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-19 19:39:28 UTC"
- },
- "digitalvirusa.vhx.tv": {
-  "url": "https://digitalvirusa.vhx.tv/",
-  "http_status": 404,
-  "title": "Not Found (404)",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-19 19:39:28 UTC"
- },
- "dns1nakednewsuncovered9.vhx.tv": {
-  "url": "https://dns1nakednewsuncovered9.vhx.tv/",
-  "http_status": 404,
-  "title": "Not Found (404)",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-19 19:39:28 UTC"
- },
- "portal.vhx.tv": {
-  "url": "https://portal.vhx.tv/",
-  "http_status": 301,
-  "title": "",
-  "redirect": "https://ondemand.campus21.tv/",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-19 19:39:28 UTC"
- },
- "www.guitarlessonvideos.vhx.tv": {
-  "url": "http://www.guitarlessonvideos.vhx.tv/",
-  "http_status": 429,
-  "title": "Just a moment...",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-19 19:39:28 UTC"
- },
- "devthezvirus.vhx.tv": {
-  "url": "https://devthezvirus.vhx.tv/",
-  "http_status": 404,
-  "title": "Not Found (404)",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-19 19:39:28 UTC"
- },
- "cim-api-uat.vhx.tv": {
-  "url": "https://cim-api-uat.vhx.tv/",
-  "http_status": 404,
-  "title": "Not Found (404)",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-19 19:39:28 UTC"
- },
- "unitednetworknews.vhx.tv": {
-  "url": "https://unitednetworknews.vhx.tv/",
-  "http_status": 301,
-  "title": "",
-  "redirect": "https://www.unitednetwork.tv/",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-19 19:39:28 UTC"
- },
- "cmjhs2014-2015digitalyearbookg.vhx.tv": {
-  "url": "https://cmjhs2014-2015digitalyearbookg.vhx.tv/",
-  "http_status": 404,
-  "title": "Not Found (404)",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-19 19:39:28 UTC"
- },
- "anewborning.vhx.tv": {
-  "url": "https://anewborning.vhx.tv/",
-  "http_status": 404,
-  "title": "Not Found (404)",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-19 19:39:28 UTC"
- },
- "testthezvirus.vhx.tv": {
-  "url": "https://testthezvirus.vhx.tv/",
-  "http_status": 404,
-  "title": "Not Found (404)",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-19 19:39:28 UTC"
- },
- "vpn.vhx.tv": {
-  "url": "https://vpn.vhx.tv/",
-  "http_status": 404,
-  "title": "Not Found (404)",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-19 19:39:28 UTC"
- },
- "searchportal-devhn9.vhx.tv": {
-  "url": "https://searchportal-devhn9.vhx.tv/",
-  "http_status": 404,
-  "title": "Not Found (404)",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-19 19:39:28 UTC"
- },
- "authorization.vhx.tv": {
-  "url": "https://authorization.vhx.tv/",
-  "http_status": 404,
-  "title": "Not Found (404)",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-19 19:39:28 UTC"
- },
- "acapitaltvcomg.vhx.tv": {
-  "url": "https://acapitaltvcomg.vhx.tv/",
-  "http_status": 404,
-  "title": "Not Found (404)",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-19 19:39:28 UTC"
- },
- "dogfood-dev.vhx.tv": {
-  "url": "https://dogfood-dev.vhx.tv/",
-  "http_status": 404,
-  "title": "Not Found (404)",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-19 19:39:28 UTC"
- },
  "kaiju-gke-dev.cloud.vimeo.com": {
   "url": "https://kaiju-gke-dev.cloud.vimeo.com/",
   "http_status": 404,
@@ -4749,7 +3581,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 01:38:15 UTC"
+  "last_checked": "2026-12-19 22:36:41 UTC"
  },
  "attuneagingstrategiessolutionsm.vhx.tv": {
   "url": "https://attuneagingstrategiessolutionsm.vhx.tv/",
@@ -4759,7 +3591,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 01:38:15 UTC"
+  "last_checked": "2026-12-19 22:36:41 UTC"
  },
  "kassotis1.vhx.tv": {
   "url": "https://kassotis1.vhx.tv/",
@@ -4769,7 +3601,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 01:38:15 UTC"
+  "last_checked": "2026-12-19 22:36:41 UTC"
  },
  "autilityponeocovid19-savpn.vhx.tv": {
   "url": "https://autilityponeocovid19-savpn.vhx.tv/",
@@ -4779,7 +3611,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 01:38:15 UTC"
+  "last_checked": "2026-12-19 22:36:41 UTC"
  },
  "intra.vhx.tv": {
   "url": "https://intra.vhx.tv/",
@@ -4789,7 +3621,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 01:38:15 UTC"
+  "last_checked": "2026-12-19 22:36:41 UTC"
  },
  "refitnessonline.vhx.tv": {
   "url": "https://refitnessonline.vhx.tv/",
@@ -4799,7 +3631,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 01:38:15 UTC"
+  "last_checked": "2026-12-19 22:36:41 UTC"
  },
  "projectbarretv5.vhx.tv": {
   "url": "https://projectbarretv5.vhx.tv/",
@@ -4809,7 +3641,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 01:38:15 UTC"
+  "last_checked": "2026-12-19 22:36:41 UTC"
  },
  "devautocc.cloud.vimeo.com": {
   "url": "https://devautocc.cloud.vimeo.com/",
@@ -4819,7 +3651,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 01:38:15 UTC"
+  "last_checked": "2026-12-19 22:36:41 UTC"
  },
  "14-15digitalyearbook.vhx.tv": {
   "url": "https://14-15digitalyearbook.vhx.tv/",
@@ -4829,7 +3661,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 01:38:15 UTC"
+  "last_checked": "2026-12-19 22:36:41 UTC"
  },
  "test62.vhx.tv": {
   "url": "https://test62.vhx.tv/",
@@ -4839,7 +3671,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 01:38:15 UTC"
+  "last_checked": "2026-12-19 22:36:41 UTC"
  },
  "pickleballtv1.vhx.tv": {
   "url": "https://pickleballtv1.vhx.tv/",
@@ -4849,7 +3681,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 01:38:15 UTC"
+  "last_checked": "2026-12-19 22:36:41 UTC"
  },
  "junkinews.vhx.tv": {
   "url": "https://junkinews.vhx.tv/",
@@ -4859,7 +3691,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 01:38:15 UTC"
+  "last_checked": "2026-12-19 22:36:41 UTC"
  },
  "digitaldance2s.vhx.tv": {
   "url": "https://digitaldance2s.vhx.tv/",
@@ -4869,7 +3701,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 01:38:15 UTC"
+  "last_checked": "2026-12-19 22:36:41 UTC"
  },
  "searchportal-dev.vhx.tv": {
   "url": "https://searchportal-dev.vhx.tv/",
@@ -4879,7 +3711,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 01:38:15 UTC"
+  "last_checked": "2026-12-19 22:36:41 UTC"
  },
  "12ozsportspay-per-view.vhx.tv": {
   "url": "https://12ozsportspay-per-view.vhx.tv/",
@@ -4889,7 +3721,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 01:38:15 UTC"
+  "last_checked": "2026-12-19 22:36:41 UTC"
  },
  "brianamasson.vhx.tv": {
   "url": "https://brianamasson.vhx.tv/",
@@ -4899,7 +3731,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 01:38:15 UTC"
+  "last_checked": "2026-12-19 22:36:41 UTC"
  },
  "nakednewsuncovered-dev.vhx.tv": {
   "url": "https://nakednewsuncovered-dev.vhx.tv/",
@@ -4909,7 +3741,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 01:38:15 UTC"
+  "last_checked": "2026-12-19 22:36:41 UTC"
  },
  "digitalpatternsofevidence7.vhx.tv": {
   "url": "https://digitalpatternsofevidence7.vhx.tv/",
@@ -4919,7 +3751,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 01:38:15 UTC"
+  "last_checked": "2026-12-19 22:36:41 UTC"
  },
  "nakednewsuncovered-mx1.vhx.tv": {
   "url": "https://nakednewsuncovered-mx1.vhx.tv/",
@@ -4929,7 +3761,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 01:38:15 UTC"
+  "last_checked": "2026-12-19 22:36:41 UTC"
  },
  "ftpnakednewsuncoveredi.vhx.tv": {
   "url": "https://ftpnakednewsuncoveredi.vhx.tv/",
@@ -4939,7 +3771,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 01:38:15 UTC"
+  "last_checked": "2026-12-19 22:36:41 UTC"
  },
  "acapitaltvcom.vhx.tv": {
   "url": "https://acapitaltvcom.vhx.tv/",
@@ -4949,7 +3781,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 01:38:15 UTC"
+  "last_checked": "2026-12-19 22:36:41 UTC"
  },
  "vpncofiles.vhx.tv": {
   "url": "https://vpncofiles.vhx.tv/",
@@ -4959,7 +3791,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 01:38:15 UTC"
+  "last_checked": "2026-12-19 22:36:41 UTC"
  },
  "rondodigitalstage.vhx.tv": {
   "url": "https://rondodigitalstage.vhx.tv/",
@@ -4969,7 +3801,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 01:38:15 UTC"
+  "last_checked": "2026-12-19 22:36:41 UTC"
  },
  "administratoro.vhx.tv": {
   "url": "https://administratoro.vhx.tv/",
@@ -4979,7 +3811,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 01:38:15 UTC"
+  "last_checked": "2026-12-19 22:36:41 UTC"
  },
  "stagecoach.vhx.tv": {
   "url": "https://stagecoach.vhx.tv/",
@@ -4989,7 +3821,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 01:38:15 UTC"
+  "last_checked": "2026-12-19 22:36:41 UTC"
  },
  "renewyoga.vhx.tv": {
   "url": "https://renewyoga.vhx.tv/",
@@ -4999,7 +3831,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 01:38:15 UTC"
+  "last_checked": "2026-12-19 22:36:41 UTC"
  },
  "ns3nakednewsuncovered.vhx.tv": {
   "url": "https://ns3nakednewsuncovered.vhx.tv/",
@@ -5009,7 +3841,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 01:38:15 UTC"
+  "last_checked": "2026-12-19 22:36:41 UTC"
  },
  "vpn-nakednewsuncovered.vhx.tv": {
   "url": "https://vpn-nakednewsuncovered.vhx.tv/",
@@ -5019,7 +3851,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 01:38:15 UTC"
+  "last_checked": "2026-12-19 22:36:41 UTC"
  },
  "cms.vhx.tv": {
   "url": "https://cms.vhx.tv/",
@@ -5029,7 +3861,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 01:38:15 UTC"
+  "last_checked": "2026-12-19 22:36:41 UTC"
  },
  "barclayspremierleaguem.vhx.tv": {
   "url": "https://barclayspremierleaguem.vhx.tv/",
@@ -5039,7 +3871,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 01:38:15 UTC"
+  "last_checked": "2026-12-19 22:36:41 UTC"
  },
  "fitprojecttv7.vhx.tv": {
   "url": "https://fitprojecttv7.vhx.tv/",
@@ -5049,7 +3881,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 01:38:15 UTC"
+  "last_checked": "2026-12-19 22:36:41 UTC"
  },
  "componeocovidevdemonwww1.sa.vhx.tv": {
   "url": "http://componeocovidevdemonwww1.sa.vhx.tv/",
@@ -5059,7 +3891,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 01:38:15 UTC"
+  "last_checked": "2026-12-19 22:36:41 UTC"
  },
  "www1nakednewsuncovered.vhx.tv": {
   "url": "https://www1nakednewsuncovered.vhx.tv/",
@@ -5069,7 +3901,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 01:38:15 UTC"
+  "last_checked": "2026-12-19 22:36:41 UTC"
  },
  "testglucoze.vhx.tv": {
   "url": "https://testglucoze.vhx.tv/",
@@ -5079,7 +3911,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 01:38:15 UTC"
+  "last_checked": "2026-12-19 22:36:41 UTC"
  },
  "lapilatesonline.vhx.tv": {
   "url": "https://lapilatesonline.vhx.tv/",
@@ -5089,7 +3921,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 01:38:15 UTC"
+  "last_checked": "2026-12-19 22:36:41 UTC"
  },
  "www.lol-staging.vhx.tv": {
   "url": "http://www.lol-staging.vhx.tv/",
@@ -5099,7 +3931,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 01:38:15 UTC"
+  "last_checked": "2026-12-19 22:36:41 UTC"
  },
  "autilityponeocovid19-sa-test.vhx.tv": {
   "url": "https://autilityponeocovid19-sa-test.vhx.tv/",
@@ -5109,7 +3941,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 01:38:15 UTC"
+  "last_checked": "2026-12-19 22:36:41 UTC"
  },
  "mx.componeocovidevdemon.sa.vhx.tv": {
   "url": "http://mx.componeocovidevdemon.sa.vhx.tv/",
@@ -5119,7 +3951,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 01:38:15 UTC"
+  "last_checked": "2026-12-19 22:36:41 UTC"
  },
  "videoapi-artax-us-central1-dev.cloud.vimeo.com": {
   "url": "https://videoapi-artax-us-central1-dev.cloud.vimeo.com/",
@@ -5129,7 +3961,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 01:38:15 UTC"
+  "last_checked": "2026-12-19 22:36:41 UTC"
  },
  "gws-rds-external-readonly-uathj.vhx.tv": {
   "url": "https://gws-rds-external-readonly-uathj.vhx.tv/",
@@ -5139,7 +3971,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 01:38:15 UTC"
+  "last_checked": "2026-12-19 22:36:41 UTC"
  },
  "test2.vhx.tv": {
   "url": "https://test2.vhx.tv/",
@@ -5149,7 +3981,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 01:38:15 UTC"
+  "last_checked": "2026-12-19 22:36:41 UTC"
  },
  "guitarlessonvideoszv.vhx.tv": {
   "url": "https://guitarlessonvideoszv.vhx.tv/",
@@ -5159,7 +3991,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 01:38:15 UTC"
+  "last_checked": "2026-12-19 22:36:41 UTC"
  },
  "webmailcomponeocovidevdemon.sa.vhx.tv": {
   "url": "http://webmailcomponeocovidevdemon.sa.vhx.tv/",
@@ -5169,7 +4001,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 01:38:15 UTC"
+  "last_checked": "2026-12-19 22:36:41 UTC"
  },
  "bizzbuzzdigitalmarketing.vhx.tv": {
   "url": "https://bizzbuzzdigitalmarketing.vhx.tv/",
@@ -5179,7 +4011,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 01:38:15 UTC"
+  "last_checked": "2026-12-19 22:36:41 UTC"
  },
  "dns2nakednewsuncovered.vhx.tv": {
   "url": "https://dns2nakednewsuncovered.vhx.tv/",
@@ -5189,7 +4021,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 01:38:15 UTC"
+  "last_checked": "2026-12-19 22:36:41 UTC"
  },
  "mail1nakednewsuncovered.vhx.tv": {
   "url": "https://mail1nakednewsuncovered.vhx.tv/",
@@ -5199,7 +4031,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 01:38:15 UTC"
+  "last_checked": "2026-12-19 22:36:41 UTC"
  },
  "attuneagingstrategiessolutions.vhx.tv": {
   "url": "https://attuneagingstrategiessolutions.vhx.tv/",
@@ -5209,7 +4041,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 02:41:59 UTC"
+  "last_checked": "2026-12-19 22:36:41 UTC"
  },
  "trevornoahlostintranslatione.vhx.tv": {
   "url": "https://trevornoahlostintranslatione.vhx.tv/",
@@ -5219,7 +4051,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 02:41:59 UTC"
+  "last_checked": "2026-12-19 22:36:41 UTC"
  },
  "dashboardg.vhx.tv": {
   "url": "https://dashboardg.vhx.tv/",
@@ -5229,7 +4061,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 02:41:59 UTC"
+  "last_checked": "2026-12-19 22:36:41 UTC"
  },
  "gcom-product-find-devhjj.vhx.tv": {
   "url": "https://gcom-product-find-devhjj.vhx.tv/",
@@ -5239,7 +4071,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 02:41:59 UTC"
+  "last_checked": "2026-12-19 22:36:41 UTC"
  },
  "vpnautilityponeocovid19-sa.vhx.tv": {
   "url": "https://vpnautilityponeocovid19-sa.vhx.tv/",
@@ -5249,7 +4081,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 02:46:09 UTC"
+  "last_checked": "2026-12-19 22:36:41 UTC"
  },
  "studiostapisrouge.vhx.tv": {
   "url": "https://studiostapisrouge.vhx.tv/",
@@ -5259,7 +4091,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 02:46:09 UTC"
+  "last_checked": "2026-12-19 22:36:41 UTC"
  },
  "componeocovidevdemon.sa-2018.vhx.tv": {
   "url": "http://componeocovidevdemon.sa-2018.vhx.tv/",
@@ -5269,7 +4101,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 02:46:09 UTC"
+  "last_checked": "2026-12-19 22:36:41 UTC"
  },
  "componeocovidevdemon.sa-web.vhx.tv": {
   "url": "http://componeocovidevdemon.sa-web.vhx.tv/",
@@ -5279,7 +4111,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 02:46:09 UTC"
+  "last_checked": "2026-12-19 22:36:41 UTC"
  },
  "test-sa.vhx.tv": {
   "url": "https://test-sa.vhx.tv/",
@@ -5289,7 +4121,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 02:46:09 UTC"
+  "last_checked": "2026-12-19 22:36:41 UTC"
  },
  "theporkotylershowkassotis.vhx.tv": {
   "url": "https://theporkotylershowkassotis.vhx.tv/",
@@ -5299,7 +4131,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 02:46:09 UTC"
+  "last_checked": "2026-12-19 22:36:41 UTC"
  },
  "businesssocietyy.vhx.tv": {
   "url": "https://businesssocietyy.vhx.tv/",
@@ -5309,17 +4141,17 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 02:46:09 UTC"
+  "last_checked": "2026-12-19 22:36:41 UTC"
  },
  "galeapicturess.vhx.tv": {
   "url": "https://galeapicturess.vhx.tv/",
-  "http_status": 404,
-  "title": "Not Found (404)",
+  "http_status": 429,
+  "title": "Just a moment...",
   "redirect": "",
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 02:46:09 UTC"
+  "last_checked": "2026-12-19 22:36:41 UTC"
  },
  "authenticate.vhx.tv": {
   "url": "https://authenticate.vhx.tv/",
@@ -9340,6 +8172,1196 @@
   "catchall": false,
   "interesting": true,
   "last_checked": "2026-12-19 18:58:03 UTC"
+ },
+ "wordonfiredigital.vhx.tv": {
+  "url": "https://wordonfiredigital.vhx.tv/",
+  "http_status": 301,
+  "title": "",
+  "redirect": "https://www.wofdigital.org/",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-19 19:02:12 UTC"
+ },
+ "news.vhx.tv": {
+  "url": "https://news.vhx.tv/",
+  "http_status": 404,
+  "title": "Not Found (404)",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-19 19:02:12 UTC"
+ },
+ "nakednewsuncovered-dns2.vhx.tv": {
+  "url": "https://nakednewsuncovered-dns2.vhx.tv/",
+  "http_status": 404,
+  "title": "Not Found (404)",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-19 19:02:12 UTC"
+ },
+ "live-api.cloud.vimeo.com": {
+  "url": "https://live-api.cloud.vimeo.com/",
+  "http_status": 404,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-19 19:02:12 UTC"
+ },
+ "jazzbluestv1.vhx.tv": {
+  "url": "https://jazzbluestv1.vhx.tv/",
+  "http_status": 301,
+  "title": "",
+  "redirect": "https://www.jazzandblues.tv/",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-19 19:02:12 UTC"
+ },
+ "autilityponeocovid19-sadev.vhx.tv": {
+  "url": "https://autilityponeocovid19-sadev.vhx.tv/",
+  "http_status": 404,
+  "title": "Not Found (404)",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-19 19:02:12 UTC"
+ },
+ "videoapi-artax-us-west1.cloud.vimeo.com": {
+  "url": "https://videoapi-artax-us-west1.cloud.vimeo.com/",
+  "http_status": 404,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-19 19:02:12 UTC"
+ },
+ "api.magisto.com": {
+  "url": "https://api.magisto.com/",
+  "http_status": 301,
+  "title": "",
+  "redirect": "https://vimeo.com/video-editor?utm_source=magisto&utm_medium=redirect&utm_campaign=migration",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-19 19:02:12 UTC"
+ },
+ "thezvirusportal.vhx.tv": {
+  "url": "https://thezvirusportal.vhx.tv/",
+  "http_status": 404,
+  "title": "Not Found (404)",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-19 19:02:12 UTC"
+ },
+ "btfdigitalstudios.vhx.tv": {
+  "url": "https://btfdigitalstudios.vhx.tv/",
+  "http_status": 404,
+  "title": "Not Found (404)",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-19 19:02:12 UTC"
+ },
+ "elastic.vhx.tv": {
+  "url": "https://elastic.vhx.tv/",
+  "http_status": 404,
+  "title": "Not Found (404)",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-19 19:02:12 UTC"
+ },
+ "dev-cofiles.vhx.tv": {
+  "url": "https://dev-cofiles.vhx.tv/",
+  "http_status": 404,
+  "title": "Not Found (404)",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-19 19:02:12 UTC"
+ },
+ "nakednewsuncovered-cloud.vhx.tv": {
+  "url": "https://nakednewsuncovered-cloud.vhx.tv/",
+  "http_status": 404,
+  "title": "Not Found (404)",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-19 19:02:12 UTC"
+ },
+ "sslvpn.vhx.tv": {
+  "url": "https://sslvpn.vhx.tv/",
+  "http_status": 404,
+  "title": "Not Found (404)",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-19 19:02:12 UTC"
+ },
+ "3aapi.vhx.tv": {
+  "url": "https://3aapi.vhx.tv/",
+  "http_status": 404,
+  "title": "Not Found (404)",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-19 19:02:12 UTC"
+ },
+ "beta.vhx.tv": {
+  "url": "https://beta.vhx.tv/",
+  "http_status": 404,
+  "title": "Not Found (404)",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-19 19:02:12 UTC"
+ },
+ "nakednewsuncoveredm.vhx.tv": {
+  "url": "https://nakednewsuncoveredm.vhx.tv/",
+  "http_status": 404,
+  "title": "Not Found (404)",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-19 19:02:12 UTC"
+ },
+ "clydevision.vhx.tv": {
+  "url": "https://clydevision.vhx.tv/",
+  "http_status": 301,
+  "title": "",
+  "redirect": "https://www.clydevisionfilms.com/",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-19 19:02:12 UTC"
+ },
+ "beingprezseriesc.vhx.tv": {
+  "url": "https://beingprezseriesc.vhx.tv/",
+  "http_status": 404,
+  "title": "Not Found (404)",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-19 19:02:12 UTC"
+ },
+ "authorizationa.vhx.tv": {
+  "url": "https://authorizationa.vhx.tv/",
+  "http_status": 404,
+  "title": "Not Found (404)",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-19 19:02:12 UTC"
+ },
+ "dash-ingest.cloud.vimeo.com": {
+  "url": "https://dash-ingest.cloud.vimeo.com/",
+  "http_status": 404,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-19 19:02:12 UTC"
+ },
+ "mx01-nakednewsuncovered.vhx.tv": {
+  "url": "https://mx01-nakednewsuncovered.vhx.tv/",
+  "http_status": 404,
+  "title": "Not Found (404)",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-19 19:02:12 UTC"
+ },
+ "akamai-ds-staging-vimeo-live.cloud.vimeo.com": {
+  "url": "https://akamai-ds-staging-vimeo-live.cloud.vimeo.com/",
+  "http_status": 404,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-19 19:02:12 UTC"
+ },
+ "dev.starlord.vimeo.com": {
+  "url": "https://dev.starlord.vimeo.com/",
+  "http_status": 415,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-19 19:02:12 UTC"
+ },
+ "watchinsighttv9.vhx.tv": {
+  "url": "https://watchinsighttv9.vhx.tv/",
+  "http_status": 404,
+  "title": "Not Found (404)",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-19 19:02:12 UTC"
+ },
+ "public.live-api.cloud.vimeo.com": {
+  "url": "https://public.live-api.cloud.vimeo.com/",
+  "http_status": 404,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-19 19:02:12 UTC"
+ },
+ "admin-api.venues.vimeo.com": {
+  "url": "https://admin-api.venues.vimeo.com/",
+  "http_status": 502,
+  "title": "Vimeo / Something went wrong",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-19 19:02:12 UTC"
+ },
+ "betty-dev.cloud.vimeo.com": {
+  "url": "https://betty-dev.cloud.vimeo.com/",
+  "http_status": 404,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-19 19:02:12 UTC"
+ },
+ "bk-premium.vhx.tv": {
+  "url": "https://bk-premium.vhx.tv/",
+  "http_status": 404,
+  "title": "Not Found (404)",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-19 19:02:12 UTC"
+ },
+ "portal-sa.vhx.tv": {
+  "url": "https://portal-sa.vhx.tv/",
+  "http_status": 404,
+  "title": "Not Found (404)",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-19 19:02:12 UTC"
+ },
+ "httpswawotv3vhxtv1.vhx.tv": {
+  "url": "https://httpswawotv3vhxtv1.vhx.tv/",
+  "http_status": 404,
+  "title": "Not Found (404)",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-19 19:02:12 UTC"
+ },
+ "nakednewsuncovered-ftp.vhx.tv": {
+  "url": "https://nakednewsuncovered-ftp.vhx.tv/",
+  "http_status": 404,
+  "title": "Not Found (404)",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-19 19:02:12 UTC"
+ },
+ "nakednewsuncovered-app.vhx.tv": {
+  "url": "https://nakednewsuncovered-app.vhx.tv/",
+  "http_status": 404,
+  "title": "Not Found (404)",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-19 19:02:12 UTC"
+ },
+ "ftp-nakednewsuncoveredu.vhx.tv": {
+  "url": "https://ftp-nakednewsuncoveredu.vhx.tv/",
+  "http_status": 404,
+  "title": "Not Found (404)",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-19 19:02:12 UTC"
+ },
+ "onlinewellnessexperience.vhx.tv": {
+  "url": "https://onlinewellnessexperience.vhx.tv/",
+  "http_status": 301,
+  "title": "",
+  "redirect": "https://online.adzenturesyoga.com/",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-19 19:02:12 UTC"
+ },
+ "thespacetv2.vhx.tv": {
+  "url": "https://thespacetv2.vhx.tv/",
+  "http_status": 301,
+  "title": "",
+  "redirect": "https://www.thespace.tv/",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-19 19:02:12 UTC"
+ },
+ "chuncensored-stagingy.vhx.tv": {
+  "url": "https://chuncensored-stagingy.vhx.tv/",
+  "http_status": 404,
+  "title": "Not Found (404)",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-19 19:02:12 UTC"
+ },
+ "abundancedigital1.vhx.tv": {
+  "url": "https://abundancedigital1.vhx.tv/",
+  "http_status": 301,
+  "title": "",
+  "redirect": "https://members.su.org/",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-19 19:02:12 UTC"
+ },
+ "skitv2.vhx.tv": {
+  "url": "https://skitv2.vhx.tv/",
+  "http_status": 404,
+  "title": "Not Found (404)",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-19 19:02:12 UTC"
+ },
+ "boatv3601.vhx.tv": {
+  "url": "https://boatv3601.vhx.tv/",
+  "http_status": 404,
+  "title": "Not Found (404)",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-19 19:02:12 UTC"
+ },
+ "manilowtv9.vhx.tv": {
+  "url": "https://manilowtv9.vhx.tv/",
+  "http_status": 404,
+  "title": "Not Found (404)",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-19 19:02:12 UTC"
+ },
+ "gws-dev.vhx.tv": {
+  "url": "https://gws-dev.vhx.tv/",
+  "http_status": 404,
+  "title": "Not Found (404)",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-19 19:02:12 UTC"
+ },
+ "cpanel.vhx.tv": {
+  "url": "https://cpanel.vhx.tv/",
+  "http_status": 404,
+  "title": "Not Found (404)",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-19 19:02:12 UTC"
+ },
+ "cocosonneautobiografischesundhochsensibilittq.vhx.tv": {
+  "url": "https://cocosonneautobiografischesundhochsensibilittq.vhx.tv/",
+  "http_status": 404,
+  "title": "Not Found (404)",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-19 19:02:12 UTC"
+ },
+ "ciotest.vhx.tv": {
+  "url": "https://ciotest.vhx.tv/",
+  "http_status": 404,
+  "title": "Not Found (404)",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-19 19:02:12 UTC"
+ },
+ "devsa.vhx.tv": {
+  "url": "https://devsa.vhx.tv/",
+  "http_status": 404,
+  "title": "Not Found (404)",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-19 19:02:12 UTC"
+ },
+ "cassowarya.vhx.tv": {
+  "url": "https://cassowarya.vhx.tv/",
+  "http_status": 404,
+  "title": "Not Found (404)",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-19 19:02:12 UTC"
+ },
+ "peacecorpsfilm.vhx.tv": {
+  "url": "https://peacecorpsfilm.vhx.tv/",
+  "http_status": 404,
+  "title": "Not Found (404)",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-19 19:02:12 UTC"
+ },
+ "preprod.vhx.tv": {
+  "url": "https://preprod.vhx.tv/",
+  "http_status": 404,
+  "title": "Not Found (404)",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-19 19:02:12 UTC"
+ },
+ "guitarlessonvideos.vhx.tv": {
+  "url": "https://guitarlessonvideos.vhx.tv/",
+  "http_status": 404,
+  "title": "Not Found (404)",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-19 19:02:12 UTC"
+ },
+ "preview.vhx.tv": {
+  "url": "https://preview.vhx.tv/",
+  "http_status": 404,
+  "title": "Not Found (404)",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-19 19:02:12 UTC"
+ },
+ "ks-invoice-api.vhx.tv": {
+  "url": "https://ks-invoice-api.vhx.tv/",
+  "http_status": 404,
+  "title": "Not Found (404)",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-19 19:02:12 UTC"
+ },
+ "videoapi-cdn.vimeo.com": {
+  "url": "https://videoapi-cdn.vimeo.com/",
+  "http_status": 404,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-19 19:02:12 UTC"
+ },
+ "git.vhx.tv": {
+  "url": "https://git.vhx.tv/",
+  "http_status": 404,
+  "title": "Not Found (404)",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-19 19:02:12 UTC"
+ },
+ "alwayslatetv1.vhx.tv": {
+  "url": "https://alwayslatetv1.vhx.tv/",
+  "http_status": 404,
+  "title": "Not Found (404)",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-19 19:02:12 UTC"
+ },
+ "anewday1.vhx.tv": {
+  "url": "https://anewday1.vhx.tv/",
+  "http_status": 404,
+  "title": "Not Found (404)",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-19 19:02:12 UTC"
+ },
+ "nakednewsuncovered-forum.vhx.tv": {
+  "url": "https://nakednewsuncovered-forum.vhx.tv/",
+  "http_status": 404,
+  "title": "Not Found (404)",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-19 19:02:12 UTC"
+ },
+ "componeocovidevdemonwww.sa.vhx.tv": {
+  "url": "http://componeocovidevdemonwww.sa.vhx.tv/",
+  "http_status": 429,
+  "title": "Just a moment...",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-19 19:02:12 UTC"
+ },
+ "knowledgemanagement.vhx.tv": {
+  "url": "https://knowledgemanagement.vhx.tv/",
+  "http_status": 404,
+  "title": "Not Found (404)",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-19 19:02:12 UTC"
+ },
+ "ipv6.vhx.tv": {
+  "url": "https://ipv6.vhx.tv/",
+  "http_status": 404,
+  "title": "Not Found (404)",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-19 19:39:28 UTC"
+ },
+ "ks-order-api.vhx.tv": {
+  "url": "https://ks-order-api.vhx.tv/",
+  "http_status": 404,
+  "title": "Not Found (404)",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-19 19:39:28 UTC"
+ },
+ "api-autilityponeocovid19-sa.vhx.tv": {
+  "url": "https://api-autilityponeocovid19-sa.vhx.tv/",
+  "http_status": 404,
+  "title": "Not Found (404)",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-19 19:39:28 UTC"
+ },
+ "2019componeocovidevdemon.sa.vhx.tv": {
+  "url": "http://2019componeocovidevdemon.sa.vhx.tv/",
+  "http_status": 429,
+  "title": "Just a moment...",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-19 19:39:28 UTC"
+ },
+ "vpn.thezvirus.vhx.tv": {
+  "url": "http://vpn.thezvirus.vhx.tv/",
+  "http_status": 429,
+  "title": "Just a moment...",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-19 19:39:28 UTC"
+ },
+ "nakednewsuncovered-ns1.vhx.tv": {
+  "url": "https://nakednewsuncovered-ns1.vhx.tv/",
+  "http_status": 404,
+  "title": "Not Found (404)",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-19 19:39:28 UTC"
+ },
+ "paywatch.vhx.tv": {
+  "url": "https://paywatch.vhx.tv/",
+  "http_status": 301,
+  "title": "",
+  "redirect": "https://www.pay.watch/",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-19 19:39:28 UTC"
+ },
+ "smartphonepay.vhx.tv": {
+  "url": "https://smartphonepay.vhx.tv/",
+  "http_status": 404,
+  "title": "Not Found (404)",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-19 19:39:28 UTC"
+ },
+ "vtrctv1vhxtv.vhx.tv": {
+  "url": "https://vtrctv1vhxtv.vhx.tv/",
+  "http_status": 301,
+  "title": "",
+  "redirect": "https://www.vtrc.tv/",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-19 19:39:28 UTC"
+ },
+ "pressplay.vhx.tv": {
+  "url": "https://pressplay.vhx.tv/",
+  "http_status": 404,
+  "title": "Not Found (404)",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-19 19:39:28 UTC"
+ },
+ "dns2nakednewsuncovereds.vhx.tv": {
+  "url": "https://dns2nakednewsuncovereds.vhx.tv/",
+  "http_status": 404,
+  "title": "Not Found (404)",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-19 19:39:28 UTC"
+ },
+ "befitdev.vhx.tv": {
+  "url": "https://befitdev.vhx.tv/",
+  "http_status": 404,
+  "title": "Not Found (404)",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-19 19:39:28 UTC"
+ },
+ "dogbegonew.vhx.tv": {
+  "url": "https://dogbegonew.vhx.tv/",
+  "http_status": 404,
+  "title": "Not Found (404)",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-19 19:39:28 UTC"
+ },
+ "bohemiathelifeofanewyorkcitypoet.vhx.tv": {
+  "url": "https://bohemiathelifeofanewyorkcitypoet.vhx.tv/",
+  "http_status": 404,
+  "title": "Not Found (404)",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-19 19:39:28 UTC"
+ },
+ "dev-sa.vhx.tv": {
+  "url": "https://dev-sa.vhx.tv/",
+  "http_status": 404,
+  "title": "Not Found (404)",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-19 19:39:28 UTC"
+ },
+ "hostnakednewsuncovered.vhx.tv": {
+  "url": "https://hostnakednewsuncovered.vhx.tv/",
+  "http_status": 404,
+  "title": "Not Found (404)",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-19 19:39:28 UTC"
+ },
+ "hitv2.vhx.tv": {
+  "url": "https://hitv2.vhx.tv/",
+  "http_status": 301,
+  "title": "",
+  "redirect": "https://www.indiechannel.tv/",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-19 19:39:28 UTC"
+ },
+ "componeocovidevdemonmailserver.vhx.tv": {
+  "url": "https://componeocovidevdemonmailserver.vhx.tv/",
+  "http_status": 404,
+  "title": "Not Found (404)",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-19 19:39:28 UTC"
+ },
+ "digitalcommerceforthenewdecade1y.vhx.tv": {
+  "url": "https://digitalcommerceforthenewdecade1y.vhx.tv/",
+  "http_status": 404,
+  "title": "Not Found (404)",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-19 19:39:28 UTC"
+ },
+ "nakednewsuncovered-mx7.vhx.tv": {
+  "url": "https://nakednewsuncovered-mx7.vhx.tv/",
+  "http_status": 404,
+  "title": "Not Found (404)",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-19 19:39:28 UTC"
+ },
+ "live-yoda-dev.cloud.vimeo.com": {
+  "url": "https://live-yoda-dev.cloud.vimeo.com/",
+  "http_status": 302,
+  "title": "",
+  "redirect": "https://accounts.google.com/o/oauth2/v2/auth?client_id=369001918367-t5qrahnqdaasaifvk6akpqkpjk9vli58.apps.googleusercontent.com&response_type=code&scope=openid+email&redirect_uri=https://iap.googleapi",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-19 19:39:28 UTC"
+ },
+ "formed-staging.vhx.tv": {
+  "url": "https://formed-staging.vhx.tv/",
+  "http_status": 301,
+  "title": "",
+  "redirect": "https://app.stage.formed.org/app/browse",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-19 19:39:28 UTC"
+ },
+ "lmodtest.vhx.tv": {
+  "url": "https://lmodtest.vhx.tv/",
+  "http_status": 301,
+  "title": "",
+  "redirect": "https://watch.lmplus-test.com/",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-19 19:39:28 UTC"
+ },
+ "formed-staging1.vhx.tv": {
+  "url": "https://formed-staging1.vhx.tv/",
+  "http_status": 404,
+  "title": "Not Found (404)",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-19 19:39:28 UTC"
+ },
+ "premierone.vhx.tv": {
+  "url": "https://premierone.vhx.tv/",
+  "http_status": 301,
+  "title": "",
+  "redirect": "https://live.premier-one.com/",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-19 19:39:28 UTC"
+ },
+ "nakednewsuncoveredweb.vhx.tv": {
+  "url": "https://nakednewsuncoveredweb.vhx.tv/",
+  "http_status": 404,
+  "title": "Not Found (404)",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-19 19:39:28 UTC"
+ },
+ "nakednewsuncovered-mail.vhx.tv": {
+  "url": "https://nakednewsuncovered-mail.vhx.tv/",
+  "http_status": 404,
+  "title": "Not Found (404)",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-19 19:39:28 UTC"
+ },
+ "test38.vhx.tv": {
+  "url": "https://test38.vhx.tv/",
+  "http_status": 404,
+  "title": "Not Found (404)",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-19 19:39:28 UTC"
+ },
+ "digitalvirus.vhx.tv": {
+  "url": "https://digitalvirus.vhx.tv/",
+  "http_status": 404,
+  "title": "Not Found (404)",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-19 19:39:28 UTC"
+ },
+ "cinemapipocaemcasa.vhx.tv": {
+  "url": "https://cinemapipocaemcasa.vhx.tv/",
+  "http_status": 404,
+  "title": "Not Found (404)",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-19 19:39:28 UTC"
+ },
+ "apexpredator.vhx.tv": {
+  "url": "https://apexpredator.vhx.tv/",
+  "http_status": 301,
+  "title": "",
+  "redirect": "https://www.apexpredator.tv/",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-19 19:39:28 UTC"
+ },
+ "loyolapress3.vhx.tv": {
+  "url": "https://loyolapress3.vhx.tv/",
+  "http_status": 404,
+  "title": "Not Found (404)",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-19 19:39:28 UTC"
+ },
+ "akamai-test.vhx.tv": {
+  "url": "https://akamai-test.vhx.tv/",
+  "http_status": 404,
+  "title": "Not Found (404)",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-19 19:39:28 UTC"
+ },
+ "login.vhx.tv": {
+  "url": "https://login.vhx.tv/",
+  "http_status": 301,
+  "title": "",
+  "redirect": "https://vimeo.com/ott/",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-19 19:39:28 UTC"
+ },
+ "nakednewsuncovered-server.vhx.tv": {
+  "url": "https://nakednewsuncovered-server.vhx.tv/",
+  "http_status": 404,
+  "title": "Not Found (404)",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-19 19:39:28 UTC"
+ },
+ "secure-nakednewsuncovered.vhx.tv": {
+  "url": "https://secure-nakednewsuncovered.vhx.tv/",
+  "http_status": 404,
+  "title": "Not Found (404)",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-19 19:39:28 UTC"
+ },
+ "ks-program-api.vhx.tv": {
+  "url": "https://ks-program-api.vhx.tv/",
+  "http_status": 404,
+  "title": "Not Found (404)",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-19 19:39:28 UTC"
+ },
+ "apiautilityponeocovid19-sa.vhx.tv": {
+  "url": "https://apiautilityponeocovid19-sa.vhx.tv/",
+  "http_status": 404,
+  "title": "Not Found (404)",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-19 19:39:28 UTC"
+ },
+ "nakednewsuncovered-secure.vhx.tv": {
+  "url": "https://nakednewsuncovered-secure.vhx.tv/",
+  "http_status": 404,
+  "title": "Not Found (404)",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-19 19:39:28 UTC"
+ },
+ "mohagrafik.vhx.tv": {
+  "url": "https://mohagrafik.vhx.tv/",
+  "http_status": 404,
+  "title": "Not Found (404)",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-19 19:39:28 UTC"
+ },
+ "godsgreatesthits.vhx.tv": {
+  "url": "https://godsgreatesthits.vhx.tv/",
+  "http_status": 404,
+  "title": "Not Found (404)",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-19 19:39:28 UTC"
+ },
+ "bbsnakednewsuncoveredhgn.vhx.tv": {
+  "url": "https://bbsnakednewsuncoveredhgn.vhx.tv/",
+  "http_status": 404,
+  "title": "Not Found (404)",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-19 19:39:28 UTC"
+ },
+ "savpn.vhx.tv": {
+  "url": "https://savpn.vhx.tv/",
+  "http_status": 404,
+  "title": "Not Found (404)",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-19 19:39:28 UTC"
+ },
+ "cheeranddanceportali.vhx.tv": {
+  "url": "https://cheeranddanceportali.vhx.tv/",
+  "http_status": 404,
+  "title": "Not Found (404)",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-19 19:39:28 UTC"
+ },
+ "digitalvirusa.vhx.tv": {
+  "url": "https://digitalvirusa.vhx.tv/",
+  "http_status": 404,
+  "title": "Not Found (404)",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-19 19:39:28 UTC"
+ },
+ "dns1nakednewsuncovered9.vhx.tv": {
+  "url": "https://dns1nakednewsuncovered9.vhx.tv/",
+  "http_status": 404,
+  "title": "Not Found (404)",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-19 19:39:28 UTC"
+ },
+ "portal.vhx.tv": {
+  "url": "https://portal.vhx.tv/",
+  "http_status": 301,
+  "title": "",
+  "redirect": "https://ondemand.campus21.tv/",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-19 19:39:28 UTC"
+ },
+ "www.guitarlessonvideos.vhx.tv": {
+  "url": "http://www.guitarlessonvideos.vhx.tv/",
+  "http_status": 429,
+  "title": "Just a moment...",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-19 19:39:28 UTC"
+ },
+ "devthezvirus.vhx.tv": {
+  "url": "https://devthezvirus.vhx.tv/",
+  "http_status": 404,
+  "title": "Not Found (404)",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-19 19:39:28 UTC"
+ },
+ "cim-api-uat.vhx.tv": {
+  "url": "https://cim-api-uat.vhx.tv/",
+  "http_status": 404,
+  "title": "Not Found (404)",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-19 19:39:28 UTC"
+ },
+ "unitednetworknews.vhx.tv": {
+  "url": "https://unitednetworknews.vhx.tv/",
+  "http_status": 301,
+  "title": "",
+  "redirect": "https://www.unitednetwork.tv/",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-19 19:39:28 UTC"
+ },
+ "cmjhs2014-2015digitalyearbookg.vhx.tv": {
+  "url": "https://cmjhs2014-2015digitalyearbookg.vhx.tv/",
+  "http_status": 404,
+  "title": "Not Found (404)",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-19 19:39:28 UTC"
+ },
+ "anewborning.vhx.tv": {
+  "url": "https://anewborning.vhx.tv/",
+  "http_status": 404,
+  "title": "Not Found (404)",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-19 19:39:28 UTC"
+ },
+ "testthezvirus.vhx.tv": {
+  "url": "https://testthezvirus.vhx.tv/",
+  "http_status": 404,
+  "title": "Not Found (404)",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-19 19:39:28 UTC"
+ },
+ "vpn.vhx.tv": {
+  "url": "https://vpn.vhx.tv/",
+  "http_status": 404,
+  "title": "Not Found (404)",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-19 19:39:28 UTC"
+ },
+ "searchportal-devhn9.vhx.tv": {
+  "url": "https://searchportal-devhn9.vhx.tv/",
+  "http_status": 404,
+  "title": "Not Found (404)",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-19 19:39:28 UTC"
+ },
+ "authorization.vhx.tv": {
+  "url": "https://authorization.vhx.tv/",
+  "http_status": 404,
+  "title": "Not Found (404)",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-19 19:39:28 UTC"
+ },
+ "acapitaltvcomg.vhx.tv": {
+  "url": "https://acapitaltvcomg.vhx.tv/",
+  "http_status": 404,
+  "title": "Not Found (404)",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-19 19:39:28 UTC"
+ },
+ "dogfood-dev.vhx.tv": {
+  "url": "https://dogfood-dev.vhx.tv/",
+  "http_status": 404,
+  "title": "Not Found (404)",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-19 19:39:28 UTC"
+ },
+ "artofpressurefightinge.vhx.tv": {
+  "url": "https://artofpressurefightinge.vhx.tv/",
+  "http_status": 404,
+  "title": "Not Found (404)",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-19 22:32:32 UTC"
  },
  "myhauntedhq.vhx.tv": {
   "url": "https://myhauntedhq.vhx.tv/",
@@ -23165,6 +23187,46 @@
   "interesting": false,
   "last_checked": "2026-12-19 18:58:03 UTC"
  },
+ "addproductions.vhx.tv": {
+  "url": "https://addproductions.vhx.tv/",
+  "http_status": 200,
+  "title": "ADD Productions",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-19 22:32:32 UTC"
+ },
+ "aglow.vhx.tv": {
+  "url": "https://aglow.vhx.tv/",
+  "http_status": 200,
+  "title": "Aglow TV",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-19 22:32:32 UTC"
+ },
+ "clubconfessions.vhx.tv": {
+  "url": "https://clubconfessions.vhx.tv/",
+  "http_status": 200,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-19 22:32:32 UTC"
+ },
+ "bedroomworship.vhx.tv": {
+  "url": "https://bedroomworship.vhx.tv/",
+  "http_status": 200,
+  "title": "Bedroom Worship",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-19 22:32:32 UTC"
+ },
  "cosplayfetishbattledronesc.vhx.tv": {
   "url": "https://cosplayfetishbattledronesc.vhx.tv/",
   "http_status": 404,
@@ -25827,66 +25889,6 @@
  },
  "coalescecreativenetworkccny.vhx.tv": {
   "url": "https://coalescecreativenetworkccny.vhx.tv/",
-  "http_status": 404,
-  "title": "Not Found (404)",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2026-12-12 23:32:31 UTC"
- },
- "harpersistersentertainmenta.vhx.tv": {
-  "url": "https://harpersistersentertainmenta.vhx.tv/",
-  "http_status": 404,
-  "title": "Not Found (404)",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2026-12-12 23:32:31 UTC"
- },
- "popsugarfitness5.vhx.tv": {
-  "url": "https://popsugarfitness5.vhx.tv/",
-  "http_status": 404,
-  "title": "Not Found (404)",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2026-12-12 23:32:31 UTC"
- },
- "americanbloggers.vhx.tv": {
-  "url": "https://americanbloggers.vhx.tv/",
-  "http_status": 404,
-  "title": "Not Found (404)",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2026-12-12 23:32:31 UTC"
- },
- "heidiyogay.vhx.tv": {
-  "url": "https://heidiyogay.vhx.tv/",
-  "http_status": 404,
-  "title": "Not Found (404)",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2026-12-12 23:32:31 UTC"
- },
- "danceadtcy.vhx.tv": {
-  "url": "https://danceadtcy.vhx.tv/",
-  "http_status": 404,
-  "title": "Not Found (404)",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2026-12-12 23:32:31 UTC"
- },
- "adamyounggolfc.vhx.tv": {
-  "url": "https://adamyounggolfc.vhx.tv/",
   "http_status": 404,
   "title": "Not Found (404)",
   "redirect": "",
