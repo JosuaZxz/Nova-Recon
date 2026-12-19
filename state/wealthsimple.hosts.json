@@ -37,7 +37,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 09:05:00 UTC"
+  "last_checked": "2026-12-19 09:33:21 UTC"
  },
  "product-news.wealthsimple.com": {
   "url": "https://product-news.wealthsimple.com/",
@@ -47,17 +47,17 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 09:05:00 UTC"
+  "last_checked": "2026-12-19 09:33:21 UTC"
  },
  "paymentcard.wealthsimple.com": {
   "url": "https://paymentcard.wealthsimple.com/",
   "http_status": 301,
   "title": "",
-  "redirect": "https://my.wealthsimple.com/app/login?pid=WS Visa Infinite NFC&af_xp=custom&af_dp=wstrade%3A%2F%2F&shortlink=paymentcard&af_force_deeplink=true&c=WS Visa Infinite NFC&source_caller=ui&onelink_id=74rd",
+  "redirect": "https://my.wealthsimple.com/app/login?af_dp=wstrade%3A%2F%2F&c=WS Visa Infinite NFC&af_force_deeplink=true&source_caller=ui&pid=WS Visa Infinite NFC&af_xp=custom&shortlink=paymentcard&onelink_id=74rd",
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 09:05:00 UTC"
+  "last_checked": "2026-12-19 09:33:21 UTC"
  },
  "work-staging.wealthsimple.com": {
   "url": "https://work-staging.wealthsimple.com/",
@@ -67,7 +67,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 09:05:00 UTC"
+  "last_checked": "2026-12-19 09:33:21 UTC"
  },
  "apex-staging.wealthsimple.com": {
   "url": "https://apex-staging.wealthsimple.com/",
@@ -77,7 +77,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 09:05:00 UTC"
+  "last_checked": "2026-12-19 09:33:21 UTC"
  },
  "autumn-advicstaginwww.builds.wealthsimple.com": {
   "url": "https://autumn-advicstaginwww.builds.wealthsimple.com/",
@@ -1198,7 +1198,9 @@
   ],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-19 09:05:00 UTC"
+  "last_checked": "2026-12-19 09:33:21 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "business.wealthsimple.com": {
   "url": "https://business.wealthsimple.com/",
@@ -1208,7 +1210,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-18 05:08:14 UTC"
+  "last_checked": "2026-12-19 09:33:21 UTC"
  },
  "pm-bounces.wealthsimple.com": {
   "url": "http://pm-bounces.wealthsimple.com/",
@@ -1220,7 +1222,7 @@
   ],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-19 09:05:00 UTC"
+  "last_checked": "2026-12-19 09:33:21 UTC"
  },
  "www.wealthsimple.com": {
   "url": "https://www.wealthsimple.com/en-ca",
@@ -1261,7 +1263,9 @@
   ],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-19 09:05:00 UTC"
+  "last_checked": "2026-12-19 09:33:21 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "link.wealthsimple.com": {
   "url": "https://link.wealthsimple.com/?rb.routing.mode=proxy&rb.routing.signature=633907&source=0d72bd0b252c4fcd976d17990c2d5882",
@@ -1283,7 +1287,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-19 09:05:00 UTC"
+  "last_checked": "2026-12-19 09:33:21 UTC"
  },
  "securestatements.wealthsimple.com": {
   "url": "https://securestatements.wealthsimple.com/auth/",
@@ -1291,14 +1295,16 @@
   "title": "Wealthsimple",
   "redirect": "https://securestatements.wealthsimple.com/auth/",
   "scripts": [
-   "https://securestatements.wealthsimple.com/auth/https&#58;&#47;&#47;static-securestatements.wealthsimple.com/js/jstz.min.js?nocache=-2110243363",
-   "https://securestatements.wealthsimple.com/auth/https&#58;&#47;&#47;static-securestatements.wealthsimple.com/js/moment-timezone-with-data-1970-2030.min.js?nocache=-2110243363",
-   "https://securestatements.wealthsimple.com/auth/https&#58;&#47;&#47;static-securestatements.wealthsimple.com/js/timezones.js?nocache=-2110243363",
-   "https://securestatements.wealthsimple.com/js/i18n/messagesBundle_en_US.js?nocache=-2110243363"
+   "https://securestatements.wealthsimple.com/auth/https&#58;&#47;&#47;static-securestatements.wealthsimple.com/js/jstz.min.js?nocache=1939192328",
+   "https://securestatements.wealthsimple.com/auth/https&#58;&#47;&#47;static-securestatements.wealthsimple.com/js/moment-timezone-with-data-1970-2030.min.js?nocache=1939192328",
+   "https://securestatements.wealthsimple.com/auth/https&#58;&#47;&#47;static-securestatements.wealthsimple.com/js/timezones.js?nocache=1939192328",
+   "https://securestatements.wealthsimple.com/js/i18n/messagesBundle_en_US.js?nocache=1939192328"
   ],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-19 09:05:00 UTC"
+  "last_checked": "2026-12-19 09:33:21 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "design-system.wealthsimple.com": {
   "url": "https://design-system.wealthsimple.com/",
@@ -1320,7 +1326,7 @@
   ],
   "catchall": true,
   "interesting": false,
-  "last_checked": "2026-12-19 09:05:00 UTC"
+  "last_checked": "2026-12-19 09:33:21 UTC"
  },
  "assets.wealthsimple.com": {
   "url": "https://assets.wealthsimple.com/",
@@ -1345,17 +1351,21 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-19 09:05:00 UTC"
+  "last_checked": "2026-12-19 09:33:21 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "wsp.wealthsimple.com": {
-  "url": "https://wsp.wealthsimple.com/?rb.routing.mode=proxy&rb.routing.signature=322102",
+  "url": "https://wsp.wealthsimple.com/?rb.routing.mode=proxy&rb.routing.signature=90495",
   "http_status": 200,
   "title": "Rebrandly",
-  "redirect": "https://wsp.wealthsimple.com/?rb.routing.mode=proxy&rb.routing.signature=322102",
+  "redirect": "https://wsp.wealthsimple.com/?rb.routing.mode=proxy&rb.routing.signature=90495",
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-19 09:05:00 UTC"
+  "last_checked": "2026-12-19 09:33:21 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "insights.wealthsimple.com": {
   "url": "https://insights.wealthsimple.com/",
@@ -1365,7 +1375,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-19 09:05:00 UTC"
+  "last_checked": "2026-12-19 09:33:21 UTC"
  },
  "careers.wealthsimple.com": {
   "url": "https://careers.wealthsimple.com/",
@@ -1375,7 +1385,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-16 19:12:52 UTC"
+  "last_checked": "2026-12-19 09:33:21 UTC"
  },
  "engineering.wealthsimple.com": {
   "url": "https://engineering.wealthsimple.com/",
@@ -1387,7 +1397,7 @@
   ],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-19 09:05:00 UTC"
+  "last_checked": "2026-12-19 09:33:21 UTC"
  },
  "cdn-wwwwww.builds.wealthsimple.com": {
   "url": "https://cdn-wwwwww.builds.wealthsimple.com/",
@@ -1865,7 +1875,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-19 09:05:00 UTC"
+  "last_checked": "2026-12-19 09:33:21 UTC"
  },
  "uk.bonds.builds.wealthsimple.com": {
   "url": "http://uk.bonds.builds.wealthsimple.com/",
@@ -2013,7 +2023,9 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-19 09:05:00 UTC"
+  "last_checked": "2026-12-19 09:33:21 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "ac.uk.charlesb.builds.wealthsimple.com": {
   "url": "http://ac.uk.charlesb.builds.wealthsimple.com/",
@@ -3749,7 +3761,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-11-26 14:22:55 UTC"
+  "last_checked": "2026-12-19 09:33:21 UTC"
  },
  "compliance-documents.cdn.wealthsimple.com": {
   "url": "https://compliance-documents.cdn.wealthsimple.com/",
@@ -4149,7 +4161,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-11-26 14:22:55 UTC"
+  "last_checked": "2026-12-19 09:33:21 UTC"
  },
  "9faqwww.builds.wealthsimple.com": {
   "url": "https://9faqwww.builds.wealthsimple.com/",
@@ -4612,7 +4624,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-11-26 14:22:55 UTC"
+  "last_checked": "2026-12-19 09:33:21 UTC"
  },
  "ac.uk.1857.builds.wealthsimple.com": {
   "url": "http://ac.uk.1857.builds.wealthsimple.com/",
@@ -5399,7 +5411,9 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-19 09:05:00 UTC"
+  "last_checked": "2026-12-19 09:33:21 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "wwwo.anunturi.builds.wealthsimple.com": {
   "url": "http://wwwo.anunturi.builds.wealthsimple.com/",
@@ -5598,7 +5612,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-11-28 21:57:00 UTC"
+  "last_checked": "2026-12-19 09:33:21 UTC"
  },
  "acm.uk.11091.builds.wealthsimple.com": {
   "url": "http://acm.uk.11091.builds.wealthsimple.com/",
@@ -5630,7 +5644,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-11-28 21:57:00 UTC"
+  "last_checked": "2026-12-19 09:33:21 UTC"
  },
  "astraiaw.builds.wealthsimple.com": {
   "url": "https://astraiaw.builds.wealthsimple.com/",
@@ -5697,7 +5711,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-11-28 21:57:00 UTC"
+  "last_checked": "2026-12-19 09:33:21 UTC"
  },
  "uk.9797.builds.wealthsimple.com": {
   "url": "http://uk.9797.builds.wealthsimple.com/",
@@ -5964,7 +5978,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-11-28 21:57:00 UTC"
+  "last_checked": "2026-12-19 09:33:21 UTC"
  },
  "ed.ac.uk.1542-sasg-faq-www.builds.wealthsimple.com": {
   "url": "http://ed.ac.uk.1542-sasg-faq-www.builds.wealthsimple.com/",
@@ -6142,7 +6156,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-11-28 21:57:00 UTC"
+  "last_checked": "2026-12-19 09:33:21 UTC"
  },
  "uka.chatpro.builds.wealthsimple.com": {
   "url": "http://uka.chatpro.builds.wealthsimple.com/",
@@ -6557,7 +6571,9 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-19 09:05:00 UTC"
+  "last_checked": "2026-12-19 09:33:21 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "churw.builds.wealthsimple.com": {
   "url": "https://churw.builds.wealthsimple.com/",
@@ -6627,7 +6643,9 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-19 09:05:00 UTC"
+  "last_checked": "2026-12-19 09:33:21 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "is.ed.ac.uk.5950.builds.wealthsimple.com": {
   "url": "http://is.ed.ac.uk.5950.builds.wealthsimple.com/",
@@ -6661,7 +6679,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-11-30 10:33:40 UTC"
+  "last_checked": "2026-12-19 09:33:21 UTC"
  },
  "ede.ac.uk.sasg-faq-www.11707.builds.wealthsimple.com": {
   "url": "http://ede.ac.uk.sasg-faq-www.11707.builds.wealthsimple.com/",
@@ -6803,7 +6821,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-11-30 10:33:40 UTC"
+  "last_checked": "2026-12-19 09:33:21 UTC"
  },
  "body2w.builds.wealthsimple.com": {
   "url": "https://body2w.builds.wealthsimple.com/",
@@ -7110,7 +7128,9 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-19 09:05:00 UTC"
+  "last_checked": "2026-12-19 09:33:21 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "uk.bound2sasg-faq-www.builds.wealthsimple.com": {
   "url": "http://uk.bound2sasg-faq-www.builds.wealthsimple.com/",
@@ -7120,7 +7140,9 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-19 09:05:00 UTC"
+  "last_checked": "2026-12-19 09:33:21 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "fundowner.wealthsimple.com": {
   "url": "https://fundowner.wealthsimple.com/",
@@ -7130,7 +7152,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-11-30 10:33:40 UTC"
+  "last_checked": "2026-12-19 09:33:21 UTC"
  },
  "ahm.builds.wealthsimple.com": {
   "url": "https://ahm.builds.wealthsimple.com/",
@@ -7176,7 +7198,9 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-19 09:05:00 UTC"
+  "last_checked": "2026-12-19 09:33:21 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "ac.uk.1319.builds.wealthsimple.com": {
   "url": "http://ac.uk.1319.builds.wealthsimple.com/",
@@ -7186,7 +7210,9 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-19 09:05:00 UTC"
+  "last_checked": "2026-12-19 09:33:21 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "accts-sasg-faq-www.builds.wealthsimple.com": {
   "url": "https://accts-sasg-faq-www.builds.wealthsimple.com/",
@@ -7208,7 +7234,9 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-19 09:05:00 UTC"
+  "last_checked": "2026-12-19 09:33:21 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "agecanonix-bobbyowsinskio.builds.wealthsimple.com": {
   "url": "https://agecanonix-bobbyowsinskio.builds.wealthsimple.com/",
@@ -7218,7 +7246,9 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-19 09:05:00 UTC"
+  "last_checked": "2026-12-19 09:33:21 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "faqs.ateles.builds.wealthsimple.com": {
   "url": "http://faqs.ateles.builds.wealthsimple.com/",
@@ -7228,7 +7258,9 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-19 09:05:00 UTC"
+  "last_checked": "2026-12-19 09:33:21 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "ac.uk.accts-sasg-faq-www.builds.wealthsimple.com": {
   "url": "http://ac.uk.accts-sasg-faq-www.builds.wealthsimple.com/",
@@ -7238,7 +7270,9 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-19 09:05:00 UTC"
+  "last_checked": "2026-12-19 09:33:21 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "body2.builds.wealthsimple.com": {
   "url": "https://body2.builds.wealthsimple.com/",
@@ -7248,7 +7282,9 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-19 09:05:00 UTC"
+  "last_checked": "2026-12-19 09:33:21 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "salesloft.wealthsimple.com": {
   "url": "https://salesloft.wealthsimple.com/",
@@ -7258,7 +7294,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-11-30 10:33:40 UTC"
+  "last_checked": "2026-12-19 09:33:21 UTC"
  },
  "ac.uk.cat2000-sasg-faq-www.builds.wealthsimple.com": {
   "url": "http://ac.uk.cat2000-sasg-faq-www.builds.wealthsimple.com/",
@@ -7268,7 +7304,9 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-19 09:05:00 UTC"
+  "last_checked": "2026-12-19 09:33:21 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "ed.ac.uk.aljambrasasg-faq-www.builds.wealthsimple.com": {
   "url": "http://ed.ac.uk.aljambrasasg-faq-www.builds.wealthsimple.com/",
@@ -7278,7 +7316,9 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-19 09:05:00 UTC"
+  "last_checked": "2026-12-19 09:33:21 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "eda.ac.uk.14073.builds.wealthsimple.com": {
   "url": "http://eda.ac.uk.14073.builds.wealthsimple.com/",
@@ -7288,7 +7328,9 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-19 09:05:00 UTC"
+  "last_checked": "2026-12-19 09:33:21 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "uk.2025-sasg-faq-www.builds.wealthsimple.com": {
   "url": "http://uk.2025-sasg-faq-www.builds.wealthsimple.com/",
@@ -7454,7 +7496,9 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-19 09:05:00 UTC"
+  "last_checked": "2026-12-19 09:33:21 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "12i-wwwwwwq.builds.wealthsimple.com": {
   "url": "https://12i-wwwwwwq.builds.wealthsimple.com/",
@@ -8997,7 +9041,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-04 06:58:17 UTC"
+  "last_checked": "2026-12-19 09:33:21 UTC"
  },
  "edc.ac.uk.1319.builds.wealthsimple.com": {
   "url": "http://edc.ac.uk.1319.builds.wealthsimple.com/",
@@ -9067,7 +9111,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-04 06:58:17 UTC"
+  "last_checked": "2026-12-19 09:33:21 UTC"
  },
  "ise.ed.ac.uk.3350-sasg-faq-www.builds.wealthsimple.com": {
   "url": "http://ise.ed.ac.uk.3350-sasg-faq-www.builds.wealthsimple.com/",
@@ -9125,7 +9169,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-04 06:58:17 UTC"
+  "last_checked": "2026-12-19 09:33:21 UTC"
  },
  "aci.uk.sasg-faq-www.baisakhi.builds.wealthsimple.com": {
   "url": "http://aci.uk.sasg-faq-www.baisakhi.builds.wealthsimple.com/",
@@ -9183,7 +9227,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-04 06:58:17 UTC"
+  "last_checked": "2026-12-19 09:33:21 UTC"
  },
  "isk.ed.ac.uk.sasg-faq-www.11707.builds.wealthsimple.com": {
   "url": "http://isk.ed.ac.uk.sasg-faq-www.11707.builds.wealthsimple.com/",
@@ -9685,7 +9729,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-04 06:58:17 UTC"
+  "last_checked": "2026-12-19 09:33:21 UTC"
  },
  "ac.uk.884.builds.wealthsimple.com": {
   "url": "http://ac.uk.884.builds.wealthsimple.com/",
@@ -10751,7 +10795,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-04 06:58:17 UTC"
+  "last_checked": "2026-12-19 09:33:21 UTC"
  },
  "ac.uk.avpsasg-faq-www.builds.wealthsimple.com": {
   "url": "http://ac.uk.avpsasg-faq-www.builds.wealthsimple.com/",
@@ -11589,7 +11633,9 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-19 09:05:00 UTC"
+  "last_checked": "2026-12-19 09:33:21 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "acu.uk.boardmembers.builds.wealthsimple.com": {
   "url": "http://acu.uk.boardmembers.builds.wealthsimple.com/",
@@ -12103,7 +12149,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-06 00:33:23 UTC"
+  "last_checked": "2026-12-19 09:33:21 UTC"
  },
  "allitemso.builds.wealthsimple.com": {
   "url": "https://allitemso.builds.wealthsimple.com/",
@@ -12725,7 +12771,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-06 00:33:23 UTC"
+  "last_checked": "2026-12-19 09:33:21 UTC"
  },
  "anansi.builds.wealthsimple.com": {
   "url": "https://anansi.builds.wealthsimple.com/",
@@ -13419,7 +13465,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-06 00:33:23 UTC"
+  "last_checked": "2026-12-19 09:33:21 UTC"
  },
  "uk.8653sasg-faq-www.builds.wealthsimple.com": {
   "url": "http://uk.8653sasg-faq-www.builds.wealthsimple.com/",
@@ -13765,7 +13811,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-06 00:33:23 UTC"
+  "last_checked": "2026-12-19 09:33:21 UTC"
  },
  "spend.wealthsimple.com": {
   "url": "https://spend.wealthsimple.com/",
@@ -13775,7 +13821,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-06 23:05:20 UTC"
+  "last_checked": "2026-12-19 09:33:21 UTC"
  },
  "carmichaeli.builds.wealthsimple.com": {
   "url": "https://carmichaeli.builds.wealthsimple.com/",
@@ -14757,7 +14803,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-14 08:20:41 UTC"
+  "last_checked": "2026-12-19 09:33:21 UTC"
  },
  "edc.ac.uk.1091sasg-faq-www.builds.wealthsimple.com": {
   "url": "http://edc.ac.uk.1091sasg-faq-www.builds.wealthsimple.com/",
