@@ -3,16 +3,18 @@
  "_seeded": true,
  "_last_wayback_date": "2026-12-19",
  "_last_scope_hash": "8085fbc7a2471764",
- "_seed_offset": 20140,
+ "_seed_offset": 20183,
  "app-api-staging.klarna.com": {
   "url": "https://app-api-staging.klarna.com/",
-  "http_status": 200,
-  "title": "Klarna - Page not found",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
   "redirect": "",
   "scripts": [],
-  "catchall": true,
+  "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 19:06:48 UTC"
+  "last_checked": "2026-12-19 19:47:52 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "card-acquiring-settlement-trigger-ap.staging.c2c.klarna.net": {
   "url": "https://card-acquiring-settlement-trigger-ap.staging.c2c.klarna.net/",
@@ -28,58 +30,27 @@
  },
  "playground.eu1.login.klarna.net": {
   "url": "https://playground.eu1.login.klarna.net/",
-  "http_status": 200,
-  "title": "Klarna",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
   "redirect": "",
-  "scripts": [
-   "https://playground.eu1.login.klarna.net/static/js/DesignSystemProvider.zEFM8Lr9.chunk.js",
-   "https://playground.eu1.login.klarna.net/static/js/Dialog.CKyCs4dH.chunk.js",
-   "https://playground.eu1.login.klarna.net/static/js/FullstoryProvider.C-RqPz-F.chunk.js",
-   "https://playground.eu1.login.klarna.net/static/js/LinkProvider.uTaaqrfD.chunk.js",
-   "https://playground.eu1.login.klarna.net/static/js/ResponsiveProvider.D4v1NJXo.chunk.js",
-   "https://playground.eu1.login.klarna.net/static/js/ThemeProvider.CBCStleI.chunk.js",
-   "https://playground.eu1.login.klarna.net/static/js/classPrivateFieldSet2.D-p8r_XH.chunk.js",
-   "https://playground.eu1.login.klarna.net/static/js/contexts.DOYkzzJ_.chunk.js",
-   "https://playground.eu1.login.klarna.net/static/js/createTheme.Cn887G6Q.chunk.js",
-   "https://playground.eu1.login.klarna.net/static/js/decodeBase64Url.DNb1tKno.chunk.js",
-   "https://playground.eu1.login.klarna.net/static/js/defaultComponentTokens.0QMTXoL6.chunk.js",
-   "https://playground.eu1.login.klarna.net/static/js/defineProperty.Btv44C9L.chunk.js",
-   "https://playground.eu1.login.klarna.net/static/js/defineProperty.D36W847_.chunk.js",
-   "https://playground.eu1.login.klarna.net/static/js/dom.ZncJkvYk.chunk.js",
-   "https://playground.eu1.login.klarna.net/static/js/dsn.CBpzul7C.chunk.js",
-   "https://playground.eu1.login.klarna.net/static/js/env.C4nHVOnD.chunk.js",
-   "https://playground.eu1.login.klarna.net/static/js/esm.DkWl7sYT.chunk.js",
-   "https://playground.eu1.login.klarna.net/static/js/event-logger.CBuqUKBp.chunk.js",
-   "https://playground.eu1.login.klarna.net/static/js/events.DlEAT5i-.chunk.js",
-   "https://playground.eu1.login.klarna.net/static/js/exports.Cdw3Vx27.chunk.js",
-   "https://playground.eu1.login.klarna.net/static/js/fontScale.CeEa_CnP.chunk.js",
-   "https://playground.eu1.login.klarna.net/static/js/fullStoryUtils.C_-QxnN5.chunk.js",
-   "https://playground.eu1.login.klarna.net/static/js/hoist-non-react-statics.cjs.CnqbNEkd.chunk.js",
-   "https://playground.eu1.login.klarna.net/static/js/httpcontext.ClZWH2iv.chunk.js",
-   "https://playground.eu1.login.klarna.net/static/js/index.CPgF2-4N.js",
-   "https://playground.eu1.login.klarna.net/static/js/index.esm.DFR_5z9x.chunk.js",
-   "https://playground.eu1.login.klarna.net/static/js/jsx-runtime.BWaQTZK0.chunk.js",
-   "https://playground.eu1.login.klarna.net/static/js/preload-helper.B8t82CrF.chunk.js",
-   "https://playground.eu1.login.klarna.net/static/js/providers.C7pZB3OV.chunk.js",
-   "https://playground.eu1.login.klarna.net/static/js/react.CUF3znb3.chunk.js"
-  ],
-  "catchall": true,
+  "scripts": [],
+  "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 19:06:48 UTC"
+  "last_checked": "2026-12-19 19:47:52 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "app.playground.klarna.com": {
   "url": "https://app.playground.klarna.com/",
-  "http_status": 200,
-  "title": "Klarna",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
   "redirect": "",
-  "scripts": [
-   "https://x.klarnacdn.net/klapp/assets/web/checkUnsupportedBrowser-32e3cedd15a63c85.js",
-   "https://x.klarnacdn.net/klapp/assets/web/main-ee857b4448633bdb.js",
-   "https://x.klarnacdn.net/klapp/assets/web/vendor-d0c104feaa785da7.js"
-  ],
-  "catchall": true,
+  "scripts": [],
+  "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 19:06:48 UTC"
+  "last_checked": "2026-12-19 19:47:52 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "cdn-test.klarna.com": {
   "url": "https://cdn-test.klarna.com/",
@@ -137,7 +108,7 @@
   ],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-19 19:06:48 UTC"
+  "last_checked": "2026-12-19 19:47:52 UTC"
  },
  "custom-solutions.staging.us1.fd.klarna.net": {
   "url": "https://custom-solutions.staging.us1.fd.klarna.net/",
@@ -153,148 +124,63 @@
  },
  "login.playground.klarna.com": {
   "url": "https://login.playground.klarna.com/",
-  "http_status": 200,
-  "title": "Klarna",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
   "redirect": "",
-  "scripts": [
-   "https://login.playground.klarna.com/static/js/DesignSystemProvider.zEFM8Lr9.chunk.js",
-   "https://login.playground.klarna.com/static/js/Dialog.CKyCs4dH.chunk.js",
-   "https://login.playground.klarna.com/static/js/FullstoryProvider.C-RqPz-F.chunk.js",
-   "https://login.playground.klarna.com/static/js/LinkProvider.uTaaqrfD.chunk.js",
-   "https://login.playground.klarna.com/static/js/ResponsiveProvider.D4v1NJXo.chunk.js",
-   "https://login.playground.klarna.com/static/js/ThemeProvider.CBCStleI.chunk.js",
-   "https://login.playground.klarna.com/static/js/classPrivateFieldSet2.D-p8r_XH.chunk.js",
-   "https://login.playground.klarna.com/static/js/contexts.DOYkzzJ_.chunk.js",
-   "https://login.playground.klarna.com/static/js/createTheme.Cn887G6Q.chunk.js",
-   "https://login.playground.klarna.com/static/js/decodeBase64Url.DNb1tKno.chunk.js",
-   "https://login.playground.klarna.com/static/js/defaultComponentTokens.0QMTXoL6.chunk.js",
-   "https://login.playground.klarna.com/static/js/defineProperty.Btv44C9L.chunk.js",
-   "https://login.playground.klarna.com/static/js/defineProperty.D36W847_.chunk.js",
-   "https://login.playground.klarna.com/static/js/dom.ZncJkvYk.chunk.js",
-   "https://login.playground.klarna.com/static/js/dsn.CBpzul7C.chunk.js",
-   "https://login.playground.klarna.com/static/js/env.C4nHVOnD.chunk.js",
-   "https://login.playground.klarna.com/static/js/esm.DkWl7sYT.chunk.js",
-   "https://login.playground.klarna.com/static/js/event-logger.CBuqUKBp.chunk.js",
-   "https://login.playground.klarna.com/static/js/events.DlEAT5i-.chunk.js",
-   "https://login.playground.klarna.com/static/js/exports.Cdw3Vx27.chunk.js",
-   "https://login.playground.klarna.com/static/js/fontScale.CeEa_CnP.chunk.js",
-   "https://login.playground.klarna.com/static/js/fullStoryUtils.C_-QxnN5.chunk.js",
-   "https://login.playground.klarna.com/static/js/hoist-non-react-statics.cjs.CnqbNEkd.chunk.js",
-   "https://login.playground.klarna.com/static/js/httpcontext.ClZWH2iv.chunk.js",
-   "https://login.playground.klarna.com/static/js/index.CPgF2-4N.js",
-   "https://login.playground.klarna.com/static/js/index.esm.DFR_5z9x.chunk.js",
-   "https://login.playground.klarna.com/static/js/jsx-runtime.BWaQTZK0.chunk.js",
-   "https://login.playground.klarna.com/static/js/preload-helper.B8t82CrF.chunk.js",
-   "https://login.playground.klarna.com/static/js/providers.C7pZB3OV.chunk.js",
-   "https://login.playground.klarna.com/static/js/react.CUF3znb3.chunk.js"
-  ],
-  "catchall": true,
+  "scripts": [],
+  "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 19:06:48 UTC"
+  "last_checked": "2026-12-19 19:47:52 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "production.eu1.login.klarna.net": {
   "url": "https://production.eu1.login.klarna.net/",
-  "http_status": 200,
-  "title": "Klarna",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
   "redirect": "",
-  "scripts": [
-   "https://production.eu1.login.klarna.net/static/js/DesignSystemProvider.Dz_SKxXL.chunk.js",
-   "https://production.eu1.login.klarna.net/static/js/Dialog.CKyCs4dH.chunk.js",
-   "https://production.eu1.login.klarna.net/static/js/FullstoryProvider.C-RqPz-F.chunk.js",
-   "https://production.eu1.login.klarna.net/static/js/ResponsiveProvider.DXea80sJ.chunk.js",
-   "https://production.eu1.login.klarna.net/static/js/classPrivateFieldSet2.D-p8r_XH.chunk.js",
-   "https://production.eu1.login.klarna.net/static/js/contexts.DOYkzzJ_.chunk.js",
-   "https://production.eu1.login.klarna.net/static/js/createTheme.Cn887G6Q.chunk.js",
-   "https://production.eu1.login.klarna.net/static/js/decodeBase64Url.DNb1tKno.chunk.js",
-   "https://production.eu1.login.klarna.net/static/js/defaultComponentTokens.0QMTXoL6.chunk.js",
-   "https://production.eu1.login.klarna.net/static/js/defineProperty.Btv44C9L.chunk.js",
-   "https://production.eu1.login.klarna.net/static/js/defineProperty.D36W847_.chunk.js",
-   "https://production.eu1.login.klarna.net/static/js/dom.ZncJkvYk.chunk.js",
-   "https://production.eu1.login.klarna.net/static/js/dsn.CBpzul7C.chunk.js",
-   "https://production.eu1.login.klarna.net/static/js/env.C4nHVOnD.chunk.js",
-   "https://production.eu1.login.klarna.net/static/js/esm.DkWl7sYT.chunk.js",
-   "https://production.eu1.login.klarna.net/static/js/event-logger.CBuqUKBp.chunk.js",
-   "https://production.eu1.login.klarna.net/static/js/events.DlEAT5i-.chunk.js",
-   "https://production.eu1.login.klarna.net/static/js/exports.Cdw3Vx27.chunk.js",
-   "https://production.eu1.login.klarna.net/static/js/fontScale.CeEa_CnP.chunk.js",
-   "https://production.eu1.login.klarna.net/static/js/fullStoryUtils.C_-QxnN5.chunk.js",
-   "https://production.eu1.login.klarna.net/static/js/hoist-non-react-statics.cjs.CnqbNEkd.chunk.js",
-   "https://production.eu1.login.klarna.net/static/js/httpcontext.ClZWH2iv.chunk.js",
-   "https://production.eu1.login.klarna.net/static/js/index.Cc-eMZ0G.js",
-   "https://production.eu1.login.klarna.net/static/js/index.esm.DFR_5z9x.chunk.js",
-   "https://production.eu1.login.klarna.net/static/js/jsx-runtime.BWaQTZK0.chunk.js",
-   "https://production.eu1.login.klarna.net/static/js/preload-helper.B8t82CrF.chunk.js",
-   "https://production.eu1.login.klarna.net/static/js/providers.C7pZB3OV.chunk.js",
-   "https://production.eu1.login.klarna.net/static/js/react.CUF3znb3.chunk.js",
-   "https://production.eu1.login.klarna.net/static/js/rolldown-runtime.6O7EAMPj.chunk.js",
-   "https://production.eu1.login.klarna.net/static/js/sdk.qLTjWaKH.chunk.js"
-  ],
-  "catchall": true,
+  "scripts": [],
+  "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 19:06:48 UTC"
+  "last_checked": "2026-12-19 19:47:52 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "us.search.portal.klarna.com": {
-  "url": "https://us.search.portal.klarna.com/merchant/",
-  "http_status": 200,
-  "title": "Merchant Zone",
-  "redirect": "https://us.search.portal.klarna.com/merchant/",
-  "scripts": [
-   "https://us.search.portal.klarna.com/merchant/index.js"
-  ],
-  "catchall": true,
+  "url": "https://us.search.portal.klarna.com/",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 19:06:48 UTC"
+  "last_checked": "2026-12-19 19:47:52 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "login.klarna.com": {
   "url": "https://login.klarna.com/",
-  "http_status": 200,
-  "title": "Klarna",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
   "redirect": "",
-  "scripts": [
-   "https://login.klarna.com/static/js/DesignSystemProvider.Dz_SKxXL.chunk.js",
-   "https://login.klarna.com/static/js/Dialog.CKyCs4dH.chunk.js",
-   "https://login.klarna.com/static/js/FullstoryProvider.C-RqPz-F.chunk.js",
-   "https://login.klarna.com/static/js/ResponsiveProvider.DXea80sJ.chunk.js",
-   "https://login.klarna.com/static/js/classPrivateFieldSet2.D-p8r_XH.chunk.js",
-   "https://login.klarna.com/static/js/contexts.DOYkzzJ_.chunk.js",
-   "https://login.klarna.com/static/js/createTheme.Cn887G6Q.chunk.js",
-   "https://login.klarna.com/static/js/decodeBase64Url.DNb1tKno.chunk.js",
-   "https://login.klarna.com/static/js/defaultComponentTokens.0QMTXoL6.chunk.js",
-   "https://login.klarna.com/static/js/defineProperty.Btv44C9L.chunk.js",
-   "https://login.klarna.com/static/js/defineProperty.D36W847_.chunk.js",
-   "https://login.klarna.com/static/js/dom.ZncJkvYk.chunk.js",
-   "https://login.klarna.com/static/js/dsn.CBpzul7C.chunk.js",
-   "https://login.klarna.com/static/js/env.C4nHVOnD.chunk.js",
-   "https://login.klarna.com/static/js/esm.DkWl7sYT.chunk.js",
-   "https://login.klarna.com/static/js/event-logger.CBuqUKBp.chunk.js",
-   "https://login.klarna.com/static/js/events.DlEAT5i-.chunk.js",
-   "https://login.klarna.com/static/js/exports.Cdw3Vx27.chunk.js",
-   "https://login.klarna.com/static/js/fontScale.CeEa_CnP.chunk.js",
-   "https://login.klarna.com/static/js/fullStoryUtils.C_-QxnN5.chunk.js",
-   "https://login.klarna.com/static/js/hoist-non-react-statics.cjs.CnqbNEkd.chunk.js",
-   "https://login.klarna.com/static/js/httpcontext.ClZWH2iv.chunk.js",
-   "https://login.klarna.com/static/js/index.Cc-eMZ0G.js",
-   "https://login.klarna.com/static/js/index.esm.DFR_5z9x.chunk.js",
-   "https://login.klarna.com/static/js/jsx-runtime.BWaQTZK0.chunk.js",
-   "https://login.klarna.com/static/js/preload-helper.B8t82CrF.chunk.js",
-   "https://login.klarna.com/static/js/providers.C7pZB3OV.chunk.js",
-   "https://login.klarna.com/static/js/react.CUF3znb3.chunk.js",
-   "https://login.klarna.com/static/js/rolldown-runtime.6O7EAMPj.chunk.js",
-   "https://login.klarna.com/static/js/sdk.qLTjWaKH.chunk.js"
-  ],
-  "catchall": true,
+  "scripts": [],
+  "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 19:06:48 UTC"
+  "last_checked": "2026-12-19 19:47:52 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "app-api.klarna.com": {
   "url": "https://app-api.klarna.com/",
-  "http_status": 200,
-  "title": "Klarna - Page not found",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
   "redirect": "",
   "scripts": [],
-  "catchall": true,
+  "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 19:06:48 UTC"
+  "last_checked": "2026-12-19 19:47:52 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "chatgpt-mcp-app.production.us1.fd.klarna.net": {
   "url": "https://chatgpt-mcp-app.production.us1.fd.klarna.net/",
@@ -310,61 +196,27 @@
  },
  "portal.playground.klarna.com": {
   "url": "https://portal.playground.klarna.com/",
-  "http_status": 200,
-  "title": "Klarna Merchant Portal",
+  "http_status": 403,
+  "title": "Error | Klarna Merchant Portal",
   "redirect": "",
-  "scripts": [
-   "https://x.klarnacdn.net/meta/merchant-portal/apps/home-fe/assets/39.e689ce2ab4ac7e119ce2.js",
-   "https://x.klarnacdn.net/meta/merchant-portal/apps/home-fe/assets/main.1e604d155f76d935b091.js",
-   "https://x.klarnacdn.net/meta/merchant-portal/apps/home-fe/assets/npm.axios.ced011dbb2528a0dbce3.js",
-   "https://x.klarnacdn.net/meta/merchant-portal/apps/home-fe/assets/npm.bubble-contrib.d3e7e971266904918c3b.js",
-   "https://x.klarnacdn.net/meta/merchant-portal/apps/home-fe/assets/npm.bubble-ui.fb4e8f963c91c4e07510.js",
-   "https://x.klarnacdn.net/meta/merchant-portal/apps/home-fe/assets/npm.codemirror.e79e1f73b655b0336632.js",
-   "https://x.klarnacdn.net/meta/merchant-portal/apps/home-fe/assets/npm.date-fns.1a8b5e419dac00139603.js",
-   "https://x.klarnacdn.net/meta/merchant-portal/apps/home-fe/assets/npm.formatjs.74945b6a9591df26f6e1.js",
-   "https://x.klarnacdn.net/meta/merchant-portal/apps/home-fe/assets/npm.joi.d11bb2ef82ebbf6849ed.js",
-   "https://x.klarnacdn.net/meta/merchant-portal/apps/home-fe/assets/npm.klarna.435b8187b6aec88e825f.js",
-   "https://x.klarnacdn.net/meta/merchant-portal/apps/home-fe/assets/npm.micromark-core-commonmark.873c4381043af4cbf9cc.js",
-   "https://x.klarnacdn.net/meta/merchant-portal/apps/home-fe/assets/npm.moment-timezone.3a34ce57d95dd75456a1.js",
-   "https://x.klarnacdn.net/meta/merchant-portal/apps/home-fe/assets/npm.moment.77e8fa629e3544a43495.js",
-   "https://x.klarnacdn.net/meta/merchant-portal/apps/home-fe/assets/npm.most.628b2018e0601d8a137a.js",
-   "https://x.klarnacdn.net/meta/merchant-portal/apps/home-fe/assets/npm.mpp.10e78292aae814c550da.js",
-   "https://x.klarnacdn.net/meta/merchant-portal/apps/home-fe/assets/npm.ramda.131d5b9c9df4f21f717f.js",
-   "https://x.klarnacdn.net/meta/merchant-portal/apps/home-fe/assets/npm.rxjs.e9e53b2290d1a2d323a6.js",
-   "https://x.klarnacdn.net/meta/merchant-portal/apps/home-fe/assets/runtime.27a636b3fae1f6c57cc7.js"
-  ],
-  "catchall": true,
+  "scripts": [],
+  "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 19:06:48 UTC"
+  "last_checked": "2026-12-19 19:47:52 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "portal.klarna.com": {
   "url": "https://portal.klarna.com/",
-  "http_status": 200,
-  "title": "Klarna Merchant Portal",
+  "http_status": 403,
+  "title": "Error | Klarna Merchant Portal",
   "redirect": "",
-  "scripts": [
-   "https://x.klarnacdn.net/meta/merchant-portal/apps/home-fe/assets/39.e689ce2ab4ac7e119ce2.js",
-   "https://x.klarnacdn.net/meta/merchant-portal/apps/home-fe/assets/main.1e604d155f76d935b091.js",
-   "https://x.klarnacdn.net/meta/merchant-portal/apps/home-fe/assets/npm.axios.ced011dbb2528a0dbce3.js",
-   "https://x.klarnacdn.net/meta/merchant-portal/apps/home-fe/assets/npm.bubble-contrib.d3e7e971266904918c3b.js",
-   "https://x.klarnacdn.net/meta/merchant-portal/apps/home-fe/assets/npm.bubble-ui.fb4e8f963c91c4e07510.js",
-   "https://x.klarnacdn.net/meta/merchant-portal/apps/home-fe/assets/npm.codemirror.e79e1f73b655b0336632.js",
-   "https://x.klarnacdn.net/meta/merchant-portal/apps/home-fe/assets/npm.date-fns.1a8b5e419dac00139603.js",
-   "https://x.klarnacdn.net/meta/merchant-portal/apps/home-fe/assets/npm.formatjs.74945b6a9591df26f6e1.js",
-   "https://x.klarnacdn.net/meta/merchant-portal/apps/home-fe/assets/npm.joi.d11bb2ef82ebbf6849ed.js",
-   "https://x.klarnacdn.net/meta/merchant-portal/apps/home-fe/assets/npm.klarna.435b8187b6aec88e825f.js",
-   "https://x.klarnacdn.net/meta/merchant-portal/apps/home-fe/assets/npm.micromark-core-commonmark.873c4381043af4cbf9cc.js",
-   "https://x.klarnacdn.net/meta/merchant-portal/apps/home-fe/assets/npm.moment-timezone.3a34ce57d95dd75456a1.js",
-   "https://x.klarnacdn.net/meta/merchant-portal/apps/home-fe/assets/npm.moment.77e8fa629e3544a43495.js",
-   "https://x.klarnacdn.net/meta/merchant-portal/apps/home-fe/assets/npm.most.628b2018e0601d8a137a.js",
-   "https://x.klarnacdn.net/meta/merchant-portal/apps/home-fe/assets/npm.mpp.10e78292aae814c550da.js",
-   "https://x.klarnacdn.net/meta/merchant-portal/apps/home-fe/assets/npm.ramda.131d5b9c9df4f21f717f.js",
-   "https://x.klarnacdn.net/meta/merchant-portal/apps/home-fe/assets/npm.rxjs.e9e53b2290d1a2d323a6.js",
-   "https://x.klarnacdn.net/meta/merchant-portal/apps/home-fe/assets/runtime.27a636b3fae1f6c57cc7.js"
-  ],
-  "catchall": true,
+  "scripts": [],
+  "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 19:06:48 UTC"
+  "last_checked": "2026-12-19 19:47:52 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "shopify-test-store.playground.us1.integrationlayer.klarna.net": {
   "url": "https://shopify-test-store.playground.us1.integrationlayer.klarna.net/password",
@@ -380,85 +232,25 @@
  },
  "cs-gss-eu.staging.c2c.klarna.net": {
   "url": "https://cs-gss-eu.staging.c2c.klarna.net/",
-  "http_status": 200,
-  "title": "Klarna",
+  "http_status": 403,
+  "title": "403 Forbidden",
   "redirect": "",
-  "scripts": [
-   "https://cs-gss-eu.staging.c2c.klarna.net/assets/main.20d813d0beeb507e9aa0.js",
-   "https://cs-gss-eu.staging.c2c.klarna.net/assets/npm.axios.20d813d0beeb507e9aa0.js",
-   "https://cs-gss-eu.staging.c2c.klarna.net/assets/npm.babel.20d813d0beeb507e9aa0.js",
-   "https://cs-gss-eu.staging.c2c.klarna.net/assets/npm.bubble-dev.20d813d0beeb507e9aa0.js",
-   "https://cs-gss-eu.staging.c2c.klarna.net/assets/npm.bubble-ui.20d813d0beeb507e9aa0.js",
-   "https://cs-gss-eu.staging.c2c.klarna.net/assets/npm.collect-fps.20d813d0beeb507e9aa0.js",
-   "https://cs-gss-eu.staging.c2c.klarna.net/assets/npm.create-react-context.20d813d0beeb507e9aa0.js",
-   "https://cs-gss-eu.staging.c2c.klarna.net/assets/npm.css-loader.20d813d0beeb507e9aa0.js",
-   "https://cs-gss-eu.staging.c2c.klarna.net/assets/npm.element-rect-observer.20d813d0beeb507e9aa0.js",
-   "https://cs-gss-eu.staging.c2c.klarna.net/assets/npm.emotion.20d813d0beeb507e9aa0.js",
-   "https://cs-gss-eu.staging.c2c.klarna.net/assets/npm.focus-trap-react.20d813d0beeb507e9aa0.js",
-   "https://cs-gss-eu.staging.c2c.klarna.net/assets/npm.focus-trap.20d813d0beeb507e9aa0.js",
-   "https://cs-gss-eu.staging.c2c.klarna.net/assets/npm.fp-ts.20d813d0beeb507e9aa0.js",
-   "https://cs-gss-eu.staging.c2c.klarna.net/assets/npm.gud.20d813d0beeb507e9aa0.js",
-   "https://cs-gss-eu.staging.c2c.klarna.net/assets/npm.i18next-browser-languagedetector.20d813d0beeb507e9aa0.js",
-   "https://cs-gss-eu.staging.c2c.klarna.net/assets/npm.i18next.20d813d0beeb507e9aa0.js",
-   "https://cs-gss-eu.staging.c2c.klarna.net/assets/npm.invariant.20d813d0beeb507e9aa0.js",
-   "https://cs-gss-eu.staging.c2c.klarna.net/assets/npm.io-ts.20d813d0beeb507e9aa0.js",
-   "https://cs-gss-eu.staging.c2c.klarna.net/assets/npm.is-what.20d813d0beeb507e9aa0.js",
-   "https://cs-gss-eu.staging.c2c.klarna.net/assets/npm.klarna.20d813d0beeb507e9aa0.js",
-   "https://cs-gss-eu.staging.c2c.klarna.net/assets/npm.lada.20d813d0beeb507e9aa0.js",
-   "https://cs-gss-eu.staging.c2c.klarna.net/assets/npm.memoize-one.20d813d0beeb507e9aa0.js",
-   "https://cs-gss-eu.staging.c2c.klarna.net/assets/npm.merge-anything.20d813d0beeb507e9aa0.js",
-   "https://cs-gss-eu.staging.c2c.klarna.net/assets/npm.object-assign.20d813d0beeb507e9aa0.js",
-   "https://cs-gss-eu.staging.c2c.klarna.net/assets/npm.performance-now.20d813d0beeb507e9aa0.js",
-   "https://cs-gss-eu.staging.c2c.klarna.net/assets/npm.prop-types.20d813d0beeb507e9aa0.js",
-   "https://cs-gss-eu.staging.c2c.klarna.net/assets/npm.raf-debounce.20d813d0beeb507e9aa0.js",
-   "https://cs-gss-eu.staging.c2c.klarna.net/assets/npm.raf.20d813d0beeb507e9aa0.js",
-   "https://cs-gss-eu.staging.c2c.klarna.net/assets/npm.ramda.20d813d0beeb507e9aa0.js",
-   "https://cs-gss-eu.staging.c2c.klarna.net/assets/npm.reach.20d813d0beeb507e9aa0.js"
-  ],
-  "catchall": true,
+  "scripts": [],
+  "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 19:06:48 UTC"
+  "last_checked": "2026-12-19 19:47:52 UTC"
  },
  "nonprod.eu1.login.klarna.net": {
   "url": "https://nonprod.eu1.login.klarna.net/",
-  "http_status": 200,
-  "title": "Klarna",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
   "redirect": "",
-  "scripts": [
-   "https://nonprod.eu1.login.klarna.net/static/js/DesignSystemProvider.zEFM8Lr9.chunk.js",
-   "https://nonprod.eu1.login.klarna.net/static/js/Dialog.CKyCs4dH.chunk.js",
-   "https://nonprod.eu1.login.klarna.net/static/js/FullstoryProvider.C-RqPz-F.chunk.js",
-   "https://nonprod.eu1.login.klarna.net/static/js/LinkProvider.uTaaqrfD.chunk.js",
-   "https://nonprod.eu1.login.klarna.net/static/js/ResponsiveProvider.D4v1NJXo.chunk.js",
-   "https://nonprod.eu1.login.klarna.net/static/js/ThemeProvider.CBCStleI.chunk.js",
-   "https://nonprod.eu1.login.klarna.net/static/js/classPrivateFieldSet2.D-p8r_XH.chunk.js",
-   "https://nonprod.eu1.login.klarna.net/static/js/contexts.DOYkzzJ_.chunk.js",
-   "https://nonprod.eu1.login.klarna.net/static/js/createTheme.Cn887G6Q.chunk.js",
-   "https://nonprod.eu1.login.klarna.net/static/js/decodeBase64Url.DNb1tKno.chunk.js",
-   "https://nonprod.eu1.login.klarna.net/static/js/defaultComponentTokens.0QMTXoL6.chunk.js",
-   "https://nonprod.eu1.login.klarna.net/static/js/defineProperty.Btv44C9L.chunk.js",
-   "https://nonprod.eu1.login.klarna.net/static/js/defineProperty.D36W847_.chunk.js",
-   "https://nonprod.eu1.login.klarna.net/static/js/dom.ZncJkvYk.chunk.js",
-   "https://nonprod.eu1.login.klarna.net/static/js/dsn.CBpzul7C.chunk.js",
-   "https://nonprod.eu1.login.klarna.net/static/js/env.C4nHVOnD.chunk.js",
-   "https://nonprod.eu1.login.klarna.net/static/js/esm.DkWl7sYT.chunk.js",
-   "https://nonprod.eu1.login.klarna.net/static/js/event-logger.CBuqUKBp.chunk.js",
-   "https://nonprod.eu1.login.klarna.net/static/js/events.DlEAT5i-.chunk.js",
-   "https://nonprod.eu1.login.klarna.net/static/js/exports.Cdw3Vx27.chunk.js",
-   "https://nonprod.eu1.login.klarna.net/static/js/fontScale.CeEa_CnP.chunk.js",
-   "https://nonprod.eu1.login.klarna.net/static/js/fullStoryUtils.C_-QxnN5.chunk.js",
-   "https://nonprod.eu1.login.klarna.net/static/js/hoist-non-react-statics.cjs.CnqbNEkd.chunk.js",
-   "https://nonprod.eu1.login.klarna.net/static/js/httpcontext.ClZWH2iv.chunk.js",
-   "https://nonprod.eu1.login.klarna.net/static/js/index.CPgF2-4N.js",
-   "https://nonprod.eu1.login.klarna.net/static/js/index.esm.DFR_5z9x.chunk.js",
-   "https://nonprod.eu1.login.klarna.net/static/js/jsx-runtime.BWaQTZK0.chunk.js",
-   "https://nonprod.eu1.login.klarna.net/static/js/preload-helper.B8t82CrF.chunk.js",
-   "https://nonprod.eu1.login.klarna.net/static/js/providers.C7pZB3OV.chunk.js",
-   "https://nonprod.eu1.login.klarna.net/static/js/react.CUF3znb3.chunk.js"
-  ],
-  "catchall": true,
+  "scripts": [],
+  "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 19:06:48 UTC"
+  "last_checked": "2026-12-19 19:47:52 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "card-acquiring-settlement-624e61-us.staging.us1.fd.klarna.net": {
   "url": "https://card-acquiring-settlement-624e61-us.staging.us1.fd.klarna.net/",
@@ -545,66 +337,37 @@
  },
  "login.nonprod.klarna.net": {
   "url": "https://login.nonprod.klarna.net/",
-  "http_status": 200,
-  "title": "Klarna",
-  "redirect": "",
-  "scripts": [
-   "https://login.nonprod.klarna.net/static/js/DesignSystemProvider.zEFM8Lr9.chunk.js",
-   "https://login.nonprod.klarna.net/static/js/Dialog.CKyCs4dH.chunk.js",
-   "https://login.nonprod.klarna.net/static/js/FullstoryProvider.C-RqPz-F.chunk.js",
-   "https://login.nonprod.klarna.net/static/js/LinkProvider.uTaaqrfD.chunk.js",
-   "https://login.nonprod.klarna.net/static/js/ResponsiveProvider.D4v1NJXo.chunk.js",
-   "https://login.nonprod.klarna.net/static/js/ThemeProvider.CBCStleI.chunk.js",
-   "https://login.nonprod.klarna.net/static/js/classPrivateFieldSet2.D-p8r_XH.chunk.js",
-   "https://login.nonprod.klarna.net/static/js/contexts.DOYkzzJ_.chunk.js",
-   "https://login.nonprod.klarna.net/static/js/createTheme.Cn887G6Q.chunk.js",
-   "https://login.nonprod.klarna.net/static/js/decodeBase64Url.DNb1tKno.chunk.js",
-   "https://login.nonprod.klarna.net/static/js/defaultComponentTokens.0QMTXoL6.chunk.js",
-   "https://login.nonprod.klarna.net/static/js/defineProperty.Btv44C9L.chunk.js",
-   "https://login.nonprod.klarna.net/static/js/defineProperty.D36W847_.chunk.js",
-   "https://login.nonprod.klarna.net/static/js/dom.ZncJkvYk.chunk.js",
-   "https://login.nonprod.klarna.net/static/js/dsn.CBpzul7C.chunk.js",
-   "https://login.nonprod.klarna.net/static/js/env.C4nHVOnD.chunk.js",
-   "https://login.nonprod.klarna.net/static/js/esm.DkWl7sYT.chunk.js",
-   "https://login.nonprod.klarna.net/static/js/event-logger.CBuqUKBp.chunk.js",
-   "https://login.nonprod.klarna.net/static/js/events.DlEAT5i-.chunk.js",
-   "https://login.nonprod.klarna.net/static/js/exports.Cdw3Vx27.chunk.js",
-   "https://login.nonprod.klarna.net/static/js/fontScale.CeEa_CnP.chunk.js",
-   "https://login.nonprod.klarna.net/static/js/fullStoryUtils.C_-QxnN5.chunk.js",
-   "https://login.nonprod.klarna.net/static/js/hoist-non-react-statics.cjs.CnqbNEkd.chunk.js",
-   "https://login.nonprod.klarna.net/static/js/httpcontext.ClZWH2iv.chunk.js",
-   "https://login.nonprod.klarna.net/static/js/index.CPgF2-4N.js",
-   "https://login.nonprod.klarna.net/static/js/index.esm.DFR_5z9x.chunk.js",
-   "https://login.nonprod.klarna.net/static/js/jsx-runtime.BWaQTZK0.chunk.js",
-   "https://login.nonprod.klarna.net/static/js/preload-helper.B8t82CrF.chunk.js",
-   "https://login.nonprod.klarna.net/static/js/providers.C7pZB3OV.chunk.js",
-   "https://login.nonprod.klarna.net/static/js/react.CUF3znb3.chunk.js"
-  ],
-  "catchall": true,
-  "interesting": true,
-  "last_checked": "2026-12-19 19:06:48 UTC"
- },
- "communication-preferences.production.us1.fd.klarna.net": {
-  "url": "https://communication-preferences.production.us1.fd.klarna.net/",
-  "http_status": 200,
-  "title": "Communication preferences",
-  "redirect": "",
-  "scripts": [
-   "https://communication-preferences.production.us1.fd.klarna.net/assets/index-CYvFjpWf.js"
-  ],
-  "catchall": true,
-  "interesting": true,
-  "last_checked": "2026-12-19 19:06:48 UTC"
- },
- "api-global.test.klarna.com": {
-  "url": "https://api-global.test.klarna.com/",
-  "http_status": 404,
-  "title": "",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
   "redirect": "",
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 19:06:48 UTC"
+  "last_checked": "2026-12-19 19:47:52 UTC",
+  "v42_audited": true,
+  "v47_audited": true
+ },
+ "communication-preferences.production.us1.fd.klarna.net": {
+  "url": "https://communication-preferences.production.us1.fd.klarna.net/",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-19 19:47:52 UTC",
+  "v42_audited": true,
+  "v47_audited": true
+ },
+ "api-global.test.klarna.com": {
+  "url": "https://api-global.test.klarna.com/",
+  "http_status": 403,
+  "title": "403 Forbidden",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-19 19:47:52 UTC"
  },
  "dts-partner-portal-frontend-eu.production.c2c.klarna.net": {
   "url": "https://dts-partner-portal-frontend-eu.production.c2c.klarna.net/",
@@ -746,13 +509,13 @@
  },
  "api-na.klarna.com": {
   "url": "https://api-na.klarna.com/",
-  "http_status": 404,
-  "title": "",
+  "http_status": 403,
+  "title": "403 Forbidden",
   "redirect": "",
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 15:49:59 UTC"
+  "last_checked": "2026-12-19 19:47:52 UTC"
  },
  "pay.klarna.com": {
   "url": "https://pay.klarna.com/",
@@ -765,67 +528,75 @@
   ],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 15:49:59 UTC"
+  "last_checked": "2026-12-19 19:47:52 UTC"
  },
  "production.us1.premium-bundle-and-content-management.klarna.net": {
   "url": "https://production.us1.premium-bundle-and-content-management.klarna.net/",
-  "http_status": 400,
-  "title": "400 Bad Request",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
   "redirect": "",
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 15:49:59 UTC"
+  "last_checked": "2026-12-19 19:47:52 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "merchant-api-routing-eu.production.c2c.klarna.net": {
   "url": "https://merchant-api-routing-eu.production.c2c.klarna.net/",
-  "http_status": 404,
-  "title": "",
+  "http_status": 403,
+  "title": "403 Forbidden",
   "redirect": "",
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 15:49:59 UTC"
+  "last_checked": "2026-12-19 19:47:52 UTC"
  },
  "click-billpay-de.production.us1.fd.klarna.net": {
   "url": "https://click-billpay-de.production.us1.fd.klarna.net/",
-  "http_status": 404,
-  "title": "404 Not Found",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
   "redirect": "",
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 15:49:59 UTC"
+  "last_checked": "2026-12-19 19:47:52 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "webhook-ingestion-service-eu.staging.c2c.klarna.net": {
   "url": "https://webhook-ingestion-service-eu.staging.c2c.klarna.net/",
-  "http_status": 404,
-  "title": "",
+  "http_status": 403,
+  "title": "403 Forbidden",
   "redirect": "",
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 15:49:59 UTC"
+  "last_checked": "2026-12-19 19:47:52 UTC"
  },
  "click-billpay-ch.production.us1.fd.klarna.net": {
   "url": "https://click-billpay-ch.production.us1.fd.klarna.net/",
-  "http_status": 404,
-  "title": "404 Not Found",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
   "redirect": "",
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 15:49:59 UTC"
+  "last_checked": "2026-12-19 19:47:52 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "dts-partner-portal-frontend-eu.staging.c2c.klarna.net": {
   "url": "https://dts-partner-portal-frontend-eu.staging.c2c.klarna.net/",
-  "http_status": 302,
-  "title": "",
-  "redirect": "https://dts-partner-portal-frontend-eu.staging.c2c.klarna.net/login",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
+  "redirect": "",
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 15:49:59 UTC"
+  "last_checked": "2026-12-19 19:47:52 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "x-klarnacdn-net-staging.klarna.net": {
   "url": "https://x-klarnacdn-net-staging.klarna.net/",
@@ -835,67 +606,73 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 15:49:59 UTC"
+  "last_checked": "2026-12-19 19:47:52 UTC"
  },
  "pay-eu.playground.klarna.com": {
   "url": "https://pay-eu.playground.klarna.com/",
-  "http_status": 404,
-  "title": "",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-19 15:49:59 UTC"
- },
- "app-api.playground.klarna.com": {
-  "url": "https://app-api.playground.klarna.com/",
-  "http_status": 502,
+  "http_status": 403,
   "title": "ERROR: The request could not be satisfied",
   "redirect": "",
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 15:49:59 UTC"
+  "last_checked": "2026-12-19 19:47:52 UTC"
+ },
+ "app-api.playground.klarna.com": {
+  "url": "https://app-api.playground.klarna.com/",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-19 19:47:52 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "globalc2c-dotcom.staging.eu1.redirect-gateway-1.klarna.net": {
   "url": "https://globalc2c-dotcom.staging.eu1.redirect-gateway-1.klarna.net/",
-  "http_status": 400,
-  "title": "Klarna | Redirect",
+  "http_status": 403,
+  "title": "403 Forbidden",
   "redirect": "",
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 15:49:59 UTC"
+  "last_checked": "2026-12-19 19:47:52 UTC"
  },
  "dc-api-us.playground.klarna.com": {
   "url": "https://dc-api-us.playground.klarna.com/",
-  "http_status": 404,
-  "title": "",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
   "redirect": "",
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 15:49:59 UTC"
+  "last_checked": "2026-12-19 19:47:52 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "auth-bp.klarna.com": {
   "url": "https://auth-bp.klarna.com/",
-  "http_status": 404,
-  "title": "",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
   "redirect": "",
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 15:49:59 UTC"
+  "last_checked": "2026-12-19 19:47:52 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "api-oc.klarna.com": {
   "url": "https://api-oc.klarna.com/",
-  "http_status": 404,
-  "title": "",
+  "http_status": 403,
+  "title": "403 Forbidden",
   "redirect": "",
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 15:49:59 UTC"
+  "last_checked": "2026-12-19 19:47:52 UTC"
  },
  "bouncer-dns-test.nonprod.klarna.net": {
   "url": "http://bouncer-dns-test.nonprod.klarna.net/",
@@ -905,17 +682,19 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 15:49:59 UTC"
+  "last_checked": "2026-12-19 19:47:52 UTC"
  },
  "click-billpay-nl.production.us1.fd.klarna.net": {
   "url": "https://click-billpay-nl.production.us1.fd.klarna.net/",
-  "http_status": 404,
-  "title": "404 Not Found",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
   "redirect": "",
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 15:49:59 UTC"
+  "last_checked": "2026-12-19 19:47:52 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "billpay.ch.production.eu1.click-tracking.klarna.net": {
   "url": "https://billpay.ch.production.eu1.click-tracking.klarna.net/",
@@ -925,27 +704,31 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 15:49:59 UTC"
+  "last_checked": "2026-12-19 19:47:52 UTC"
  },
  "payments.klarna.com": {
   "url": "https://payments.klarna.com/",
-  "http_status": 404,
-  "title": "Not Found",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
   "redirect": "",
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 15:49:59 UTC"
+  "last_checked": "2026-12-19 19:47:52 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "api-na-2.klarna.com": {
   "url": "https://api-na-2.klarna.com/",
-  "http_status": 404,
-  "title": "",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
   "redirect": "",
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 15:49:59 UTC"
+  "last_checked": "2026-12-19 19:47:52 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "sso.klarna.net": {
   "url": "https://sso.klarna.net/",
@@ -955,17 +738,19 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 15:49:59 UTC"
+  "last_checked": "2026-12-19 19:47:52 UTC"
  },
  "card-authorization-postprocessor-eu.production.us1.fd.klarna.net": {
   "url": "https://card-authorization-postprocessor-eu.production.us1.fd.klarna.net/",
-  "http_status": 404,
-  "title": "",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
   "redirect": "",
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 15:49:59 UTC"
+  "last_checked": "2026-12-19 19:47:52 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "pgw.staging.us1.pgw-pci.klarna.net": {
   "url": "https://pgw.staging.us1.pgw-pci.klarna.net/",
@@ -975,17 +760,17 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 15:49:59 UTC"
+  "last_checked": "2026-12-19 19:47:52 UTC"
  },
  "card-authorization-postprocessor-eu.staging.us1.fd.klarna.net": {
   "url": "https://card-authorization-postprocessor-eu.staging.us1.fd.klarna.net/",
-  "http_status": 404,
-  "title": "",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
   "redirect": "",
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 15:49:59 UTC"
+  "last_checked": "2026-12-19 19:47:52 UTC"
  },
  "pay.nonprod.klarna.com": {
   "url": "https://pay.nonprod.klarna.com/",
@@ -998,7 +783,7 @@
   ],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 15:49:59 UTC"
+  "last_checked": "2026-12-19 19:47:52 UTC"
  },
  "pgw.staging.ap1.pgw-pci.klarna.net": {
   "url": "https://pgw.staging.ap1.pgw-pci.klarna.net/",
@@ -1008,17 +793,17 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 15:49:59 UTC"
+  "last_checked": "2026-12-19 19:47:52 UTC"
  },
  "merchant-api-routing-us.playground.c2c.klarna.net": {
   "url": "https://merchant-api-routing-us.playground.c2c.klarna.net/",
-  "http_status": 404,
-  "title": "",
+  "http_status": 403,
+  "title": "403 Forbidden",
   "redirect": "",
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 15:49:59 UTC"
+  "last_checked": "2026-12-19 19:47:52 UTC"
  },
  "press.klarna.com": {
   "url": "https://press.klarna.com/",
@@ -1028,7 +813,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 15:49:59 UTC"
+  "last_checked": "2026-12-19 19:47:52 UTC"
  },
  "test.nonprod.eu1.cfpoc.klarna.net": {
   "url": "https://test.nonprod.eu1.cfpoc.klarna.net/",
@@ -1038,27 +823,27 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 15:49:59 UTC"
+  "last_checked": "2026-12-19 19:47:52 UTC"
  },
  "dc-api-ap.playground.klarna.com": {
   "url": "https://dc-api-ap.playground.klarna.com/",
-  "http_status": 404,
-  "title": "",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
   "redirect": "",
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 15:49:59 UTC"
+  "last_checked": "2026-12-19 19:47:52 UTC"
  },
  "api-oc.playground.klarna.com": {
   "url": "https://api-oc.playground.klarna.com/",
-  "http_status": 404,
-  "title": "",
+  "http_status": 403,
+  "title": "403 Forbidden",
   "redirect": "",
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 15:49:59 UTC"
+  "last_checked": "2026-12-19 19:47:52 UTC"
  },
  "pgw-mtls.staging.eu1.pgw-pci.klarna.net": {
   "url": "https://pgw-mtls.staging.eu1.pgw-pci.klarna.net/",
@@ -1068,7 +853,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 15:49:59 UTC"
+  "last_checked": "2026-12-19 19:47:52 UTC"
  },
  "click-billpay-at.production.us1.fd.klarna.net": {
   "url": "https://click-billpay-at.production.us1.fd.klarna.net/",
@@ -1440,38 +1225,33 @@
  },
  "itp-storefront-backend-us.staging.us1.fd.klarna.net": {
   "url": "https://itp-storefront-backend-us.staging.us1.fd.klarna.net/",
-  "http_status": 404,
-  "title": "404 Error - The page you're trying to view cannot be found!  | APPRL - The Social Commerce Platform",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
   "redirect": "",
-  "scripts": [
-   "https://staging.static.nonprod.us1.influencer-platform.klarna.net/compiled/js/main.js",
-   "https://staging.static.nonprod.us1.influencer-platform.klarna.net/js/main.bundle.js",
-   "https://staging.static.nonprod.us1.influencer-platform.klarna.net/js/money.min.js",
-   "https://staging.static.nonprod.us1.influencer-platform.klarna.net/js/vendor.bundle.js"
-  ],
+  "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 15:49:59 UTC"
+  "last_checked": "2026-12-19 19:47:52 UTC"
  },
  "staging.invite.klarna.com": {
   "url": "https://staging.invite.klarna.com/",
-  "http_status": 404,
-  "title": "",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
   "redirect": "",
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 15:49:59 UTC"
+  "last_checked": "2026-12-19 19:47:52 UTC"
  },
  "dc-api-eu.klarna.com": {
   "url": "https://dc-api-eu.klarna.com/",
-  "http_status": 404,
-  "title": "",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
   "redirect": "",
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 15:49:59 UTC"
+  "last_checked": "2026-12-19 19:47:52 UTC"
  },
  "paywith.klarna.com": {
   "url": "https://paywith.klarna.com/",
@@ -1493,7 +1273,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 15:49:59 UTC"
+  "last_checked": "2026-12-19 19:47:52 UTC"
  },
  "billpay.at.production.eu1.click-tracking.klarna.net": {
   "url": "https://billpay.at.production.eu1.click-tracking.klarna.net/",
@@ -1503,7 +1283,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 15:49:59 UTC"
+  "last_checked": "2026-12-19 19:47:52 UTC"
  },
  "staging.scraper.nonprod.us1.influencer-instascraper.klarna.net": {
   "url": "https://staging.scraper.nonprod.us1.influencer-instascraper.klarna.net/",
@@ -1513,7 +1293,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 15:49:59 UTC"
+  "last_checked": "2026-12-19 19:47:52 UTC"
  },
  "billpay.de.production.eu1.click-tracking.klarna.net": {
   "url": "https://billpay.de.production.eu1.click-tracking.klarna.net/",
@@ -1523,17 +1303,17 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 15:49:59 UTC"
+  "last_checked": "2026-12-19 19:47:52 UTC"
  },
  "dts-partner-portal-frontend-eu.production.us1.fd.klarna.net": {
   "url": "https://dts-partner-portal-frontend-eu.production.us1.fd.klarna.net/",
-  "http_status": 302,
-  "title": "",
-  "redirect": "https://dts-partner-portal-frontend-eu.production.us1.fd.klarna.net/login",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
+  "redirect": "",
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 15:49:59 UTC"
+  "last_checked": "2026-12-19 19:47:52 UTC"
  },
  "billpay.nl.production.eu1.click-tracking.klarna.net": {
   "url": "https://billpay.nl.production.eu1.click-tracking.klarna.net/",
@@ -1543,7 +1323,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 15:49:59 UTC"
+  "last_checked": "2026-12-19 19:47:52 UTC"
  },
  "comm-hist-gw-ap.staging.ap1.cgw.klarna.net": {
   "url": "https://comm-hist-gw-ap.staging.ap1.cgw.klarna.net/",
@@ -1565,7 +1345,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 15:49:59 UTC"
+  "last_checked": "2026-12-19 19:47:52 UTC"
  },
  "klapp-web.staging.us1.fd.klarna.net": {
   "url": "https://klapp-web.staging.us1.fd.klarna.net/",
@@ -1830,15 +1610,15 @@
  },
  "communication-preferences.klarna.com": {
   "url": "https://communication-preferences.klarna.com/",
-  "http_status": 200,
-  "title": "Communication preferences",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
   "redirect": "",
-  "scripts": [
-   "https://communication-preferences.klarna.com/assets/index-CYvFjpWf.js"
-  ],
-  "catchall": true,
+  "scripts": [],
+  "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 19:06:48 UTC"
+  "last_checked": "2026-12-19 19:47:52 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "incentives-admin-eu.production.us1.fd.klarna.net": {
   "url": "https://incentives-admin-eu.production.us1.fd.klarna.net/",
@@ -13274,7 +13054,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 15:49:59 UTC"
+  "last_checked": "2026-12-19 19:47:52 UTC"
  },
  "app-api-play.playground.eu1.klapp.klarna.net": {
   "url": "http://app-api-play.playground.eu1.klapp.klarna.net/",
