@@ -155,6 +155,7 @@
 33.bouncer.klarna.net
 331.klear.klarna.net
 333.dafu.klarna.net
+33c.stash-staging.klarna.net
 36.klarna.net
 3com.klarna.appapp.klarna.com
 3d-secure-service-ap.production.c2c.klarna.net
@@ -759,6 +760,7 @@ airflow.nonprod.eu1.data.klarna.net
 airflow.nonprod.eu1.easy.klarna.net
 airflow.nonprod.eu1.merchant-credential-service.klarna.net
 airflow.nonprod.eu1.ml-training.klarna.net
+airflow.nonprod.eu2.advertising.klarna.net
 airflow.nonprod.klarna.net
 airflow.pep-screening.klarna.net
 airflow.performance.eu1.data.klarna.net
@@ -1119,6 +1121,7 @@ ap1.cardplatform.klarna.net
 ap1.cdc.klarna.net
 ap1.cgw.klarna.net
 ap1.cobrowse.klarna.net
+ap1.core-banking.klarna.net
 ap1.custom-solutions.klarna.net
 ap1.customer-screening.klarna.net
 ap1.debt-collection-pipeline.klarna.net
@@ -1171,6 +1174,7 @@ ap1.product-data-discovery.klarna.net
 ap1.production.mk8s.klarna.net
 ap1.px-routing.klarna.net
 ap1.sal.klarna.net
+ap1.scoring.klarna.net
 ap1.scp-klapp-gateway.klarna.net
 ap1.seller-app-be.klarna.net
 ap1.session-acquiring-service.klarna.net
@@ -1391,6 +1395,7 @@ api-rw.staging.ap1.osis.klarna.net
 api-rw.staging.eu1.osis.klarna.net
 api-rw.staging.us1.osis.klarna.net
 api-rwm.production.us1.osis.klarna.net
+api-rwq.production.eu1.osis.klarna.net
 api-spec-eu-staging.eu-west-1-963803502598.nonprod.account.c2c.klarna.net
 api-spec.klarna.net
 api-spec.nonprod.klarna.com
@@ -2176,8 +2181,10 @@ assessor.klarna.com
 assessorw.klarna.com
 asset-inventory.eu1.production.mk8s.klarna.net
 asset-inventory.eu1.staging.mk8s.klarna.net
+assets-locker-redirect.klarna.net
 assets-proxy-eu-staging.eu-west-1-444963664473.nonprod.account.c2c.klarna.net
 assets-proxy-us-staging.us-east-1-115712298125.nonprod.account.c2c.klarna.net
+assets-proxy-us.staging.c2c.klarna.net
 assets-proxy.klarna.net
 assets.api-na.klarna.com
 assets.card-issuing-us.klarna.com
@@ -2928,6 +2935,7 @@ blog.locker.klarna.com
 blog.pricerunner.com
 blog1.tx.klarna.net
 blog5.klarnacdn.net
+bloge.ad.klarna.net
 blogi.eu1.starbug.klarna.net
 blogk.us1.starbug.klarna.net
 bloglinesa.nonprod.klarna.com
@@ -4464,6 +4472,7 @@ collateral.nonprod.klarna.com
 colleaguec.playground.klarna.com
 collectiblea.playground.klarna.com
 collection.klarna.net
+collectiono.klarna.net
 collections.klarna.com
 collections.klarna.net
 collections.nonprod.eu1.klapp.klarna.net
@@ -4883,6 +4892,7 @@ consumer-traffic-routing-global.nonprod.klarna.net
 consumer-traffic-routing-global.nonprod.us1.px-routing.klarna.net
 consumer-traffic-routing-global.playground.klarna.net
 consumer-traffic-routing-global.playground.us1.px-routing.klarna.net
+consumer-traffic-routing-global.production.us1.px-routing.klarna.net
 consumer-traffic-routing-global1.klarna.net
 consumer-traffic-routing-us-playground.us-east-1-795106934284.prod.account.c2c.klarna.net
 consumer-traffic-routing-us-production.us-east-1-110009069329.prod.account.c2c.klarna.net
@@ -5472,6 +5482,7 @@ cs.prod.account.c2c.klarna.net
 cs.staging.klarna.com
 cs1.kaas.klarna.net
 cs1.klarnacdn.net
+cs1.stash-staging.klarna.net
 cs7.pricerunner.com
 cs9.eu1.monitoring.klarna.net
 csc.eu-west-1-110009069329.prod.account.c2c.klarna.net
@@ -6239,6 +6250,7 @@ dev2-api.production.eu3.external-dns-api.klarna.net
 dev2-api.production.us1.brandenburg.klarna.net
 dev2-apia.nonprod.eu1.atlas-api-gateway.klarna.net
 dev2-apie.atlas-gateway.klarna.net
+dev2-apik.playground.eu1.gandalf.klarna.net
 dev2-apik.playground.eu1.kosma-gateway.klarna.net
 dev2-apik.playground.us1.il-shopify.klarna.net
 dev2-apik.production.eu1.brandenburg.klarna.net
@@ -6477,6 +6489,7 @@ devq.api.playground.ap1.discordia.klarna.net
 devq.api.playground.eu1.discordia.klarna.net
 devq.api.playground.us1.brandenburg.klarna.net
 devq.api.playground.us1.discordia.klarna.net
+devq.api.production.ap1.core-banking.klarna.net
 devq.api.production.eu1.kosma-gateway.klarna.net
 devq.api.production.eu1.vpc.klarna.net
 devq.api.production.us1.core-banking.klarna.net
@@ -7238,6 +7251,7 @@ dvalin-service-eu-staging.eu-west-1-644447378621.nonprod.account.c2c.klarna.net
 dvalin-service-eu.production.c2c.klarna.net
 dvalin-service-eu.staging.c2c.klarna.net
 dvalin-service-us-production.us-east-1-576729848596.prod.account.c2c.klarna.net
+dvalin-service-us-staging.us-east-1-662523987392.nonprod.account.c2c.klarna.net
 dvalin-service-us.production.c2c.klarna.net
 dvalin-service-us.staging.c2c.klarna.net
 dvalin-service-usm.production.c2c.klarna.net
@@ -7444,6 +7458,7 @@ elgino.klarna.com
 eli.klarna.com
 eli3.nonprod.klarna.com
 eligibility-service.klarna.net
+eligibility-servicey.klarna.net
 eligibility.klarna.net
 eligibilitym.klarna.net
 elijah.klarna.com
@@ -7616,6 +7631,7 @@ emailk.api.playground.us1.openbanking.klarna.net
 emailm.api.production.eu1.cb-persona-gw.klarna.net
 emailm.api.production.eu1.integrationlayer.klarna.net
 emailo.acm.kcmatic.nonprod.klarna.net
+emailo.api.playground.ap1.discordia.klarna.net
 emailq.acm-certificates.nonprod.eu1.oh.klarna.net
 emailq.ad-server.production.ap1.osm.klarna.net
 emailq.ad-server.production.eu1.osm.klarna.net
@@ -8199,6 +8215,7 @@ eu1.iltxn.klarna.net
 eu1.impairment-calculation-engine.klarna.net
 eu1.imply-media-event-pipeline.klarna.net
 eu1.in-app.klarna.net
+eu1.index.klarna.net
 eu1.influencer-instascraper.klarna.net
 eu1.influencer-platform.klarna.net
 eu1.influencer-storefront-frontend.klarna.net
@@ -8206,11 +8223,13 @@ eu1.infrasec-tooling.klarna.net
 eu1.instant-shopping-proxy.klarna.net
 eu1.instant-shopping.klarna.net
 eu1.integration.klarna.net
+eu1.integrationlayer.klarna.net
 eu1.iris.klarna.net
 eu1.irrde.klarna.net
 eu1.jira.klarna.net
 eu1.jira1.klarna.net
 eu1.js-klarna-com.klarna.net
+eu1.kaas.klarna.net
 eu1.katch.klarna.net
 eu1.kbsd-report.klarna.net
 eu1.kco.klarna.net
@@ -8257,6 +8276,7 @@ eu1.meta.klarna.net
 eu1.mjolnir.klarna.net
 eu1.model-learning.klarna.net
 eu1.modeling.klarna.net
+eu1.moma-widget.klarna.net
 eu1.moma.klarna.net
 eu1.moninfra.klarna.net
 eu1.monitoring.klarna.net
@@ -8265,6 +8285,7 @@ eu1.msat.klarna.net
 eu1.myklarna.klarna.net
 eu1.network-tools.klarna.net
 eu1.newsletters.klarna.net
+eu1.nft.klarna.net
 eu1.nko.klarna.net
 eu1.nobel.klarna.net
 eu1.nonprod-security-monitoring.klarna.net
@@ -8452,6 +8473,7 @@ eu1c.kosma-gateway.klarna.net
 eu1c.littlefingers.klarna.net
 eu1c.mtl.klarna.net
 eu1c.pgw.klarna.net
+eu1c.risk-gateway.klarna.net
 eu1c.scp-customer-journey.klarna.net
 eu1c.txr.klarna.net
 eu1e.airflow.bp-mgmt.klarna.net
@@ -8652,6 +8674,7 @@ euc1a-dc1e.ad.nonprod.klarna.net
 euc1a-dlp-elb01.klarna.net
 euc1a-dlp-elb01u.klarna.net
 euc1a-dlpep01.ad.klarna.net
+euc1a-dns1k.ad.nonprod.klarna.net
 eue.deals.nonprod.klarna.net
 eue.eu1.kaas.klarna.net
 eug.dashboard.virtual-shopping.nonprod.klarna.com
@@ -8821,6 +8844,7 @@ exchange-api.nonprod.eu1.consumer-banking-deposits-statements.klarna.net
 exchange-api.nonprod.eu1.core-banking.klarna.net
 exchange-api.nonprod.eu1.scp-customer-journey.klarna.net
 exchange-api.nonprod.eu3.c2c-component-vpc.klarna.net
+exchange-api.nonprod.eu3.external-dns-api.klarna.net
 exchange-api.nonprod.us1.core-banking.klarna.net
 exchange-api.playground.ap1.discordia.klarna.net
 exchange-api.playground.eu1.discordia.klarna.net
@@ -9588,6 +9612,7 @@ forum-apiq.production.eu1.ext-deposits-data.klarna.net
 forum-apis.nonprod.eu1.vpc.klarna.net
 forum-apiu.break-glass.production.eu1.oh.klarna.net
 forum-apiu.playground.ap1.gandalf.klarna.net
+forum-apiu.playground.eu1.discordia.klarna.net
 forum-apiu.production.ap1.brandenburg.klarna.net
 forum-apiu.production.ap1.core-banking.klarna.net
 forum-apiu.production.eu1.cb-persona-gw.klarna.net
@@ -10080,6 +10105,7 @@ gandalf-ap-playground.ap-southeast-2-795106934284.prod.account.c2c.klarna.net
 gandalf-ap.staging.c2c.klarna.net
 gandalf-us-playground.us-east-1-795106934284.prod.account.c2c.klarna.net
 gandalf-us.playground.c2c.klarna.net
+gandalf-usk.staging.c2c.klarna.net
 gandalf.klarna.net
 gandalfk.klarna.net
 gandhi.klarna.com
@@ -10685,6 +10711,7 @@ govytyad-server.playground.ap1.osm.klarna.net
 govytyad-serverq.playground.us1.osm.klarna.net
 govytyad-serverq.production.ap1.osm.klarna.net
 govytyad-serverq.production.eu1.osm.klarna.net
+govytyadminq.nonprod.eu1.disputes.klarna.net
 govytyapi-90204580.production.eu1.openbanking.klarna.net
 govytyapi-cname.production.eu1.artifacts-gateway.klarna.net
 govytyapi-dev.nonprod.eu2.core-banking.klarna.net
@@ -10740,10 +10767,12 @@ govytyo.api.production.eu1.kbsd-report.klarna.net
 govytyq.acm.kcmatic.nonprod.klarna.net
 govytys.ad-server.playground.eu1.osm.klarna.net
 govytys.ad-server.production.eu1.osm.klarna.net
+govytys.admin.nonprod.eu1.disputes.klarna.net
 govytys.api-na-2.production.us1.yaco.klarna.net
 govytys.api.nonprod.atlas-gateway.klarna.net
 govytys.api.playground.ap1.brandenburg.klarna.net
 govytys.api.playground.ap1.gandalf.klarna.net
+govytys.api.playground.eu1.openbanking.klarna.net
 govytyw.api-na-2.playground.us1.yaco.klarna.net
 govytyw.api.playground.ap1.discordia.klarna.net
 govytyw.api.playground.eu1.discordia.klarna.net
@@ -12795,6 +12824,7 @@ kids-ap-production.ap-southeast-2-659117363141.prod.account.c2c.klarna.net
 kids-ap-staging.ap-southeast-2-301284542784.nonprod.account.c2c.klarna.net
 kids-ap.production.c2c.klarna.net
 kids-ap.staging.c2c.klarna.net
+kids-eu-performance.eu-west-1-963803502598.nonprod.account.c2c.klarna.net
 kids-eu-staging.eu-west-1-963803502598.nonprod.account.c2c.klarna.net
 kids-eu.performance.c2c.klarna.net
 kids-eu.production.c2c.klarna.net
@@ -13046,6 +13076,7 @@ kqbpyrrc-e2e-certificate-test.e2e.klarna.net
 kqijdcwr-e2e-certificate-test.e2e.klarna.net
 kqnhamgl-e2e-certificate-test.e2e.klarna.net
 kqsfojgo-e2e-certificate-test.e2e.klarna.net
+kr.ad.klarna.net
 kr.eu1.starbug.klarna.net
 kr.klarnacdn.net
 kr.pricerunner.com
@@ -13102,6 +13133,7 @@ kyc-module-eu.production.c2c.klarna.net
 kyc-module-eu.staging.c2c.klarna.net
 kyc-module-us-playground.us-east-1-907804649356.prod.account.c2c.klarna.net
 kyc-module-us-production.us-east-1-509265008526.prod.account.c2c.klarna.net
+kyc-module-us-staging.us-east-1-662523987392.nonprod.account.c2c.klarna.net
 kyc-module-us.production.c2c.klarna.net
 l.klarna.com
 lab.nonprod.eu1.offsec.klarna.net
@@ -13446,6 +13478,7 @@ luc.klarna.com
 lucent.klarna.com
 luckily.klarna.com
 lug.klarna.com
+lulu-tooling.klarna.net
 lulu.klarna.com
 lulu.klarna.net
 lulu.sofort.klarna.net
@@ -13572,6 +13605,7 @@ marqeta-tx-adapter-ap.production.c2c.klarna.net
 marqeta-tx-adapter-ap.production.us1.fd.klarna.net
 marqeta-tx-adapter-ap.staging.c2c.klarna.net
 marqeta-tx-adapter-ap.staging.us1.fd.klarna.net
+marqeta-tx-adapter-ap7.production.c2c.klarna.net
 marqeta-tx-adapter-eu-production.eu-west-1-110009069329.prod.account.c2c.klarna.net
 marqeta-tx-adapter-eu-staging.eu-west-1-644447378621.nonprod.account.c2c.klarna.net
 marqeta-tx-adapter-eu.performance.c2c.klarna.net
@@ -13645,6 +13679,7 @@ media.cdn.klarna.net
 media.external-pay-klarna-com.production.eu1.hpp.klarna.net
 media.influencer-platform.klarna.net
 media.klarna.com
+media.klarna.net
 media.nonprod.eu1.video-shopping-preprod.klarna.net
 media.nonprod.eu1.video-shopping-qa.klarna.net
 media.production.eu1.video-shopping.klarna.net
@@ -14578,6 +14613,7 @@ nonprod.us1.trips-platform-fe.klarna.net
 nonprod.us1.tx.klarna.net
 nonprod.us1.txr.klarna.net
 nonprod.us1.visual-search.klarna.net
+nonprod.us1.vs-preprod.klarna.net
 nonprod1.ap1.kids.klarna.net
 nonprod3.eu1.dvalin-service.klarna.net
 nonprod7.eu1.cobrowse.klarna.net
@@ -16432,6 +16468,7 @@ production.us1.cloud-brms.klarna.net
 production.us1.cobrowse.klarna.net
 production.us1.comparison-shopping-legacy-web.klarna.net
 production.us1.confound.klarna.net
+production.us1.connected-card-pci.klarna.net
 production.us1.connected-card-transaction-listener.klarna.net
 production.us1.consumer-logistics.klarna.net
 production.us1.core-banking.klarna.net
@@ -17852,6 +17889,7 @@ scp-klapp-gateway-us-production.us-east-1-509265008526.prod.account.c2c.klarna.n
 scp-klapp-gateway-us-staging.us-east-1-115712298125.nonprod.account.c2c.klarna.net
 scp-klapp-gateway-us.production.c2c.klarna.net
 scp-klapp-gateway-us.staging.c2c.klarna.net
+scp-klapp-gateway.klarna.net
 scp-klapp-us.klarna.net
 scp-klapp-us.nonprod.klarna.net
 scraper.instascraper.klarna.net
@@ -18168,6 +18206,7 @@ smogholm.api.production.eu1.smog.klarna.net
 smogsurvey.klarna.net
 smoooth-insights-eu-production.eu-west-1-601307479688.prod.account.c2c.klarna.net
 smoooth-insights-eu-staging.eu-west-1-444963664473.nonprod.account.c2c.klarna.net
+smoooth-insights-eu.production.c2c.klarna.net
 smoooth-insights-eu.staging.c2c.klarna.net
 smoooth-insights.production.us1.fd.klarna.net
 smoooth-insights.staging.us1.fd.klarna.net
@@ -18903,6 +18942,7 @@ suppressed.klarna.com
 surcharge.klarna.com
 surfer.klarna.com
 surprise.klarna.com
+survey-response-dash-eu-production.eu-west-1-907649223947.prod.account.c2c.klarna.net
 survey-response-dash-eu.production.c2c.klarna.net
 survey.klarna.com
 survey.klarna.net
@@ -19735,6 +19775,7 @@ validationo.production.eu1.s3-proxy.klarna.net
 vallarta.klarna.com
 vamamine-e2e-bouncer-custom-domain-name-test.vamamine.klarna.net
 vamsrhpl-e2e-certificate-test.e2e.klarna.net
+vault.klarna.net
 vci-eu-staging.eu-west-1-963803502598.nonprod.account.c2c.klarna.net
 vci-eu.production.c2c.klarna.net
 vci-us-production.us-east-1-980723159326.prod.account.c2c.klarna.net
