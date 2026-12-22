@@ -1,7 +1,7 @@
 {
  "https://assets-staging.wealthsimple.com/app-HASH.js": {
-  "last_url": "https://assets-staging.wealthsimple.com/app-e5943b35f15c96f3.js",
-  "sha256": "ec8388d143f7074e088b",
+  "last_url": "https://assets-staging.wealthsimple.com/app-699aa72c590cb8f7.js",
+  "sha256": "c7a25516a2781eb6b902",
   "routes": [
    "/api/sessions",
    "/api/v2/",
@@ -11,11 +11,19 @@
    "/oauth/v2/token/info",
    "/v1/dpop/nonces"
   ],
-  "graphql_ops": [],
-  "updated": "2026-12-22 06:55:33 UTC",
+  "graphql_ops": [
+   "FetchAccounts",
+   "FetchAllAccounts",
+   "FetchContentfulDedicatedAdvisorTeamMember",
+   "FetchIdentityBusinessMemberships",
+   "FetchIdentityWorkspaceAccounts",
+   "FetchIdentityWorkspaceFinancialsSummary",
+   "FetchIdentityWorkspaceSwitcher",
+   "FetchP2PProfile"
+  ],
+  "updated": "2026-12-22 16:32:08 UTC",
   "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v28_swept": true
+  "v48_js_audited": true
  },
  "https://start.pro.wealthsimple.com/p/_next/static/chunks/webpack-HASH.js": {
   "last_url": "https://start.pro.wealthsimple.com/p/_next/static/chunks/webpack-a525b095f508dae3.js",
@@ -505,18 +513,17 @@
   "v48_js_audited": true
  },
  "https://assets-staging.wealthsimple.com/vendor-initial-HASH.js": {
-  "last_url": "https://assets-staging.wealthsimple.com/vendor-initial-110ba368459d2ae2.js",
-  "sha256": "463d999de35f67152d07",
+  "last_url": "https://assets-staging.wealthsimple.com/vendor-initial-57da21a4be2daca1.js",
+  "sha256": "bea43d118924f0027fdc",
   "routes": [
    "/oauth/v2/revoke",
    "/oauth/v2/token",
    "/oauth/v2/token/info"
   ],
   "graphql_ops": [],
-  "updated": "2026-12-22 06:55:33 UTC",
+  "updated": "2026-12-22 16:32:05 UTC",
   "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v28_swept": true
+  "v48_js_audited": true
  },
  "https://start.pro.wealthsimple.com/p/_next/static/chunks/482-HASH.js": {
   "last_url": "https://start.pro.wealthsimple.com/p/_next/static/chunks/482-d52b626dd4b0cc9e.js",
