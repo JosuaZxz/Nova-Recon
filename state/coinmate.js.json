@@ -4,7 +4,7 @@
   "sha256": "ac1be131c6f8071b8e5c",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-23 21:01:58 UTC",
+  "updated": "2026-12-23 21:42:46 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true
  },
@@ -13,7 +13,7 @@
   "sha256": "10b829c458bdc128bfe5",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-23 21:01:59 UTC",
+  "updated": "2026-12-23 21:42:46 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true
  },
@@ -106,8 +106,8 @@
   "v47_js_audited": true
  },
  "https://coinmate.io/chunk-HASH.js": {
-  "last_url": "https://coinmate.io/chunk-VBWQNDHM.js",
-  "sha256": "3a98ef5bff2019dc1570",
+  "last_url": "https://coinmate.io/chunk-TNZNYH53.js",
+  "sha256": "344bb3881cf9f5be95e0",
   "routes": [
    "/api/v1/frontend/user/accounts/{accountId}/balances",
    "/frontend/countries",
@@ -123,6 +123,9 @@
    "/frontend/trezor/trezor-for-current-user",
    "/frontend/trezor/trezor-manifest-email",
    "/frontend/tv",
+   "/frontend/user/access/devices",
+   "/frontend/user/access/devices/remove-all",
+   "/frontend/user/access/devices/{activationId}",
    "/frontend/user/accounts",
    "/frontend/user/accounts/active-gui-account",
    "/frontend/user/accounts/settings",
@@ -201,7 +204,7 @@
    "/frontend/websocket/user/channel/my-trades/{currPair}"
   ],
   "graphql_ops": [],
-  "updated": "2026-12-23 21:02:16 UTC",
+  "updated": "2026-12-23 21:42:54 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true
  },
@@ -215,7 +218,7 @@
    "/frontend/user/partner-link/{param}/confirm"
   ],
   "graphql_ops": [],
-  "updated": "2026-12-23 21:02:05 UTC",
+  "updated": "2026-12-23 21:42:50 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v28_swept": true
