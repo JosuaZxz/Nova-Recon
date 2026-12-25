@@ -1,4 +1,327 @@
 {
+ "https://partner-gitlab.mioffice.cn/assets/webpack/tracker.HASH.chunk.js": {
+  "last_url": "https://partner-gitlab.mioffice.cn/assets/webpack/tracker.1eb446cb.chunk.js",
+  "sha256": "f5d412f20f2dc1e36ac9",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-25 00:14:09 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://partner-gitlab.mioffice.cn/assets/webpack/super_sidebar.HASH.chunk.js": {
+  "last_url": "https://partner-gitlab.mioffice.cn/assets/webpack/super_sidebar.090114f9.chunk.js",
+  "sha256": "6ccf29050a0eaed1cba9",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-25 00:14:06 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://partner-gitlab.mioffice.cn/assets/webpack/runtime.HASH.bundle.js": {
+  "last_url": "https://partner-gitlab.mioffice.cn/assets/webpack/runtime.62a1f3ec.bundle.js",
+  "sha256": "cbc8865ba4bc82eeaf05",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-25 00:14:03 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://partner-gitlab.mioffice.cn/assets/webpack/main.HASH.chunk.js": {
+  "last_url": "https://partner-gitlab.mioffice.cn/assets/webpack/main.8290e339.chunk.js",
+  "sha256": "bd6d51c780bdb86a586e",
+  "routes": [
+   "/api/:version/:entity_type/:id/protected_environments/",
+   "/api/:version/:entity_type/:id/protected_environments/:name",
+   "/api/:version/admin/security/compliance_policy_settings",
+   "/api/:version/ai/duo_workflows/workflows",
+   "/api/:version/ai/duo_workflows/ws",
+   "/api/:version/ai/experimentation/openai/chat/completions",
+   "/api/:version/ai/experimentation/openai/completions",
+   "/api/:version/ai/experimentation/openai/embeddings",
+   "/api/:version/analytics/code_review",
+   "/api/:version/analytics/group_activity/issues_count",
+   "/api/:version/analytics/group_activity/merge_requests_count",
+   "/api/:version/analytics/group_activity/new_members_count",
+   "/api/:version/geo_sites",
+   "/api/:version/geo_sites/:id",
+   "/api/:version/geo_sites/status",
+   "/api/:version/groups/:group_id/descendant_groups",
+   "/api/:version/groups/:id/epics",
+   "/api/:version/ldap/:provider/groups.json",
+   "/api/:version/namespaces/:id/gitlab_subscription",
+   "/api/:version/projects/:id/analytics/deployment_frequency",
+   "/api/:version/projects/:id/deployments/:deployment_id/approval",
+   "/api/:version/projects/:id/groups.json",
+   "/api/:version/projects/:id/issues/:issue_iid/metric_images",
+   "/api/:version/projects/:id/issues/:issue_iid/metric_images/:image_id",
+   "/api/:version/projects/:id/repository/files/:file_path",
+   "/api/:version/user/preferences",
+   "/api/:version/vulnerabilities/:id",
+   "/api/:version/vulnerabilities/:id/:action",
+   "/api/:version/vulnerabilities/:id/issue_links",
+   "/api/graphql",
+   "/oauth/mcp_connectors/connect",
+   "/oauth/mcp_connectors/disconnect"
+  ],
+  "graphql_ops": [
+   "BoardListCount",
+   "CurrentUserFrecentProjectsWithDashboards",
+   "DestroyBoardList",
+   "PromoteTimelineEvent"
+  ],
+  "updated": "2026-12-25 00:13:53 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://partner-gitlab.mioffice.cn/assets/locale/en/app-b5ffa3c66f275e9e44f6da40afdcacc40789d5644650d3f317bc7d517eead459.js": {
+  "last_url": "https://partner-gitlab.mioffice.cn/assets/locale/en/app-b5ffa3c66f275e9e44f6da40afdcacc40789d5644650d3f317bc7d517eead459.js",
+  "sha256": "b5ffa3c66f275e9e44f6",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-25 00:13:50 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://web.b.mi.com/js/chunk-2d0b360e.HASH.js": {
+  "last_url": "https://web.b.mi.com/js/chunk-2d0b360e.e42a6d03.js",
+  "sha256": "580575ee777e0e74fa63",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-25 00:13:41 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://orig.global.web.b.mi.com/js/index.js": {
+  "last_url": "https://orig.global.web.b.mi.com/js/index.js",
+  "sha256": "1ba760ce2e5834a2901f",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-25 00:13:39 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://orig.global.web.b.mi.com/js/ajax.js": {
+  "last_url": "https://orig.global.web.b.mi.com/js/ajax.js",
+  "sha256": "0f873c4a5c541b021233",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-25 00:13:38 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://orig.gamebox.sec.intl.miui.com/js/main/richinterface-0.2.0-HASH.js": {
+  "last_url": "https://orig.gamebox.sec.intl.miui.com/js/main/richinterface-0.2.0-8d51de2bd4.js",
+  "sha256": "af7150e2423a1f693cf7",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-25 00:13:36 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://orig.gamebox.sec.intl.miui.com/js/main/index-HASH.js": {
+  "last_url": "https://orig.gamebox.sec.intl.miui.com/js/main/index-252e9359b3.js",
+  "sha256": "8362825ed34ef7540bfe",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-25 00:13:34 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://orig.gamebox.sec.intl.miui.com/js/main/util-HASH.js": {
+  "last_url": "https://orig.gamebox.sec.intl.miui.com/js/main/util-c2aa349540.js",
+  "sha256": "c11118b59d5c1593c9d7",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-25 00:13:33 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://orig.gamebox.sec.intl.miui.com/js/main/lightSpeed-HASH.js": {
+  "last_url": "https://orig.gamebox.sec.intl.miui.com/js/main/lightSpeed-0a230175f0.js",
+  "sha256": "7fbd697a82b111ada5a4",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-25 00:13:31 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://orig.gamebox.sec.intl.miui.com/js/main/particlesInit-HASH.js": {
+  "last_url": "https://orig.gamebox.sec.intl.miui.com/js/main/particlesInit-452be2c5d4.js",
+  "sha256": "5f53dff7655c36a32229",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-25 00:13:29 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://orig.gamebox.sec.intl.miui.com/js/lib/elastic-apm-rum.umd.min-HASH.js": {
+  "last_url": "https://orig.gamebox.sec.intl.miui.com/js/lib/elastic-apm-rum.umd.min-999912d665.js",
+  "sha256": "db1aa60d6206a4039d57",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-25 00:13:27 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://orig.gamebox.sec.intl.miui.com/js/lib/lottie-player-HASH.js": {
+  "last_url": "https://orig.gamebox.sec.intl.miui.com/js/lib/lottie-player-29bea590d8.js",
+  "sha256": "6d5ab4a00f6089c78820",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-25 00:13:25 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://orig.gamebox.sec.intl.miui.com/js/lib/gamebox-particles-HASH.js": {
+  "last_url": "https://orig.gamebox.sec.intl.miui.com/js/lib/gamebox-particles-b07eef00b5.js",
+  "sha256": "2c53825df24a20563a1b",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-25 00:13:23 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://orig.gamebox.sec.intl.miui.com/js/lib/frames-HASH.js": {
+  "last_url": "https://orig.gamebox.sec.intl.miui.com/js/lib/frames-2155c0510a.js",
+  "sha256": "8cca706a4f5a2348972b",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-25 00:13:22 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://orig.gamebox.sec.intl.miui.com/js/lib/md5.min-HASH.js": {
+  "last_url": "https://orig.gamebox.sec.intl.miui.com/js/lib/md5.min-7ee1815d2e.js",
+  "sha256": "b1ed3142438e5f8e270a",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-25 00:13:21 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://orig.gamebox.sec.intl.miui.com/js/lib/base64.min-HASH.js": {
+  "last_url": "https://orig.gamebox.sec.intl.miui.com/js/lib/base64.min-de349f3525.js",
+  "sha256": "7bfa148b2c88b823d618",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-25 00:13:20 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://orig.gamebox.sec.intl.miui.com/js/lib/video-HASH.js": {
+  "last_url": "https://orig.gamebox.sec.intl.miui.com/js/lib/video-89d3a73e80.js",
+  "sha256": "2a0363b56050130deab0",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-25 00:13:19 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://orig.gamebox.sec.intl.miui.com/js/lib/howler.min.js": {
+  "last_url": "https://orig.gamebox.sec.intl.miui.com/js/lib/howler.min.js",
+  "sha256": "5eb98a935ce5f56893d4",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-25 00:13:19 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://homepage.miui.com/assets/app-bf1b6afa-legacy.js": {
+  "last_url": "https://homepage.miui.com/assets/app-bf1b6afa-legacy.js",
+  "sha256": "e0a7644ca738cd60b169",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-25 00:13:14 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://homepage.miui.com/assets/app-8a32dfdf-legacy.js": {
+  "last_url": "https://homepage.miui.com/assets/app-8a32dfdf-legacy.js",
+  "sha256": "ea25367ae7f555b7b611",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-25 00:13:09 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://homepage.miui.com/assets/chunk-HASH.js": {
+  "last_url": "https://homepage.miui.com/assets/chunk-f9ffd5aa.js",
+  "sha256": "6e20a7cf4207cbc2f5eb",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-25 00:13:04 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://homepage.miui.com/assets/app-HASH.js": {
+  "last_url": "https://homepage.miui.com/assets/app-c1db7e8e.js",
+  "sha256": "d6b0541e01168c8ea6cd",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-25 00:12:56 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://exp.sug.browser.miui.com/assets/index.HASH.js": {
+  "last_url": "https://exp.sug.browser.miui.com/assets/index.b99ef761.js",
+  "sha256": "95056b1c5427a63be999",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-25 00:12:48 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://global-app-score-sgp.api.intl.miui.com/appScore/static/js/main.js": {
+  "last_url": "https://global-app-score-sgp.api.intl.miui.com/appScore/static/js/main.js",
+  "sha256": "5c74a482f7f278c162f3",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-25 00:12:44 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://global-app-score-sgp.api.intl.miui.com/appScore/static/js/httpUtils.js": {
+  "last_url": "https://global-app-score-sgp.api.intl.miui.com/appScore/static/js/httpUtils.js",
+  "sha256": "e2d5e0be4453c445348c",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-25 00:12:42 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://global-app-score-sgp.api.intl.miui.com/appScore/static/js/mDialogMin.js": {
+  "last_url": "https://global-app-score-sgp.api.intl.miui.com/appScore/static/js/mDialogMin.js",
+  "sha256": "fae01d74cee7b996c074",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-25 00:12:39 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://global-app-score-sgp.api.intl.miui.com/appScore/static/js/autosize.js": {
+  "last_url": "https://global-app-score-sgp.api.intl.miui.com/appScore/static/js/autosize.js",
+  "sha256": "74e31f7efc48f50e7a9d",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-25 00:12:37 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true
+ },
+ "https://dataact.mi.com/assets/index-CQ3RStTm.js": {
+  "last_url": "https://dataact.mi.com/assets/index-CQ3RStTm.js",
+  "sha256": "4aa256d0523fdaa4d390",
+  "routes": [
+   "/api/commit",
+   "/api/confirmTerms",
+   "/api/mail/sendCode",
+   "/api/view"
+  ],
+  "graphql_ops": [],
+  "updated": "2026-12-25 00:14:24 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v28_swept": true
+ },
  "https://eco.mi.com/js/chunk-35e9c4e0.HASH.js": {
   "last_url": "https://eco.mi.com/js/chunk-35e9c4e0.94179485.js",
   "sha256": "1d9d543476ec8f16862b",
@@ -1376,21 +1699,6 @@
   "v47_js_audited": true,
   "v48_js_audited": true
  },
- "https://dataact.mi.com/assets/index-CQ3RStTm.js": {
-  "last_url": "https://dataact.mi.com/assets/index-CQ3RStTm.js",
-  "sha256": "4aa256d0523fdaa4d390",
-  "routes": [
-   "/api/commit",
-   "/api/confirmTerms",
-   "/api/mail/sendCode",
-   "/api/view"
-  ],
-  "graphql_ops": [],
-  "updated": "2026-12-24 23:17:26 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v28_swept": true
- },
  "https://cdn.mipay.com/mifi-payment--mipay-identity-h5/static/js/index-legacy.WIOZ4XIv.js": {
   "last_url": "https://cdn.mipay.com/mifi-payment--mipay-identity-h5/static/js/index-legacy.WIOZ4XIv.js",
   "sha256": "99a0b9bbdea2dcaa5e47",
@@ -2578,299 +2886,6 @@
   "routes": [],
   "graphql_ops": [],
   "updated": "2026-12-24 11:10:13 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
- },
- "https://global.dev.b.mi.com/js/index.HASH.js": {
-  "last_url": "https://global.dev.b.mi.com/js/index.09e60d8e.js",
-  "sha256": "ad212485562ad7667750",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-24 11:10:11 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
- },
- "https://global.dev.b.mi.com/js/chunk-vendors.HASH.js": {
-  "last_url": "https://global.dev.b.mi.com/js/chunk-vendors.82fb6b85.js",
-  "sha256": "4a2f485fb4fb17442ad7",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-24 11:10:09 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
- },
- "https://global.dev.b.mi.com/js/chunk-common.HASH.js": {
-  "last_url": "https://global.dev.b.mi.com/js/chunk-common.7f7a3067.js",
-  "sha256": "015677c0c53e930aaec4",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-24 11:10:07 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
- },
- "https://global.web.b.mi.com/js/index.js": {
-  "last_url": "https://global.web.b.mi.com/js/index.js",
-  "sha256": "1ba760ce2e5834a2901f",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-24 11:10:05 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
- },
- "https://global.web.b.mi.com/js/ajax.js": {
-  "last_url": "https://global.web.b.mi.com/js/ajax.js",
-  "sha256": "0f873c4a5c541b021233",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-24 11:10:04 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
- },
- "https://sf1-lark-tos.f.mioffice.cn/ng-static-resource/lark/open/website/js/vendors-HASH.js": {
-  "last_url": "https://sf1-lark-tos.f.mioffice.cn/ng-static-resource/lark/open/website/js/vendors-d4a44a3e.js",
-  "sha256": "71e0d3fd5ac3cf6e7b59",
-  "routes": [
-   "/auth/code/apply",
-   "/auth/code/verify",
-   "/auth/pwd/verify"
-  ],
-  "graphql_ops": [],
-  "updated": "2026-12-24 10:39:09 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
- },
- "https://sf1-lark-tos.f.mioffice.cn/ng-static-resource/lark/open/website/js/runtime~app-HASH.js": {
-  "last_url": "https://sf1-lark-tos.f.mioffice.cn/ng-static-resource/lark/open/website/js/runtime~app-358266ae.js",
-  "sha256": "fbae0ec5a5491fdb955b",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-24 10:39:03 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
- },
- "https://sf1-lark-tos.f.mioffice.cn/ng-static-resource/lark/open/website/js/common-base-HASH.js": {
-  "last_url": "https://sf1-lark-tos.f.mioffice.cn/ng-static-resource/lark/open/website/js/common-base-3432aabf.js",
-  "sha256": "e32edf929d6507bb870b",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-24 10:38:59 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
- },
- "https://sf1-lark-tos.f.mioffice.cn/ng-static-resource/lark/open/website/js/app-HASH.js": {
-  "last_url": "https://sf1-lark-tos.f.mioffice.cn/ng-static-resource/lark/open/website/js/app-ea7d0673.js",
-  "sha256": "487ea11e9700719fb07e",
-  "routes": [
-   "/api/tools",
-   "/v1/article",
-   "/v1/article/:ArticleID",
-   "/v1/article/tag",
-   "/v1/create/feature",
-   "/v1/feature",
-   "/v1/feature/category",
-   "/v1/feature/get",
-   "/v1/follow/feature",
-   "/v1/get/user",
-   "/v1/like/operate",
-   "/v1/modify/user",
-   "/v1/post/article",
-   "/v1/recommend/article",
-   "/v1/solicit/article",
-   "/v1/subscribe/feature",
-   "/v1/upload/image",
-   "/v1/user/voice"
-  ],
-  "graphql_ops": [],
-  "updated": "2026-12-24 10:38:30 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
- },
- "https://onboard.hr.mioffice.cn/js/vendor.HASH.chunk.js": {
-  "last_url": "https://onboard.hr.mioffice.cn/js/vendor.5d12e0c0.chunk.js",
-  "sha256": "c68c17e9d9524f395fd7",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-24 10:38:24 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
- },
- "https://edu.mioffice.cn/clientcn/main-es2015.HASH.js": {
-  "last_url": "https://edu.mioffice.cn/clientcn/main-es2015.2b65d99979ba5a3aec1d.js",
-  "sha256": "86d57c60e4897c70d329",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-24 10:38:17 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
- },
- "https://sos.intl.mi.com/js/zepto.js": {
-  "last_url": "https://sos.intl.mi.com/js/zepto.js",
-  "sha256": "0b2480cd8df65d6130a9",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-24 10:38:12 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
- },
- "https://b.mi.com/js/chunk-2d0b91f6.HASH.js": {
-  "last_url": "https://b.mi.com/js/chunk-2d0b91f6.68f21102.js",
-  "sha256": "5e363b25ba0c12b12d8f",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-24 10:37:57 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
- },
- "https://www.miinsurtech.com/js.HASH.js": {
-  "last_url": "https://www.miinsurtech.com/js.afbff28f.js",
-  "sha256": "d420e7dfccb8795f9e56",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-24 10:37:50 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
- },
- "https://api.miinsurtech.com/insTracker.js": {
-  "last_url": "https://api.miinsurtech.com/insTracker.js",
-  "sha256": "34898be8bf5cde4291cc",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-24 10:37:49 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
- },
- "https://www.miwifi.com/statics/js/miwifi_js.js": {
-  "last_url": "https://www.miwifi.com/statics/js/miwifi_js.js?20200225",
-  "sha256": "de7a94e581ede5185eb0",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-24 10:37:48 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
- },
- "https://app.mi.com/assets/js/report.js": {
-  "last_url": "https://app.mi.com/assets/js/report.js",
-  "sha256": "8df99a9740f82f39405d",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-24 10:37:47 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
- },
- "https://gmq.miquery.it.mi.com/sweetalert.min.js": {
-  "last_url": "https://gmq.miquery.it.mi.com/sweetalert.min.js",
-  "sha256": "c517df19a3eecca1c279",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-24 10:37:45 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
- },
- "https://gmq.miquery.it.mi.com/script.js": {
-  "last_url": "https://gmq.miquery.it.mi.com/script.js",
-  "sha256": "165bd244ee746f850f1b",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-24 10:37:43 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
- },
- "https://gmq.miquery.it.mi.com/state.js": {
-  "last_url": "https://gmq.miquery.it.mi.com/state.js",
-  "sha256": "f7f652c8f588fac3c63a",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-24 10:37:43 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
- },
- "https://gmq.miquery.it.mi.com/miqueryApp.js": {
-  "last_url": "https://gmq.miquery.it.mi.com/miqueryApp.js",
-  "sha256": "02a5386a98caaa9edc7e",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-24 10:37:40 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
- },
- "https://gmq.miquery.it.mi.com/city.js": {
-  "last_url": "https://gmq.miquery.it.mi.com/city.js",
-  "sha256": "45eb0f539d171060567f",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-24 10:37:39 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
- },
- "https://emm.b.mi.com/js/chunk-vendors-e108dc65.HASH.js": {
-  "last_url": "https://emm.b.mi.com/js/chunk-vendors-e108dc65.ce56bd0a.js",
-  "sha256": "9d4d53f9d25b218d965a",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-24 10:37:38 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
- },
- "https://emm.b.mi.com/js/chunk-vendors-dc7aa597.HASH.js": {
-  "last_url": "https://emm.b.mi.com/js/chunk-vendors-dc7aa597.b9d23098.js",
-  "sha256": "5420e25bad73eae1d453",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-24 10:37:37 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
- },
- "https://emm.b.mi.com/js/chunk-vendors-d163c9a3.HASH.js": {
-  "last_url": "https://emm.b.mi.com/js/chunk-vendors-d163c9a3.ca29c7ae.js",
-  "sha256": "00d567fca85b6d2c75a6",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-24 10:37:36 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
- },
- "https://emm.b.mi.com/js/chunk-vendors-cf4855f4.HASH.js": {
-  "last_url": "https://emm.b.mi.com/js/chunk-vendors-cf4855f4.e89bcd32.js",
-  "sha256": "c640509bd1ec5f73c045",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-24 10:37:35 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
- },
- "https://emm.b.mi.com/js/chunk-vendors-c5c6856a.HASH.js": {
-  "last_url": "https://emm.b.mi.com/js/chunk-vendors-c5c6856a.0c6ed139.js",
-  "sha256": "869ad853ef8d8e52fb43",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-24 10:37:34 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
- },
- "https://emm.b.mi.com/js/chunk-vendors-c1ab1a2f.HASH.js": {
-  "last_url": "https://emm.b.mi.com/js/chunk-vendors-c1ab1a2f.e413b8bd.js",
-  "sha256": "1c8addfe2d0055033603",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-24 10:37:33 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
- },
- "https://emm.b.mi.com/js/chunk-vendors-bb28b2a2.HASH.js": {
-  "last_url": "https://emm.b.mi.com/js/chunk-vendors-bb28b2a2.d985661c.js",
-  "sha256": "7d327afcb8b7eb09cf03",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-24 10:37:32 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
- },
- "https://emm.b.mi.com/js/chunk-vendors-aacc2dbb.HASH.js": {
-  "last_url": "https://emm.b.mi.com/js/chunk-vendors-aacc2dbb.602037db.js",
-  "sha256": "8e5e7652ea36b531931a",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-24 10:37:31 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true
  }
