@@ -2610,7 +2610,7 @@ class TestNovaV22(unittest.TestCase):
                 nova._record_hot_surface("mid_admin", new_hosts=["admin-api.mid.org"], new_routes=["/api/v1/users/{id}"])
                 digest = nova.build_hot_surface_digest(day)
 
-            self.assertIn("NOVA v4.9 LIVE HOT-SURFACE DIGEST", digest)
+            self.assertIn("NOVA v5.0 LIVE HOT-SURFACE DIGEST", digest)
             self.assertIn("NEW-SCOPE: *.zeta.io", digest)
             rows = [ln for ln in digest.splitlines() if ln.startswith("- ")]
             self.assertEqual(len(rows), 3)
@@ -3458,7 +3458,7 @@ class TestNovaV22(unittest.TestCase):
             self.assertEqual(len(gen_msgs), 0)
             self.assertEqual(len(data_msgs), 1)
             msg = data_msgs[0][1]
-            self.assertIn("NOVA v4.9 NEW-SCOPE FLASH", msg)
+            self.assertIn("NOVA v5.0 NEW-SCOPE FLASH", msg)
             self.assertIn("403 WAF-BLOCKED", msg)
             self.assertIn("200 LIVE", msg)
             self.assertEqual((sdir / "_last_new_scope_ts.txt").read_text(encoding="utf-8").strip(), "1797344668")
@@ -3635,6 +3635,216 @@ class TestNovaV22(unittest.TestCase):
         self.assertNotIn("nvidia/nemotron-3-ultra-550b-a55b", ai_brief.HUNTER_NVIDIA_MODELS)
         self.assertGreaterEqual(len(ai_brief.VALIDATOR_NVIDIA_MODELS), 2)
         self.assertGreaterEqual(len(ai_brief.HUNTER_NVIDIA_MODELS), 2)
+
+    def test_supabase_rls_detector_flags_sensitive_table_rows_via_embedded_anon_jwt(self):
+        import base64
+
+        hdr = base64.urlsafe_b64encode(b'{"alg":"HS256","typ":"JWT"}').decode().rstrip("=")
+        pl = base64.urlsafe_b64encode(
+            json.dumps({"iss": "supabase", "ref": "abcdefghijklm123", "role": "anon"}).encode()
+        ).decode().rstrip("=")
+        anon_jwt = f"{hdr}.{pl}.sigdemo1234567890"
+        js_code = (
+            f'const url = "https://abcdefghijklm123.supabase.co";'
+            f'const key = "{anon_jwt}";'
+        )
+        cfgs = js_intel.extract_supabase_configs(js_code)
+        self.assertEqual(cfgs, [("https://abcdefghijklm123.supabase.co", anon_jwt)])
+
+        def fake_http(url, **kwargs):
+            r = MagicMock()
+            if url == "https://abcdefghijklm123.supabase.co/rest/v1/":
+                r.status_code = 200
+                r.headers = {"Content-Type": "application/json"}
+                r._nova_body = json.dumps({
+                    "paths": {
+                        "/": {"get": {}},
+                        "/public_posts": {"get": {}},
+                        "/users": {"get": {}},
+                    }
+                }).encode("utf-8")
+                return r, None
+            if url == "https://abcdefghijklm123.supabase.co/rest/v1/users?select=*&limit=3":
+                r.status_code = 200
+                r.headers = {"Content-Type": "application/json"}
+                r._nova_body = json.dumps([
+                    {"id": 1, "email": "alice@demo.org", "phone": "+15551234567"}
+                ]).encode("utf-8")
+                return r, None
+            r.status_code = 404
+            r.headers = {"Content-Type": "text/plain"}
+            r._nova_body = b""
+            return r, None
+
+        with patch.object(nova, "http_get", side_effect=fake_http):
+            hits = nova.verify_supabase_rls("https://app.demo.org/main.js", js_code)
+
+        self.assertEqual(len(hits), 1)
+        self.assertEqual(hits[0]["type"], "unauth-api")
+        self.assertIn("missing RLS", hits[0]["evidence"])
+        self.assertNotIn(anon_jwt, hits[0]["request_evidence"])
+
+    def test_firebase_cloud_storage_and_do_spaces_open_listings_are_detected(self):
+        js_code = (
+            'const fbCfg = { storageBucket: "acme-kyc.firebasestorage.app" };'
+            'const spaceUrl = "https://acme-backups.nyc3.digitaloceanspaces.com/archive.zip";'
+        )
+        cloud = js_intel.extract_cloud_urls(js_code)
+        self.assertIn("https://firebasestorage.googleapis.com/v0/b/acme-kyc.firebasestorage.app/o?maxResults=25", cloud["firebase_storage_urls"])
+        self.assertIn("https://acme-backups.nyc3.digitaloceanspaces.com", cloud["do_spaces_urls"])
+
+        def fake_http(url, **kwargs):
+            r = MagicMock()
+            if "firebasestorage.googleapis.com" in url:
+                r.status_code = 200
+                r.headers = {"Content-Type": "application/json"}
+                r._nova_body = json.dumps({
+                    "items": [{"name": "users/invoice_2026.pdf", "bucket": "acme-kyc.firebasestorage.app"}]
+                }).encode("utf-8")
+                return r, None
+            if "digitaloceanspaces.com" in url:
+                r.status_code = 200
+                r.headers = {"Content-Type": "application/xml"}
+                r._nova_body = b"<ListBucketResult><Contents><Key>db/backup_users.sql</Key></Contents></ListBucketResult>"
+                return r, None
+            r.status_code = 404
+            r.headers = {}
+            r._nova_body = b""
+            return r, None
+
+        policy = scope_guard.ProgramPolicy(program="acme", includes=["*.acme.test"])
+        with patch.object(nova, "http_get", side_effect=fake_http):
+            hits = nova.verify_cloud_assets("https://app.acme.test/app.js", js_code, program="acme", policy=policy)
+
+        self.assertEqual(len(hits), 2)
+        evs = " ".join(h["evidence"] for h in hits)
+        self.assertIn("DigitalOcean Spaces", evs)
+        self.assertIn("Firebase Cloud Storage", evs)
+
+    def test_v50_exposures_swagger_config_follow_and_ai_infra_service_probes(self):
+        policy = scope_guard.ProgramPolicy(program="demo", includes=["*.demo.org"])
+
+        def fake_tf_http(url, **kwargs):
+            r = MagicMock()
+            if url.endswith("/terraform.tfstate"):
+                r.status_code = 200
+                r.headers = {"Content-Type": "application/json"}
+                r._nova_body = b'{"version":4,"terraform_version":"1.9.0","resources":[{"type":"aws_db_instance"}]}'
+                return r, None
+            r.status_code = 404
+            r.headers = {"Content-Type": "text/plain"}
+            r._nova_body = b"not found"
+            return r, None
+
+        with patch.object(nova, "http_get", side_effect=fake_tf_http):
+            tf_hits = nova.check_exposures("https://infra.demo.org", False)
+        self.assertEqual(len(tf_hits), 1)
+        self.assertIn("Terraform state", tf_hits[0]["evidence"])
+
+        def fake_swagger_http(url, **kwargs):
+            r = MagicMock()
+            if url == "https://api.demo.org/v3/api-docs/swagger-config":
+                r.status_code = 200
+                r.headers = {"Content-Type": "application/json"}
+                r._nova_body = json.dumps({"urls": [{"url": "/internal/openapi.json"}]}).encode("utf-8")
+                return r, None
+            if url == "https://api.demo.org/internal/openapi.json":
+                r.status_code = 200
+                r.headers = {"Content-Type": "application/json"}
+                r._nova_body = json.dumps({"openapi": "3.0.1", "paths": {"/api/v1/users": {"get": {}}}}).encode("utf-8")
+                return r, None
+            if url == "https://api.demo.org/api/v1/users":
+                r.status_code = 200
+                r.headers = {"Content-Type": "application/json"}
+                r._nova_body = json.dumps([{"id": 1, "email": "admin@demo.org", "role": "admin"}]).encode("utf-8")
+                return r, None
+            r.status_code = 404
+            r.headers = {"Content-Type": "text/plain"}
+            r._nova_body = b"not found"
+            return r, None
+
+        with patch.object(nova, "http_get", side_effect=fake_swagger_http):
+            oa_hits = nova.check_openapi_routes("https://api.demo.org", policy)
+        self.assertEqual(len(oa_hits), 1)
+        self.assertEqual(oa_hits[0]["url"], "https://api.demo.org/api/v1/users")
+
+        def fake_ollama_http(url, **kwargs):
+            r = MagicMock()
+            if url == "https://llm.demo.org/api/tags":
+                r.status_code = 200
+                r.headers = {"Content-Type": "application/json"}
+                r._nova_body = b'{"models":[{"name":"internal-rag:latest","size":4123456789,"digest":"sha256:abc123"}]}'
+                return r, None
+            r.status_code = 404
+            r.headers = {"Content-Type": "text/plain"}
+            r._nova_body = b"not found"
+            return r, None
+
+        with patch.object(nova, "http_get", side_effect=fake_ollama_http):
+            svc_hits = nova.check_exposed_services("https://llm.demo.org", "llm.demo.org", "Ollama", "", False, True)
+        self.assertEqual(len(svc_hits), 1)
+        self.assertIn("Ollama LLM Server API", svc_hits[0]["evidence"])
+
+    def test_v50_new_backend_secret_patterns_continue_past_dummy_match_and_scope_sync_api_other(self):
+        import scope_sync
+        import secret_verify
+
+        do_tok = "dop_v1_" + "a1b2c3d4e5f60718293a4b5c6d7e8f90a1b2c3d4e5f60718293a4b5c6d7e8f90"
+        js_code = (
+            'const exampleAws = "AKIA1234567890EXAMPLE"; // dummy example\n'
+            + ("function renderPanel(){return true;}\n" * 6)
+            + f'const prodDoToken = "{do_tok}";\n'
+        )
+        fake_resp = MagicMock()
+        fake_resp.status_code = 200
+        fake_resp.json.return_value = {"account": {"status": "active"}}
+        with patch.object(secret_verify.requests, "get", return_value=fake_resp):
+            hits = js_intel.scan_js_secrets(js_code, "https://app.demo.org/main.js", verify_live=True)
+        self.assertEqual(len(hits), 1)
+        self.assertIn("DigitalOcean PAT", hits[0]["evidence"])
+        self.assertEqual(hits[0]["confidence"], "verified-live")
+
+        sample_feed = [
+            {
+                "handle": "cloud_demo",
+                "name": "Cloud Demo",
+                "url": "https://hackerone.com/cloud_demo",
+                "submission_state": "open",
+                "offers_bounties": True,
+                "response_efficiency_percentage": 95,
+                "targets": {
+                    "in_scope": [
+                        {
+                            "asset_identifier": "https://gateway.clouddemo.test/v1/export",
+                            "asset_type": "API",
+                            "eligible_for_submission": True,
+                            "eligible_for_bounty": True,
+                            "max_severity": "high",
+                        },
+                        {
+                            "asset_identifier": "*.ops.clouddemo.test",
+                            "asset_type": "OTHER",
+                            "eligible_for_submission": True,
+                            "eligible_for_bounty": True,
+                            "max_severity": "critical",
+                        },
+                        {
+                            "asset_identifier": "https://www.npmjs.com/package/@clouddemo/sdk",
+                            "asset_type": "OTHER",
+                            "eligible_for_submission": True,
+                            "eligible_for_bounty": True,
+                            "max_severity": "medium",
+                        },
+                    ],
+                    "out_of_scope": [],
+                },
+            }
+        ]
+        parsed = scope_sync._parse_hackerone(sample_feed)
+        self.assertEqual(len(parsed), 1)
+        self.assertIn("=gateway.clouddemo.test", parsed[0]["wildcards"])
+        self.assertIn("*.ops.clouddemo.test", parsed[0]["wildcards"])
+        self.assertFalse(any("npmjs.com" in w for w in parsed[0]["wildcards"]))
 
 
 if __name__ == "__main__":

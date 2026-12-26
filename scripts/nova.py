@@ -67,6 +67,7 @@ from js_intel import (  # noqa: E402
     extract_inline_state,
     extract_js_intel,
     extract_manifest_and_chunk_urls,
+    extract_supabase_configs,
     is_public_client_key,
     is_vendor_js,
     load_js_state,
@@ -1043,6 +1044,8 @@ def _merge_hosts_snapshot(
                 entry["v42_audited"] = True
             if prev.get("v47_audited"):
                 entry["v47_audited"] = True
+            if prev.get("v50_audited"):
+                entry["v50_audited"] = True
         hosts_state[host] = entry
 
 
@@ -1218,6 +1221,26 @@ EXPOSURE_CHECKS = [
     ),
     ("/.aws/credentials", lambda b, h: ("[default]" in b and "aws_access_key_id" in b.lower(), "AWS credentials file exposed")),
     ("/telescope/requests", lambda b, h: ('"entries"' in b and '"batch_id"' in b, "Laravel Telescope requests exposed")),
+    (
+        "/terraform.tfstate",
+        lambda b, h: ('"terraform_version"' in b and '"resources"' in b, "Terraform state file exposed"),
+    ),
+    (
+        "/terraform.tfstate.backup",
+        lambda b, h: ('"terraform_version"' in b and '"resources"' in b, "Terraform backup state file exposed"),
+    ),
+    (
+        "/actuator/httptrace",
+        lambda b, h: ('"traces"' in b and '"request"' in b and '"headers"' in b, "Spring Actuator httptrace leaking request headers"),
+    ),
+    (
+        "/actuator/httpexchanges",
+        lambda b, h: ('"exchanges"' in b and '"request"' in b and '"headers"' in b, "Spring Boot 3 Actuator httpexchanges leaking request headers"),
+    ),
+    (
+        "/WEB-INF/web.xml",
+        lambda b, h: ("<web-app" in b.lower() and any(t in b.lower() for t in ("<servlet", "<filter", "<security-constraint")), "Java WEB-INF/web.xml exposed"),
+    ),
 ]
 
 HIGH_CLAIMABLE_SUFFIXES = (
@@ -1520,7 +1543,7 @@ def check_cors(url: str) -> dict | None:
     return None
 
 
-GRAPHQL_PATHS = ("/graphql", "/api/graphql", "/api/v1/graphql")
+GRAPHQL_PATHS = ("/graphql", "/api/graphql", "/api/v1/graphql", "/v1/graphql", "/v2/graphql")
 GRAPHQL_SENSITIVE_QUERIES = {
     "users", "allusers", "accounts", "customers", "orders", "members",
     "organizations", "tenants", "auditlogs", "apikeys", "tokens",
@@ -1734,6 +1757,12 @@ SERVICE_PROBES = (
     ("/api/v1/workflows", "Argo Workflows Server API", ("argo", "workflow", "ci", "pipeline"), lambda b: '"items"' in b and '"entrypoint"' in b and '"templates"' in b),
     ("/collections", "Qdrant Vector Database API", ("qdrant", "vector", "rag", "embed", "ai"), lambda b: b.lstrip().startswith("{") and '"collections"' in b and '"result"' in b and '"time"' in b),
     ("/api/session/properties", "Metabase Unfinished Setup Token Leak", ("metabase", "bi", "analytics", "data"), lambda b: b.lstrip().startswith("{") and bool(re.search(r'"setup-token"\s*:\s*"[0-9a-f\-]{20,}"', b))),
+    ("/api/tags", "Ollama LLM Server API", ("ollama", "llm", "ai", "ml", "inference", "gpu", "model"), lambda b: b.lstrip().startswith("{") and '"models"' in b and '"digest"' in b and '"size"' in b),
+    ("/api/v1/collections", "ChromaDB Vector Database API", ("chroma", "vector", "rag", "ai", "embed"), lambda b: b.lstrip().startswith("[") and '"id"' in b and '"name"' in b and '"metadata"' in b),
+    ("/v1/schema", "Weaviate Vector Database Schema", ("weaviate", "vector", "search", "ai"), lambda b: b.lstrip().startswith("{") and '"classes"' in b and '"properties"' in b),
+    ("/api/v1/dashboard/", "Apache Superset BI Dashboards API", ("superset", "bi", "analytics", "dashboard", "data"), lambda b: b.lstrip().startswith("{") and '"result"' in b and '"dashboard_title"' in b and '"count"' in b),
+    ("/api/v1/namespaces", "Temporal Workflow Namespaces API", ("temporal", "workflow", "jobs", "queue"), lambda b: b.lstrip().startswith("{") and '"namespaces"' in b and '"namespaceInfo"' in b),
+    ("/api/admin/settings", "Prefect Workflow Server Settings", ("prefect", "workflow", "etl", "data"), lambda b: b.lstrip().startswith("{") and ("PREFECT_API_DATABASE_CONNECTION_URL" in b or "PREFECT_HOME" in b)),
 )
 _INFRA_HOST_MARKERS = ("ops", "admin", "internal", "monitor", "metrics", "infra", "ci", "data", "ml", "staging", "dev")
 _TOP_INFRA_PATHS = ("/_cat/indices?v", "/api/v1/targets", "/api/datasources", "/v2/_catalog", "/api/status", "/api/overview")
@@ -2390,14 +2419,157 @@ def verify_cloud_assets(
                     "next": "Periksa sensitivitas blob publik pada container Azure Storage.",
                 }
             )
+
+    for sp_url in cloud.get("do_spaces_urls", [])[:4]:
+        r, _ = http_get(sp_url, max_bytes=16_000)
+        if r is None:
+            continue
+        body = getattr(r, "_nova_body", b"").decode("utf-8", "ignore")
+        sp_host = urlparse(sp_url).netloc
+        sp_bucket = sp_host.split(".")[0]
+        if r.status_code == 200 and "<ListBucketResult" in body and "<Contents>" in body:
+            has_non_static, has_sensitive = _inspect_bucket_keys(body)
+            if not has_non_static or not _is_first_party_cloud(sp_bucket, brand_tokens, has_sensitive):
+                continue
+            findings.append(
+                {
+                    "type": "cloud-exposure",
+                    "url": sp_url,
+                    "host": parsed_js.netloc.lower(),
+                    "severity_hint": "high",
+                    "confidence": "strong",
+                    "evidence": f"Publicly listable DigitalOcean Spaces bucket ({sp_host}) referenced in {js_url}",
+                    "request_evidence": f"GET / HTTP/1.1\nHost: {sp_host}\nReferer: {js_url}",
+                    "response_evidence": _format_resp_evidence(r, body[:700]),
+                    "next": "Periksa sensitivitas file di dalam bucket DigitalOcean Spaces.",
+                }
+            )
+
+    for fbs_url in cloud.get("firebase_storage_urls", [])[:4]:
+        r, _ = http_get(fbs_url, extra_headers={"Accept": "application/json"}, max_bytes=16_000)
+        if r is None or r.status_code != 200:
+            continue
+        body = getattr(r, "_nova_body", b"").decode("utf-8", "ignore").strip()
+        if not body.startswith("{") or '"items"' not in body:
+            continue
+        try:
+            items = (json.loads(body).get("items") or [])
+        except Exception:
+            continue
+        names = [str(it.get("name") or "").strip() for it in items if isinstance(it, dict) and it.get("name")]
+        if not names:
+            continue
+        has_sensitive = any(marker in n.lower() for n in names for marker in SENSITIVE_CLOUD_KEYS)
+        has_non_static = any(not n.lower().endswith(STATIC_ASSET_EXTS) for n in names)
+        bucket_id = fbs_url.split("/v0/b/", 1)[-1].split("/", 1)[0]
+        if not has_non_static or not _is_first_party_cloud(bucket_id, brand_tokens, has_sensitive):
+            continue
+        findings.append(
+            {
+                "type": "cloud-exposure",
+                "url": fbs_url,
+                "host": parsed_js.netloc.lower(),
+                "severity_hint": "high",
+                "confidence": "strong",
+                "evidence": f"Publicly listable Firebase Cloud Storage bucket ({bucket_id}) referenced in {js_url}",
+                "request_evidence": f"GET /v0/b/{bucket_id}/o?maxResults=25 HTTP/1.1\nHost: firebasestorage.googleapis.com",
+                "response_evidence": _format_resp_evidence(r, body[:700]),
+                "next": "Periksa sensitivitas file pengguna/internal di Firebase Cloud Storage.",
+            }
+        )
+
+    findings.extend(verify_supabase_rls(js_url, js_text))
+    return findings
+
+
+_SUPABASE_SENSITIVE_TABLES = (
+    "users", "user", "profiles", "customers", "accounts", "orders", "payments",
+    "invoices", "api_keys", "apikeys", "tokens", "audit_logs", "tenants",
+    "organizations", "employees", "sessions", "secrets", "tickets", "messages",
+    "leads", "members", "wallets", "transactions", "billing", "kyc",
+)
+
+
+def verify_supabase_rls(js_url: str, js_text: str) -> list[dict]:
+    """Read-only check for Supabase PostgREST tables exposed without Row Level Security using embedded anon JWT."""
+    configs = extract_supabase_configs(js_text)
+    if not configs:
+        return []
+    findings: list[dict] = []
+    parsed_js = urlparse(js_url)
+
+    for supa_base, anon_jwt in configs[:2]:
+        hdrs = {
+            "apikey": anon_jwt,
+            "Authorization": f"Bearer {anon_jwt}",
+            "Accept": "application/json",
+        }
+        spec_url = f"{supa_base}/rest/v1/"
+        r, _ = http_get(spec_url, extra_headers=hdrs, max_bytes=120_000)
+        if r is None or r.status_code != 200:
+            continue
+        body = getattr(r, "_nova_body", b"").decode("utf-8", "ignore").strip()
+        if not body.startswith("{") or '"paths"' not in body:
+            continue
+        try:
+            paths_obj = (json.loads(body).get("paths") or {})
+        except Exception:
+            continue
+        if not isinstance(paths_obj, dict):
+            continue
+
+        sens_tables: list[str] = []
+        for raw_p, methods in paths_obj.items():
+            if not isinstance(raw_p, str) or not raw_p.startswith("/") or raw_p == "/" or raw_p.startswith("/rpc/"):
+                continue
+            if isinstance(methods, dict) and "get" not in {k.lower() for k in methods}:
+                continue
+            tname = raw_p.strip("/")
+            tl = tname.lower()
+            if any(st == tl or st in tl for st in _SUPABASE_SENSITIVE_TABLES):
+                sens_tables.append(tname)
+
+        supa_host = urlparse(supa_base).netloc.lower()
+        for tname in sens_tables[:3]:
+            row_url = f"{supa_base}/rest/v1/{tname}?select=*&limit=3"
+            tr, _ = http_get(row_url, extra_headers=hdrs, max_bytes=30_000)
+            if tr is None or tr.status_code != 200:
+                continue
+            tbody = getattr(tr, "_nova_body", b"").decode("utf-8", "ignore").strip()
+            if not tbody.startswith("[") or len(tbody) < 20 or tbody == "[]":
+                continue
+            if is_public_blockchain_or_ticker_json(tbody, row_url):
+                continue
+            if not _has_real_sensitive_json_data(tbody):
+                continue
+            redacted_jwt = redact(anon_jwt, 6)
+            findings.append(
+                {
+                    "type": "unauth-api",
+                    "url": row_url,
+                    "host": parsed_js.netloc.lower(),
+                    "severity_hint": "high",
+                    "confidence": "strong",
+                    "evidence": f"Supabase PostgREST table '{tname}' on {supa_host} returns sensitive rows via public anon key (missing RLS)",
+                    "request_evidence": (
+                        f"GET /rest/v1/{tname}?select=*&limit=3 HTTP/1.1\n"
+                        f"Host: {supa_host}\napikey: {redacted_jwt}\nAuthorization: Bearer {redacted_jwt}"
+                    ),
+                    "response_evidence": _format_resp_evidence(tr, _redact_body_secrets(tbody[:800])),
+                    "next": "Verifikasi apakah tabel Supabase tersebut berisi data PII/internal user tanpa autentikasi (RLS misconfiguration).",
+                }
+            )
+            break
     return findings
 
 
 OPENAPI_SPEC_PATHS = (
     "/v3/api-docs",
+    "/v3/api-docs/swagger-config",
     "/v2/api-docs",
     "/swagger.json",
     "/swagger/v1/swagger.json",
+    "/swagger-config.json",
     "/openapi.json",
     "/api/swagger.json",
     "/api-docs",
@@ -2477,32 +2649,61 @@ def fetch_wayback_high_signal_urls(roots: list[str], policy: ProgramPolicy) -> t
 
 
 def check_openapi_routes(base_url: str, policy: ProgramPolicy) -> list[dict]:
-    """Read exposed OpenAPI JSON specs and verify unauthenticated GET routes for data leaks."""
-    for spec_path in OPENAPI_SPEC_PATHS:
-        spec_url = base_url.rstrip("/") + spec_path
+    """Read exposed OpenAPI JSON specs (following swagger-config URLs) and verify unauthenticated GET routes."""
+    spec_queue = [base_url.rstrip("/") + p for p in OPENAPI_SPEC_PATHS]
+    seen_specs: set[str] = set()
+    followed_configs = 0
+
+    while spec_queue:
+        spec_url = spec_queue.pop(0)
+        if spec_url in seen_specs or not policy.in_scope(spec_url):
+            continue
+        seen_specs.add(spec_url)
         r, _ = http_get(spec_url, extra_headers={"Accept": "application/json"}, max_bytes=250_000)
         if r is None or r.status_code != 200:
             continue
         body = getattr(r, "_nova_body", b"").decode("utf-8", "ignore").strip()
-        if not body.startswith("{") or ('"paths"' not in body and '"swagger"' not in body and '"openapi"' not in body):
+        if not body.startswith("{"):
             continue
         try:
             spec = json.loads(body)
-            paths_obj = spec.get("paths") or {}
-            if not isinstance(paths_obj, dict) or not paths_obj:
-                continue
-            get_routes = [
-                p
-                for p, methods in paths_obj.items()
-                if isinstance(p, str)
-                and p.startswith("/")
-                and isinstance(methods, dict)
-                and "get" in {k.lower() for k in methods}
-            ]
-            if get_routes:
-                return verify_extracted_routes(spec_url, get_routes[:20], policy)
         except Exception:
             continue
+        if not isinstance(spec, dict):
+            continue
+
+        # Follow Springdoc / Swagger-UI swagger-config manifests pointing to actual OpenAPI docs.
+        if '"paths"' not in body and followed_configs < 2:
+            cfg_urls: list[str] = []
+            if isinstance(spec.get("url"), str) and spec["url"].strip():
+                cfg_urls.append(spec["url"].strip())
+            if isinstance(spec.get("urls"), list):
+                for item in spec["urls"][:3]:
+                    if isinstance(item, dict) and isinstance(item.get("url"), str) and item["url"].strip():
+                        cfg_urls.append(item["url"].strip())
+            if cfg_urls:
+                followed_configs += 1
+                for cu in cfg_urls[:2]:
+                    resolved = urljoin(base_url.rstrip("/") + "/", cu)
+                    if resolved not in seen_specs and policy.in_scope(resolved):
+                        spec_queue.insert(0, resolved)
+                continue
+
+        if '"paths"' not in body and '"swagger"' not in body and '"openapi"' not in body:
+            continue
+        paths_obj = spec.get("paths") or {}
+        if not isinstance(paths_obj, dict) or not paths_obj:
+            continue
+        get_routes = [
+            p
+            for p, methods in paths_obj.items()
+            if isinstance(p, str)
+            and p.startswith("/")
+            and isinstance(methods, dict)
+            and "get" in {k.lower() for k in methods}
+        ]
+        if get_routes:
+            return verify_extracted_routes(spec_url, get_routes[:20], policy)
     return []
 
 
@@ -2511,7 +2712,9 @@ _VERIFIED_BACKEND_SECRET_RE = re.compile(
     r"(?:AKIA[0-9A-Z]{16}|gh[pousr]_[A-Za-z0-9]{20,}|github_pat_[A-Za-z0-9_]{20,}|"
     r"glpat-[A-Za-z0-9\-_]{20,}|xox[bp]-[A-Za-z0-9\-]{16,}|[sr]k_live_[A-Za-z0-9]{16,}|"
     r"SG\.[A-Za-z0-9_\-]{12,}\.[A-Za-z0-9_\-]{16,}|"
-    r"(?:sk-proj-|sk-ant-api03-|gsk_|hf_|npm_|shpat_|shpss_|lin_api_|hvs\.|dapi|pscale_tkn_|vcp_)[A-Za-z0-9_\-]{12,}|"
+    r"(?:sk-proj-|sk-ant-api03-|gsk_|hf_|npm_|shpat_|shpss_|lin_api_|hvs\.|dapi|pscale_tkn_|vcp_|"
+    r"dop_v1_|PMAK-|pat-(?:na1|eu1)-|ntn_|figd_|ATATT3xFfGF0)[A-Za-z0-9_\-=]{12,}|"
+    r"pat[A-Za-z0-9]{14}\.[a-f0-9]{64}|"
     r"-----BEGIN [A-Z0-9 ]*PRIVATE KEY-----|"
     r"(?i:postgres(?:ql)?|mongodb(?:\+srv)?|redis|mysql)://[^:\s'\"]+:[^@\s'\"]{4,}@[^\s'\"]+)"
 )
@@ -2615,6 +2818,7 @@ def _fetch_and_analyze_js(
             ckey = canonical_js_key(js_url)
             needs_v47_js_audit = not bool((js_state.get(ckey) or {}).get("v47_js_audited"))
             needs_v48_js_audit = not bool((js_state.get(ckey) or {}).get("v48_js_audited"))
+            needs_v50_js_audit = not bool((js_state.get(ckey) or {}).get("v50_js_audited"))
             entry, diff_finding = diff_js_bundle(js_url, body, js_state, is_interesting)
             is_unseen = bool(entry and entry.get("_unseen_hash"))
             candidate_routes = list(
@@ -2622,7 +2826,7 @@ def _fetch_and_analyze_js(
                 or (entry.get("_added_routes") if entry else None)
                 or []
             )
-            if (needs_v47_js_audit or needs_v48_js_audit) and not candidate_routes and entry:
+            if (needs_v47_js_audit or needs_v48_js_audit or needs_v50_js_audit) and not candidate_routes and entry:
                 stored_routes = entry.get("routes") or []
                 candidate_routes = [
                     r
@@ -2645,9 +2849,10 @@ def _fetch_and_analyze_js(
             if entry is not None:
                 entry["v47_js_audited"] = True
                 entry["v48_js_audited"] = True
+                entry["v50_js_audited"] = True
                 js_state[ckey] = entry
 
-            if is_unseen or diff_finding is not None or needs_v47_js_audit or needs_v48_js_audit:
+            if is_unseen or diff_finding is not None or needs_v47_js_audit or needs_v48_js_audit or needs_v50_js_audit:
                 if ai_hunts_done < max_ai_hunts and (not deadline or time.monotonic() <= deadline - 14.0):
                     snippets = extract_high_signal_snippets(body)
                     if is_interesting or snippets:
@@ -2906,9 +3111,14 @@ def cmd_verify(args) -> None:
     hosts_snapshot_dirty = False
     for vh in verified_hosts:
         if vh in hosts_snapshot and isinstance(hosts_snapshot[vh], dict):
-            if not hosts_snapshot[vh].get("v42_audited") or not hosts_snapshot[vh].get("v47_audited"):
+            if (
+                not hosts_snapshot[vh].get("v42_audited")
+                or not hosts_snapshot[vh].get("v47_audited")
+                or not hosts_snapshot[vh].get("v50_audited")
+            ):
                 hosts_snapshot[vh]["v42_audited"] = True
                 hosts_snapshot[vh]["v47_audited"] = True
+                hosts_snapshot[vh]["v50_audited"] = True
                 hosts_snapshot_dirty = True
     for h_name, h_info in hosts_snapshot.items():
         if h_name.startswith("_") or not isinstance(h_info, dict):
@@ -2936,7 +3146,7 @@ def cmd_verify(args) -> None:
             j_entry
             for j_entry in js_state.values()
             if isinstance(j_entry, dict)
-            and not j_entry.get("v48_js_audited")
+            and not j_entry.get("v50_js_audited")
             and j_entry.get("last_url")
             and j_entry["last_url"] not in existing_js_urls
         ]
@@ -3123,11 +3333,13 @@ def cmd_diff(args) -> None:
         info = item[1]
         is_actionable = (not info.get("catchall")) and info.get("http_status") in (200, 401, 403)
         if not info.get("v42_audited"):
-            tier = 0 if is_actionable else 2
+            tier = 0 if is_actionable else 3
         elif not info.get("v47_audited"):
-            tier = 1 if is_actionable else 2
+            tier = 1 if is_actionable else 3
+        elif not info.get("v50_audited"):
+            tier = 2 if is_actionable else 3
         else:
-            tier = 3
+            tier = 4
         return (
             tier,
             0 if info.get("interesting") else 1,
@@ -3208,14 +3420,17 @@ def cmd_diff(args) -> None:
 
             audited_v42_now = bool(prev.get("v42_audited"))
             audited_v47_now = bool(prev.get("v47_audited"))
+            audited_v50_now = bool(prev.get("v50_audited"))
             if genuine_transition:
                 audited_v42_now = True
                 audited_v47_now = True
-            elif not audited_v47_now:
+                audited_v50_now = True
+            elif not audited_v50_now:
                 if status in (200, 401, 403) and not is_catchall:
                     if len(retro_jobs) < 35 and time.monotonic() <= diff_deadline - 22.0:
                         audited_v42_now = True
                         audited_v47_now = True
+                        audited_v50_now = True
                         retro_jobs.append((base, host, res.get("title") or "", html_body, interesting))
                         if interesting:
                             retro_alt_hosts.append(host)
@@ -3223,6 +3438,7 @@ def cmd_diff(args) -> None:
                     # Non-actionable catchall or redirect/404/5xx hosts must rotate cleanly instead of starving real hosts.
                     audited_v42_now = True
                     audited_v47_now = True
+                    audited_v50_now = True
             elif (
                 interesting
                 and status in (200, 301, 302, 307, 308, 401, 403, 404)
@@ -3249,6 +3465,8 @@ def cmd_diff(args) -> None:
                 entry["v42_audited"] = True
             if audited_v47_now:
                 entry["v47_audited"] = True
+            if audited_v50_now:
+                entry["v50_audited"] = True
             hosts_state[host] = entry
             for js_url in res.get("scripts", []):
                 js_targets.append((js_url, interesting))
@@ -3256,6 +3474,7 @@ def cmd_diff(args) -> None:
             hosts_state[host]["last_checked"] = stamp
             hosts_state[host]["v42_audited"] = True
             hosts_state[host]["v47_audited"] = True
+            hosts_state[host]["v50_audited"] = True
 
     if retro_jobs and time.monotonic() <= diff_deadline - 18.0:
         retro_dl = diff_deadline - 18.0
@@ -3447,7 +3666,7 @@ def build_hot_surface_digest(date: str | None = None) -> str:
     if not rows:
         return ""
     header = [
-        f"NOVA v4.9 LIVE HOT-SURFACE DIGEST ({day})",
+        f"NOVA v5.0 LIVE HOT-SURFACE DIGEST ({day})",
         "=" * 44,
         "Scope baru & aset/route JS prioritas hari ini (diurutkan berdasarkan sinyal tertinggi):",
         "",
@@ -3510,7 +3729,7 @@ def build_new_scope_flash(date: str | None = None, last_alert_ts: int = 0) -> tu
         return "", max_ts
 
     lines = [
-        f"NOVA v4.9 NEW-SCOPE FLASH ({day})",
+        f"NOVA v5.0 NEW-SCOPE FLASH ({day})",
         "=" * 40,
         "Scope/aset paid HackerOne baru terdeteksi di run terbaru & langsung diprioritaskan:",
         "",
@@ -3550,7 +3769,7 @@ def build_briefing(date: str | None = None, include_ai: bool = True) -> str:
     """Build daily Markdown briefing of AI-validated findings."""
     findings = collect_findings(date)
     lines = [
-        f"NOVA v4.9 VALIDATED BRIEFING - {date or today_str()}",
+        f"NOVA v5.0 VALIDATED BRIEFING - {date or today_str()}",
         "=" * 48,
     ]
     if not findings:

@@ -64,6 +64,13 @@ SHARED_HOSTING_SUFFIXES = (
     "onrender.com",
     "railway.app",
     "ngrok.io",
+    "npmjs.com",
+    "github.com",
+    "facebook.com",
+    "play.google.com",
+    "apps.apple.com",
+    "chrome.google.com",
+    "chromewebstore.google.com",
 )
 
 # Skip saturated tier-1 mega-corporations and strict Zero-Trust defense targets.
@@ -278,10 +285,17 @@ def _parse_hackerone(data: list[dict]) -> list[dict]:
                 clean = _extract_clean_host(ident, allow_wildcard=True)
                 if clean and clean.startswith("*."):
                     wildcards.add(clean)
-            elif atype in ("URL", "DOMAIN"):
+            elif atype in ("URL", "DOMAIN", "API"):
                 clean = _extract_clean_host(ident, allow_wildcard=False)
                 if clean and not clean.startswith("*."):
                     domains.add(clean)
+            elif atype == "OTHER" and ("." in ident) and (" " not in ident) and (ident.startswith("http") or ident.startswith("*.")):
+                clean = _extract_clean_host(ident, allow_wildcard=True)
+                if clean:
+                    if clean.startswith("*."):
+                        wildcards.add(clean)
+                    else:
+                        domains.add(clean)
 
         for item in targets.get("out_of_scope") or []:
             ident = str(item.get("asset_identifier") or "")
@@ -562,7 +576,7 @@ def sync_paid_scopes(
             focus_list.append(slug)
 
     focus_lines = [
-        "# Active Paid HackerOne Bug Bounty Focus List (NOVA v4.9)",
+        "# Active Paid HackerOne Bug Bounty Focus List (NOVA v5.0)",
         "# Filtered strictly for HackerOne offers_bounties=true scopes and official !exclude rules.",
         "",
         *focus_list[:limit],

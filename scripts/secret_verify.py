@@ -145,6 +145,90 @@ def verify_credential_status(
                 return "revoked", f"Vercel HTTP {r.status_code}"
             return "unverified", ""
 
+        # DigitalOcean PAT
+        if val.startswith("dop_v1_") or "digitalocean" in name_l:
+            r = requests.get(
+                "https://api.digitalocean.com/v2/account",
+                headers={"Authorization": f"Bearer {val}"},
+                timeout=timeout,
+            )
+            if r.status_code == 200:
+                status_val = str(((r.json() or {}).get("account") or {}).get("status") or "active")[:32]
+                return "active", f"DigitalOcean GET /v2/account 200 (status={status_val})"
+            if r.status_code == 401:
+                return "revoked", "DigitalOcean HTTP 401 Unauthorized"
+            return "unverified", ""
+
+        # Postman API Key
+        if val.startswith("PMAK-") or "postman" in name_l:
+            r = requests.get(
+                "https://api.getpostman.com/me",
+                headers={"X-Api-Key": val},
+                timeout=timeout,
+            )
+            if r.status_code == 200:
+                uname = str(((r.json() or {}).get("user") or {}).get("username") or "user")[:40]
+                return "active", f"Postman GET /me 200 (user={uname})"
+            if r.status_code in (401, 403):
+                return "revoked", f"Postman HTTP {r.status_code}"
+            return "unverified", ""
+
+        # HubSpot Private App Token
+        if val.startswith(("pat-na1-", "pat-eu1-")) or "hubspot" in name_l:
+            r = requests.get(
+                "https://api.hubapi.com/account-info/v3/details",
+                headers={"Authorization": f"Bearer {val}"},
+                timeout=timeout,
+            )
+            if r.status_code == 200:
+                portal = str((r.json() or {}).get("portalId") or "portal")[:32]
+                return "active", f"HubSpot GET /account-info/v3/details 200 (portalId={portal})"
+            if r.status_code == 401:
+                return "revoked", "HubSpot HTTP 401 Unauthorized"
+            return "unverified", ""
+
+        # Notion Integration Token
+        if val.startswith("ntn_") or "notion" in name_l:
+            r = requests.get(
+                "https://api.notion.com/v1/users/me",
+                headers={"Authorization": f"Bearer {val}", "Notion-Version": "2022-06-28"},
+                timeout=timeout,
+            )
+            if r.status_code == 200:
+                bot_name = str((r.json() or {}).get("name") or "integration")[:40]
+                return "active", f"Notion GET /v1/users/me 200 (name={bot_name})"
+            if r.status_code == 401:
+                return "revoked", "Notion HTTP 401 Unauthorized"
+            return "unverified", ""
+
+        # Figma Personal Access Token
+        if val.startswith("figd_") or "figma" in name_l:
+            r = requests.get(
+                "https://api.figma.com/v1/me",
+                headers={"X-Figma-Token": val},
+                timeout=timeout,
+            )
+            if r.status_code == 200:
+                handle = str((r.json() or {}).get("handle") or "user")[:40]
+                return "active", f"Figma GET /v1/me 200 (handle={handle})"
+            if r.status_code in (401, 403):
+                return "revoked", f"Figma HTTP {r.status_code}"
+            return "unverified", ""
+
+        # Airtable PAT
+        if (val.startswith("pat") and "." in val and len(val) > 70) or "airtable" in name_l:
+            r = requests.get(
+                "https://api.airtable.com/v0/meta/whoami",
+                headers={"Authorization": f"Bearer {val}"},
+                timeout=timeout,
+            )
+            if r.status_code == 200:
+                uid = str((r.json() or {}).get("id") or "user")[:32]
+                return "active", f"Airtable GET /v0/meta/whoami 200 (id={uid})"
+            if r.status_code == 401:
+                return "revoked", "Airtable HTTP 401 Unauthorized"
+            return "unverified", ""
+
         # Supabase service_role JWT
         if "supabase" in name_l and val.startswith("eyJ") and val.count(".") == 2:
             seg = val.split(".")[1]

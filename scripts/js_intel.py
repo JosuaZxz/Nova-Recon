@@ -116,6 +116,21 @@ AZURE_BLOB_RE = re.compile(
     re.IGNORECASE,
 )
 
+DO_SPACES_RE = re.compile(
+    r"https?://([a-z0-9][a-z0-9.\-]{2,61}\.(?:nyc3|sfo2|sfo3|ams3|sgp1|lon1|fra1|tor1|blr1|syd1)\.digitaloceanspaces\.com)",
+    re.IGNORECASE,
+)
+
+FIREBASE_STORAGE_BUCKET_RE = re.compile(
+    r"""(?:storageBucket['"]?\s*[:=]\s*['"]|firebasestorage\.googleapis\.com/v0/b/)([a-z0-9][a-z0-9.\-]{2,61}\.(?:appspot\.com|firebasestorage\.app))""",
+    re.IGNORECASE,
+)
+
+SUPABASE_URL_RE = re.compile(
+    r"https://([a-z0-9]{12,32})\.supabase\.co",
+    re.IGNORECASE,
+)
+
 SECRET_PATTERNS = (
     ("AWS Access Key", re.compile(r"\b(AKIA[0-9A-Z]{16})\b")),
     (
@@ -148,6 +163,13 @@ SECRET_PATTERNS = (
     ("Databricks PAT", re.compile(r"\b(dapi[a-f0-9]{32})\b")),
     ("PlanetScale token", re.compile(r"\b(pscale_tkn_[A-Za-z0-9_\-]{32,80})\b")),
     ("Vercel access token", re.compile(r"\b(vcp_[A-Za-z0-9]{24,70})\b")),
+    ("DigitalOcean PAT", re.compile(r"\b(dop_v1_[a-f0-9]{64})\b")),
+    ("Postman API key", re.compile(r"\b(PMAK-[a-f0-9]{24}-[a-f0-9]{34})\b")),
+    ("HubSpot private app token", re.compile(r"\b(pat-(?:na1|eu1)-[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12})\b")),
+    ("Notion integration token", re.compile(r"\b(ntn_[A-Za-z0-9]{40,60})\b")),
+    ("Figma access token", re.compile(r"\b(figd_[A-Za-z0-9_\-]{35,60})\b")),
+    ("Airtable PAT", re.compile(r"\b(pat[A-Za-z0-9]{14}\.[a-f0-9]{64})\b")),
+    ("Atlassian API token", re.compile(r"\b(ATATT3xFfGF0[A-Za-z0-9_\-=]{40,220})\b")),
     ("Mapbox secret token", re.compile(r"\b(sk\.eyJ[A-Za-z0-9_\-]{20,}\.[A-Za-z0-9_\-]{10,})\b")),
     (
         "Database credentials URI",
@@ -263,12 +285,65 @@ def extract_cloud_urls(js_text: str) -> dict[str, list[str]]:
         if blob_path and not any(ig in blob_path for ig in ("example", "contoso", "youraccount")):
             azure_blobs.add(f"https://{blob_path}?restype=container&comp=list")
 
+    do_spaces = set()
+    for m in DO_SPACES_RE.finditer(active_code):
+        sp_host = m.group(1).lower().strip(".")
+        if sp_host and not any(ig in sp_host for ig in ("example", "dummy", "your-space")):
+            do_spaces.add(f"https://{sp_host}")
+
+    fb_storage = set()
+    for m in FIREBASE_STORAGE_BUCKET_RE.finditer(active_code):
+        bucket = m.group(1).lower().strip(".")
+        if bucket and not any(ig in bucket for ig in ("example", "your-project", "dummy", "demo-project")):
+            fb_storage.add(f"https://firebasestorage.googleapis.com/v0/b/{bucket}/o?maxResults=25")
+
     return {
         "s3_urls": sorted(s3_buckets)[:25],
         "firebase_urls": sorted(firebase_dbs)[:15],
         "gcs_urls": sorted(gcs_buckets)[:15],
         "azure_urls": sorted(azure_blobs)[:15],
+        "do_spaces_urls": sorted(do_spaces)[:10],
+        "firebase_storage_urls": sorted(fb_storage)[:10],
     }
+
+
+def extract_supabase_configs(js_text: str) -> list[tuple[str, str]]:
+    """Extract unique (https://<ref>.supabase.co, anon_jwt) pairs from active JS/HTML state."""
+    active_code = JS_BLOCK_COMMENT_RE.sub(" ", JS_LINE_COMMENT_RE.sub(" ", js_text))
+    refs = {m.group(1).lower() for m in SUPABASE_URL_RE.finditer(active_code)}
+    if not refs:
+        return []
+
+    anon_by_ref: dict[str, str] = {}
+    fallback_anon: str = ""
+    for m in _RAW_JWT_RE.finditer(active_code):
+        tok = m.group(0)
+        parts = tok.split(".")
+        if len(parts) < 3:
+            continue
+        seg = parts[1]
+        try:
+            padded = seg + ("=" * (-len(seg) % 4))
+            claims = json.loads(base64.urlsafe_b64decode(padded).decode("utf-8", "ignore"))
+        except Exception:
+            continue
+        if not isinstance(claims, dict):
+            continue
+        if str(claims.get("role") or "").strip() != "anon":
+            continue
+        iss = str(claims.get("iss") or "").lower()
+        ref = str(claims.get("ref") or "").strip().lower()
+        if ref and ref in refs:
+            anon_by_ref[ref] = tok
+        elif "supabase" in iss and not fallback_anon:
+            fallback_anon = tok
+
+    out: list[tuple[str, str]] = []
+    for ref in sorted(refs)[:4]:
+        tok = anon_by_ref.get(ref) or (fallback_anon if len(refs) == 1 else "")
+        if tok:
+            out.append((f"https://{ref}.supabase.co", tok))
+    return out
 
 
 def extract_js_intel(js_text: str, js_url: str) -> dict:
@@ -369,7 +444,7 @@ def _has_real_entropy(token: str) -> bool:
     core = re.sub(
         r"^(AKIA|gh[pousr]_|github_pat_|glpat-|[sr]k_live_|xox[baprs]-|SG\.|re_|xkeysib-|"
         r"key-|sk-proj-|sk-ant-api03-|gsk_|hf_|shp(?:at|ca|ss|pa)_|npm_|dp\.[a-z]{2}\.|lin_api_|"
-        r"hvs\.|dapi|pscale_tkn_|vcp_|sk\.|eyJ)",
+        r"hvs\.|dapi|pscale_tkn_|vcp_|dop_v1_|PMAK-|pat-(?:na1|eu1)-|ntn_|figd_|pat|ATATT3xFfGF0|sk\.|eyJ)",
         "",
         token,
     )
@@ -418,12 +493,12 @@ def scan_js_secrets(js_text: str, js_url: str, verify_live: bool = False) -> lis
         if m:
             token = m.group(1) if m.groups() else m.group(0)
             matched_items.append((name, token, m.start(), m.end()))
-            break
+            if len(matched_items) >= 4:
+                break
 
-    if not matched_items:
-        supa = _find_supabase_service_role_jwt(js_text)
-        if supa:
-            matched_items.append(("Supabase service_role JWT", supa[0], supa[1], supa[2]))
+    supa = _find_supabase_service_role_jwt(js_text)
+    if supa:
+        matched_items.insert(0, ("Supabase service_role JWT", supa[0], supa[1], supa[2]))
 
     for name, token, m_start, m_end in matched_items:
         start = max(0, m_start - 120)
