@@ -576,7 +576,7 @@ def sync_paid_scopes(
             focus_list.append(slug)
 
     focus_lines = [
-        "# Active Paid HackerOne Bug Bounty Focus List (NOVA v5.0)",
+        "# Active Paid HackerOne Bug Bounty Focus List (NOVA v5.1)",
         "# Filtered strictly for HackerOne offers_bounties=true scopes and official !exclude rules.",
         "",
         *focus_list[:limit],

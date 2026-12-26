@@ -947,3 +947,74 @@ def extract_first_party_sourcemap_code(sm_body: str, max_chars: int = 1_200_000)
         total_len += len(piece)
 
     return "".join(parts) if parts else sm_body[:max_chars]
+
+
+_NPM_UNSCOPED_RE = re.compile(r"^[a-z0-9][a-z0-9._-]{5,70}$")
+_NPM_SM_NODE_MOD_RE = re.compile(r"node_modules/([a-z0-9][a-z0-9._-]{5,70})/", re.IGNORECASE)
+_NPM_LOCAL_SPEC_PREFIXES = ("file:", "workspace:", "link:", "git", "http://", "https://", "github:", "portal:", "patch:", "npm:")
+_NPM_GENERIC_IGNORE = {
+    "client", "server", "common", "shared", "utils", "config", "types", "components",
+    "helpers", "vendor", "bundle", "styles", "assets", "icons", "theme", "hooks",
+    "store", "router", "models", "services", "frontend", "backend", "mobile",
+    "website", "webapp", "portal", "dashboard", "admin", "internal", "module",
+    "plugin", "widget", "runtime", "polyfill", "polyfills", "webpack", "rollup",
+    "esbuild", "babel", "eslint", "prettier", "typescript", "javascript", "crypto",
+    "buffer", "stream", "events", "string", "object", "number", "assert", "timers",
+}
+
+
+def extract_npm_package_candidates(
+    package_json_text: str = "",
+    sourcemap_body: str = "",
+    brand_tokens: set[str] | None = None,
+) -> list[str]:
+    """Extract high-signal unscoped internal npm package names from exposed package.json or sourcemaps."""
+    tokens = {t.lower() for t in (brand_tokens or set()) if len(t) >= 3}
+    candidates: list[str] = []
+    seen: set[str] = set()
+
+    def _consider(raw_name: str, require_brand: bool = False) -> None:
+        name = str(raw_name or "").strip().lower()
+        if not name or name.startswith("@") or name in seen or name in _NPM_GENERIC_IGNORE:
+            return
+        if not _NPM_UNSCOPED_RE.fullmatch(name) or ".." in name:
+            return
+        has_brand = bool(tokens and any(tok in name for tok in tokens))
+        if require_brand and not has_brand:
+            return
+        if not has_brand and "-" not in name:
+            return
+        seen.add(name)
+        candidates.append(name)
+
+    if package_json_text:
+        try:
+            pkg = json.loads(package_json_text)
+        except Exception:
+            pkg = None
+        if isinstance(pkg, dict) and (isinstance(pkg.get("dependencies"), dict) or isinstance(pkg.get("devDependencies"), dict)):
+            for section in ("dependencies", "devDependencies"):
+                deps = pkg.get(section)
+                if not isinstance(deps, dict):
+                    continue
+                for dep_name, ver_spec in deps.items():
+                    ver_l = str(ver_spec or "").strip().lower()
+                    if not ver_l or ver_l.startswith(_NPM_LOCAL_SPEC_PREFIXES):
+                        continue
+                    _consider(dep_name, require_brand=False)
+
+    if sourcemap_body and tokens:
+        try:
+            sm = json.loads(sourcemap_body)
+            sources = sm.get("sources") if isinstance(sm, dict) else None
+        except Exception:
+            sources = None
+        if isinstance(sources, list):
+            for src in sources:
+                if not isinstance(src, str) or "node_modules/" not in src:
+                    continue
+                for m in _NPM_SM_NODE_MOD_RE.finditer(src):
+                    _consider(m.group(1), require_brand=True)
+
+    candidates.sort(key=lambda n: (0 if (tokens and any(tok in n for tok in tokens)) else 1, -len(n), n))
+    return candidates[:5]

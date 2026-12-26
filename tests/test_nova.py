@@ -2610,7 +2610,7 @@ class TestNovaV22(unittest.TestCase):
                 nova._record_hot_surface("mid_admin", new_hosts=["admin-api.mid.org"], new_routes=["/api/v1/users/{id}"])
                 digest = nova.build_hot_surface_digest(day)
 
-            self.assertIn("NOVA v5.0 LIVE HOT-SURFACE DIGEST", digest)
+            self.assertIn("NOVA v5.1 LIVE HOT-SURFACE DIGEST", digest)
             self.assertIn("NEW-SCOPE: *.zeta.io", digest)
             rows = [ln for ln in digest.splitlines() if ln.startswith("- ")]
             self.assertEqual(len(rows), 3)
@@ -3458,7 +3458,7 @@ class TestNovaV22(unittest.TestCase):
             self.assertEqual(len(gen_msgs), 0)
             self.assertEqual(len(data_msgs), 1)
             msg = data_msgs[0][1]
-            self.assertIn("NOVA v5.0 NEW-SCOPE FLASH", msg)
+            self.assertIn("NOVA v5.1 NEW-SCOPE FLASH", msg)
             self.assertIn("403 WAF-BLOCKED", msg)
             self.assertIn("200 LIVE", msg)
             self.assertEqual((sdir / "_last_new_scope_ts.txt").read_text(encoding="utf-8").strip(), "1797344668")
@@ -3845,6 +3845,154 @@ class TestNovaV22(unittest.TestCase):
         self.assertIn("=gateway.clouddemo.test", parsed[0]["wildcards"])
         self.assertIn("*.ops.clouddemo.test", parsed[0]["wildcards"])
         self.assertFalse(any("npmjs.com" in w for w in parsed[0]["wildcards"]))
+
+    def test_external_script_hijack_detects_unclaimed_s3_and_expired_domain_while_ignoring_cdns(self):
+        policy = scope_guard.ProgramPolicy(program="demo", includes=["*.demo.org"])
+        html_doc = (
+            '<!doctype html><html><head>'
+            '<script src="https://www.googletagmanager.com/gtm.js"></script>'
+            '<script src="https://legacy-demo-assets.s3.amazonaws.com/widget.js"></script>'
+            '<script src="https://abandoned-widget-vendor.io/loader.js"></script>'
+            '</head><body>Demo</body></html>'
+        )
+
+        def fake_probe_http(url, **kwargs):
+            r = MagicMock()
+            if url == "https://app.demo.org/":
+                r.status_code = 200
+                r.headers = {"Content-Type": "text/html"}
+                r._nova_body = html_doc.encode("utf-8")
+                return r, None
+            r.status_code = 404
+            r.headers = {"Content-Type": "text/html"}
+            r._nova_body = b"not found"
+            return r, None
+
+        with (
+            patch.object(nova, "resolve_a", return_value=["93.184.216.34"]),
+            patch.object(nova, "http_get", side_effect=fake_probe_http),
+        ):
+            res = nova.probe_host("app.demo.org", policy)
+
+        self.assertEqual(len(res["external_scripts"]), 2)
+        self.assertFalse(any("googletagmanager.com" in u for u in res["external_scripts"]))
+
+        def fake_verify_http(url, **kwargs):
+            r = MagicMock()
+            if "legacy-demo-assets.s3.amazonaws.com" in url:
+                r.status_code = 404
+                r.headers = {"Content-Type": "application/xml"}
+                r._nova_body = b"<Error><Code>NoSuchBucket</Code></Error>"
+                return r, None
+            return None, "conn"
+
+        def fake_dns_lookup(host, resolver_url=""):
+            return [], []
+
+        def fake_dns_record(host, rtype="A", resolver_url=""):
+            if host == "abandoned-widget-vendor.io":
+                return [], 3
+            return ["1.2.3.4"], 0
+
+        with (
+            patch.object(nova, "http_get", side_effect=fake_verify_http),
+            patch.object(nova, "dns_lookup", side_effect=fake_dns_lookup),
+            patch.object(nova, "dns_lookup_record", side_effect=fake_dns_record),
+        ):
+            hits = nova.verify_external_scripts("https://app.demo.org/", res["external_scripts"], policy)
+
+        self.assertEqual(len(hits), 2)
+        self.assertTrue(all(h["type"] == "supply-chain-script" for h in hits))
+        evs = " ".join(h["evidence"] for h in hits)
+        self.assertIn("NoSuchBucket", evs)
+        self.assertIn("abandoned-widget-vendor.io", evs)
+
+    def test_dependency_confusion_detects_unclaimed_unscoped_npm_pkg_from_package_json_and_sourcemap(self):
+        pkg_json = json.dumps({
+            "name": "acme-portal",
+            "dependencies": {
+                "@acme/scoped-lib": "^1.0.0",
+                "local-pkg": "workspace:*",
+                "react": "^19.0.0",
+                "acme-internal-auth-sdk": "^2.4.1",
+            },
+        })
+        sm_json = json.dumps({
+            "sources": [
+                "webpack:///./node_modules/lodash/index.js",
+                "webpack:///./node_modules/acme-billing-core/dist/index.js",
+            ]
+        })
+        cands_pkg = js_intel.extract_npm_package_candidates(package_json_text=pkg_json, brand_tokens={"acme"})
+        self.assertEqual(cands_pkg, ["acme-internal-auth-sdk"])
+        cands_sm = js_intel.extract_npm_package_candidates(sourcemap_body=sm_json, brand_tokens={"acme"})
+        self.assertEqual(cands_sm, ["acme-billing-core"])
+
+        def fake_http(url, **kwargs):
+            r = MagicMock()
+            if url == "https://portal.acme.test/package.json":
+                r.status_code = 200
+                r.headers = {"Content-Type": "application/json"}
+                r._nova_body = pkg_json.encode("utf-8")
+                return r, None
+            if url == "https://registry.npmjs.org/acme-internal-auth-sdk":
+                r.status_code = 404
+                r.headers = {"Content-Type": "application/json"}
+                r._nova_body = b'{"error":"Not found"}'
+                return r, None
+            if "registry.npmjs.org/-/v1/search" in url:
+                r.status_code = 200
+                r.headers = {"Content-Type": "application/json"}
+                r._nova_body = b'{"objects":[]}'
+                return r, None
+            r.status_code = 404
+            r.headers = {"Content-Type": "text/plain"}
+            r._nova_body = b"not found"
+            return r, None
+
+        policy = scope_guard.ProgramPolicy(program="acme", includes=["*.acme.test"])
+        with patch.object(nova, "http_get", side_effect=fake_http):
+            hits = nova.check_package_json_dependency_confusion(
+                "https://portal.acme.test", False, program="acme", policy=policy
+            )
+        self.assertEqual(len(hits), 1)
+        self.assertEqual(hits[0]["type"], "dependency-confusion")
+        self.assertIn("acme-internal-auth-sdk", hits[0]["evidence"])
+
+    def test_monitor_refreshes_passive_discovery_after_6h_ttl_even_on_same_utc_day(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            tdir, sdir, ddir, fdir = root / "targets", root / "state", root / "data", root / "findings"
+            tdir.mkdir()
+            sdir.mkdir()
+            ddir.mkdir()
+            fdir.mkdir()
+            (tdir / "demo.txt").write_text("*.demo.org\n", encoding="utf-8")
+            calls = []
+
+            def fake_passive(root_dom, holder):
+                calls.append(root_dom)
+                holder.add(f"fresh-{len(calls)}.{root_dom}")
+
+            with (
+                patch.object(nova, "TARGETS_DIR", tdir),
+                patch.object(nova, "STATE_DIR", sdir),
+                patch.object(nova, "DATA_DIR", ddir),
+                patch.object(nova, "FINDINGS_DIR", fdir),
+                patch.object(nova, "PASSIVE_SOURCES", [fake_passive]),
+                patch.object(nova, "today_str", return_value="2026-12-26"),
+            ):
+                nova.cmd_monitor(argparse.Namespace(program="demo", merge_file=None))
+                self.assertEqual(len(calls), 1)
+                # Within 6h on same day -> cached
+                nova.cmd_monitor(argparse.Namespace(program="demo", merge_file=None))
+                self.assertEqual(len(calls), 1)
+                # Simulate 7h elapsed on same UTC day -> refreshes passive CT discovery
+                hs = json.loads((sdir / "demo.hosts.json").read_text(encoding="utf-8"))
+                hs["_last_passive_ts"] = int(nova.time.time()) - (7 * 3600)
+                (sdir / "demo.hosts.json").write_text(json.dumps(hs), encoding="utf-8")
+                nova.cmd_monitor(argparse.Namespace(program="demo", merge_file=None))
+                self.assertEqual(len(calls), 2)
 
 
 if __name__ == "__main__":

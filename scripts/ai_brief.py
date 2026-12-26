@@ -45,6 +45,8 @@ DIRECT_IMPACT_TYPES = (
     "unauth-api",
     "cloud-takeover",
     "cloud-exposure",
+    "supply-chain-script",
+    "dependency-confusion",
 )
 ALLOWED_REPORT_SEVERITIES = {"medium", "high", "critical"}
 
@@ -308,6 +310,8 @@ def _fallback_draft(finding: dict) -> dict:
         "unauth-api": f"Unauthenticated Sensitive API Data Exposure on {url}",
         "cloud-takeover": f"Unclaimed S3 Cloud Bucket Referenced in Active JavaScript Bundle ({url})",
         "cloud-exposure": f"Publicly Accessible Cloud Storage / Firebase Database Referenced in JS ({url})",
+        "supply-chain-script": f"Hijackable External Script Import (<script src>) on In-Scope Page ({url})",
+        "dependency-confusion": f"Unclaimed Public NPM Package Referenced in Exposed Build Metadata ({url})",
     }
     impacts = {
         "exposure": (
@@ -354,6 +358,14 @@ def _fallback_draft(finding: dict) -> dict:
             "A cloud storage bucket or Firebase Realtime Database referenced by the frontend bundle allows "
             "unauthenticated directory listing or JSON data read access."
         ),
+        "supply-chain-script": (
+            "An in-scope web page loads an external JavaScript file from an expired/unregistered domain, "
+            "unclaimed cloud bucket, or dangling claimable CNAME, allowing third-party script takeover (Stored XSS)."
+        ),
+        "dependency-confusion": (
+            "Exposed package metadata or source maps reference an unscoped internal npm package name that does not exist "
+            "on the public npm registry, creating a supply-chain dependency confusion risk during CI/CD builds."
+        ),
     }
     remediations = {
         "exposure": "Block public access to dotfiles, `.git`, `/actuator`, and debug endpoints at the reverse proxy / web server layer and rotate any exposed credentials.",
@@ -367,6 +379,8 @@ def _fallback_draft(finding: dict) -> dict:
         "unauth-api": "Enforce authentication and role-based authorization checks on the exposed API endpoint before returning any internal or user data.",
         "cloud-takeover": "Remove references to the decommissioned S3 bucket from the frontend bundle or re-create and lock down the bucket in AWS.",
         "cloud-exposure": "Restrict S3 bucket ACLs / bucket policies to disable public ListBucket access, or configure Firebase Security Rules to require authentication.",
+        "supply-chain-script": "Remove the dead/abandoned <script src> tag immediately, self-host required scripts, and enforce Subresource Integrity (SRI) + strict CSP script-src.",
+        "dependency-confusion": "Reserve internal package names under a private scoped npm organization (@company/pkg), remove exposed package.json/sourcemaps from public web roots, and pin private registry routing in .npmrc.",
     }
 
     return {
@@ -729,6 +743,8 @@ def validate_and_draft_report(finding: dict) -> dict | None:
         "   - Verified structured config/diagnostics exposure (/.env, /.git, /actuator/*, /actuator/httptrace, /actuator/httpexchanges, /terraform.tfstate, /WEB-INF/web.xml, /metrics, /appsettings.json, /docker-compose.yml, /.aws/credentials, /telescope/requests) or unclaimed S3 (NoSuchBucket) / first-party open S3, GCS, Azure Blob, DigitalOcean Spaces, Firebase Realtime DB, or Firebase Cloud Storage.\n"
         "   - unauth-api: unauthenticated 200 OK REST, GraphQL, or Supabase PostgREST (missing RLS via public anon key) JSON responses returning real sensitive/internal off-chain user, tenant, or credential records.\n"
         "   - Genuine leaked backend secrets (or SSR __NEXT_DATA__ token leaks, or verified active PATs/keys for GitHub, Slack, Stripe, SendGrid, OpenAI, HuggingFace, Mapbox, Vercel, DigitalOcean, Postman, HubSpot, Notion, Figma, Airtable, Atlassian, Supabase service_role), or stateful CORS reflection with credentials=true.\n"
+        "   - supply-chain-script: an in-scope HTML page actively imports an external <script src> from an unclaimed S3/Spaces bucket (NoSuchBucket), dual-DoH dangling claimable CNAME, or dual-DoH NXDOMAIN expired domain (A/NS/SOA all NXDOMAIN).\n"
+        "   - dependency-confusion: exposed package.json or first-party sourcemap referencing an unscoped internal package name verified as HTTP 404 on registry.npmjs.org.\n"
         "3. Evaluate strictly from the live HTTP/DNS/JS evidence in CANDIDATE DATA. Never override or dismiss verified live DNS/HTTP observations using assumptions from pretraining memory, and never invent CVEs or facts not present in the input.\n"
         "4. If VALID, write a clear, professional, ready-to-submit Bug Bounty Report (in English for platform submission, with concise Indonesian notes in steps if helpful).\n\n"
         "Return ONLY valid JSON matching this schema:\n"
@@ -806,7 +822,7 @@ def validate_and_draft_report(finding: dict) -> dict | None:
         "remediation": parsed.get("remediation") or fallback["remediation"],
     }
 
-    if ftype in ("unauth-api", "js-secret", "cloud-exposure"):
+    if ftype in ("unauth-api", "js-secret", "cloud-exposure", "dependency-confusion"):
         ok_skeptic, na_reason = _adversarial_skeptic_check(finding, draft)
         if not ok_skeptic:
             finding["_rejection_reason"] = f"Skeptic Triager rejected: {na_reason}"

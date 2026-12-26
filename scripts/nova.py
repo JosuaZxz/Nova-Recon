@@ -67,6 +67,7 @@ from js_intel import (  # noqa: E402
     extract_inline_state,
     extract_js_intel,
     extract_manifest_and_chunk_urls,
+    extract_npm_package_candidates,
     extract_supabase_configs,
     is_public_client_key,
     is_vendor_js,
@@ -123,6 +124,7 @@ PER_HOST_CAP = int(os.environ.get("NOVA_PER_HOST_CAP", "65"))
 MAX_NEW_PROBE = int(os.environ.get("NOVA_MAX_NEW_PROBE", "250"))
 MAX_JS_FETCH = int(os.environ.get("NOVA_MAX_JS", "150"))
 DIFF_BUDGET = int(os.environ.get("NOVA_DIFF_BUDGET", "60"))
+PASSIVE_TTL_HOURS = float(os.environ.get("NOVA_PASSIVE_TTL_HOURS", "6"))
 JS_SWEEP_CAP = int(os.environ.get("NOVA_JS_SWEEP_CAP", "30"))
 PROBE_BUDGET = int(os.environ.get("NOVA_PROBE_BUDGET", "110"))
 VERIFY_BUDGET = int(os.environ.get("NOVA_VERIFY_BUDGET", "175"))
@@ -782,10 +784,15 @@ def cmd_monitor(args) -> None:
 
     passive_roots = [r.lstrip("*.") for r in policy.includes]
 
+    last_passive_ts = int(hosts_state.get("_last_passive_ts") or 0)
+    passive_stale = (
+        hosts_state.get("_last_passive_date") != today
+        or (last_passive_ts > 0 and (time.time() - last_passive_ts) >= PASSIVE_TTL_HOURS * 3600)
+    )
     run_passive = (
         bool(PASSIVE_SOURCES)
         and bool(passive_roots)
-        and ((len(old_queue) < MAX_NEW_PROBE and hosts_state.get("_last_passive_date") != today) or scope_changed)
+        and ((len(old_queue) < MAX_NEW_PROBE and passive_stale) or scope_changed)
     )
     if run_passive:
         if scope_changed:
@@ -830,6 +837,7 @@ def cmd_monitor(args) -> None:
             discovered |= good
 
         hosts_state["_last_passive_date"] = today
+        hosts_state["_last_passive_ts"] = int(time.time())
         hosts_state["_last_scope_hash"] = scope_sig
         save_hosts_state(program, hosts_state)
     else:
@@ -901,6 +909,252 @@ def cmd_monitor(args) -> None:
     )
 
 
+_EXTERNAL_SCRIPT_SAFE_CDNS = (
+    "googleapis.com", "gstatic.com", "googletagmanager.com", "google-analytics.com",
+    "googlesyndication.com", "googleadservices.com", "google.com", "doubleclick.net",
+    "cloudflare.com", "cloudflareinsights.com", "jsdelivr.net", "unpkg.com",
+    "facebook.net", "facebook.com", "fbcdn.net", "twitter.com", "twimg.com",
+    "tiktok.com", "linkedin.com", "licdn.com", "youtube.com", "ytimg.com",
+    "vimeo.com", "vimeocdn.com", "stripe.com", "paypal.com", "paypalobjects.com",
+    "sentry.io", "sentry-cdn.com", "datadoghq-browser-agent.com", "datadoghq.com",
+    "intercom.io", "intercomcdn.com", "zendesk.com", "zdassets.com",
+    "onetrust.com", "cookielaw.org", "cookiebot.com", "hcaptcha.com", "recaptcha.net",
+    "clarity.ms", "hotjar.com", "segment.com", "amplitude.com", "mixpanel.com",
+    "hubspot.com", "hs-scripts.com", "hsforms.net", "hs-analytics.net",
+    "shopify.com", "shopifycdn.com", "akamaihd.net", "akamaized.net", "cloudfront.net",
+    "fastly.net", "azureedge.net", "wp.com", "gravatar.com", "typekit.net",
+    "fontawesome.com", "jquery.com", "bootstrapcdn.com", "newrelic.com", "nr-data.net",
+    "optimizely.com", "launchdarkly.com", "fullstory.com", "logrocket.io",
+    "braze.com", "appsflyer.com", "branch.io", "bing.com", "redditstatic.com",
+    "snapchat.com", "pinterest.com", "pinimg.com", "apple.com", "apple-cdn.com",
+    "microsoft.com", "msecnd.net", "qualtrics.com", "trustpilot.com",
+)
+_REGISTERABLE_SINGLE_TLDS = {
+    "com", "net", "org", "io", "co", "dev", "app", "ai", "xyz", "me",
+    "tv", "cc", "gg", "cloud", "tech", "site", "online", "info", "biz",
+}
+
+
+def _is_safe_external_cdn(ext_host: str) -> bool:
+    h = ext_host.lower().strip(".")
+    return any(h == cdn or h.endswith("." + cdn) for cdn in _EXTERNAL_SCRIPT_SAFE_CDNS)
+
+
+def _registrable_root_domain(host: str) -> str | None:
+    """Return a clean two-label registrable root for standard single-label public TLDs."""
+    parts = [p for p in host.lower().strip(".").split(".") if p]
+    if len(parts) < 2:
+        return None
+    tld = parts[-1]
+    if tld not in _REGISTERABLE_SINGLE_TLDS:
+        return None
+    sld = parts[-2]
+    if len(sld) < 3 or sld in ("co", "com", "net", "org", "gov", "edu", "ac"):
+        return None
+    return f"{sld}.{tld}"
+
+
+def verify_external_scripts(
+    page_url: str,
+    ext_scripts: list[str],
+    policy: ProgramPolicy,
+    deadline: float | None = None,
+) -> list[dict]:
+    """
+    Strictly passive/read-only check for hijackable third-party <script src> imports on an in-scope page:
+    (1) unclaimed S3/DO Spaces NoSuchBucket, (2) dual-DoH dangling claimable CNAME,
+    (3) expired/unregistered external domain (dual-DoH NXDOMAIN on A + NS + SOA).
+    """
+    if not ext_scripts:
+        return []
+    findings: list[dict] = []
+    parsed_page = urlparse(page_url)
+    seen_hosts: set[str] = set()
+
+    for s_url in ext_scripts[:6]:
+        if deadline and time.monotonic() > deadline:
+            break
+        p_ext = urlparse(s_url)
+        ext_host = (p_ext.hostname or "").lower().strip(".")
+        if not ext_host or ext_host in seen_hosts or policy.in_scope(ext_host) or _is_safe_external_cdn(ext_host):
+            continue
+        seen_hosts.add(ext_host)
+
+        # 1. Check unclaimed S3 / DigitalOcean Spaces bucket referenced directly in <script src>
+        if any(m in ext_host for m in (".s3.", ".s3-", ".s3.amazonaws.com", ".digitaloceanspaces.com")):
+            r, _ = http_get(f"https://{ext_host}/", max_bytes=12_000)
+            if r is not None:
+                b = getattr(r, "_nova_body", b"").decode("utf-8", "ignore")
+                if "<Code>NoSuchBucket</Code>" in b:
+                    findings.append(
+                        {
+                            "type": "supply-chain-script",
+                            "url": page_url,
+                            "host": parsed_page.netloc.lower(),
+                            "severity_hint": "critical",
+                            "confidence": "strong",
+                            "evidence": f"In-scope page loads <script src='{s_url}'> from unclaimed bucket ({ext_host} -> NoSuchBucket)",
+                            "request_evidence": f"GET {parsed_page.path or '/'} HTTP/1.1\nHost: {parsed_page.netloc}\n\nGET / HTTP/1.1\nHost: {ext_host}",
+                            "response_evidence": _format_resp_evidence(r, b[:600]),
+                            "next": "Verifikasi tag <script src> pada HTML halaman target & cek kebijakan program sebelum melaporkan.",
+                        }
+                    )
+                    continue
+
+        # 2. Check dangling claimable CNAME on external script host (dual-DoH)
+        cns_cf, ips_cf = dns_lookup(ext_host, DOH_ENDPOINTS[0][1])
+        if cns_cf:
+            cname = cns_cf[-1].lower().strip(".")
+            claimable = any(cname.endswith(sfx) or sfx in cname for sfx in HIGH_CLAIMABLE_SUFFIXES)
+            if (
+                claimable
+                and cname not in SERVICE_APEXES
+                and not cname.endswith(".map.fastly.net")
+                and not AZURE_REGIONAL_HASH_RE.search(cname)
+                and not FRESHDESK_LB_RE.search(cname)
+            ):
+                _, c_ips_cf = dns_lookup(cname, DOH_ENDPOINTS[0][1])
+                if not c_ips_cf:
+                    cns_gg, _ = dns_lookup(ext_host, DOH_ENDPOINTS[1][1])
+                    _, c_ips_gg = dns_lookup(cname, DOH_ENDPOINTS[1][1])
+                    if not c_ips_gg and (not cns_gg or cns_gg[-1] == cname):
+                        if any(cname.endswith(s) for s in _AZURE_LOCK_SUFFIXES) and _has_azure_asuid_lock(ext_host):
+                            continue
+                        findings.append(
+                            {
+                                "type": "supply-chain-script",
+                                "url": page_url,
+                                "host": parsed_page.netloc.lower(),
+                                "severity_hint": "high",
+                                "confidence": "strong",
+                                "evidence": f"In-scope page loads <script src='{s_url}'> whose host has dangling CNAME -> {cname} (dual-DoH NXDOMAIN)",
+                                "request_evidence": f"GET {parsed_page.path or '/'} HTTP/1.1\nHost: {parsed_page.netloc}\n$ dig {ext_host} CNAME +short",
+                                "response_evidence": (
+                                    f"Script tag: {s_url}\n"
+                                    f"Cloudflare DoH (1.1.1.1): {ext_host} CNAME -> {cname} | A = NXDOMAIN\n"
+                                    f"Google DoH (8.8.8.8):     {ext_host} CNAME -> {cname} | A = NXDOMAIN"
+                                ),
+                                "next": "Konfirmasi tag <script src> aktif di browser incognito lalu laporkan risiko supply-chain XSS.",
+                            }
+                        )
+                        continue
+
+        # 3. Check expired/unregistered registrable root domain (dual-DoH NXDOMAIN across A, NS, and SOA)
+        if not ips_cf and not cns_cf:
+            root_dom = _registrable_root_domain(ext_host)
+            if not root_dom:
+                continue
+            a_cf, st_a_cf = dns_lookup_record(root_dom, "A", DOH_ENDPOINTS[0][1])
+            ns_cf, st_ns_cf = dns_lookup_record(root_dom, "NS", DOH_ENDPOINTS[0][1])
+            soa_cf, st_soa_cf = dns_lookup_record(root_dom, "SOA", DOH_ENDPOINTS[0][1])
+            if st_a_cf == 3 and st_ns_cf == 3 and st_soa_cf == 3 and not (a_cf or ns_cf or soa_cf):
+                a_gg, st_a_gg = dns_lookup_record(root_dom, "A", DOH_ENDPOINTS[1][1])
+                ns_gg, st_ns_gg = dns_lookup_record(root_dom, "NS", DOH_ENDPOINTS[1][1])
+                soa_gg, st_soa_gg = dns_lookup_record(root_dom, "SOA", DOH_ENDPOINTS[1][1])
+                if st_a_gg == 3 and st_ns_gg == 3 and st_soa_gg == 3 and not (a_gg or ns_gg or soa_gg):
+                    findings.append(
+                        {
+                            "type": "supply-chain-script",
+                            "url": page_url,
+                            "host": parsed_page.netloc.lower(),
+                            "severity_hint": "critical",
+                            "confidence": "strong",
+                            "evidence": f"In-scope page loads <script src='{s_url}'> from unregistered/expired domain '{root_dom}' (dual-DoH NXDOMAIN on A/NS/SOA)",
+                            "request_evidence": f"GET {parsed_page.path or '/'} HTTP/1.1\nHost: {parsed_page.netloc}\n$ dig {root_dom} NS SOA",
+                            "response_evidence": (
+                                f"Loaded script tag: {s_url}\n"
+                                f"Cloudflare DoH (1.1.1.1): {root_dom} A/NS/SOA = Status 3 (NXDOMAIN)\n"
+                                f"Google DoH (8.8.8.8):     {root_dom} A/NS/SOA = Status 3 (NXDOMAIN)"
+                            ),
+                            "next": "Verifikasi status ketersediaan domain di WHOIS/registrar (jangan membeli domain tanpa izin program) lalu laporkan.",
+                        }
+                    )
+    return findings
+
+
+def verify_dependency_confusion(
+    source_url: str,
+    candidates: list[str],
+    source_kind: str = "package.json",
+    deadline: float | None = None,
+) -> list[dict]:
+    """Strictly read-only check against public npm registry for unclaimed unscoped internal package names."""
+    if not candidates:
+        return []
+    findings: list[dict] = []
+    parsed_src = urlparse(source_url)
+
+    for pkg in candidates[:4]:
+        if deadline and time.monotonic() > deadline:
+            break
+        reg_url = f"https://registry.npmjs.org/{pkg}"
+        r, _ = http_get(reg_url, extra_headers={"Accept": "application/json"}, max_bytes=8000)
+        if r is None or r.status_code != 404:
+            continue
+        body = getattr(r, "_nova_body", b"").decode("utf-8", "ignore")
+        if "not found" not in body.lower():
+            continue
+        sr, _ = http_get(
+            f"https://registry.npmjs.org/-/v1/search?text={pkg}&size=3",
+            extra_headers={"Accept": "application/json"},
+            max_bytes=12_000,
+        )
+        if sr is not None and sr.status_code == 200:
+            try:
+                objs = (json.loads(getattr(sr, "_nova_body", b"").decode("utf-8", "ignore")).get("objects") or [])
+                if any((o.get("package") or {}).get("name", "").lower() == pkg.lower() for o in objs if isinstance(o, dict)):
+                    continue
+            except Exception:
+                pass
+        findings.append(
+            {
+                "type": "dependency-confusion",
+                "url": source_url,
+                "host": parsed_src.netloc.lower(),
+                "severity_hint": "high",
+                "confidence": "strong",
+                "evidence": f"Unclaimed public npm package '{pkg}' referenced in exposed {source_kind} ({source_url}) -> registry.npmjs.org HTTP 404",
+                "request_evidence": f"GET {parsed_src.path or '/'} HTTP/1.1\nHost: {parsed_src.netloc}\n\nGET /{pkg} HTTP/1.1\nHost: registry.npmjs.org",
+                "response_evidence": f"Source ({source_kind}): references unscoped dependency '{pkg}'\n\n{_format_resp_evidence(r, body[:400])}",
+                "next": "Verifikasi kebijakan Dependency Confusion program (jangan publish package tanpa izin eksplisit program) sebelum submit.",
+            }
+        )
+        break
+    return findings
+
+
+def check_package_json_dependency_confusion(
+    base_url: str,
+    is_catchall: bool,
+    program: str = "",
+    policy: ProgramPolicy | None = None,
+    deadline: float | None = None,
+) -> list[dict]:
+    """Read-only check for exposed /package.json referencing unclaimed unscoped npm dependencies."""
+    if is_catchall or (deadline and time.monotonic() > deadline):
+        return []
+    pkg_url = base_url.rstrip("/") + "/package.json"
+    r, _ = http_get(pkg_url, extra_headers={"Accept": "application/json"}, max_bytes=80_000)
+    if r is None or r.status_code != 200:
+        return []
+    ct = (r.headers.get("Content-Type") or "").lower()
+    body = getattr(r, "_nova_body", b"").decode("utf-8", "ignore").strip()
+    if "html" in ct or not body.startswith("{") or ('"dependencies"' not in body and '"devDependencies"' not in body):
+        return []
+    rc, _ = http_get(
+        f"{base_url.rstrip('/')}/nova-pkg-canary-{random.randint(10000, 99999)}.json",
+        extra_headers={"Accept": "application/json"},
+        max_bytes=8000,
+    )
+    if rc is not None and rc.status_code == 200:
+        c_body = getattr(rc, "_nova_body", b"").decode("utf-8", "ignore").strip()
+        if c_body.startswith("{") and abs(len(c_body) - len(body)) < 80:
+            return []
+    brand_tokens = _extract_brand_tokens(pkg_url, program=program, policy=policy)
+    candidates = extract_npm_package_candidates(package_json_text=body, brand_tokens=brand_tokens)
+    return verify_dependency_confusion(pkg_url, candidates, source_kind="package.json", deadline=deadline)
+
+
 # ------------------------------------------------------------------- probe
 
 def _same_logical_host(host_a: str, host_b: str) -> bool:
@@ -937,6 +1191,7 @@ def probe_host(host: str, policy: ProgramPolicy, deadline: float | None = None) 
         "title": None,
         "server": None,
         "scripts": [],
+        "external_scripts": [],
         "catchall": False,
         "body": "",
     }
@@ -996,8 +1251,13 @@ def probe_host(host: str, policy: ProgramPolicy, deadline: float | None = None) 
                         script_base = cand_base
                 for sm in SCRIPT_TAG_RE.finditer(body):
                     js_u = urljoin(script_base, sm.group(1))
-                    if policy.in_scope(js_u) and not is_vendor_js(js_u):
-                        result["scripts"].append(js_u)
+                    if policy.in_scope(js_u):
+                        if not is_vendor_js(js_u):
+                            result["scripts"].append(js_u)
+                    elif js_u.startswith(("http://", "https://")) and len(result["external_scripts"]) < 6:
+                        ext_h = (urlparse(js_u).hostname or "").lower()
+                        if ext_h and not _is_safe_external_cdn(ext_h) and js_u not in result["external_scripts"]:
+                            result["external_scripts"].append(js_u)
                 manifest_urls, _ = extract_manifest_and_chunk_urls(full_body, script_base)
                 for mu in manifest_urls:
                     if policy.in_scope(mu) and not is_vendor_js(mu) and mu not in result["scripts"]:
@@ -2121,6 +2381,7 @@ def verify_extracted_routes(
     routes: list[str],
     policy: ProgramPolicy,
     allow_ai_inspect: bool = True,
+    deadline: float | None = None,
 ) -> list[dict]:
     """
     Politely test extracted/normalized JS API routes or full URLs (GET + Accept: application/json)
@@ -2138,6 +2399,8 @@ def verify_extracted_routes(
     findings = []
     ai_checks_done = 0
     for route in concrete[:8]:
+        if deadline and time.monotonic() > deadline:
+            break
         target_url = route if route.startswith(("http://", "https://")) else base_origin + route
         if not policy.in_scope(target_url):
             continue
@@ -2878,7 +3141,7 @@ def _fetch_and_analyze_js(
                                 findings.append(sec_hit)
 
                 if candidate_routes and (not deadline or time.monotonic() <= deadline - 6.0):
-                    findings.extend(verify_extracted_routes(js_url, candidate_routes, policy))
+                    findings.extend(verify_extracted_routes(js_url, candidate_routes, policy, deadline=deadline))
 
                 if not sm_url and hidden_maps_checked < 12:
                     lower_js = js_url.lower()
@@ -2894,6 +3157,16 @@ def _fetch_and_analyze_js(
                             sm_code = extract_first_party_sourcemap_code(sm_body)
                             findings.extend(scan_js_secrets(sm_code, sm_url, verify_live=True))
                             findings.extend(verify_cloud_assets(sm_url, sm_code, program=program, policy=policy))
+                            sm_brand_tokens = _extract_brand_tokens(sm_url, program=program, policy=policy)
+                            sm_npm_cands = extract_npm_package_candidates(
+                                sourcemap_body=sm_body, brand_tokens=sm_brand_tokens
+                            )
+                            if sm_npm_cands and (not deadline or time.monotonic() <= deadline - 6.0):
+                                findings.extend(
+                                    verify_dependency_confusion(
+                                        sm_url, sm_npm_cands, source_kind="sourcemap", deadline=deadline
+                                    )
+                                )
                             sm_subs, sm_urls = extract_in_scope_hosts_and_urls(sm_code, scope_roots)
                             if out_subs is not None:
                                 for sub in sm_subs:
@@ -2928,7 +3201,7 @@ def _fetch_and_analyze_js(
                                         if sec_hit:
                                             findings.append(sec_hit)
                             if sm_routes and (not deadline or time.monotonic() <= deadline - 6.0):
-                                findings.extend(verify_extracted_routes(js_url, sm_routes[:16], policy))
+                                findings.extend(verify_extracted_routes(js_url, sm_routes[:16], policy, deadline=deadline))
     return findings
 
 
@@ -3014,6 +3287,15 @@ def cmd_verify(args) -> None:
             if html_body:
                 local_findings.extend(scan_js_secrets(html_body, url, verify_live=True))
                 local_findings.extend(verify_cloud_assets(url, html_body, program=program, policy=policy))
+            ext_scripts = res.get("external_scripts") or []
+            if ext_scripts and time.monotonic() <= host_stage_deadline:
+                local_findings.extend(verify_external_scripts(url, ext_scripts, policy, deadline=host_stage_deadline))
+            if time.monotonic() <= host_stage_deadline:
+                local_findings.extend(
+                    check_package_json_dependency_confusion(
+                        base, is_catchall, program=program, policy=policy, deadline=host_stage_deadline
+                    )
+                )
             inline_state = res.get("inline_state") or ""
             if inline_state:
                 local_findings.extend(scan_js_secrets(inline_state, url, verify_live=True))
@@ -3417,6 +3699,11 @@ def cmd_diff(args) -> None:
                 if inline_state:
                     findings.extend(scan_js_secrets(inline_state, res["url"], verify_live=True))
                     findings.extend(verify_cloud_assets(res["url"], inline_state, program=program, policy=policy))
+                ext_scripts = res.get("external_scripts") or []
+                if ext_scripts and time.monotonic() <= diff_deadline - 20.0:
+                    findings.extend(
+                        verify_external_scripts(res["url"], ext_scripts, policy, deadline=diff_deadline - 18.0)
+                    )
 
             audited_v42_now = bool(prev.get("v42_audited"))
             audited_v47_now = bool(prev.get("v47_audited"))
@@ -3501,6 +3788,12 @@ def cmd_diff(args) -> None:
             gql_f = check_graphql(r_base, program=program)
             if gql_f:
                 local.append(gql_f)
+            if time.monotonic() <= retro_dl:
+                local.extend(
+                    check_package_json_dependency_confusion(
+                        r_base, False, program=program, policy=policy, deadline=retro_dl
+                    )
+                )
             return local
 
         if len(retro_jobs) == 1:
@@ -3666,7 +3959,7 @@ def build_hot_surface_digest(date: str | None = None) -> str:
     if not rows:
         return ""
     header = [
-        f"NOVA v5.0 LIVE HOT-SURFACE DIGEST ({day})",
+        f"NOVA v5.1 LIVE HOT-SURFACE DIGEST ({day})",
         "=" * 44,
         "Scope baru & aset/route JS prioritas hari ini (diurutkan berdasarkan sinyal tertinggi):",
         "",
@@ -3729,7 +4022,7 @@ def build_new_scope_flash(date: str | None = None, last_alert_ts: int = 0) -> tu
         return "", max_ts
 
     lines = [
-        f"NOVA v5.0 NEW-SCOPE FLASH ({day})",
+        f"NOVA v5.1 NEW-SCOPE FLASH ({day})",
         "=" * 40,
         "Scope/aset paid HackerOne baru terdeteksi di run terbaru & langsung diprioritaskan:",
         "",
@@ -3769,7 +4062,7 @@ def build_briefing(date: str | None = None, include_ai: bool = True) -> str:
     """Build daily Markdown briefing of AI-validated findings."""
     findings = collect_findings(date)
     lines = [
-        f"NOVA v5.0 VALIDATED BRIEFING - {date or today_str()}",
+        f"NOVA v5.1 VALIDATED BRIEFING - {date or today_str()}",
         "=" * 48,
     ]
     if not findings:
