@@ -4,28 +4,30 @@
   "sha256": "93dfd65e480e08386a19",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-26 07:29:05 UTC",
+  "updated": "2026-12-26 08:39:34 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
  },
  "https://id.stg.inspectorio.com/app.HASH.js": {
-  "last_url": "https://id.stg.inspectorio.com/app.2545c37a7b868abc2922.js",
-  "sha256": "0f476e1f081e2adde028",
+  "last_url": "https://id.stg.inspectorio.com/app.f231b9fe8ac4562f1e97.js",
+  "sha256": "5e98012360ec8e3b3f01",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-15 17:08:49 UTC",
+  "updated": "2026-12-26 08:39:34 UTC",
   "v47_js_audited": true,
-  "v48_js_audited": true
+  "v48_js_audited": true,
+  "v50_js_audited": true
  },
  "https://rise.stg.inspectorio.com/static/js/runtime.HASH.js": {
-  "last_url": "https://rise.stg.inspectorio.com/static/js/runtime.d0d35459f4daa697.js",
-  "sha256": "e424623b9562fae1e4c5",
+  "last_url": "https://rise.stg.inspectorio.com/static/js/runtime.6f90cd83d2fbe701.js",
+  "sha256": "e1847cc4e0ce64169aea",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-15 17:08:51 UTC",
+  "updated": "2026-12-26 08:39:35 UTC",
   "v47_js_audited": true,
-  "v48_js_audited": true
+  "v48_js_audited": true,
+  "v50_js_audited": true
  },
  "https://rise.stg.inspectorio.com/static/js/1189.HASH.js": {
   "last_url": "https://rise.stg.inspectorio.com/static/js/1189.d6838a9bfe9ca198.js",
@@ -35,8 +37,8 @@
   "updated": "2026-12-09 12:36:04 UTC"
  },
  "https://rise.stg.inspectorio.com/static/js/main.HASH.js": {
-  "last_url": "https://rise.stg.inspectorio.com/static/js/main.c7c4addd31c0690c.js",
-  "sha256": "33600ae2694b6379a6cf",
+  "last_url": "https://rise.stg.inspectorio.com/static/js/main.8f1c3033838dbaed.js",
+  "sha256": "15a8108b5c9abff5068b",
   "routes": [
    "/auth/chatbot/token",
    "/auth/invalid-invitation",
@@ -65,6 +67,7 @@
    "DeleteQuestionScore",
    "DeleteQuestionnaireMutation",
    "DuplicateQuestionnaireMutation",
+   "ExportQuestionnaire",
    "FetchIntegratedQuestionData",
    "FilesInfo",
    "GenerateHistoricalAssessments",
@@ -80,10 +83,12 @@
    "GetAutoAssignBackgroundTasksByIds",
    "GetBackgroundTaskById",
    "GetBusinessPartnersOrgs",
+   "GetDefaultWorkingOrganization",
    "GetDoceboJwtToken",
    "GetHistoricalImportStandardVersions",
    "GetImportedActivationOrganizations",
    "GetImportedAssessments",
+   "GetNetworkProfiles",
    "GetOrganizationContactPersons",
    "GetQnRatingRuleSet",
    "GetQuestionnaire",
@@ -96,6 +101,7 @@
    "GetWorkflowsByStandard",
    "GrantedFeaturesForEcosystem",
    "ImportIssueList",
+   "ImportQuestionnaire",
    "ImportSeverityList",
    "IssueListDetail",
    "IssueListFilterOptions",
@@ -144,10 +150,10 @@
    "ValidOrganizationsForEntity",
    "ValidateHistoricalAssessments"
   ],
-  "updated": "2026-12-15 17:08:44 UTC",
+  "updated": "2026-12-26 08:39:39 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
-  "v28_swept": true
+  "v50_js_audited": true
  },
  "https://rise.stg.inspectorio.com/static/js/6563.HASH.js": {
   "last_url": "https://rise.stg.inspectorio.com/static/js/6563.4380422d13572b6e.js",
@@ -160,10 +166,10 @@
  },
  "https://rise.stg.inspectorio.com/static/js/8998.HASH.js": {
   "last_url": "https://rise.stg.inspectorio.com/static/js/8998.1fd9310771582210.js",
-  "sha256": "70576925934764820422",
+  "sha256": "e27973650850994eaf1d",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-26 07:28:59 UTC",
+  "updated": "2026-12-26 08:39:38 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true

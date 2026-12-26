@@ -12,7 +12,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 09:29:14 UTC"
+  "last_checked": "2026-12-26 08:09:34 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "us-dc06.deployment.api.varonis.io": {
   "url": "https://us-dc06.deployment.api.varonis.io/",
@@ -22,17 +25,23 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 09:29:14 UTC"
+  "last_checked": "2026-12-26 08:09:34 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "dev.varonis.com": {
-  "url": "https://dev.varonis.com/",
+  "url": "https://dev.varonis.com/_auth/idp-login?redirectTo=%2F",
   "http_status": 302,
   "title": "",
-  "redirect": "https://auth.cloud.redocly.com/oidc/oauth2/auth?client_id=cd6c8c6f-2945-430f-a93a-5d3c219ac38e&scope=openid+offline+email&response_type=code&redirect_uri=https%3A%2F%2Fdev.varonis.com%2F_auth%2Foidc&s",
+  "redirect": "https://auth.cloud.redocly.com/oidc/oauth2/auth?client_id=cd6c8c6f-2945-430f-a93a-5d3c219ac38e&response_type=code&redirect_uri=https%3A%2F%2Fdev.varonis.com%2F_auth%2Foidc&scope=openid+email+offline&s",
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 09:29:14 UTC"
+  "last_checked": "2026-12-26 08:09:34 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "vpn2.varonis.com": {
   "url": "https://vpn2.varonis.com/",
@@ -42,7 +51,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 09:29:14 UTC"
+  "last_checked": "2026-12-26 08:09:34 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "us-dc04.deployment.api.varonis.io": {
   "url": "https://us-dc04.deployment.api.varonis.io/",
@@ -52,7 +64,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 09:29:14 UTC"
+  "last_checked": "2026-12-26 08:09:34 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "auth.ca.app.varonis.io": {
   "url": "https://auth.ca.app.varonis.io/",
@@ -62,7 +77,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 09:29:14 UTC"
+  "last_checked": "2026-12-26 08:09:34 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "auth-fdr01.api.varonis.io": {
   "url": "https://auth-fdr01.api.varonis.io/",
@@ -72,7 +90,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 09:29:14 UTC"
+  "last_checked": "2026-12-26 08:09:34 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "eu-dc02.deployment.api.varonis.io": {
   "url": "https://eu-dc02.deployment.api.varonis.io/",
@@ -82,7 +103,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 09:29:14 UTC"
+  "last_checked": "2026-12-26 08:09:34 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "dedicated-bnp-dc01.deployment.api.varonis.io": {
   "url": "https://dedicated-bnp-dc01.deployment.api.varonis.io/",
@@ -92,7 +116,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 09:29:14 UTC"
+  "last_checked": "2026-12-26 08:09:34 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "authupload.varonis.com": {
   "url": "https://authupload.varonis.com/",
@@ -102,7 +129,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 09:29:14 UTC"
+  "last_checked": "2026-12-26 08:09:34 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "vdivpn.varonis.com": {
   "url": "https://vdivpn.varonis.com/",
@@ -112,7 +142,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 06:13:55 UTC"
+  "last_checked": "2026-12-26 08:09:34 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "registry.api.varonis.io": {
   "url": "https://registry.api.varonis.io/",
@@ -122,7 +155,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 06:13:55 UTC"
+  "last_checked": "2026-12-26 08:09:34 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "auth-us-dc06.api.varonis.io": {
   "url": "https://auth-us-dc06.api.varonis.io/",
@@ -132,7 +168,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 06:13:55 UTC"
+  "last_checked": "2026-12-26 08:09:34 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "loginxcorp-preview.varonis.com": {
   "url": "https://loginxcorp-preview.varonis.com/",
@@ -142,7 +181,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 06:13:55 UTC"
+  "last_checked": "2026-12-26 08:09:34 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "auth-us-dc03.api.varonis.io": {
   "url": "https://auth-us-dc03.api.varonis.io/",
@@ -152,7 +194,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 06:13:55 UTC"
+  "last_checked": "2026-12-26 08:09:34 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "partnercommunity.varonis.com": {
   "url": "https://partnercommunity.varonis.com/",
@@ -162,17 +207,23 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 06:13:55 UTC"
+  "last_checked": "2026-12-26 08:09:34 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "itia-stg.varonis.com": {
   "url": "https://itia-stg.varonis.com/",
   "http_status": 302,
   "title": "",
-  "redirect": "https://login.microsoftonline.com/080f3eaf-1e2e-4baf-8c3b-e36006ff4ee8/oauth2/authorize?response_type=code&client_id=cbd1c35d-c1ff-4f00-a471-e1b9343f1653&scope=openid&nonce=0efecac5-1f4f-4bf4-81ad-633",
+  "redirect": "https://login.microsoftonline.com/080f3eaf-1e2e-4baf-8c3b-e36006ff4ee8/oauth2/authorize?response_type=code&client_id=cbd1c35d-c1ff-4f00-a471-e1b9343f1653&scope=openid&nonce=e02faf0d-777a-4d46-a7b3-9c7",
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 06:13:55 UTC"
+  "last_checked": "2026-12-26 08:09:34 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "loginx-preview.varonis.com": {
   "url": "https://loginx-preview.varonis.com/",
@@ -182,7 +233,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 06:13:55 UTC"
+  "last_checked": "2026-12-26 08:09:34 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "licensemgmt-stg-rd-salesforce.varonis.com": {
   "url": "https://licensemgmt-stg-rd-salesforce.varonis.com/",
@@ -218,7 +272,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 06:13:55 UTC"
+  "last_checked": "2026-12-26 08:09:34 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "arccorp.varonis.io": {
   "url": "https://arccorp.varonis.io/",
@@ -262,7 +319,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 06:13:55 UTC"
+  "last_checked": "2026-12-26 08:09:34 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "authpsg.api.varonis.io": {
   "url": "https://authpsg.api.varonis.io/",
@@ -272,7 +332,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 06:13:55 UTC"
+  "last_checked": "2026-12-26 08:09:34 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "eu-dc03.deployment.api.varonis.io": {
   "url": "https://eu-dc03.deployment.api.varonis.io/",
@@ -282,7 +345,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 06:13:55 UTC"
+  "last_checked": "2026-12-26 08:09:34 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "newera.varonis.io": {
   "url": "https://newera.varonis.io/",
@@ -309,7 +375,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 09:29:14 UTC"
+  "last_checked": "2026-12-26 08:09:34 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "uks.deployment.api.varonis.io": {
   "url": "https://uks.deployment.api.varonis.io/",
@@ -319,7 +388,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 09:29:14 UTC"
+  "last_checked": "2026-12-26 08:09:34 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "us-dc11.deployment.api.varonis.io": {
   "url": "https://us-dc11.deployment.api.varonis.io/",
@@ -329,7 +401,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 09:29:14 UTC"
+  "last_checked": "2026-12-26 08:09:34 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "login-preview.varonis.com": {
   "url": "https://login-preview.varonis.com/",
@@ -339,7 +414,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 09:29:14 UTC"
+  "last_checked": "2026-12-26 08:09:34 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "associatedbank.varonis.io": {
   "url": "https://associatedbank.varonis.io/",
@@ -366,7 +444,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 09:29:14 UTC"
+  "last_checked": "2026-12-26 08:09:34 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "auth-us-dc04.api.varonis.io": {
   "url": "https://auth-us-dc04.api.varonis.io/",
@@ -376,7 +457,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 09:29:14 UTC"
+  "last_checked": "2026-12-26 08:09:34 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "prereqtesteutenant.varonis.io": {
   "url": "https://prereqtesteutenant.varonis.io/",
@@ -403,7 +487,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 09:29:14 UTC"
+  "last_checked": "2026-12-26 08:09:34 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "liveupdatemanager.varonis.com": {
   "url": "https://liveupdatemanager.varonis.com/",
@@ -426,7 +513,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 09:29:14 UTC"
+  "last_checked": "2026-12-26 08:09:34 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "loginx.varonis.com": {
   "url": "https://loginx.varonis.com/",
@@ -466,9 +556,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-26 07:32:29 UTC",
+  "last_checked": "2026-12-26 08:09:34 UTC",
   "v42_audited": true,
-  "v47_audited": true
+  "v47_audited": true,
+  "v50_audited": true
  },
  "authupload.varonis.net": {
   "url": "https://authupload.varonis.net/",
@@ -685,7 +776,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 06:13:55 UTC"
+  "last_checked": "2026-12-26 08:09:34 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "aue.deployment.api.varonis.io": {
   "url": "https://aue.deployment.api.varonis.io/",
@@ -695,7 +789,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 06:13:55 UTC"
+  "last_checked": "2026-12-26 08:09:34 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "my-staging.varonis.io": {
   "url": "https://my-staging.varonis.io/",
@@ -718,7 +815,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 06:13:55 UTC"
+  "last_checked": "2026-12-26 08:09:34 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "myvaronis-sf-stg-rd.varonis.com": {
   "url": "https://myvaronis-sf-stg-rd.varonis.com/",
@@ -741,7 +841,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 06:13:55 UTC"
+  "last_checked": "2026-12-26 08:09:34 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "partners.varonis.com": {
   "url": "https://partners.varonis.com/",
@@ -751,7 +854,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 06:13:55 UTC"
+  "last_checked": "2026-12-26 08:09:34 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "login.varonis.com": {
   "url": "https://login.varonis.com/",
@@ -761,7 +867,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 06:13:55 UTC"
+  "last_checked": "2026-12-26 08:09:34 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "us-dc05.deployment.api.varonis.io": {
   "url": "https://us-dc05.deployment.api.varonis.io/",
@@ -771,7 +880,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 06:13:55 UTC"
+  "last_checked": "2026-12-26 08:09:34 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "us.deployment.api.varonis.io": {
   "url": "https://us.deployment.api.varonis.io/",
@@ -781,7 +893,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 06:13:55 UTC"
+  "last_checked": "2026-12-26 08:09:34 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "content-new.varonis.io": {
   "url": "https://content-new.varonis.io/",
@@ -791,7 +906,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 06:13:55 UTC"
+  "last_checked": "2026-12-26 08:09:34 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "cac.deployment.api.varonis.io": {
   "url": "https://cac.deployment.api.varonis.io/",
@@ -801,7 +919,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 06:13:55 UTC"
+  "last_checked": "2026-12-26 08:09:34 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "escalation-manager-service.varonis.com": {
   "url": "https://escalation-manager-service.varonis.com/",
@@ -824,7 +945,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 06:13:55 UTC"
+  "last_checked": "2026-12-26 08:09:34 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "loginx-fdr.varonis.io": {
   "url": "https://loginx-fdr.varonis.io/",
@@ -834,7 +958,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 06:13:55 UTC"
+  "last_checked": "2026-12-26 08:09:34 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "switzerland-dc01.deployment.api.varonis.io": {
   "url": "https://switzerland-dc01.deployment.api.varonis.io/",
@@ -921,9 +1048,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-26 07:32:29 UTC",
+  "last_checked": "2026-12-26 08:09:34 UTC",
   "v42_audited": true,
-  "v47_audited": true
+  "v47_audited": true,
+  "v50_audited": true
  },
  "gassouth.varonis.io": {
   "url": "https://gassouth.varonis.io/",
@@ -967,9 +1095,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-26 07:32:29 UTC",
+  "last_checked": "2026-12-26 08:09:34 UTC",
   "v42_audited": true,
-  "v47_audited": true
+  "v47_audited": true,
+  "v50_audited": true
  },
  "texascapital.varonis.io": {
   "url": "https://texascapital.varonis.io/",
@@ -1010,9 +1139,10 @@
   ],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-26 06:57:31 UTC",
+  "last_checked": "2026-12-26 08:09:34 UTC",
   "v42_audited": true,
-  "v47_audited": true
+  "v47_audited": true,
+  "v50_audited": true
  },
  "india-netsuite-api.varonis.com": {
   "url": "https://india-netsuite-api.varonis.com/",
@@ -1036,9 +1166,10 @@
   ],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-26 06:57:31 UTC",
+  "last_checked": "2026-12-26 08:09:34 UTC",
   "v42_audited": true,
-  "v47_audited": true
+  "v47_audited": true,
+  "v50_audited": true
  },
  "dev-help.varonis.com": {
   "url": "https://dev-help.varonis.com/s/",
@@ -1048,9 +1179,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-26 07:32:29 UTC",
+  "last_checked": "2026-12-26 08:09:34 UTC",
   "v42_audited": true,
-  "v47_audited": true
+  "v47_audited": true,
+  "v50_audited": true
  },
  "is-uat.varonis.com": {
   "url": "https://is-uat.varonis.com/",
@@ -1158,7 +1290,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 04:05:35 UTC"
+  "last_checked": "2026-12-26 08:09:34 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "learn.varonis.com": {
   "url": "https://learn.varonis.com/",
@@ -2134,9 +2269,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-26 07:32:29 UTC",
+  "last_checked": "2026-12-26 08:09:34 UTC",
   "v42_audited": true,
-  "v47_audited": true
+  "v47_audited": true,
+  "v50_audited": true
  },
  "my.varonis.io": {
   "url": "https://my.varonis.io/",
@@ -2402,9 +2538,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-26 07:32:29 UTC",
+  "last_checked": "2026-12-26 08:09:34 UTC",
   "v42_audited": true,
-  "v47_audited": true
+  "v47_audited": true,
+  "v50_audited": true
  },
  "sbgtv.varonis.io": {
   "url": "https://sbgtv.varonis.io/",
@@ -2442,9 +2579,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-26 07:32:29 UTC",
+  "last_checked": "2026-12-26 08:09:34 UTC",
   "v42_audited": true,
-  "v47_audited": true
+  "v47_audited": true,
+  "v50_audited": true
  },
  "has.varonis.io": {
   "url": "https://has.varonis.io/",
@@ -2574,9 +2712,10 @@
   ],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-26 06:57:31 UTC",
+  "last_checked": "2026-12-26 08:09:34 UTC",
   "v42_audited": true,
-  "v47_audited": true
+  "v47_audited": true,
+  "v50_audited": true
  },
  "situsamc-com.varonis.io": {
   "url": "https://situsamc-com.varonis.io/",
@@ -3052,9 +3191,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-26 07:32:29 UTC",
+  "last_checked": "2026-12-26 08:09:34 UTC",
   "v42_audited": true,
-  "v47_audited": true
+  "v47_audited": true,
+  "v50_audited": true
  },
  "metlife.varonis.io": {
   "url": "https://metlife.varonis.io/",
@@ -3620,9 +3760,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-26 07:32:29 UTC",
+  "last_checked": "2026-12-26 08:09:34 UTC",
   "v42_audited": true,
-  "v47_audited": true
+  "v47_audited": true,
+  "v50_audited": true
  },
  "afl.varonis.io": {
   "url": "https://afl.varonis.io/",
@@ -4642,9 +4783,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-26 07:32:29 UTC",
+  "last_checked": "2026-12-26 08:09:34 UTC",
   "v42_audited": true,
-  "v47_audited": true
+  "v47_audited": true,
+  "v50_audited": true
  },
  "cummins.varonis.io": {
   "url": "https://cummins.varonis.io/",
@@ -4806,9 +4948,10 @@
   ],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-26 07:32:29 UTC",
+  "last_checked": "2026-12-26 08:09:34 UTC",
   "v42_audited": true,
-  "v47_audited": true
+  "v47_audited": true,
+  "v50_audited": true
  },
  "vacu.varonis.io": {
   "url": "https://vacu.varonis.io/",
@@ -5203,9 +5346,10 @@
   ],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-26 06:57:31 UTC",
+  "last_checked": "2026-12-26 08:09:34 UTC",
   "v42_audited": true,
-  "v47_audited": true
+  "v47_audited": true,
+  "v50_audited": true
  },
  "flocorp-com.varonis.io": {
   "url": "https://flocorp-com.varonis.io/",
@@ -5219,9 +5363,10 @@
   ],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-26 06:57:31 UTC",
+  "last_checked": "2026-12-26 08:09:34 UTC",
   "v42_audited": true,
-  "v47_audited": true
+  "v47_audited": true,
+  "v50_audited": true
  },
  "sfclusterprd03frc.varonis.io": {
   "url": "https://sfclusterprd03frc.varonis.io/",
@@ -5390,9 +5535,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-26 07:32:29 UTC",
+  "last_checked": "2026-12-26 08:09:34 UTC",
   "v42_audited": true,
-  "v47_audited": true
+  "v47_audited": true,
+  "v50_audited": true
  },
  "bennett.varonis.io": {
   "url": "https://bennett.varonis.io/",

@@ -4,7 +4,7 @@
   "sha256": "931f0874421f08b07fc3",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-26 07:27:42 UTC",
+  "updated": "2026-12-26 08:09:25 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
@@ -77,9 +77,10 @@
   "sha256": "fc615e9ad94116562eeb",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-16 07:55:05 UTC",
+  "updated": "2026-12-26 08:08:20 UTC",
   "v47_js_audited": true,
-  "v48_js_audited": true
+  "v48_js_audited": true,
+  "v50_js_audited": true
  },
  "https://vmp.sandbox.payoneer.com/core-js.d3055683.async.js": {
   "last_url": "https://vmp.sandbox.payoneer.com/core-js.d3055683.async.js",
@@ -232,18 +233,21 @@
    "/v2/ui-assets"
   ],
   "graphql_ops": [],
-  "updated": "2026-12-26 07:27:48 UTC",
+  "updated": "2026-12-26 08:09:38 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
-  "v50_js_audited": true
+  "v50_js_audited": true,
+  "v28_swept": true
  },
  "https://pubs.payoneer.com/lib/rsa/rsa.js": {
   "last_url": "https://pubs.payoneer.com/lib/rsa/rsa.js",
   "sha256": "6221763021f2e46b20ff",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-15 03:49:52 UTC",
-  "v47_js_audited": true
+  "updated": "2026-12-26 08:09:33 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
  },
  "https://myinfo.sandbox.payoneer.com/ma/main.HASH.js": {
   "last_url": "https://myinfo.sandbox.payoneer.com/ma/main.ffd43ee08fec43a8.js",
@@ -309,7 +313,7 @@
   "sha256": "f7f3de5fc89316fb2e17",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-26 07:27:53 UTC",
+  "updated": "2026-12-26 08:09:48 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
@@ -319,35 +323,41 @@
   "sha256": "09a12239f686ee75c051",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-26 07:27:55 UTC",
+  "updated": "2026-12-26 08:09:50 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
  },
  "https://ma.sandbox.payoneer.com/script/myaccount-ui-infra-HASH.js": {
   "last_url": "https://ma.sandbox.payoneer.com/script/myaccount-ui-infra-6e6b8e385f06fcf79c9b.js",
-  "sha256": "a5e710851b85c7da37c6",
+  "sha256": "d91f6546de6d3538192e",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-26 07:27:57 UTC",
+  "updated": "2026-12-26 08:09:52 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
  },
  "https://ma.sandbox.payoneer.com/script/auth-HASH.js": {
-  "last_url": "https://ma.sandbox.payoneer.com/script/auth-528d72cfd9e942f3a52a.js",
-  "sha256": "6a8432a595504d3e191d",
+  "last_url": "https://ma.sandbox.payoneer.com/script/auth-c771f87b7ab93686cff3.js",
+  "sha256": "1e0e4ce7b8fbecf47d04",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-12 06:13:01 UTC"
+  "updated": "2026-12-26 08:09:53 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
  },
  "https://ma.sandbox.payoneer.com/script/main-HASH.js": {
-  "last_url": "https://ma.sandbox.payoneer.com/script/main-40bebb59f9c33a47f0c1.js",
-  "sha256": "45600edba06beae20291",
+  "last_url": "https://ma.sandbox.payoneer.com/script/main-42263e9f91a0188e5673.js",
+  "sha256": "c72c2e92f07dd7996cf9",
   "routes": [
+   "/api/activity/getItemDetails",
+   "/api/activity/getMainTransactions",
    "/api/v1/",
    "/api/v1/OpenBanking/CreateObExistingIachConnectionRequest",
    "/api/v1/OpenBanking/CreateObNewIachConnectionRequest",
+   "/api/v1/assets",
    "/api/v1/countries/creditCard",
    "/api/v1/countries/eCheck",
    "/api/v1/createjwt",
@@ -365,20 +375,25 @@
    "/api/v2/creditCard",
    "/api/v2/eCheck",
    "/api/v2/echeck/billingAddress",
-   "/api/v2/echeck/getEcheckByIAchId/"
+   "/api/v2/echeck/getEcheckByIAchId/",
+   "/internal/fees",
+   "/internal/pricingfees"
   ],
   "graphql_ops": [],
-  "updated": "2026-12-14 08:36:48 UTC",
+  "updated": "2026-12-26 08:09:54 UTC",
   "v47_js_audited": true,
-  "v28_swept": true
+  "v48_js_audited": true,
+  "v50_js_audited": true
  },
  "https://ma.sandbox.payoneer.com/ma/dtagent/ruxitagentjs_ICA27NVfgjqrtux_HASH.js": {
   "last_url": "https://ma.sandbox.payoneer.com/ma/dtagent/ruxitagentjs_ICA27NVfgjqrtux_10251220909040818.js",
   "sha256": "8fc96b8aca8b09521d4c",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-15 14:46:48 UTC",
-  "v47_js_audited": true
+  "updated": "2026-12-26 08:09:55 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
  },
  "https://pubs.sandbox.payoneer.com/lib/user-prefs/user-prefs.js": {
   "last_url": "https://pubs.sandbox.payoneer.com/lib/user-prefs/user-prefs.js",
@@ -459,7 +474,7 @@
   "sha256": "86d5585b44eb2504eb36",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-26 07:27:45 UTC",
+  "updated": "2026-12-26 08:09:44 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
@@ -469,7 +484,7 @@
   "sha256": "03a5366e66099c07664d",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-26 07:27:45 UTC",
+  "updated": "2026-12-26 08:09:45 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
@@ -479,46 +494,61 @@
   "sha256": "81ad8fea4cb7c3d71620",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-26 07:27:46 UTC",
+  "updated": "2026-12-26 08:09:46 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
  },
  "https://ma.payoneer.com/script/myaccount-ui-core-vendors-HASH.js": {
-  "last_url": "https://ma.payoneer.com/script/myaccount-ui-core-vendors-cffb6356c9190397c8e7.js",
-  "sha256": "ed06fb1046b26a3f8462",
+  "last_url": "https://ma.payoneer.com/script/myaccount-ui-core-vendors-56a1a17160f87d73480b.js",
+  "sha256": "1d4a90ead3c65dfd8826",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-13 02:14:45 UTC"
+  "updated": "2026-12-26 08:09:26 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
  },
  "https://ma.payoneer.com/script/myaccount-ui-vendors-HASH.js": {
-  "last_url": "https://ma.payoneer.com/script/myaccount-ui-vendors-154ce1a7da2123da9bc7.js",
-  "sha256": "6ef3d9cfd0b0b0370b8a",
+  "last_url": "https://ma.payoneer.com/script/myaccount-ui-vendors-49b4cdfa9fd987a0f689.js",
+  "sha256": "5065e6b741fa97ba4081",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-13 02:14:46 UTC"
+  "updated": "2026-12-26 08:09:28 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
  },
  "https://ma.payoneer.com/script/myaccount-ui-infra-HASH.js": {
-  "last_url": "https://ma.payoneer.com/script/myaccount-ui-infra-41c29eb008a69e12281a.js",
-  "sha256": "ad96a8052e3b3e1e7892",
+  "last_url": "https://ma.payoneer.com/script/myaccount-ui-infra-b585130db273e3177e02.js",
+  "sha256": "82a48a8ea62ba50bc72e",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-13 02:14:48 UTC"
+  "updated": "2026-12-26 08:09:31 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
  },
  "https://ma.payoneer.com/script/auth-HASH.js": {
-  "last_url": "https://ma.payoneer.com/script/auth-528d72cfd9e942f3a52a.js",
-  "sha256": "5e5b070b1b197dcaa82e",
+  "last_url": "https://ma.payoneer.com/script/auth-38f0e7d6051bbd6a518e.js",
+  "sha256": "51a163a7502eedaa69ff",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-13 02:14:49 UTC"
+  "updated": "2026-12-26 08:09:31 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
  },
  "https://ma.payoneer.com/script/main-HASH.js": {
-  "last_url": "https://ma.payoneer.com/script/main-40bebb59f9c33a47f0c1.js",
-  "sha256": "95cf59aed3f2000da23a",
+  "last_url": "https://ma.payoneer.com/script/main-b23240bcb4fb276beae1.js",
+  "sha256": "08a79da9074712709a8d",
   "routes": [
+   "/api/activity/getItemDetails",
+   "/api/activity/getMainTransactions",
    "/api/v1/",
    "/api/v1/OpenBanking/CreateObExistingIachConnectionRequest",
    "/api/v1/OpenBanking/CreateObNewIachConnectionRequest",
+   "/api/v1/assets",
    "/api/v1/countries/creditCard",
    "/api/v1/countries/eCheck",
    "/api/v1/createjwt",
@@ -536,12 +566,15 @@
    "/api/v2/creditCard",
    "/api/v2/eCheck",
    "/api/v2/echeck/billingAddress",
-   "/api/v2/echeck/getEcheckByIAchId/"
+   "/api/v2/echeck/getEcheckByIAchId/",
+   "/internal/fees",
+   "/internal/pricingfees"
   ],
   "graphql_ops": [],
-  "updated": "2026-12-14 08:36:58 UTC",
+  "updated": "2026-12-26 08:09:33 UTC",
   "v47_js_audited": true,
-  "v28_swept": true
+  "v48_js_audited": true,
+  "v50_js_audited": true
  },
  "https://ma.payoneer.com/ma/dtagent/ruxitagentjs_ICA27NVfgjqrtux_HASH.js": {
   "last_url": "https://ma.payoneer.com/ma/dtagent/ruxitagentjs_ICA27NVfgjqrtux_10251220909040818.js",
@@ -573,70 +606,100 @@
   "sha256": "3cf2cc9f62abb261d992",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-07 09:15:39 UTC"
+  "updated": "2026-12-26 08:09:36 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
  },
  "https://pages.payoneer.com/wp-content/themes/payo/dist/js/vendors/trackjs/t.js": {
   "last_url": "https://pages.payoneer.com/wp-content/themes/payo/dist/js/vendors/trackjs/t.js?ver=26.11",
   "sha256": "3169a71c8da47b07411a",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-07 09:15:39 UTC"
+  "updated": "2026-12-26 08:09:37 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
  },
  "https://pages.payoneer.com/wp-content/themes/payo/dist/js/lottie.min.js": {
-  "last_url": "https://pages.payoneer.com/wp-content/themes/payo/dist/js/lottie.min.js?ver=26.11",
-  "sha256": "a692b17378a5e7ba2453",
+  "last_url": "https://pages.payoneer.com/wp-content/themes/payo/dist/js/lottie.min.js?ver=1797174727",
+  "sha256": "2181046f141a8aff60fc",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-07 09:15:40 UTC"
+  "updated": "2026-12-26 08:09:37 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
  },
  "https://go.payoneer.com/js/forms2/js/forms2.min.js": {
   "last_url": "https://go.payoneer.com/js/forms2/js/forms2.min.js?ver=29.11",
   "sha256": "df3ac4f7dae275e266c4",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-12 06:13:28 UTC"
+  "updated": "2026-12-26 08:09:55 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
  },
  "https://careers.payoneer.com/_next/static/chunks/0pogw22bi0-3o.js": {
   "last_url": "https://careers.payoneer.com/_next/static/chunks/0pogw22bi0-3o.js",
   "sha256": "05b82db4142e2dab3502",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-13 08:41:28 UTC"
+  "updated": "2026-12-26 08:09:38 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
  },
  "https://careers.payoneer.com/_next/static/chunks/1w1g364g463om.js": {
   "last_url": "https://careers.payoneer.com/_next/static/chunks/1w1g364g463om.js",
   "sha256": "5e7f274537da839b3fc0",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-13 08:41:28 UTC"
+  "updated": "2026-12-26 08:09:38 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
  },
  "https://careers.payoneer.com/_next/static/chunks/24db6cq8xx_he.js": {
   "last_url": "https://careers.payoneer.com/_next/static/chunks/24db6cq8xx_he.js",
   "sha256": "9d0e04e8008a11480e82",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-13 08:41:28 UTC"
+  "updated": "2026-12-26 08:09:38 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
  },
  "https://careers.payoneer.com/_next/static/chunks/0ps-_yy9i18q2.js": {
   "last_url": "https://careers.payoneer.com/_next/static/chunks/0ps-_yy9i18q2.js",
   "sha256": "283bfdd3e9ce5356bc81",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-13 08:41:28 UTC"
+  "updated": "2026-12-26 08:09:38 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
  },
  "https://careers.payoneer.com/_next/static/chunks/turbopack-077hmtqrhcoji.js": {
   "last_url": "https://careers.payoneer.com/_next/static/chunks/turbopack-077hmtqrhcoji.js",
   "sha256": "3f0ba0c36a0758d76b55",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-13 08:41:28 UTC"
+  "updated": "2026-12-26 08:09:38 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
  },
  "https://careers.payoneer.com/_next/static/chunks/0itq-yx6w3ull.js": {
   "last_url": "https://careers.payoneer.com/_next/static/chunks/0itq-yx6w3ull.js",
   "sha256": "d4a8e8e5cb3cae178412",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-13 08:41:28 UTC"
+  "updated": "2026-12-26 08:09:39 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
  },
  "https://careers.payoneer.com/_next/static/chunks/2jdvmu62j6_yr.js": {
   "last_url": "https://careers.payoneer.com/_next/static/chunks/2jdvmu62j6_yr.js",
@@ -664,28 +727,40 @@
   "sha256": "df395fc2b74dfaaf3abd",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-13 08:41:28 UTC"
+  "updated": "2026-12-26 08:09:39 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
  },
  "https://careers.payoneer.com/_next/static/chunks/1dcr7almo7jdv.js": {
   "last_url": "https://careers.payoneer.com/_next/static/chunks/1dcr7almo7jdv.js",
   "sha256": "87daa4ec4da6e84a618d",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-13 08:41:28 UTC"
+  "updated": "2026-12-26 08:09:39 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
  },
  "https://careers.payoneer.com/_next/static/chunks/2c8j3vzoj1lxm.js": {
   "last_url": "https://careers.payoneer.com/_next/static/chunks/2c8j3vzoj1lxm.js",
   "sha256": "d2d7fff840d56299045b",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-13 08:41:28 UTC"
+  "updated": "2026-12-26 08:09:39 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
  },
  "https://careers.payoneer.com/_next/static/chunks/0i5mhq4xmhxp0.js": {
   "last_url": "https://careers.payoneer.com/_next/static/chunks/0i5mhq4xmhxp0.js",
   "sha256": "5761d76a81cdcde69c8c",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-13 08:41:28 UTC"
+  "updated": "2026-12-26 08:09:39 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
  },
  "https://careers.payoneer.com/_next/static/chunks/2m08ms48dcgt4.js": {
   "last_url": "https://careers.payoneer.com/_next/static/chunks/2m08ms48dcgt4.js",
@@ -699,7 +774,10 @@
   "sha256": "4a1894d45d0ee17102dc",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-13 08:41:29 UTC"
+  "updated": "2026-12-26 08:09:40 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
  },
  "https://careers.payoneer.com/_next/static/chunks/0969xn_46rwlk.js": {
   "last_url": "https://careers.payoneer.com/_next/static/chunks/0969xn_46rwlk.js",
@@ -734,7 +812,10 @@
   "sha256": "5b3a4fa99dd65d94f122",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-13 08:41:30 UTC"
+  "updated": "2026-12-26 08:09:41 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
  },
  "https://careers.payoneer.com/_next/static/chunks/3-km-xj3t0gvg.js": {
   "last_url": "https://careers.payoneer.com/_next/static/chunks/3-km-xj3t0gvg.js",
@@ -743,7 +824,7 @@
    "/api/broadcast"
   ],
   "graphql_ops": [],
-  "updated": "2026-12-26 07:26:04 UTC",
+  "updated": "2026-12-26 08:09:41 UTC",
   "v28_swept": true,
   "v47_js_audited": true,
   "v48_js_audited": true,
@@ -754,49 +835,70 @@
   "sha256": "e551be68a2366891c2d1",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-13 08:41:30 UTC"
+  "updated": "2026-12-26 08:09:41 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
  },
  "https://careers.payoneer.com/_sdk/widget.iife.js": {
   "last_url": "https://careers.payoneer.com/_sdk/widget.iife.js",
-  "sha256": "b1c0d6696b232cdbd6f7",
+  "sha256": "b769253b05f2dbc6d732",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-13 08:41:31 UTC"
+  "updated": "2026-12-26 08:09:42 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
  },
  "https://careers.payoneer.com/_next/static/chunks/0cz1d0mv5g_q7.js": {
   "last_url": "https://careers.payoneer.com/_next/static/chunks/0cz1d0mv5g_q7.js",
   "sha256": "0973c1d64c88adc8e3c9",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-13 08:41:31 UTC"
+  "updated": "2026-12-26 08:09:43 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
  },
  "https://pa.payoneer.com/script/auth-HASH.js": {
   "last_url": "https://pa.payoneer.com/script/auth-3ae9c6e00afc8c0014a1.js",
   "sha256": "be4e2f2ee253c87b30b0",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-07 09:15:56 UTC"
+  "updated": "2026-12-26 08:09:34 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
  },
  "https://pa.payoneer.com/script/vendors-HASH.js": {
   "last_url": "https://pa.payoneer.com/script/vendors-2b2798f88ef226bf852a.js",
-  "sha256": "a2ce99bd7d624576560c",
+  "sha256": "bac0cea0b39e81083e82",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-07 09:15:56 UTC"
+  "updated": "2026-12-26 08:09:35 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
  },
  "https://pa.payoneer.com/script/infra-HASH.js": {
   "last_url": "https://pa.payoneer.com/script/infra-8b479afaf429911970f0.js",
   "sha256": "3240eca60e76b364462d",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-07 09:15:56 UTC"
+  "updated": "2026-12-26 08:09:36 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
  },
  "https://pa.payoneer.com/script/main-HASH.js": {
   "last_url": "https://pa.payoneer.com/script/main-3ae9c6e00afc8c0014a1.js",
   "sha256": "493f2e06003966994f47",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-07 09:15:57 UTC"
+  "updated": "2026-12-26 08:09:36 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
  },
  "https://vmp.payoneer.com/core-js.d3055683.async.js": {
   "last_url": "https://vmp.payoneer.com/core-js.d3055683.async.js",
@@ -1046,7 +1148,10 @@
   "sha256": "22a7485a16fe60fca946",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-13 08:41:30 UTC"
+  "updated": "2026-12-26 08:09:41 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
  },
  "https://myinfo.sandbox.payoneer.com/main.HASH.js": {
   "last_url": "https://myinfo.sandbox.payoneer.com/main.4c04acc5197b2316.js",
@@ -1197,5 +1302,79 @@
   "updated": "2026-12-26 03:39:29 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true
+ },
+ "https://careers.payoneer.com/_next/static/chunks/1nuefjrbyey_r.js": {
+  "last_url": "https://careers.payoneer.com/_next/static/chunks/1nuefjrbyey_r.js",
+  "sha256": "538b6f66b9496e95d7ae",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-26 08:09:39 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://careers.payoneer.com/_next/static/chunks/0jucz6pfpviqg.js": {
+  "last_url": "https://careers.payoneer.com/_next/static/chunks/0jucz6pfpviqg.js",
+  "sha256": "78cc0e28e736b614e74d",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-26 08:09:39 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://careers.payoneer.com/_next/static/chunks/1gkflawblk2_g.js": {
+  "last_url": "https://careers.payoneer.com/_next/static/chunks/1gkflawblk2_g.js",
+  "sha256": "5b097d96763b17589ab6",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-26 08:09:39 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://careers.payoneer.com/_next/static/chunks/32emg5aqqr9yb.js": {
+  "last_url": "https://careers.payoneer.com/_next/static/chunks/32emg5aqqr9yb.js",
+  "sha256": "3c0d8ab4f37f52b63b7f",
+  "routes": [
+   "/api/projects/{param}/positions/match"
+  ],
+  "graphql_ops": [],
+  "updated": "2026-12-26 08:09:39 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://careers.payoneer.com/_next/static/chunks/0ra7hyp8683vr.js": {
+  "last_url": "https://careers.payoneer.com/_next/static/chunks/0ra7hyp8683vr.js",
+  "sha256": "eb77c627222a2fa21372",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-26 08:09:40 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://careers.payoneer.com/_next/static/chunks/1-ce9qs7_d10x.js": {
+  "last_url": "https://careers.payoneer.com/_next/static/chunks/1-ce9qs7_d10x.js",
+  "sha256": "03dc9cd30730c02004cc",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-26 08:09:40 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://careers.payoneer.com/_next/static/chunks/1dknh-j6fk606.js": {
+  "last_url": "https://careers.payoneer.com/_next/static/chunks/1dknh-j6fk606.js",
+  "sha256": "c00917ee9f22904debbf",
+  "routes": [
+   "/api/mux/status"
+  ],
+  "graphql_ops": [],
+  "updated": "2026-12-26 08:09:40 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
  }
 }

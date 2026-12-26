@@ -7,7 +7,7 @@
    "/api/search"
   ],
   "graphql_ops": [],
-  "updated": "2026-12-26 07:50:54 UTC",
+  "updated": "2026-12-26 08:28:28 UTC",
   "v28_swept": true,
   "v47_js_audited": true,
   "v48_js_audited": true,
@@ -143,9 +143,10 @@
   "sha256": "310fc97dfdb6d0e81c67",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-16 08:17:08 UTC",
+  "updated": "2026-12-26 08:27:44 UTC",
   "v47_js_audited": true,
-  "v48_js_audited": true
+  "v48_js_audited": true,
+  "v50_js_audited": true
  },
  "https://cruises.ca.kayak.com/_next/static/chunks/1d14bfb330d9a442.js": {
   "last_url": "https://cruises.ca.kayak.com/_next/static/chunks/1d14bfb330d9a442.js",
@@ -201,9 +202,10 @@
   "sha256": "0dfc5abc07eb604f543f",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-16 08:17:09 UTC",
+  "updated": "2026-12-26 08:27:45 UTC",
   "v47_js_audited": true,
-  "v48_js_audited": true
+  "v48_js_audited": true,
+  "v50_js_audited": true
  },
  "https://cruises.ca.kayak.com/_next/static/chunks/2242afe0a6af42b8.js": {
   "last_url": "https://cruises.ca.kayak.com/_next/static/chunks/2242afe0a6af42b8.js",
@@ -274,7 +276,7 @@
    "/api/log/"
   ],
   "graphql_ops": [],
-  "updated": "2026-12-26 07:50:54 UTC",
+  "updated": "2026-12-26 08:28:29 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true,
@@ -285,7 +287,7 @@
   "sha256": "62711f81f8d09b11597a",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-26 07:50:55 UTC",
+  "updated": "2026-12-26 08:28:29 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
@@ -295,7 +297,7 @@
   "sha256": "7a5257e0e9695b4146f2",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-26 07:50:55 UTC",
+  "updated": "2026-12-26 08:28:29 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
@@ -305,7 +307,7 @@
   "sha256": "3dcd1086ac1bd5234ad6",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-26 07:50:56 UTC",
+  "updated": "2026-12-26 08:28:30 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
@@ -315,7 +317,7 @@
   "sha256": "10f60148b8a3048a6fb7",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-26 07:50:56 UTC",
+  "updated": "2026-12-26 08:28:30 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
@@ -325,7 +327,7 @@
   "sha256": "4ba4c9eb10b66b11a7c6",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-26 07:50:57 UTC",
+  "updated": "2026-12-26 08:28:30 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
@@ -431,6 +433,229 @@
   ],
   "graphql_ops": [],
   "updated": "2026-12-26 07:50:52 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true,
+  "v28_swept": true
+ },
+ "https://cruises.ca.kayak.com/_next/static/chunks/0330439a2e9e286b.js": {
+  "last_url": "https://cruises.ca.kayak.com/_next/static/chunks/0330439a2e9e286b.js",
+  "sha256": "a7bcebe62b0f921de45f",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-26 08:27:27 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://cruises.ca.kayak.com/_next/static/chunks/04067981b17b9c8e.js": {
+  "last_url": "https://cruises.ca.kayak.com/_next/static/chunks/04067981b17b9c8e.js",
+  "sha256": "61a80b066d3a75b492a9",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-26 08:27:27 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://cruises.ca.kayak.com/_next/static/chunks/06b77a3b3c0e24d9.js": {
+  "last_url": "https://cruises.ca.kayak.com/_next/static/chunks/06b77a3b3c0e24d9.js",
+  "sha256": "40771703cc3c275aaf1f",
+  "routes": [
+   "/v3/sailings/{param}/booking/cabin-hold",
+   "/v3/sailings/{param}/booking/cabin-hold/trips",
+   "/v3/sailings/{param}/booking/cabin-types",
+   "/v3/sailings/{param}/booking/package/recommended-cabin"
+  ],
+  "graphql_ops": [],
+  "updated": "2026-12-26 08:27:27 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true,
+  "v28_swept": true
+ },
+ "https://cruises.ca.kayak.com/_next/static/chunks/0d6a2bafc917caa6.js": {
+  "last_url": "https://cruises.ca.kayak.com/_next/static/chunks/0d6a2bafc917caa6.js",
+  "sha256": "4474064d51570a72b1f9",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-26 08:27:31 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://cruises.ca.kayak.com/_next/static/chunks/1904c0e113a6dabd.js": {
+  "last_url": "https://cruises.ca.kayak.com/_next/static/chunks/1904c0e113a6dabd.js",
+  "sha256": "80b75682e3db3798940a",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-26 08:27:32 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://cruises.ca.kayak.com/_next/static/chunks/197eaf09bebbb4f9.js": {
+  "last_url": "https://cruises.ca.kayak.com/_next/static/chunks/197eaf09bebbb4f9.js",
+  "sha256": "8d8fbbc32e19feb484ad",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-26 08:27:33 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://cruises.ca.kayak.com/_next/static/chunks/237b05fe86ac95da.js": {
+  "last_url": "https://cruises.ca.kayak.com/_next/static/chunks/237b05fe86ac95da.js",
+  "sha256": "fcdd4f14021c2f8e5c5f",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-26 08:27:33 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://cruises.ca.kayak.com/_next/static/chunks/3140af2de15ab155.js": {
+  "last_url": "https://cruises.ca.kayak.com/_next/static/chunks/3140af2de15ab155.js",
+  "sha256": "458c1fe261e3674cd6bf",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-26 08:27:33 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://cruises.ca.kayak.com/_next/static/chunks/3fb3626da913b340.js": {
+  "last_url": "https://cruises.ca.kayak.com/_next/static/chunks/3fb3626da913b340.js",
+  "sha256": "b7dcb49a5f103596af21",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-26 08:27:34 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://cruises.ca.kayak.com/_next/static/chunks/441e0fd5206ad420.js": {
+  "last_url": "https://cruises.ca.kayak.com/_next/static/chunks/441e0fd5206ad420.js",
+  "sha256": "c627e16007f36c14f4bb",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-26 08:27:35 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://cruises.ca.kayak.com/_next/static/chunks/449946cba5f29350.js": {
+  "last_url": "https://cruises.ca.kayak.com/_next/static/chunks/449946cba5f29350.js",
+  "sha256": "9cffffe63377b00a6928",
+  "routes": [
+   "/v1/projects/"
+  ],
+  "graphql_ops": [],
+  "updated": "2026-12-26 08:27:39 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true,
+  "v28_swept": true
+ },
+ "https://cruises.ca.kayak.com/_next/static/chunks/4a824bc03128fb47.js": {
+  "last_url": "https://cruises.ca.kayak.com/_next/static/chunks/4a824bc03128fb47.js",
+  "sha256": "b9f49f526897ced3cbea",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-26 08:27:40 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://cruises.ca.kayak.com/_next/static/chunks/583a3de649a28c15.js": {
+  "last_url": "https://cruises.ca.kayak.com/_next/static/chunks/583a3de649a28c15.js",
+  "sha256": "71b04a1954bd7a904d66",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-26 08:27:40 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://cruises.ca.kayak.com/_next/static/chunks/5e25d4aa61709733.js": {
+  "last_url": "https://cruises.ca.kayak.com/_next/static/chunks/5e25d4aa61709733.js",
+  "sha256": "c5c817044e10ed5188d3",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-26 08:27:40 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://cruises.ca.kayak.com/_next/static/chunks/639dbc992b25d9d0.js": {
+  "last_url": "https://cruises.ca.kayak.com/_next/static/chunks/639dbc992b25d9d0.js",
+  "sha256": "dd1274a7c65f32ad7d89",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-26 08:27:41 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://cruises.ca.kayak.com/_next/static/chunks/6ee95b09d763ac8c.js": {
+  "last_url": "https://cruises.ca.kayak.com/_next/static/chunks/6ee95b09d763ac8c.js",
+  "sha256": "dddfa5179b4f0531071c",
+  "routes": [
+   "/auth/login",
+   "/oauth/attach",
+   "/oauth/authenticate",
+   "/oauth/logout/start",
+   "/users/biometric_registrations/{param}",
+   "/users/connected_apps",
+   "/users/connected_apps/{param}/revoke",
+   "/users/crypto_wallets/{param}",
+   "/users/emails/{param}",
+   "/users/me",
+   "/users/oauth/{param}",
+   "/users/phone_numbers/{param}",
+   "/users/search",
+   "/users/totps/{param}",
+   "/users/webauthn_registrations/{param}",
+   "/v1/public/oauth/{param}/start",
+   "/v2/auth/authenticate",
+   "/v2/auth/inbound"
+  ],
+  "graphql_ops": [],
+  "updated": "2026-12-26 08:27:41 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true,
+  "v28_swept": true
+ },
+ "https://cruises.ca.kayak.com/_next/static/chunks/7a2bfbdb1e5c06b1.js": {
+  "last_url": "https://cruises.ca.kayak.com/_next/static/chunks/7a2bfbdb1e5c06b1.js",
+  "sha256": "81c28de3ee68f109b33d",
+  "routes": [
+   "/api/sdk"
+  ],
+  "graphql_ops": [],
+  "updated": "2026-12-26 08:27:43 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true,
+  "v28_swept": true
+ },
+ "https://cruises.ca.kayak.com/_next/static/chunks/7c4601d77e977309.js": {
+  "last_url": "https://cruises.ca.kayak.com/_next/static/chunks/7c4601d77e977309.js",
+  "sha256": "9e50d3f6dad1f476857b",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-26 08:27:43 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://cruises.ca.kayak.com/_next/static/chunks/7dfd2a5d7ae0182a.js": {
+  "last_url": "https://cruises.ca.kayak.com/_next/static/chunks/7dfd2a5d7ae0182a.js",
+  "sha256": "88607c24846d0d24ba66",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-26 08:27:43 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
