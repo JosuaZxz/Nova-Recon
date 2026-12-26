@@ -55,7 +55,7 @@
  },
  "https://cdn.coda.io/assets/external-cms.5110d5a195e712f3.entry.js": {
   "last_url": "https://cdn.coda.io/assets/external-cms.5110d5a195e712f3.entry.js",
-  "sha256": "62524a31bda389756acb",
+  "sha256": "2dd6f0d7d02eec594902",
   "routes": [
    "/api/account/submitContactSalesForm",
    "/api/agents/search",
@@ -94,9 +94,10 @@
    "/auth/zoom/onAuthorized"
   ],
   "graphql_ops": [],
-  "updated": "2026-12-15 16:52:09 UTC",
+  "updated": "2026-12-26 09:08:27 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
+  "v50_js_audited": true,
   "v28_swept": true
  },
  "https://authorship.grammarly.com/assets/index-CZlqeYA-.js": {
@@ -771,18 +772,20 @@
   "sha256": "c0fa2805ca9c09213cda",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-16 08:10:54 UTC",
+  "updated": "2026-12-26 09:08:33 UTC",
   "v47_js_audited": true,
-  "v48_js_audited": true
+  "v48_js_audited": true,
+  "v50_js_audited": true
  },
  "https://developer.grammarly.com/assets/chunks/theme.BI45hMj-.js": {
   "last_url": "https://developer.grammarly.com/assets/chunks/theme.BI45hMj-.js",
   "sha256": "69c99e0d62046620c556",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-16 08:10:56 UTC",
+  "updated": "2026-12-26 09:08:34 UTC",
   "v47_js_audited": true,
-  "v48_js_audited": true
+  "v48_js_audited": true,
+  "v50_js_audited": true
  },
  "https://developer.grammarly.com/assets/chunks/framework.BxqxAQZk.js": {
   "last_url": "https://developer.grammarly.com/assets/chunks/framework.BxqxAQZk.js",
@@ -934,7 +937,7 @@
    "/admin/manage/licenses/api/{param}/toggle-seat-status"
   ],
   "graphql_ops": [],
-  "updated": "2026-12-26 08:16:03 UTC",
+  "updated": "2026-12-26 09:09:35 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v28_swept": true,
@@ -945,7 +948,7 @@
   "sha256": "9b57091039196e8e03a4",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-26 08:16:03 UTC",
+  "updated": "2026-12-26 09:09:35 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
@@ -955,7 +958,7 @@
   "sha256": "916188a3a07250c9a63a",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-26 08:16:03 UTC",
+  "updated": "2026-12-26 09:09:35 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
@@ -1285,7 +1288,7 @@
  },
  "https://cdn.coda.io/assets/external-cms.7813e133d23acf2d.entry.js": {
   "last_url": "https://cdn.coda.io/assets/external-cms.7813e133d23acf2d.entry.js",
-  "sha256": "863438cc80e0c6eec71d",
+  "sha256": "f0a7aca295d92bce4c6b",
   "routes": [
    "/api/account/submitContactSalesForm",
    "/api/agents/search",
@@ -1327,7 +1330,7 @@
    "/v1/mediator/initiate"
   ],
   "graphql_ops": [],
-  "updated": "2026-12-26 08:15:53 UTC",
+  "updated": "2026-12-26 09:09:22 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
@@ -1379,7 +1382,8 @@
   "updated": "2026-12-26 08:15:57 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
-  "v50_js_audited": true
+  "v50_js_audited": true,
+  "v28_swept": true
  },
  "https://account-internal.grammarly.io/assets/index-DmrfQEmv.js": {
   "last_url": "https://account-internal.grammarly.io/assets/index-DmrfQEmv.js",
@@ -1397,6 +1401,56 @@
   ],
   "graphql_ops": [],
   "updated": "2026-12-26 08:16:01 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true,
+  "v28_swept": true
+ },
+ "https://settings.acme.superhuman.com/assets/index-ZQKyBNUQ.js": {
+  "last_url": "https://settings.acme.superhuman.com/assets/index-ZQKyBNUQ.js",
+  "sha256": "af8403b102e3fcb309d0",
+  "routes": [
+   "/admin/authentication",
+   "/admin/provisioning",
+   "/api/userinfo",
+   "/api/userinfo/bridge/info",
+   "/api/v1",
+   "/auth/v3/logout",
+   "/auth/v5",
+   "/export/csv",
+   "/export/csv/requests",
+   "/export/csv/requests/users",
+   "/export/csv/users",
+   "/export/xls",
+   "/oauth2/error",
+   "/oauth2/exchange",
+   "/oauth2/token",
+   "/v2/app_domain",
+   "/v2/gecko",
+   "/v2/grammarly_go",
+   "/v2/organizations/{organizationId}/agents/{agentId}",
+   "/v2/organizations/{organizationId}/agents/{agentId}/settings/{settingName}",
+   "/v2/organizations/{organizationId}/groups/{groupId}/settings/{settingName}",
+   "/v2/organizations/{organizationId}/settings",
+   "/v2/organizations/{organizationId}/settings/{settingName}",
+   "/v2/organizations/{organizationId}/users/{userId}/settings",
+   "/v2/organizations/{organizationId}/users/{userId}/settings/{settingName}",
+   "/v2/statistics",
+   "/v2/user_activity",
+   "/v3/domain"
+  ],
+  "graphql_ops": [],
+  "updated": "2026-12-26 09:09:27 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://settings.acme.superhuman.com/assets/Personal-BJBuFJF4.js": {
+  "last_url": "https://settings.acme.superhuman.com/assets/Personal-BJBuFJF4.js",
+  "sha256": "1bdf07f844db9de358d4",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-26 09:09:36 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
