@@ -633,9 +633,10 @@
   "sha256": "80537693c7608a1b6e58",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-18 20:11:06 UTC",
+  "updated": "2026-12-26 20:32:12 UTC",
   "v47_js_audited": true,
-  "v48_js_audited": true
+  "v48_js_audited": true,
+  "v50_js_audited": true
  },
  "https://www.acronis.com/dist/site-client/chunks/c-core-essentials-kgtc6eId.js": {
   "last_url": "https://www.acronis.com/dist/site-client/chunks/c-core-essentials-kgtc6eId.js",
@@ -666,25 +667,37 @@
   "sha256": "75b0848b0cf884a7e9db",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-18 20:11:12 UTC",
+  "updated": "2026-12-26 20:32:14 UTC",
   "v47_js_audited": true,
-  "v48_js_audited": true
+  "v48_js_audited": true,
+  "v50_js_audited": true
  },
  "https://www.acronis.com/public/assets/scripts/inapp.js": {
   "last_url": "https://www.acronis.com/public/assets/scripts/inapp.js",
   "sha256": "439c65e5ece3c8d90a42",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-18 20:11:12 UTC",
+  "updated": "2026-12-26 20:32:14 UTC",
   "v47_js_audited": true,
-  "v48_js_audited": true
+  "v48_js_audited": true,
+  "v50_js_audited": true
  },
  "https://support.acronis.com/build/js/app-HASH.js": {
   "last_url": "https://support.acronis.com/build/js/app-bfb9df81f1.js",
-  "sha256": "7f57f9cc862db49ec053",
-  "routes": [],
+  "sha256": "225f6e5169dbe94099ae",
+  "routes": [
+   "/api/v1/account",
+   "/api/v1/chat",
+   "/api/v1/initial-setup/submit",
+   "/api/v1/onboarding/acronis-backup",
+   "/api/v1/resources/countries",
+   "/api/v1/resources/platforms"
+  ],
   "graphql_ops": [],
-  "updated": "2026-12-08 00:05:02 UTC"
+  "updated": "2026-12-26 20:32:15 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
  },
  "https://security-advisory.acronis.com/js/app.HASH.js": {
   "last_url": "https://security-advisory.acronis.com/js/app.a73825d5.js",
@@ -1311,9 +1324,10 @@
   "sha256": "c20a7a7b8fb461450c32",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-18 20:11:04 UTC",
+  "updated": "2026-12-26 20:32:10 UTC",
   "v47_js_audited": true,
-  "v48_js_audited": true
+  "v48_js_audited": true,
+  "v50_js_audited": true
  },
  "https://www.acronis.com/dist/site-client/chunks/c-core-essentials-BeRw5Rdk.js": {
   "last_url": "https://www.acronis.com/dist/site-client/chunks/c-core-essentials-BeRw5Rdk.js",
@@ -1332,18 +1346,20 @@
   "sha256": "4af6d9a3327662b7a4df",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-18 20:11:11 UTC",
+  "updated": "2026-12-26 20:32:13 UTC",
   "v47_js_audited": true,
-  "v48_js_audited": true
+  "v48_js_audited": true,
+  "v50_js_audited": true
  },
  "https://www.acronis.com/dist/site-header/header.Ddm02wEu.js": {
   "last_url": "https://www.acronis.com/dist/site-header/header.Ddm02wEu.js",
   "sha256": "e2d5e1142c3ded62b381",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-18 20:11:12 UTC",
+  "updated": "2026-12-26 20:32:14 UTC",
   "v47_js_audited": true,
-  "v48_js_audited": true
+  "v48_js_audited": true,
+  "v50_js_audited": true
  },
  "https://www.acronis.com/ipv4-check/probe.js": {
   "last_url": "https://www.acronis.com/ipv4-check/probe.js?v=1",
@@ -1984,6 +2000,18 @@
   "routes": [],
   "graphql_ops": [],
   "updated": "2026-12-26 09:33:11 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://www.acronis.com/dist/site-client/chunks/c-core-essentials-DQMVDm1r.js": {
+  "last_url": "https://www.acronis.com/dist/site-client/chunks/c-core-essentials-DQMVDm1r.js",
+  "sha256": "72f1a4c6ad6cbeb9a9c1",
+  "routes": [
+   "/api/resources/resources/"
+  ],
+  "graphql_ops": [],
+  "updated": "2026-12-26 20:32:13 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
