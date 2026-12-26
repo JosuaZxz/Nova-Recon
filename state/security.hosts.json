@@ -11,7 +11,9 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-26 03:29:11 UTC"
+  "last_checked": "2026-12-26 07:08:20 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "mta-sts.wearehackerone.com": {
   "url": "https://mta-sts.wearehackerone.com/",
@@ -21,7 +23,9 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-26 03:29:11 UTC"
+  "last_checked": "2026-12-26 07:08:20 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "www.wearehackerone.com": {
   "url": "https://www.wearehackerone.com/",
@@ -31,7 +35,9 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-26 03:29:11 UTC"
+  "last_checked": "2026-12-26 07:08:20 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "app.pullrequest.com": {
   "url": "https://app.pullrequest.com/",
@@ -41,17 +47,27 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-26 03:29:11 UTC"
+  "last_checked": "2026-12-26 07:08:20 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "api.hackerone.com": {
   "url": "https://api.hackerone.com/",
-  "http_status": 403,
-  "title": "Just a moment...",
+  "http_status": 200,
+  "title": "HackerOne API",
   "redirect": "",
-  "scripts": [],
+  "scripts": [
+   "https://api.hackerone.com/assets/javascripts/all-6f28b40b.js",
+   "https://api.hackerone.com/assets/javascripts/app/breadcrumbs-cdf04b49.js",
+   "https://api.hackerone.com/assets/javascripts/app/lang-88b01eee.js",
+   "https://api.hackerone.com/assets/javascripts/app/search-2dc6bea1.js",
+   "https://api.hackerone.com/assets/javascripts/app/toc-8871687e.js",
+   "https://api.hackerone.com/assets/javascripts/lib/energize-c9ca2008.js",
+   "https://api.hackerone.com/assets/javascripts/lib/minisearch-fe0753f7.js"
+  ],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-26 03:29:11 UTC",
+  "last_checked": "2026-12-26 07:08:20 UTC",
   "v42_audited": true,
   "v47_audited": true
  },
@@ -63,7 +79,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-26 03:29:11 UTC",
+  "last_checked": "2026-12-26 07:08:20 UTC",
   "v42_audited": true,
   "v47_audited": true
  },
@@ -77,7 +93,9 @@
   ],
   "catchall": true,
   "interesting": false,
-  "last_checked": "2026-12-26 03:29:11 UTC"
+  "last_checked": "2026-12-26 07:08:20 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "a5s.hackerone-ext-content.com": {
   "url": "https://a5s.hackerone-ext-content.com/",
@@ -87,7 +105,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-26 03:29:11 UTC",
+  "last_checked": "2026-12-26 07:08:20 UTC",
   "v42_audited": true,
   "v47_audited": true
  },
@@ -99,31 +117,37 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-26 03:29:11 UTC",
+  "last_checked": "2026-12-26 07:08:20 UTC",
   "v42_audited": true,
   "v47_audited": true
  },
  "www.hackerone.com": {
   "url": "https://www.hackerone.com/",
-  "http_status": 403,
-  "title": "Just a moment...",
+  "http_status": 200,
+  "title": "HackerOne | Leader in Continuous Threat Exposure Management | Security for AI",
   "redirect": "",
-  "scripts": [],
+  "scripts": [
+   "https://www.hackerone.com/modules/contrib/google_tag/js/gtm.js?tqirdf",
+   "https://www.hackerone.com/sites/default/files/js/js_7gNnZ5WRF8iu0xHlUQ1fRJeJMvrryhO5pKbIadqb6o8.js?scope=header&amp;delta=0&amp;language=en&amp;theme=hackerone&amp;include=eJxdj0EOgzAMBD9EiPqiyAmucXFilBgEvy9qKzXtZaWdOawWDxMui5_qtoKM-K4DqZJgMCBPV_z3ER5w_MI8zJAWrFrQk2gEcS1VXq11Yr5lqAuadqyocUIXoboEVbeG0tkVbL5DMq2n0x2rwNlZw2actTBIP7OD8ATGWr4wQI6MxUKksPOE6j_ARXIv4Ezp-vME9iVqTA"
+  ],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-26 03:29:11 UTC",
+  "last_checked": "2026-12-26 07:08:20 UTC",
   "v42_audited": true,
   "v47_audited": true
  },
  "hackerone.com": {
-  "url": "https://hackerone.com/",
-  "http_status": 403,
-  "title": "Just a moment...",
-  "redirect": "",
-  "scripts": [],
+  "url": "https://www.hackerone.com/",
+  "http_status": 200,
+  "title": "HackerOne | Leader in Continuous Threat Exposure Management | Security for AI",
+  "redirect": "https://www.hackerone.com/",
+  "scripts": [
+   "https://www.hackerone.com/modules/contrib/google_tag/js/gtm.js?tqirdf",
+   "https://www.hackerone.com/sites/default/files/js/js_7gNnZ5WRF8iu0xHlUQ1fRJeJMvrryhO5pKbIadqb6o8.js?scope=header&amp;delta=0&amp;language=en&amp;theme=hackerone&amp;include=eJxdj0EOgzAMBD9EiPqiyAmucXFilBgEvy9qKzXtZaWdOawWDxMui5_qtoKM-K4DqZJgMCBPV_z3ER5w_MI8zJAWrFrQk2gEcS1VXq11Yr5lqAuadqyocUIXoboEVbeG0tkVbL5DMq2n0x2rwNlZw2actTBIP7OD8ATGWr4wQI6MxUKksPOE6j_ARXIv4Ezp-vME9iVqTA"
+  ],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-26 03:29:11 UTC",
+  "last_checked": "2026-12-26 07:08:20 UTC",
   "v42_audited": true,
   "v47_audited": true
  }

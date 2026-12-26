@@ -1766,7 +1766,9 @@
   ],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-07 04:16:11 UTC"
+  "last_checked": "2026-12-26 07:07:04 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "ingestion.aspm.laggar.gcw.crowdstrike.com": {
   "url": "https://ingestion.aspm.laggar.gcw.crowdstrike.com/",
@@ -1776,7 +1778,9 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-07 09:25:47 UTC"
+  "last_checked": "2026-12-26 07:07:04 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "onboarding.fsa.falcon.eu-1.crowdstrike.com": {
   "url": "https://onboarding.fsa.falcon.eu-1.crowdstrike.com/",
@@ -1812,7 +1816,7 @@
   ],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-07 09:25:47 UTC"
+  "last_checked": "2026-12-26 07:07:04 UTC"
  },
  "wildcard.oem-telemetry.logscale.us-1.crowdstrike.com": {
   "url": "https://wildcard.oem-telemetry.logscale.us-1.crowdstrike.com/",
@@ -1848,7 +1852,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-07 09:25:47 UTC"
+  "last_checked": "2026-12-26 07:07:04 UTC"
  },
  "cloud-13.us.humio.com": {
   "url": "https://cloud-13.us.humio.com/",
@@ -1928,17 +1932,23 @@
   ],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-07 09:25:47 UTC"
+  "last_checked": "2026-12-26 07:07:04 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "us-3.ideas.crowdstrike.com": {
   "url": "https://us-3.ideas.crowdstrike.com/portal_session/new",
   "http_status": 200,
   "title": "CrowdStrike Ideas - US-3",
   "redirect": "https://us-3.ideas.crowdstrike.com/portal_session/new",
-  "scripts": [],
+  "scripts": [
+   "https://us-3.ideas.crowdstrike.com/assets/idea_portals-v3-4da84d135ffd1538.js",
+   "https://us-3.ideas.crowdstrike.com/assets/runtime-v3-ebd21ca4eb453351.js",
+   "https://us-3.ideas.crowdstrike.com/assets/vendor-v3-d40f5fb232df3494.js"
+  ],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-07 09:25:47 UTC"
+  "last_checked": "2026-12-26 07:07:04 UTC"
  },
  "oneteam.crowdstrike.com": {
   "url": "https://oneteam.crowdstrike.com/",
@@ -1957,14 +1967,16 @@
   "redirect": "",
   "scripts": [
    "https://marketplace.crowdstrike.com/.rum/@adobe/helix-rum-js@%5E2/dist/micro.js",
-   "https://marketplace.crowdstrike.com/etc.clientlibs/crowdstrike/clientlibs/crowdstrike-analytics.lc-b868d1d805b10516af3052ceecfead5e-lc.min.js",
+   "https://marketplace.crowdstrike.com/etc.clientlibs/crowdstrike/clientlibs/crowdstrike-analytics.lc-8770ac48afaa323d7071ca3b31813bd6-lc.min.js",
    "https://marketplace.crowdstrike.com/etc.clientlibs/crowdstrike/clientlibs/crowdstrike-dependencies.lc-39968705ebaffa8af8c834134a4525b2-lc.min.js",
    "https://marketplace.crowdstrike.com/etc.clientlibs/crowdstrike/clientlibs/crowdstrike-language.lc-7085071ea35e3fe3f74984b851ee0b98-lc.min.js",
    "https://ms.crowdstrike.com/js/fpid.js"
   ],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-07 12:45:32 UTC"
+  "last_checked": "2026-12-26 07:07:04 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "smetric.crowdstrike.com": {
   "url": "https://smetric.crowdstrike.com/",
@@ -1974,7 +1986,9 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-07 12:45:32 UTC"
+  "last_checked": "2026-12-26 07:07:04 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "fn.us.re.crowdstrike.com": {
   "url": "https://fn.us.re.crowdstrike.com/",
@@ -1984,7 +1998,9 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-07 12:45:32 UTC"
+  "last_checked": "2026-12-26 07:07:04 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "wildcard.ingest.oem-telemetry.logscale.eu-1.crowdstrike.com": {
   "url": "https://wildcard.ingest.oem-telemetry.logscale.eu-1.crowdstrike.com/",
@@ -2007,7 +2023,9 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-07 12:45:32 UTC"
+  "last_checked": "2026-12-26 07:07:04 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "cloud.us.humio.com": {
   "url": "https://cloud.us.humio.com/",
@@ -2069,7 +2087,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-07 17:10:45 UTC"
+  "last_checked": "2026-12-26 07:07:04 UTC"
  },
  "relay.ingestion.aspm.laggar.gcw.crowdstrike.com": {
   "url": "https://relay.ingestion.aspm.laggar.gcw.crowdstrike.com/",
@@ -2079,7 +2097,9 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-07 17:10:45 UTC"
+  "last_checked": "2026-12-26 07:07:04 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "wrekin.ingest.logscale.eu-1.crowdstrike.com": {
   "url": "https://wrekin.ingest.logscale.eu-1.crowdstrike.com/",
@@ -2117,7 +2137,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-07 17:10:45 UTC"
+  "last_checked": "2026-12-26 07:07:04 UTC"
  },
  "university.crowdstrike.com": {
   "url": "https://university.crowdstrike.com/learn",
@@ -2139,7 +2159,6 @@
    "https://library.humio.com/js/corp.js",
    "https://library.humio.com/js/document-list.js",
    "https://library.humio.com/js/homepage-filters.js",
-   "https://library.humio.com/js/htmllinkhelp.js",
    "https://library.humio.com/js/search-keyboard-nav.js",
    "https://library.humio.com/js/search-priority.js",
    "https://library.humio.com/js/search.js",
@@ -2148,7 +2167,7 @@
   ],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-07 17:10:45 UTC"
+  "last_checked": "2026-12-26 07:07:04 UTC"
  },
  "saas-security.falcon.eu-1.crowdstrike.com": {
   "url": "https://saas-security.falcon.eu-1.crowdstrike.com/",
@@ -2199,7 +2218,9 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-07 23:29:08 UTC"
+  "last_checked": "2026-12-26 07:07:04 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "opensource.crowdstrike.com": {
   "url": "https://opensource.crowdstrike.com/",
@@ -2236,24 +2257,19 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-07 23:29:08 UTC"
+  "last_checked": "2026-12-26 07:07:04 UTC"
  },
  "grid.crowdstrike.com": {
   "url": "https://grid.crowdstrike.com/",
-  "http_status": 200,
-  "title": "",
+  "http_status": 503,
+  "title": "Currently unavailable",
   "redirect": "",
-  "scripts": [
-   "https://grid.crowdstrike.com/common/lib/calendar/js/calendar.min.js?rel=1796591816260",
-   "https://grid.crowdstrike.com/common/lib/hicharts/modules/accessibility.js?v=20261027",
-   "https://grid.crowdstrike.com/common/lib/looker-embed-sdk.min.js?v=20260716",
-   "https://grid.crowdstrike.com/common/lib/third-party.js?v=20251222",
-   "https://grid.crowdstrike.com/dist/js/app.min.32ed0191.js?rel=1796591816260",
-   "https://grid.crowdstrike.com/js/config.js?rel=1796404857344"
-  ],
+  "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-07 23:29:08 UTC"
+  "last_checked": "2026-12-26 07:07:04 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "relay.ingestion.aspm.us-2.crowdstrike.com": {
   "url": "https://relay.ingestion.aspm.us-2.crowdstrike.com/",
@@ -2263,7 +2279,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-07 23:29:08 UTC"
+  "last_checked": "2026-12-26 07:07:04 UTC"
  },
  "ingest.oem-2-3.logscale.eu-1.crowdstrike.com": {
   "url": "https://ingest.oem-2-3.logscale.eu-1.crowdstrike.com/",
@@ -2299,7 +2315,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-07 23:29:08 UTC"
+  "last_checked": "2026-12-26 07:07:04 UTC"
  },
  "hybrid-analysis.com": {
   "url": "https://hybrid-analysis.com/",
@@ -2308,26 +2324,26 @@
   "redirect": "",
   "scripts": [
    "https://hybrid-analysis.com/_next/static/chunks/0cz1d0mv5g_q7.js",
+   "https://hybrid-analysis.com/_next/static/chunks/0s-2l0_165n2k.js",
    "https://hybrid-analysis.com/_next/static/chunks/0v2azvilwavbo.js",
-   "https://hybrid-analysis.com/_next/static/chunks/0wnrde8vug3u0.js",
-   "https://hybrid-analysis.com/_next/static/chunks/1-82koppkfry8.js",
    "https://hybrid-analysis.com/_next/static/chunks/10wq3t--elrao.js",
    "https://hybrid-analysis.com/_next/static/chunks/12qun1gx0lnl_.js",
-   "https://hybrid-analysis.com/_next/static/chunks/17a442haj-x6_.js",
    "https://hybrid-analysis.com/_next/static/chunks/1cfeyyy5glnx8.js",
-   "https://hybrid-analysis.com/_next/static/chunks/1i12nmkhehato.js",
    "https://hybrid-analysis.com/_next/static/chunks/1rffugbqk297p.js",
    "https://hybrid-analysis.com/_next/static/chunks/1savv06nw12y4.js",
+   "https://hybrid-analysis.com/_next/static/chunks/1w5swedp3o82r.js",
+   "https://hybrid-analysis.com/_next/static/chunks/28j7y6-zq1pvh.js",
    "https://hybrid-analysis.com/_next/static/chunks/28x55nwvcqkhw.js",
-   "https://hybrid-analysis.com/_next/static/chunks/2jn77yt2s0he_.js",
    "https://hybrid-analysis.com/_next/static/chunks/2phiuhr1e8erf.js",
+   "https://hybrid-analysis.com/_next/static/chunks/2r76b-vykm4r5.js",
+   "https://hybrid-analysis.com/_next/static/chunks/386wg117k1_5n.js",
    "https://hybrid-analysis.com/_next/static/chunks/3srfjz42u14tx.js",
    "https://hybrid-analysis.com/_next/static/chunks/turbopack-3-ry682tkyiqk.js",
    "https://hybrid-analysis.com/api/config.js"
   ],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-07 23:29:08 UTC"
+  "last_checked": "2026-12-26 07:07:04 UTC"
  },
  "wildcard.oem-2-2.logscale.us-2.crowdstrike.com": {
   "url": "https://wildcard.oem-2-2.logscale.us-2.crowdstrike.com/",
@@ -2376,7 +2392,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-07 23:29:08 UTC"
+  "last_checked": "2026-12-26 07:07:04 UTC"
  },
  "saas-security.falcon.us-2.crowdstrike.com": {
   "url": "https://saas-security.falcon.us-2.crowdstrike.com/",
@@ -2440,7 +2456,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-07 23:29:08 UTC"
+  "last_checked": "2026-12-26 07:07:04 UTC"
  },
  "cloud-m-01.logscale.us-2.crowdstrike.com": {
   "url": "https://cloud-m-01.logscale.us-2.crowdstrike.com/",
@@ -2463,7 +2479,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-07 23:29:08 UTC"
+  "last_checked": "2026-12-26 07:07:04 UTC"
  },
  "download.crowdstrike.com": {
   "url": "http://download.crowdstrike.com/",
@@ -2473,7 +2489,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-08 00:10:19 UTC"
+  "last_checked": "2026-12-26 07:07:04 UTC"
  },
  "wildcard.oem-telemetry.logscale.us-2.crowdstrike.com": {
   "url": "https://wildcard.oem-telemetry.logscale.us-2.crowdstrike.com/",
@@ -2561,13 +2577,13 @@
   "scripts": [
    "https://ms.crowdstrike.com/js/fpid.js",
    "https://www.crowdstrike.com/.rum/@adobe/helix-rum-js@%5E2/dist/micro.js",
-   "https://www.crowdstrike.com/etc.clientlibs/crowdstrike/clientlibs/crowdstrike-analytics.lc-b868d1d805b10516af3052ceecfead5e-lc.min.js",
+   "https://www.crowdstrike.com/etc.clientlibs/crowdstrike/clientlibs/crowdstrike-analytics.lc-8770ac48afaa323d7071ca3b31813bd6-lc.min.js",
    "https://www.crowdstrike.com/etc.clientlibs/crowdstrike/clientlibs/crowdstrike-dependencies.lc-39968705ebaffa8af8c834134a4525b2-lc.min.js",
    "https://www.crowdstrike.com/etc.clientlibs/crowdstrike/clientlibs/crowdstrike-language.lc-7085071ea35e3fe3f74984b851ee0b98-lc.min.js"
   ],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-08 00:10:19 UTC"
+  "last_checked": "2026-12-26 07:07:04 UTC"
  },
  "schemas.humio.com": {
   "url": "https://schemas.humio.com/",
@@ -2577,7 +2593,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-08 00:10:19 UTC"
+  "last_checked": "2026-12-26 07:07:04 UTC"
  },
  "onboarding.fsa.falcon.us-2.crowdstrike.com": {
   "url": "https://onboarding.fsa.falcon.us-2.crowdstrike.com/",
@@ -2613,7 +2629,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-08 00:10:19 UTC"
+  "last_checked": "2026-12-26 07:07:04 UTC"
  },
  "ingest.oem-2-2.logscale.us-2.crowdstrike.com": {
   "url": "https://ingest.oem-2-2.logscale.us-2.crowdstrike.com/",
@@ -2945,7 +2961,9 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-07 04:16:11 UTC"
+  "last_checked": "2026-12-26 07:07:04 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "14assets2cg-public-108-cqb-914.falcon.eu-1.crowdstrike.com": {
   "url": "https://14assets2cg-public-108-cqb-914.falcon.eu-1.crowdstrike.com/",
@@ -3005,7 +3023,9 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-07 09:25:47 UTC"
+  "last_checked": "2026-12-26 07:07:04 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "brand.crowdstrike.com": {
   "url": "https://brand.crowdstrike.com/",
@@ -3025,7 +3045,9 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-07 09:25:47 UTC"
+  "last_checked": "2026-12-26 07:07:04 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "firehose.laggar.gcw.crowdstrike.com": {
   "url": "https://firehose.laggar.gcw.crowdstrike.com/",
@@ -3055,7 +3077,9 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-07 09:25:47 UTC"
+  "last_checked": "2026-12-26 07:07:04 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "072-cbi-925--venomwww.falcon.eu-1.crowdstrike.com": {
   "url": "https://072-cbi-925--venomwww.falcon.eu-1.crowdstrike.com/",
@@ -3205,7 +3229,9 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-07 09:25:47 UTC"
+  "last_checked": "2026-12-26 07:07:04 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "smtp.ingest.logscale.us-1.crowdstrike.com": {
   "url": "https://smtp.ingest.logscale.us-1.crowdstrike.com/",
@@ -3275,7 +3301,9 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-07 09:25:47 UTC"
+  "last_checked": "2026-12-26 07:07:04 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "ffcng.us-2.crowdstrike.com": {
   "url": "https://ffcng.us-2.crowdstrike.com/",
@@ -3315,7 +3343,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-07 09:25:47 UTC"
+  "last_checked": "2026-12-26 07:07:04 UTC"
  },
  "37914aliceservicewww.falcon.eu-1.crowdstrike.com": {
   "url": "https://37914aliceservicewww.falcon.eu-1.crowdstrike.com/",
@@ -3335,7 +3363,9 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-07 09:25:47 UTC"
+  "last_checked": "2026-12-26 07:07:04 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "share.bionic.ai": {
   "url": "https://share.bionic.ai/",
@@ -3365,7 +3395,9 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-07 09:25:47 UTC"
+  "last_checked": "2026-12-26 07:07:04 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "cf-s.falcon.crowdstrike.com": {
   "url": "https://cf-s.falcon.crowdstrike.com/",
@@ -3385,7 +3417,9 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-07 09:25:47 UTC"
+  "last_checked": "2026-12-26 07:07:04 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "01horizontalmenu-des.falcon.eu-1.crowdstrike.com": {
   "url": "https://01horizontalmenu-des.falcon.eu-1.crowdstrike.com/",
@@ -3705,7 +3739,9 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-07 09:25:47 UTC"
+  "last_checked": "2026-12-26 07:07:04 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "160vodo.falcon.eu-1.crowdstrike.com": {
   "url": "https://160vodo.falcon.eu-1.crowdstrike.com/",
@@ -3885,7 +3921,9 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-07 09:25:47 UTC"
+  "last_checked": "2026-12-26 07:07:04 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "rho.crowdstrike.com": {
   "url": "https://rho.crowdstrike.com/",
@@ -3895,7 +3933,9 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-07 12:45:32 UTC"
+  "last_checked": "2026-12-26 07:07:04 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "reg.crowdstrike.com": {
   "url": "https://reg.crowdstrike.com/",
@@ -3915,7 +3955,9 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-07 12:45:32 UTC"
+  "last_checked": "2026-12-26 07:07:04 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "govsummit.crowdstrike.com": {
   "url": "https://govsummit.crowdstrike.com/",
@@ -4025,7 +4067,9 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-07 12:45:32 UTC"
+  "last_checked": "2026-12-26 07:07:04 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "14davelowwwssetsvut.falcon.eu-1.crowdstrike.com": {
   "url": "https://14davelowwwssetsvut.falcon.eu-1.crowdstrike.com/",
@@ -4075,7 +4119,9 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-07 12:45:32 UTC"
+  "last_checked": "2026-12-26 07:07:04 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "universal.us-2.crowdstrike.com": {
   "url": "https://universal.us-2.crowdstrike.com/",
@@ -4175,7 +4221,9 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-07 12:45:32 UTC"
+  "last_checked": "2026-12-26 07:07:04 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "140des-center-venomwww--venomwww.falcon.eu-1.crowdstrike.com": {
   "url": "https://140des-center-venomwww--venomwww.falcon.eu-1.crowdstrike.com/",
@@ -4255,7 +4303,9 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-07 12:45:32 UTC"
+  "last_checked": "2026-12-26 07:07:04 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "blog.reposify.com": {
   "url": "https://blog.reposify.com/",
@@ -4425,7 +4475,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-07 12:45:32 UTC"
+  "last_checked": "2026-12-26 07:07:04 UTC"
  },
  "analyticso.falcon.laggar.gcw.crowdstrike.com": {
   "url": "https://analyticso.falcon.laggar.gcw.crowdstrike.com/",
@@ -4715,7 +4765,9 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-07 12:45:32 UTC"
+  "last_checked": "2026-12-26 07:07:04 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "gcp.falcon.eu-1.crowdstrike.com": {
   "url": "https://gcp.falcon.eu-1.crowdstrike.com/",
@@ -4755,7 +4807,9 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-07 12:45:32 UTC"
+  "last_checked": "2026-12-26 07:07:04 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "20793337ps.falcon.eu-1.crowdstrike.com": {
   "url": "https://20793337ps.falcon.eu-1.crowdstrike.com/",
@@ -4785,7 +4839,9 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-07 12:45:32 UTC"
+  "last_checked": "2026-12-26 07:07:04 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "129hepashopping4gssets.falcon.eu-1.crowdstrike.com": {
   "url": "https://129hepashopping4gssets.falcon.eu-1.crowdstrike.com/",
@@ -4838,14 +4894,16 @@
   "last_checked": "2026-12-07 17:10:45 UTC"
  },
  "docs.bionic.ai": {
-  "url": "https://docs.bionic.ai/inactive",
-  "http_status": 401,
-  "title": "Validation Docs",
-  "redirect": "https://docs.bionic.ai/inactive",
+  "url": "https://docs.bionic.ai/",
+  "http_status": 403,
+  "title": "This request is blocked by our firewall",
+  "redirect": "",
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-07 17:10:45 UTC"
+  "last_checked": "2026-12-26 07:07:04 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "connect.crowdstrike.com": {
   "url": "https://connect.crowdstrike.com/",
@@ -5095,7 +5153,9 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-07 17:10:45 UTC"
+  "last_checked": "2026-12-26 07:07:04 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "container-upload.eu-1.crowdstrike.com": {
   "url": "https://container-upload.eu-1.crowdstrike.com/",
@@ -5255,7 +5315,9 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-07 17:10:45 UTC"
+  "last_checked": "2026-12-26 07:07:04 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "193ml20160629.falcon.eu-1.crowdstrike.com": {
   "url": "https://193ml20160629.falcon.eu-1.crowdstrike.com/",
@@ -5425,7 +5487,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-07 17:10:45 UTC"
+  "last_checked": "2026-12-26 07:07:04 UTC"
  },
  "track.falcon.eu-1.crowdstrike.com": {
   "url": "https://track.falcon.eu-1.crowdstrike.com/",
@@ -5465,7 +5527,9 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-07 17:10:45 UTC"
+  "last_checked": "2026-12-26 07:07:04 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "images.falcon.laggar.gcw.crowdstrike.com": {
   "url": "https://images.falcon.laggar.gcw.crowdstrike.com/",
@@ -5535,7 +5599,9 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-07 17:10:45 UTC"
+  "last_checked": "2026-12-26 07:07:04 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "196its--venomwwwi.falcon.eu-1.crowdstrike.com": {
   "url": "https://196its--venomwwwi.falcon.eu-1.crowdstrike.com/",
@@ -5745,7 +5811,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-07 23:29:08 UTC"
+  "last_checked": "2026-12-26 07:07:04 UTC"
  },
  "cc.crowdstrike.com": {
   "url": "https://cc.crowdstrike.com/",
@@ -5965,7 +6031,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-07 23:29:08 UTC"
+  "last_checked": "2026-12-26 07:07:04 UTC"
  },
  "assets.falcon.eu-1.crowdstrike.com": {
   "url": "https://assets.falcon.eu-1.crowdstrike.com/",
@@ -5975,7 +6041,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-07 23:29:08 UTC"
+  "last_checked": "2026-12-26 07:07:04 UTC"
  },
  "events.crowdstrike.com": {
   "url": "https://events.crowdstrike.com/",
@@ -6135,7 +6201,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-07 23:29:08 UTC"
+  "last_checked": "2026-12-26 07:07:04 UTC"
  },
  "wildcard.falcon.eu-1.crowdstrike.com": {
   "url": "https://wildcard.falcon.eu-1.crowdstrike.com/",
@@ -6685,7 +6751,9 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-07 23:29:08 UTC"
+  "last_checked": "2026-12-26 07:07:04 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "123webdesignsyxwvu.falcon.eu-1.crowdstrike.com": {
   "url": "https://123webdesignsyxwvu.falcon.eu-1.crowdstrike.com/",

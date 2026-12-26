@@ -3,7 +3,7 @@
  "_last_passive_date": "2026-12-26",
  "_last_wayback_date": "2026-12-26",
  "_last_scope_hash": "73b1fb1e5d16c747",
- "_seed_offset": 1827,
+ "_seed_offset": 1830,
  "consumer-api.wolt.com": {
   "url": "https://consumer-api.wolt.com/",
   "http_status": 404,
@@ -52,8 +52,9 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 11:08:13 UTC",
-  "v42_audited": true
+  "last_checked": "2026-12-26 06:52:17 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "authentication.wolt.com": {
   "url": "https://authentication.wolt.com/",
@@ -71,38 +72,39 @@
   "title": "Wolt for Developers",
   "redirect": "",
   "scripts": [
-   "https://developer.wolt.com/_next/static/chunks/1190-a1c44dd3681b8102.js",
-   "https://developer.wolt.com/_next/static/chunks/1398-f0d65bd3eb56a672.js",
-   "https://developer.wolt.com/_next/static/chunks/16-12b598bcb8a25866.js",
-   "https://developer.wolt.com/_next/static/chunks/164-c62af877c9837066.js",
-   "https://developer.wolt.com/_next/static/chunks/2274-544567229c4cad59.js",
-   "https://developer.wolt.com/_next/static/chunks/2523-937d8c80f4f2248b.js",
-   "https://developer.wolt.com/_next/static/chunks/2709-075447ac168d2d71.js",
-   "https://developer.wolt.com/_next/static/chunks/451-20f5f1382d29a391.js",
-   "https://developer.wolt.com/_next/static/chunks/539.9bb66ea5deac9e93.js",
-   "https://developer.wolt.com/_next/static/chunks/6103-10aaadef912a110f.js",
-   "https://developer.wolt.com/_next/static/chunks/6619-2b0d842b7cb9f06b.js",
-   "https://developer.wolt.com/_next/static/chunks/6a8d6ab5-93d83297294cb15e.js",
-   "https://developer.wolt.com/_next/static/chunks/7206-502895c96b15186e.js",
-   "https://developer.wolt.com/_next/static/chunks/7229-d046955623ac6fed.js",
-   "https://developer.wolt.com/_next/static/chunks/8216-4521a1a91e7209d0.js",
-   "https://developer.wolt.com/_next/static/chunks/9338-9778499bf694cd4a.js",
-   "https://developer.wolt.com/_next/static/chunks/9594-0af452c2f51e0ae2.js",
-   "https://developer.wolt.com/_next/static/chunks/9b24aebd-ffbe69b97a21c34a.js",
-   "https://developer.wolt.com/_next/static/chunks/app/error-6b2a8dbf695dc2d1.js",
-   "https://developer.wolt.com/_next/static/chunks/app/global-error-1323c302fcbce283.js",
-   "https://developer.wolt.com/_next/static/chunks/app/layout-a232d56cb11c1d41.js",
-   "https://developer.wolt.com/_next/static/chunks/app/not-found-2e0240d9f2dc16f7.js",
-   "https://developer.wolt.com/_next/static/chunks/app/page-cc00c6cd90616480.js",
-   "https://developer.wolt.com/_next/static/chunks/b8dcf4b9-820e2d77f52c51ec.js",
-   "https://developer.wolt.com/_next/static/chunks/c94db42a-5d583f8d6b68ea9c.js",
-   "https://developer.wolt.com/_next/static/chunks/main-app-f5e00383a429f7be.js",
-   "https://developer.wolt.com/_next/static/chunks/webpack-7d32dbd9d547d509.js"
+   "https://developer.wolt.com/_next/static/chunks/1239.20d9961e516a9672.js",
+   "https://developer.wolt.com/_next/static/chunks/192-8d47cdcce96875fd.js",
+   "https://developer.wolt.com/_next/static/chunks/2023-d2f76366ebe5cdb8.js",
+   "https://developer.wolt.com/_next/static/chunks/2103-1eb1efee58b2801c.js",
+   "https://developer.wolt.com/_next/static/chunks/2652-36fc7735b7c3360e.js",
+   "https://developer.wolt.com/_next/static/chunks/2994-20b630dbaa0d44cd.js",
+   "https://developer.wolt.com/_next/static/chunks/3770-79deff5a5bd8e1f0.js",
+   "https://developer.wolt.com/_next/static/chunks/3939-36dad273c2043bc6.js",
+   "https://developer.wolt.com/_next/static/chunks/4878-95108a4c6f22e900.js",
+   "https://developer.wolt.com/_next/static/chunks/4962-9ea404a8a052b9d3.js",
+   "https://developer.wolt.com/_next/static/chunks/4c0b0dc1-8c0262d7d0579c82.js",
+   "https://developer.wolt.com/_next/static/chunks/5387-1708e0b70cfd1568.js",
+   "https://developer.wolt.com/_next/static/chunks/5643-3dec79192f4b2a5d.js",
+   "https://developer.wolt.com/_next/static/chunks/5739-9af0251332742bf6.js",
+   "https://developer.wolt.com/_next/static/chunks/7201-4c4337162020aadb.js",
+   "https://developer.wolt.com/_next/static/chunks/8287-c6fefd2421cf4336.js",
+   "https://developer.wolt.com/_next/static/chunks/8847-8fc9b6114b369bc9.js",
+   "https://developer.wolt.com/_next/static/chunks/9b24aebd-e1c6a82ed777c4b1.js",
+   "https://developer.wolt.com/_next/static/chunks/app/error-162c7fcc82757ad8.js",
+   "https://developer.wolt.com/_next/static/chunks/app/global-error-45760245990fcbc9.js",
+   "https://developer.wolt.com/_next/static/chunks/app/layout-4678b69e88bf9727.js",
+   "https://developer.wolt.com/_next/static/chunks/app/not-found-27d0b6371b9e1307.js",
+   "https://developer.wolt.com/_next/static/chunks/app/page-60bbd29db92c550d.js",
+   "https://developer.wolt.com/_next/static/chunks/b8dcf4b9-0357aba9c0f36781.js",
+   "https://developer.wolt.com/_next/static/chunks/c94db42a-c365283708fed07b.js",
+   "https://developer.wolt.com/_next/static/chunks/main-app-eefa6378ee380bf2.js",
+   "https://developer.wolt.com/_next/static/chunks/webpack-362d8b14cc9d1935.js"
   ],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 11:08:13 UTC",
-  "v42_audited": true
+  "last_checked": "2026-12-26 06:52:17 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "dev2-nginx-ingress-internalcibhsq.util.wolt.com": {
   "url": "http://dev2-nginx-ingress-internalcibhsq.util.wolt.com/",
@@ -136,8 +138,9 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 11:08:13 UTC",
-  "v42_audited": true
+  "last_checked": "2026-12-26 06:52:17 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "apachedevelop.util.wolt.com": {
   "url": "http://apachedevelop.util.wolt.com/",
@@ -147,8 +150,9 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 11:08:13 UTC",
-  "v42_audited": true
+  "last_checked": "2026-12-26 06:52:17 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "developpanel.util.wolt.com": {
   "url": "http://developpanel.util.wolt.com/",
@@ -170,8 +174,9 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 11:08:13 UTC",
-  "v42_audited": true
+  "last_checked": "2026-12-26 06:52:17 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "git-ci-trafficu.util.wolt.com": {
   "url": "http://git-ci-trafficu.util.wolt.com/",
@@ -353,8 +358,9 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 20:17:20 UTC",
-  "v42_audited": true
+  "last_checked": "2026-12-26 06:52:17 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "beta2-wolt-com-static-assets.wolt.com": {
   "url": "https://beta2-wolt-com-static-assets.wolt.com/",
@@ -364,8 +370,9 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 20:17:20 UTC",
-  "v42_audited": true
+  "last_checked": "2026-12-26 06:52:17 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "grafana39.util.wolt.com": {
   "url": "http://grafana39.util.wolt.com/",
@@ -409,7 +416,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 23:00:50 UTC",
+  "last_checked": "2026-12-26 06:52:17 UTC",
   "v42_audited": true
  },
  "fleetmillkibana.util.wolt.com": {
@@ -432,7 +439,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 23:00:50 UTC",
+  "last_checked": "2026-12-26 06:52:17 UTC",
   "v42_audited": true
  },
  "converse-api-dd.wolt.com": {
@@ -453,8 +460,9 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 23:00:50 UTC",
-  "v42_audited": true
+  "last_checked": "2026-12-26 06:52:17 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "dev2-nginx-ingress-public-nlbs.util.wolt.com": {
   "url": "http://dev2-nginx-ingress-public-nlbs.util.wolt.com/",
@@ -661,8 +669,9 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 09:46:07 UTC",
-  "v42_audited": true
+  "last_checked": "2026-12-26 06:52:17 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "datamill-ci-blog.util.wolt.com": {
   "url": "http://datamill-ci-blog.util.wolt.com/",
@@ -694,8 +703,9 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 09:46:07 UTC",
-  "v42_audited": true
+  "last_checked": "2026-12-26 06:52:17 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "corporate-service.util.wolt.com": {
   "url": "http://corporate-service.util.wolt.com/",
@@ -726,7 +736,9 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-26 03:35:52 UTC"
+  "last_checked": "2026-12-26 06:52:17 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "converse-telemetry-api.wolt.com": {
   "url": "https://converse-telemetry-api.wolt.com/",
@@ -746,8 +758,9 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 09:46:07 UTC",
-  "v42_audited": true
+  "last_checked": "2026-12-26 06:52:17 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "githubhistory.util.wolt.com": {
   "url": "http://githubhistory.util.wolt.com/",
@@ -769,8 +782,9 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 09:46:07 UTC",
-  "v42_audited": true
+  "last_checked": "2026-12-26 06:52:17 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "authorizationq.util.wolt.com": {
   "url": "http://authorizationq.util.wolt.com/",
@@ -2185,8 +2199,9 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 08:07:38 UTC",
-  "v42_audited": true
+  "last_checked": "2026-12-26 06:52:17 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "cmpicker-api-merchant-mobilek.util.wolt.com": {
   "url": "http://cmpicker-api-merchant-mobilek.util.wolt.com/",
@@ -2196,7 +2211,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 23:37:51 UTC",
+  "last_checked": "2026-12-26 06:52:17 UTC",
   "v42_audited": true
  },
  "develop-dev-nginx-ingress-publico.util.wolt.com": {
@@ -2241,7 +2256,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 23:37:51 UTC",
+  "last_checked": "2026-12-26 06:52:17 UTC",
   "v42_audited": true
  },
  "develop-broker-jrs.util.wolt.com": {
@@ -2252,8 +2267,9 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 08:07:38 UTC",
-  "v42_audited": true
+  "last_checked": "2026-12-26 06:52:17 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "cmpicdev.util.wolt.com": {
   "url": "http://cmpicdev.util.wolt.com/",
@@ -2263,8 +2279,9 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 08:07:38 UTC",
-  "v42_audited": true
+  "last_checked": "2026-12-26 06:52:17 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "jenkinsg.apache.util.wolt.com": {
   "url": "http://jenkinsg.apache.util.wolt.com/",
@@ -2274,8 +2291,9 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 08:07:38 UTC",
-  "v42_audited": true
+  "last_checked": "2026-12-26 06:52:17 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "betasqw.util.wolt.com": {
   "url": "http://betasqw.util.wolt.com/",
@@ -2285,8 +2303,9 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 08:07:38 UTC",
-  "v42_audited": true
+  "last_checked": "2026-12-26 06:52:17 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "engineeringv2s3.util.wolt.com": {
   "url": "http://engineeringv2s3.util.wolt.com/",
@@ -2296,7 +2315,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 23:37:51 UTC",
+  "last_checked": "2026-12-26 06:52:17 UTC",
   "v42_audited": true
  },
  "access-2018.dev.s3.util.wolt.com": {
@@ -3021,7 +3040,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 23:00:50 UTC",
+  "last_checked": "2026-12-26 06:52:17 UTC",
   "v42_audited": true
  },
  "communications-servicecm-daas-self-service-api.util.wolt.com": {
@@ -3032,7 +3051,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 23:37:51 UTC",
+  "last_checked": "2026-12-26 06:52:17 UTC",
   "v42_audited": true
  },
  "ci-stgistrator.util.wolt.com": {
@@ -3055,7 +3074,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 23:37:51 UTC",
+  "last_checked": "2026-12-26 06:52:17 UTC",
   "v42_audited": true
  },
  "fleetmillkibana-brand.util.wolt.com": {
@@ -3066,7 +3085,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 23:37:51 UTC",
+  "last_checked": "2026-12-26 06:52:17 UTC",
   "v42_audited": true
  },
  "git-ci-elasticbeanstalk.util.wolt.com": {
@@ -3077,7 +3096,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 23:37:51 UTC",
+  "last_checked": "2026-12-26 06:52:17 UTC",
   "v42_audited": true
  },
  "datamill-ci.util.wolt.com": {
@@ -3099,7 +3118,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 23:37:51 UTC",
+  "last_checked": "2026-12-26 06:52:17 UTC",
   "v42_audited": true
  },
  "ci-ecom-docsapi.util.wolt.com": {
@@ -3121,7 +3140,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 23:37:51 UTC",
+  "last_checked": "2026-12-26 06:52:17 UTC",
   "v42_audited": true
  },
  "jenkins-webhook.wolt.com": {
@@ -3142,7 +3161,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 23:37:51 UTC",
+  "last_checked": "2026-12-26 06:52:17 UTC",
   "v42_audited": true
  },
  "githubcgi.util.wolt.com": {
@@ -3153,7 +3172,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 23:37:51 UTC",
+  "last_checked": "2026-12-26 06:52:17 UTC",
   "v42_audited": true
  },
  "fleetmillkibanaelasticg.util.wolt.com": {
@@ -3188,8 +3207,9 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 08:07:38 UTC",
-  "v42_audited": true
+  "last_checked": "2026-12-26 06:52:17 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "develop-api.util.wolt.com": {
   "url": "http://develop-api.util.wolt.com/",
@@ -3211,8 +3231,9 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 08:07:38 UTC",
-  "v42_audited": true
+  "last_checked": "2026-12-26 06:52:17 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "administfaxatofaxm.util.wolt.com": {
   "url": "http://administfaxatofaxm.util.wolt.com/",
@@ -3222,8 +3243,9 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 08:07:38 UTC",
-  "v42_audited": true
+  "last_checked": "2026-12-26 06:52:17 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "account-2019.account-beta-status-internal.util.wolt.com": {
   "url": "http://account-2019.account-beta-status-internal.util.wolt.com/",
@@ -3233,8 +3255,9 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 08:07:38 UTC",
-  "v42_audited": true
+  "last_checked": "2026-12-26 06:52:17 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "fleetmillkibana-authu.util.wolt.com": {
   "url": "http://fleetmillkibana-authu.util.wolt.com/",
@@ -3266,8 +3289,9 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 08:07:38 UTC",
-  "v42_audited": true
+  "last_checked": "2026-12-26 06:52:17 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "ci-ecom-v1.util.wolt.com": {
   "url": "http://ci-ecom-v1.util.wolt.com/",
@@ -3300,8 +3324,9 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 08:07:38 UTC",
-  "v42_audited": true
+  "last_checked": "2026-12-26 06:52:17 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "adminci.util.wolt.com": {
   "url": "http://adminci.util.wolt.com/",
@@ -3347,8 +3372,9 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 09:46:07 UTC",
-  "v42_audited": true
+  "last_checked": "2026-12-26 06:52:17 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "cmblog-merchant-data-apim.util.wolt.com": {
   "url": "http://cmblog-merchant-data-apim.util.wolt.com/",
@@ -3393,8 +3419,9 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 11:08:13 UTC",
-  "v42_audited": true
+  "last_checked": "2026-12-26 06:52:17 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "git-ci-invoicing-cma.util.wolt.com": {
   "url": "http://git-ci-invoicing-cma.util.wolt.com/",
@@ -3404,8 +3431,9 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 11:08:13 UTC",
-  "v42_audited": true
+  "last_checked": "2026-12-26 06:52:17 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "distoriginibution-githubs.util.wolt.com": {
   "url": "http://distoriginibution-githubs.util.wolt.com/",
@@ -3485,8 +3513,9 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 11:08:13 UTC",
-  "v42_audited": true
+  "last_checked": "2026-12-26 06:52:17 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "distribution-githubhistory.util.wolt.com": {
   "url": "http://distribution-githubhistory.util.wolt.com/",
@@ -3519,7 +3548,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 20:17:20 UTC",
+  "last_checked": "2026-12-26 06:52:17 UTC",
   "v42_audited": true
  },
  "cmpicker-staging-merchant-admins.util.wolt.com": {
@@ -3530,8 +3559,9 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 20:17:20 UTC",
-  "v42_audited": true
+  "last_checked": "2026-12-26 06:52:17 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "data9.util.wolt.com": {
   "url": "http://data9.util.wolt.com/",
@@ -3541,7 +3571,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 20:17:20 UTC",
+  "last_checked": "2026-12-26 06:52:17 UTC",
   "v42_audited": true
  },
  "dev2billing.util.wolt.com": {
@@ -3576,8 +3606,9 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 20:17:20 UTC",
-  "v42_audited": true
+  "last_checked": "2026-12-26 06:52:17 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "cmpicker-api-merchant-adminsignedu.util.wolt.com": {
   "url": "http://cmpicker-api-merchant-adminsignedu.util.wolt.com/",
@@ -3611,8 +3642,9 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 20:17:20 UTC",
-  "v42_audited": true
+  "last_checked": "2026-12-26 06:52:17 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "client-datamill-master.util.wolt.com": {
   "url": "http://client-datamill-master.util.wolt.com/",
@@ -3622,7 +3654,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 20:17:20 UTC",
+  "last_checked": "2026-12-26 06:52:17 UTC",
   "v42_audited": true
  },
  "financialservices.util.wolt.com": {
@@ -4475,7 +4507,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 20:17:20 UTC",
+  "last_checked": "2026-12-26 06:52:17 UTC",
   "v42_audited": true
  },
  "cdnbhspayment.util.wolt.com": {
@@ -4486,7 +4518,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 23:00:50 UTC",
+  "last_checked": "2026-12-26 06:52:17 UTC",
   "v42_audited": true
  },
  "ci-administratordesign.util.wolt.com": {
@@ -4520,7 +4552,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 23:00:50 UTC",
+  "last_checked": "2026-12-26 06:52:17 UTC",
   "v42_audited": true
  },
  "bhspartner.util.wolt.com": {
@@ -4567,7 +4599,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 23:00:50 UTC",
+  "last_checked": "2026-12-26 06:52:17 UTC",
   "v42_audited": true
  },
  "adminlatin.util.wolt.com": {
@@ -4578,7 +4610,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 23:00:50 UTC",
+  "last_checked": "2026-12-26 06:52:17 UTC",
   "v42_audited": true
  },
  "cibackupauthenticatec.util.wolt.com": {
@@ -4589,7 +4621,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 23:00:50 UTC",
+  "last_checked": "2026-12-26 06:52:17 UTC",
   "v42_audited": true
  },
  "administratorq.util.wolt.com": {
@@ -7445,7 +7477,9 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-26 03:35:52 UTC"
+  "last_checked": "2026-12-26 06:52:17 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "globalibana-gisto.util.wolt.com": {
   "url": "http://globalibana-gisto.util.wolt.com/",
@@ -7882,8 +7916,9 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 09:46:07 UTC",
-  "v42_audited": true
+  "last_checked": "2026-12-26 06:52:17 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "democmpicker-api-merchant-admina.util.wolt.com": {
   "url": "http://democmpicker-api-merchant-admina.util.wolt.com/",
@@ -7893,8 +7928,9 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 09:46:07 UTC",
-  "v42_audited": true
+  "last_checked": "2026-12-26 06:52:17 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "cmsecurity.util.wolt.com": {
   "url": "http://cmsecurity.util.wolt.com/",
@@ -8815,8 +8851,9 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 09:46:07 UTC",
-  "v42_audited": true
+  "last_checked": "2026-12-26 06:52:17 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "distoriginibutionc.util.wolt.com": {
   "url": "http://distoriginibutionc.util.wolt.com/",
@@ -8884,8 +8921,9 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 11:08:13 UTC",
-  "v42_audited": true
+  "last_checked": "2026-12-26 06:52:17 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "distribution-europewest.util.wolt.com": {
   "url": "http://distribution-europewest.util.wolt.com/",
@@ -9011,8 +9049,9 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-12 20:17:20 UTC",
-  "v42_audited": true
+  "last_checked": "2026-12-26 06:52:17 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "pl.wolt.com": {
   "url": "https://pl.wolt.com/",
@@ -9103,6 +9142,70 @@
   "catchall": false,
   "interesting": true,
   "last_checked": "2026-12-19 09:03:16 UTC",
+  "v42_audited": true,
+  "v47_audited": true
+ },
+ "restaurant-api.wolt.com": {
+  "url": "https://restaurant-api.wolt.com/",
+  "http_status": 404,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-26 06:51:31 UTC",
+  "v42_audited": true,
+  "v47_audited": true
+ },
+ "merchant-onboarding-service.wolt.com": {
+  "url": "https://merchant-onboarding-service.wolt.com/",
+  "http_status": 404,
+  "title": "404 Not Found",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-26 06:51:31 UTC"
+ },
+ "merchant.wolt.com": {
+  "url": "https://merchant.wolt.com/",
+  "http_status": 200,
+  "title": "Wolt for Merchants | Sign up - Wolt - Choose your location",
+  "redirect": "",
+  "scripts": [
+   "https://merchant.wolt.com/_next/static/EQZFdrQcCqRdibxiWKkRm/_buildManifest.js",
+   "https://merchant.wolt.com/_next/static/EQZFdrQcCqRdibxiWKkRm/_clientMiddlewareManifest.js",
+   "https://merchant.wolt.com/_next/static/EQZFdrQcCqRdibxiWKkRm/_ssgManifest.js",
+   "https://merchant.wolt.com/_next/static/chunks/0blq7nhrkx4cw.js",
+   "https://merchant.wolt.com/_next/static/chunks/0evh60lpgajqi.js",
+   "https://merchant.wolt.com/_next/static/chunks/0hms-1g1ic2ow.js",
+   "https://merchant.wolt.com/_next/static/chunks/0i-8u8u7g1ly_.js",
+   "https://merchant.wolt.com/_next/static/chunks/0lvzlrez8e2bi.js",
+   "https://merchant.wolt.com/_next/static/chunks/0yxkujh-3m-x2.js",
+   "https://merchant.wolt.com/_next/static/chunks/1_tkzew6e6z54.js",
+   "https://merchant.wolt.com/_next/static/chunks/1c851pd0gpost.js",
+   "https://merchant.wolt.com/_next/static/chunks/1fkjdn6_h38lh.js",
+   "https://merchant.wolt.com/_next/static/chunks/1fwznq-998it3.js",
+   "https://merchant.wolt.com/_next/static/chunks/1g41-_ez194us.js",
+   "https://merchant.wolt.com/_next/static/chunks/1mi8037-a6uiq.js",
+   "https://merchant.wolt.com/_next/static/chunks/1tpd1iggb1z20.js",
+   "https://merchant.wolt.com/_next/static/chunks/28-eonjidrhxq.js",
+   "https://merchant.wolt.com/_next/static/chunks/2arvjwy7hwjgh.js",
+   "https://merchant.wolt.com/_next/static/chunks/2c3m9miu-hmu_.js",
+   "https://merchant.wolt.com/_next/static/chunks/2ecj5zkhob9cc.js",
+   "https://merchant.wolt.com/_next/static/chunks/2gsfiqf2i0_rw.js",
+   "https://merchant.wolt.com/_next/static/chunks/2v0dnwv22f6tf.js",
+   "https://merchant.wolt.com/_next/static/chunks/38v_05k_pqhia.js",
+   "https://merchant.wolt.com/_next/static/chunks/3f5o69pus79m8.js",
+   "https://merchant.wolt.com/_next/static/chunks/3smanntic38en.js",
+   "https://merchant.wolt.com/_next/static/chunks/3xheqecmpc9n0.js",
+   "https://merchant.wolt.com/_next/static/chunks/3xhwkivg5c3gr.js",
+   "https://merchant.wolt.com/_next/static/chunks/turbopack-19deqh3e7g91k.js",
+   "https://merchant.wolt.com/_next/static/chunks/turbopack-413knag3fh9mb.js"
+  ],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-26 06:51:31 UTC",
   "v42_audited": true,
   "v47_audited": true
  }

@@ -2,7 +2,7 @@
  "_last_passive_date": "2026-12-07",
  "_seeded": true,
  "_last_wayback_date": "2026-12-26",
- "_last_scope_hash": "38e7b56b0d26f83d",
+ "_last_scope_hash": "47ba780a9ddd3e62",
  "api.myntra.com": {
   "url": "https://api.myntra.com/",
   "http_status": 403,
@@ -11,7 +11,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-26 03:26:53 UTC",
+  "last_checked": "2026-12-26 06:50:50 UTC",
   "v42_audited": true,
   "v47_audited": true
  },
@@ -33,7 +33,9 @@
   "scripts": [],
   "catchall": true,
   "interesting": false,
-  "last_checked": "2026-12-26 03:26:53 UTC"
+  "last_checked": "2026-12-26 06:50:50 UTC",
+  "v42_audited": true,
+  "v47_audited": true
  },
  "pay.payzippy.com": {
   "url": "https://pay.payzippy.com/",
@@ -93,7 +95,33 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-26 03:26:53 UTC",
+  "last_checked": "2026-12-26 06:50:50 UTC",
+  "v42_audited": true,
+  "v47_audited": true
+ },
+ "apps.apple.com": {
+  "url": "https://apps.apple.com/us/iphone/today",
+  "http_status": 200,
+  "title": "‎Today for iPhone - App Store",
+  "redirect": "https://apps.apple.com/us/iphone/today",
+  "scripts": [
+   "https://apps.apple.com/assets/index~B5a_v41b2D.js"
+  ],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-26 06:50:50 UTC",
+  "v42_audited": true,
+  "v47_audited": true
+ },
+ "play.google.com": {
+  "url": "https://play.google.com/store/games?device=windows",
+  "http_status": 200,
+  "title": "",
+  "redirect": "https://play.google.com/store/games?device=windows",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-26 06:50:50 UTC",
   "v42_audited": true,
   "v47_audited": true
  }
