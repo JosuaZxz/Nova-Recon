@@ -146,6 +146,25 @@ TG_GENERAL = os.environ.get("TELEGRAM_GENERAL_ID", "").strip()
 TG_DATA = os.environ.get("TELEGRAM_DATA_ID", "").strip()
 
 
+_HAD_EXECUTOR_TIMEOUT = False
+
+
+def _mark_executor_timeout() -> None:
+    global _HAD_EXECUTOR_TIMEOUT
+    _HAD_EXECUTOR_TIMEOUT = True
+
+
+def _has_reachable_web_port(ips: list[str], port: int, timeout: float = 1.8) -> bool:
+    """Fast TCP reachability check on up to 2 IPs to avoid multi-IP urllib3 ConnectTimeout stalls."""
+    for ip in ips[:2]:
+        try:
+            with socket.create_connection((ip, port), timeout=timeout):
+                return True
+        except Exception:
+            continue
+    return False
+
+
 # ---------------------------------------------------------------- utilities
 
 def now_utc() -> str:
@@ -797,6 +816,7 @@ def cmd_monitor(args) -> None:
                     except Exception:
                         pass
             except concurrent.futures.TimeoutError:
+                _mark_executor_timeout()
                 skipped += sum(1 for f in futs if not f.done())
         finally:
             ex.shutdown(wait=False, cancel_futures=True)
@@ -923,6 +943,10 @@ def probe_host(host: str, policy: ProgramPolicy, deadline: float | None = None) 
     for scheme in ("https", "http"):
         if deadline and time.monotonic() > deadline:
             break
+        if len(ips) >= 3:
+            port = 443 if scheme == "https" else 80
+            if not _has_reachable_web_port(ips, port):
+                continue
         curr_url = f"{scheme}://{host}/"
         r = None
         err = None
@@ -1075,10 +1099,17 @@ def cmd_probe(args) -> None:
                 if done % 50 == 0:
                     print(f"    ... {done}/{len(hosts)} (live: {live})")
         except concurrent.futures.TimeoutError:
+            _mark_executor_timeout()
             unfinished = set(hosts) - completed_hosts
             if unfinished:
-                save_queue(program, load_queue(program) | unfinished)
-                print(f"    [!] probe budget habis ({PROBE_BUDGET}s): {len(unfinished)} host dikembalikan ke antrean")
+                if done == 0 and len(unfinished) <= 25:
+                    print(
+                        f"    [!] probe budget habis ({PROBE_BUDGET}s) dengan 0 host selesai: "
+                        f"{len(unfinished)} host macet dilepas agar antrean tidak macet permanen"
+                    )
+                else:
+                    save_queue(program, load_queue(program) | unfinished)
+                    print(f"    [!] probe budget habis ({PROBE_BUDGET}s): {len(unfinished)} host dikembalikan ke antrean")
     finally:
         ex.shutdown(wait=False, cancel_futures=True)
 
@@ -1787,7 +1818,7 @@ def probe_alt_ports_batch(
                 h, port, scheme = hit
                 found_by_host.setdefault(h, []).append((port_rank.get(port, 99), port, scheme))
         except concurrent.futures.TimeoutError:
-            pass
+            _mark_executor_timeout()
     finally:
         ex.shutdown(wait=False, cancel_futures=True)
 
@@ -2527,6 +2558,7 @@ def _fetch_and_analyze_js(
     program: str = "",
     out_subs: set[str] | None = None,
     deadline: float | None = None,
+    max_ai_hunts: int = MAX_AI_JS_HUNTS,
 ) -> list[dict]:
     """Fetch unique in-scope non-vendor JS bundles (plus lazy chunks) and verify secrets, cloud assets, sourcemaps, and routes."""
     findings = []
@@ -2616,7 +2648,7 @@ def _fetch_and_analyze_js(
                 js_state[ckey] = entry
 
             if is_unseen or diff_finding is not None or needs_v47_js_audit or needs_v48_js_audit:
-                if ai_hunts_done < MAX_AI_JS_HUNTS:
+                if ai_hunts_done < max_ai_hunts and (not deadline or time.monotonic() <= deadline - 14.0):
                     snippets = extract_high_signal_snippets(body)
                     if is_interesting or snippets:
                         ai_hunts_done += 1
@@ -2640,7 +2672,7 @@ def _fetch_and_analyze_js(
                             if sec_hit:
                                 findings.append(sec_hit)
 
-                if candidate_routes:
+                if candidate_routes and (not deadline or time.monotonic() <= deadline - 6.0):
                     findings.extend(verify_extracted_routes(js_url, candidate_routes, policy))
 
                 if not sm_url and hidden_maps_checked < 12:
@@ -2649,7 +2681,7 @@ def _fetch_and_analyze_js(
                         sm_url = js_url.split("?", 1)[0] + ".map"
                         hidden_maps_checked += 1
 
-                if sm_url and policy.in_scope(sm_url):
+                if sm_url and policy.in_scope(sm_url) and (not deadline or time.monotonic() <= deadline - 8.0):
                     sm_resp, _ = http_get(sm_url, max_bytes=6_000_000)
                     if sm_resp is not None and sm_resp.status_code == 200:
                         sm_body = getattr(sm_resp, "_nova_body", b"").decode("utf-8", "ignore")
@@ -2667,7 +2699,7 @@ def _fetch_and_analyze_js(
                             for su in sm_urls:
                                 if su not in sm_routes:
                                     sm_routes.append(su)
-                            if ai_hunts_done < MAX_AI_JS_HUNTS:
+                            if ai_hunts_done < max_ai_hunts and (not deadline or time.monotonic() <= deadline - 14.0):
                                 sm_snippets = extract_high_signal_snippets(sm_code)
                                 if sm_snippets:
                                     ai_hunts_done += 1
@@ -2690,7 +2722,7 @@ def _fetch_and_analyze_js(
                                         )
                                         if sec_hit:
                                             findings.append(sec_hit)
-                            if sm_routes:
+                            if sm_routes and (not deadline or time.monotonic() <= deadline - 6.0):
                                 findings.extend(verify_extracted_routes(js_url, sm_routes[:16], policy))
     return findings
 
@@ -2827,7 +2859,7 @@ def cmd_verify(args) -> None:
                     except Exception:
                         continue
             except concurrent.futures.TimeoutError:
-                pass
+                _mark_executor_timeout()
         finally:
             ex.shutdown(wait=False, cancel_futures=True)
 
@@ -2995,10 +3027,23 @@ def cmd_verify(args) -> None:
     cap = int(os.environ.get("NOVA_TAKEOVER_CAP", "2000"))
     sweep = prioritize_hosts(takeover_pool, policy=policy)[:cap] if takeover_pool else []
     print(f"[*] {program}: takeover check (dual-DoH claimable) pada {len(sweep)} host...")
-    with concurrent.futures.ThreadPoolExecutor(max_workers=32) as ex:
-        for f in ex.map(lambda h: check_takeover(h, policy), sweep):
-            if f:
-                findings.append(f)
+    if sweep:
+        takeover_budget = max(15.0, min(45.0, (verify_start + VERIFY_BUDGET + 35.0) - time.monotonic()))
+        ex = concurrent.futures.ThreadPoolExecutor(max_workers=32)
+        try:
+            futs = [ex.submit(check_takeover, h, policy) for h in sweep]
+            try:
+                for fut in concurrent.futures.as_completed(futs, timeout=takeover_budget):
+                    try:
+                        f = fut.result()
+                        if f:
+                            findings.append(f)
+                    except Exception:
+                        continue
+            except concurrent.futures.TimeoutError:
+                _mark_executor_timeout()
+        finally:
+            ex.shutdown(wait=False, cancel_futures=True)
 
     saved = _persist_findings(program, findings, rebuild=getattr(args, "rebuild", False))
     print(f"[=] {program}: verify selesai ({len(findings)} kandidat, {saved} VALIDATED)")
@@ -3074,22 +3119,31 @@ def cmd_diff(args) -> None:
         for host, info in hosts_state.items()
         if not host.startswith("_") and isinstance(info, dict) and policy.in_scope(host)
     ]
-    candidates.sort(
-        key=lambda item: (
-            0 if not item[1].get("v42_audited") else (1 if not item[1].get("v47_audited") else 2),
-            0 if item[1].get("interesting") else 1,
-            0 if item[1].get("http_status") in (200, 401, 403) else 2,
-            item[1].get("last_checked", ""),
+    def _diff_sort_key(item: tuple[str, dict]):
+        info = item[1]
+        is_actionable = (not info.get("catchall")) and info.get("http_status") in (200, 401, 403)
+        if not info.get("v42_audited"):
+            tier = 0 if is_actionable else 2
+        elif not info.get("v47_audited"):
+            tier = 1 if is_actionable else 2
+        else:
+            tier = 3
+        return (
+            tier,
+            0 if info.get("interesting") else 1,
+            0 if info.get("http_status") in (200, 401, 403) else 2,
+            info.get("last_checked", ""),
         )
-    )
+
+    candidates.sort(key=_diff_sort_key)
     selected = [h for h, _ in candidates[:budget]]
     if not selected:
         return
 
     print(f"[*] {program}: diff monitor pada {len(selected)}/{len(hosts_state)} tracked host...")
     LIMITER.reset_hosts()
-    diff_deadline = time.monotonic() + 95.0
-    probe_dl = diff_deadline - 30.0
+    diff_deadline = time.monotonic() + 90.0
+    probe_dl = diff_deadline - 45.0
     refreshed: list[dict] = []
     ex = concurrent.futures.ThreadPoolExecutor(max_workers=MAX_CONC)
     try:
@@ -3103,7 +3157,7 @@ def cmd_diff(args) -> None:
                 except Exception:
                     continue
         except concurrent.futures.TimeoutError:
-            pass
+            _mark_executor_timeout()
     finally:
         ex.shutdown(wait=False, cancel_futures=True)
 
@@ -3111,7 +3165,7 @@ def cmd_diff(args) -> None:
     js_targets: list[tuple[str, bool]] = []
     stamp = now_utc()
     svc_checks_done = 0
-    retro_audited = 0
+    retro_jobs: list[tuple[str, str, str, str, bool]] = []
     retro_alt_hosts: list[str] = []
 
     WAF_PREV_TITLES = (
@@ -3135,7 +3189,7 @@ def cmd_diff(args) -> None:
             base = f"{urlparse(res['url']).scheme}://{urlparse(res['url']).netloc}"
             html_body = res.get("body") or ""
 
-            if genuine_transition:
+            if genuine_transition and time.monotonic() <= diff_deadline - 15.0:
                 # Treat genuine -> 200 transitions as verification triggers, not standalone reports.
                 findings.extend(check_exposures(base, False))
                 cors_hit = check_cors(base)
@@ -3154,35 +3208,27 @@ def cmd_diff(args) -> None:
 
             audited_v42_now = bool(prev.get("v42_audited"))
             audited_v47_now = bool(prev.get("v47_audited"))
-            if (
-                not genuine_transition
-                and not audited_v47_now
-                and status in (200, 401, 403)
-                and not is_catchall
-                and retro_audited < 25
-                and time.monotonic() <= diff_deadline - 18.0
-            ):
-                retro_audited += 1
+            if genuine_transition:
                 audited_v42_now = True
                 audited_v47_now = True
-                findings.extend(check_exposures(base, False))
-                cors_hit = check_cors(base)
-                if cors_hit:
-                    findings.append(cors_hit)
-                findings.extend(
-                    check_exposed_services(base, host, res.get("title") or "", html_body, False, interesting)
-                )
-                findings.extend(check_openapi_routes(base, policy))
-                gql_f = check_graphql(base, program=program)
-                if gql_f:
-                    findings.append(gql_f)
-                if interesting:
-                    retro_alt_hosts.append(host)
+            elif not audited_v47_now:
+                if status in (200, 401, 403) and not is_catchall:
+                    if len(retro_jobs) < 35 and time.monotonic() <= diff_deadline - 22.0:
+                        audited_v42_now = True
+                        audited_v47_now = True
+                        retro_jobs.append((base, host, res.get("title") or "", html_body, interesting))
+                        if interesting:
+                            retro_alt_hosts.append(host)
+                else:
+                    # Non-actionable catchall or redirect/404/5xx hosts must rotate cleanly instead of starving real hosts.
+                    audited_v42_now = True
+                    audited_v47_now = True
             elif (
-                (genuine_transition or (interesting and status in (200, 301, 302, 307, 308, 401, 403, 404)))
+                interesting
+                and status in (200, 301, 302, 307, 308, 401, 403, 404)
                 and not is_catchall
                 and svc_checks_done < 20
-                and time.monotonic() <= diff_deadline - 20.0
+                and time.monotonic() <= diff_deadline - 22.0
             ):
                 svc_checks_done += 1
                 findings.extend(
@@ -3206,8 +3252,57 @@ def cmd_diff(args) -> None:
             hosts_state[host] = entry
             for js_url in res.get("scripts", []):
                 js_targets.append((js_url, interesting))
-        elif host in hosts_state:
+        elif host in hosts_state and isinstance(hosts_state[host], dict):
             hosts_state[host]["last_checked"] = stamp
+            hosts_state[host]["v42_audited"] = True
+            hosts_state[host]["v47_audited"] = True
+
+    if retro_jobs and time.monotonic() <= diff_deadline - 18.0:
+        retro_dl = diff_deadline - 18.0
+
+        def _audit_retro_host(job: tuple[str, str, str, str, bool]) -> list[dict]:
+            r_base, r_host, r_title, r_body, r_int = job
+            if time.monotonic() > retro_dl:
+                return []
+            local: list[dict] = []
+            local.extend(check_exposures(r_base, False))
+            if time.monotonic() > retro_dl:
+                return local
+            cors_hit = check_cors(r_base)
+            if cors_hit:
+                local.append(cors_hit)
+            if time.monotonic() > retro_dl:
+                return local
+            local.extend(check_exposed_services(r_base, r_host, r_title, r_body, False, r_int))
+            if time.monotonic() > retro_dl:
+                return local
+            local.extend(check_openapi_routes(r_base, policy))
+            if time.monotonic() > retro_dl:
+                return local
+            gql_f = check_graphql(r_base, program=program)
+            if gql_f:
+                local.append(gql_f)
+            return local
+
+        if len(retro_jobs) == 1:
+            findings.extend(_audit_retro_host(retro_jobs[0]))
+        else:
+            rex = concurrent.futures.ThreadPoolExecutor(max_workers=min(8, len(retro_jobs)))
+            try:
+                rfuts = [rex.submit(_audit_retro_host, j) for j in retro_jobs]
+                try:
+                    for fut in concurrent.futures.as_completed(rfuts, timeout=max(2.0, retro_dl - time.monotonic())):
+                        try:
+                            findings.extend(fut.result())
+                        except Exception:
+                            continue
+                except concurrent.futures.TimeoutError:
+                    _mark_executor_timeout()
+            finally:
+                rex.shutdown(wait=False, cancel_futures=True)
+
+    # Persist host audit/rotation progress before JS/alt-port stages so timeouts never lose rotation state.
+    save_hosts_state(program, hosts_state)
 
     if retro_alt_hosts and time.monotonic() <= diff_deadline - 15.0:
         retro_alt_map = probe_alt_ports_batch(retro_alt_hosts, policy, deadline=diff_deadline - 15.0)
@@ -3221,14 +3316,21 @@ def cmd_diff(args) -> None:
                 findings.extend(check_exposures(alt_url, False))
                 findings.extend(check_openapi_routes(alt_url, policy))
 
-    if js_targets and time.monotonic() <= diff_deadline:
+    if js_targets and time.monotonic() <= diff_deadline - 8.0:
         js_state = load_js_state(STATE_DIR, program)
         findings.extend(
-            _fetch_and_analyze_js(js_targets, policy, js_state, run_diff=True, program=program, deadline=diff_deadline)
+            _fetch_and_analyze_js(
+                js_targets,
+                policy,
+                js_state,
+                run_diff=True,
+                program=program,
+                deadline=diff_deadline,
+                max_ai_hunts=2,
+            )
         )
         save_js_state(STATE_DIR, program, js_state)
 
-    save_hosts_state(program, hosts_state)
     saved = _persist_findings(program, findings)
     print(f"[=] {program}: diff selesai ({len(findings)} sinyal, {saved} VALIDATED)")
 
@@ -3345,7 +3447,7 @@ def build_hot_surface_digest(date: str | None = None) -> str:
     if not rows:
         return ""
     header = [
-        f"NOVA v4.8 LIVE HOT-SURFACE DIGEST ({day})",
+        f"NOVA v4.9 LIVE HOT-SURFACE DIGEST ({day})",
         "=" * 44,
         "Scope baru & aset/route JS prioritas hari ini (diurutkan berdasarkan sinyal tertinggi):",
         "",
@@ -3408,7 +3510,7 @@ def build_new_scope_flash(date: str | None = None, last_alert_ts: int = 0) -> tu
         return "", max_ts
 
     lines = [
-        f"NOVA v4.8 NEW-SCOPE FLASH ({day})",
+        f"NOVA v4.9 NEW-SCOPE FLASH ({day})",
         "=" * 40,
         "Scope/aset paid HackerOne baru terdeteksi di run terbaru & langsung diprioritaskan:",
         "",
@@ -3448,7 +3550,7 @@ def build_briefing(date: str | None = None, include_ai: bool = True) -> str:
     """Build daily Markdown briefing of AI-validated findings."""
     findings = collect_findings(date)
     lines = [
-        f"NOVA v4.8 VALIDATED BRIEFING - {date or today_str()}",
+        f"NOVA v4.9 VALIDATED BRIEFING - {date or today_str()}",
         "=" * 48,
     ]
     if not findings:
@@ -4152,3 +4254,10 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+    if _HAD_EXECUTOR_TIMEOUT:
+        try:
+            sys.stdout.flush()
+            sys.stderr.flush()
+        except Exception:
+            pass
+        os._exit(0)

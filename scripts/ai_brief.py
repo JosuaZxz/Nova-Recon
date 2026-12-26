@@ -14,14 +14,12 @@ from js_intel import is_public_client_key
 
 NVIDIA_API_URL = "https://integrate.api.nvidia.com/v1/chat/completions"
 VALIDATOR_NVIDIA_MODELS = (
-    "nvidia/nemotron-3-ultra-550b-a55b",
     "nvidia/nemotron-3.5-super-vl-120b-a12b",
     "nvidia/nemotron-3.5-lightning-30b-a3b",
 )
 HUNTER_NVIDIA_MODELS = (
-    "nvidia/nemotron-3.5-super-vl-120b-a12b",
-    "nvidia/nemotron-3-ultra-550b-a55b",
     "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "nvidia/nemotron-3.5-super-vl-120b-a12b",
 )
 
 WAF_OR_LOGIN_NOISE = (
@@ -430,8 +428,8 @@ def _query_llm_providers(
     fast: bool = False,
     required_key: str | None = "verdict",
 ) -> dict | None:
-    """Query NVIDIA NIM models (120B Super for fast hunting, 550B Ultra for validation)."""
-    req_timeout = 20 if fast else 35
+    """Query active NVIDIA NIM models (30B Lightning for fast hunting, 120B Super for validation)."""
+    req_timeout = 12 if fast else 25
     nvidia_key = os.environ.get("NVIDIA_API_KEY", "").strip()
     if not nvidia_key:
         return None

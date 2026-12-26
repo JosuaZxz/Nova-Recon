@@ -216,8 +216,8 @@ def _is_shared_suffix(domain: str) -> bool:
     return any(base == sfx or base.endswith("." + sfx) for sfx in SHARED_HOSTING_SUFFIXES)
 
 
-def _extract_clean_host(raw: str, allow_wildcard: bool = True) -> str | None:
-    """Extract a clean domain or `*.domain` wildcard, rejecting placeholders and paths."""
+def _extract_clean_host(raw: str, allow_wildcard: bool = True, reject_subpath: bool = False) -> str | None:
+    """Extract a clean domain or `*.domain` wildcard, rejecting placeholders and optionally sub-path URLs."""
     if not raw or any(ch in raw for ch in ("<", ">", "{", "}", " ", "*.") if ch in ("<", ">", "{", "}")):
         return None
     s = raw.strip().lower()
@@ -227,12 +227,12 @@ def _extract_clean_host(raw: str, allow_wildcard: bool = True) -> str | None:
         host = parsed.netloc
         path = parsed.path.strip("/")
         # If an out-of-scope URL specifies a sub-path (e.g. domain.com/blog), do not exclude the whole host.
-        if path and not allow_wildcard:
+        if path and reject_subpath:
             return None
     else:
         parts = s.split("/", 1)
         host = parts[0]
-        if len(parts) > 1 and parts[1].strip() and not allow_wildcard:
+        if len(parts) > 1 and parts[1].strip() and reject_subpath:
             return None
 
     host = host.split("@")[-1].split(":")[0].strip(".")
@@ -262,7 +262,7 @@ def _parse_hackerone(data: list[dict]) -> list[dict]:
             ident = str(item.get("asset_identifier") or "")
             atype = str(item.get("asset_type") or "").upper()
             if not item.get("eligible_for_submission", True):
-                ex = _extract_clean_host(ident, allow_wildcard=True)
+                ex = _extract_clean_host(ident, allow_wildcard=True, reject_subpath=True)
                 if ex:
                     excludes.add(ex)
                 continue
@@ -285,8 +285,13 @@ def _parse_hackerone(data: list[dict]) -> list[dict]:
 
         for item in targets.get("out_of_scope") or []:
             ident = str(item.get("asset_identifier") or "")
+            if "://" in ident:
+                ex = _extract_clean_host(ident, allow_wildcard=True, reject_subpath=True)
+                if ex:
+                    excludes.add(ex)
+                continue
             for tok in HOST_TOKEN_RE.findall(ident):
-                ex = _extract_clean_host(tok, allow_wildcard=True)
+                ex = _extract_clean_host(tok, allow_wildcard=True, reject_subpath=True)
                 if ex:
                     excludes.add(ex)
 
@@ -557,7 +562,7 @@ def sync_paid_scopes(
             focus_list.append(slug)
 
     focus_lines = [
-        "# Active Paid HackerOne Bug Bounty Focus List (NOVA v4.8)",
+        "# Active Paid HackerOne Bug Bounty Focus List (NOVA v4.9)",
         "# Filtered strictly for HackerOne offers_bounties=true scopes and official !exclude rules.",
         "",
         *focus_list[:limit],

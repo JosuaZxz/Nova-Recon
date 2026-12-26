@@ -2610,7 +2610,7 @@ class TestNovaV22(unittest.TestCase):
                 nova._record_hot_surface("mid_admin", new_hosts=["admin-api.mid.org"], new_routes=["/api/v1/users/{id}"])
                 digest = nova.build_hot_surface_digest(day)
 
-            self.assertIn("NOVA v4.8 LIVE HOT-SURFACE DIGEST", digest)
+            self.assertIn("NOVA v4.9 LIVE HOT-SURFACE DIGEST", digest)
             self.assertIn("NEW-SCOPE: *.zeta.io", digest)
             rows = [ln for ln in digest.splitlines() if ln.startswith("- ")]
             self.assertEqual(len(rows), 3)
@@ -3458,10 +3458,183 @@ class TestNovaV22(unittest.TestCase):
             self.assertEqual(len(gen_msgs), 0)
             self.assertEqual(len(data_msgs), 1)
             msg = data_msgs[0][1]
-            self.assertIn("NOVA v4.8 NEW-SCOPE FLASH", msg)
+            self.assertIn("NOVA v4.9 NEW-SCOPE FLASH", msg)
             self.assertIn("403 WAF-BLOCKED", msg)
             self.assertIn("200 LIVE", msg)
             self.assertEqual((sdir / "_last_new_scope_ts.txt").read_text(encoding="utf-8").strip(), "1797344668")
+
+    def test_diff_prioritizes_actionable_unaudited_hosts_and_rotates_catchall_without_starvation(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            tdir, sdir, ddir, fdir = root / "targets", root / "state", root / "data", root / "findings"
+            tdir.mkdir()
+            sdir.mkdir()
+            ddir.mkdir()
+            fdir.mkdir()
+            (tdir / "demo.txt").write_text("*.demo.org\n", encoding="utf-8")
+            initial_hosts = {
+                f"catchall-{i}.demo.org": {
+                    "url": f"https://catchall-{i}.demo.org/",
+                    "http_status": 200,
+                    "title": "SPA",
+                    "redirect": "",
+                    "scripts": [],
+                    "catchall": True,
+                    "interesting": True,
+                    "last_checked": "2026-12-01 00:00:00 UTC",
+                }
+                for i in range(4)
+            }
+            initial_hosts["dead-404.demo.org"] = {
+                "url": "https://dead-404.demo.org/",
+                "http_status": 404,
+                "title": "Not Found",
+                "redirect": "",
+                "scripts": [],
+                "catchall": False,
+                "interesting": True,
+                "last_checked": "2026-12-01 00:00:00 UTC",
+            }
+            initial_hosts["real-api.demo.org"] = {
+                "url": "https://real-api.demo.org/",
+                "http_status": 200,
+                "title": "API",
+                "redirect": "",
+                "scripts": [],
+                "catchall": False,
+                "interesting": False,
+                "last_checked": "2026-12-02 00:00:00 UTC",
+            }
+            (sdir / "demo.hosts.json").write_text(json.dumps(initial_hosts), encoding="utf-8")
+
+            probed_order = []
+
+            def fake_probe(host, policy, deadline=None):
+                probed_order.append(host)
+                st = 404 if host == "dead-404.demo.org" else 200
+                ca = host.startswith("catchall-")
+                return {
+                    "host": host,
+                    "url": f"https://{host}/",
+                    "http_status": st,
+                    "title": "OK",
+                    "redirect": "",
+                    "scripts": [],
+                    "catchall": ca,
+                    "body": "",
+                    "inline_state": "",
+                }
+
+            audited_bases = []
+
+            def fake_exp(base, is_catchall):
+                audited_bases.append(base)
+                return []
+
+            with (
+                patch.object(nova, "TARGETS_DIR", tdir),
+                patch.object(nova, "STATE_DIR", sdir),
+                patch.object(nova, "DATA_DIR", ddir),
+                patch.object(nova, "FINDINGS_DIR", fdir),
+                patch.object(nova, "probe_host", side_effect=fake_probe),
+                patch.object(nova, "check_exposures", side_effect=fake_exp),
+                patch.object(nova, "check_cors", return_value=None),
+                patch.object(nova, "check_exposed_services", return_value=[]),
+                patch.object(nova, "check_openapi_routes", return_value=[]),
+                patch.object(nova, "check_graphql", return_value=None),
+                patch.object(nova, "probe_alt_ports_batch", return_value={}),
+            ):
+                # Budget=2 must pick the 1 real actionable host first rather than starving behind catchalls/404s.
+                nova.cmd_diff(argparse.Namespace(program="demo", budget=2))
+
+            self.assertIn("https://real-api.demo.org", audited_bases)
+            saved = json.loads((sdir / "demo.hosts.json").read_text(encoding="utf-8"))
+            self.assertTrue(saved["real-api.demo.org"].get("v47_audited"))
+            # The second probed host (catchall or 404) must also be marked v47_audited so it rotates cleanly.
+            second_host = [h for h in probed_order if h != "real-api.demo.org"][0]
+            self.assertTrue(saved[second_host].get("v47_audited"))
+
+    def test_probe_host_skips_unreachable_multi_ip_web_ports_and_cmd_probe_drops_stalled_tail_queue(self):
+        policy = scope_guard.ProgramPolicy(program="demo", includes=["*.demo.org"])
+        many_ips = [f"93.184.216.{i}" for i in range(1, 10)]
+        with (
+            patch.object(nova, "resolve_a", return_value=many_ips),
+            patch.object(nova, "_has_reachable_web_port", return_value=False) as m_tcp,
+            patch.object(nova, "http_get") as m_http,
+        ):
+            res = nova.probe_host("gw.demo.org", policy)
+        self.assertEqual(res["status"], "no-http")
+        self.assertEqual(m_tcp.call_count, 2)
+        m_http.assert_not_called()
+
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            tdir, sdir, ddir, fdir = root / "targets", root / "state", root / "data", root / "findings"
+            tdir.mkdir()
+            sdir.mkdir()
+            (ddir / "demo").mkdir(parents=True)
+            fdir.mkdir()
+            (tdir / "demo.txt").write_text("*.demo.org\n", encoding="utf-8")
+            (ddir / "demo" / "probe_batch.txt").write_text("hung1.demo.org\nhung2.demo.org\n", encoding="utf-8")
+
+            with (
+                patch.object(nova, "TARGETS_DIR", tdir),
+                patch.object(nova, "STATE_DIR", sdir),
+                patch.object(nova, "DATA_DIR", ddir),
+                patch.object(nova, "FINDINGS_DIR", fdir),
+                patch.object(nova, "probe_host", return_value=None),
+                patch.object(nova.concurrent.futures, "as_completed", side_effect=nova.concurrent.futures.TimeoutError()),
+            ):
+                nova.cmd_probe(argparse.Namespace(program="demo", batch_file=None))
+
+            self.assertEqual(nova.load_queue("demo"), set())
+
+    def test_scope_sync_extracts_in_scope_url_with_subpath_without_over_excluding_oos_subpath(self):
+        import scope_sync
+
+        sample_feed = [
+            {
+                "handle": "travel_demo",
+                "name": "Travel Demo",
+                "url": "https://hackerone.com/travel_demo",
+                "submission_state": "open",
+                "offers_bounties": True,
+                "response_efficiency_percentage": 95,
+                "targets": {
+                    "in_scope": [
+                        {
+                            "asset_identifier": "https://portal.traveldemo.test/account/wallet",
+                            "asset_type": "URL",
+                            "eligible_for_submission": True,
+                            "eligible_for_bounty": True,
+                            "max_severity": "high",
+                            "instruction": "",
+                        }
+                    ],
+                    "out_of_scope": [
+                        {
+                            "asset_identifier": "https://portal.traveldemo.test/blog",
+                            "asset_type": "URL",
+                        },
+                        {
+                            "asset_identifier": "https://status.traveldemo.test",
+                            "asset_type": "URL",
+                        },
+                    ],
+                },
+            }
+        ]
+        parsed = scope_sync._parse_hackerone(sample_feed)
+        self.assertEqual(len(parsed), 1)
+        self.assertIn("=portal.traveldemo.test", parsed[0]["wildcards"])
+        self.assertNotIn("portal.traveldemo.test", parsed[0]["excludes"])
+        self.assertIn("status.traveldemo.test", parsed[0]["excludes"])
+
+    def test_nvidia_model_lists_exclude_retired_404_ultra_model_and_have_active_failover(self):
+        self.assertNotIn("nvidia/nemotron-3-ultra-550b-a55b", ai_brief.VALIDATOR_NVIDIA_MODELS)
+        self.assertNotIn("nvidia/nemotron-3-ultra-550b-a55b", ai_brief.HUNTER_NVIDIA_MODELS)
+        self.assertGreaterEqual(len(ai_brief.VALIDATOR_NVIDIA_MODELS), 2)
+        self.assertGreaterEqual(len(ai_brief.HUNTER_NVIDIA_MODELS), 2)
 
 
 if __name__ == "__main__":

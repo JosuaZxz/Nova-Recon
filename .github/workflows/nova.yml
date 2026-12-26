@@ -1,4 +1,4 @@
-name: NOVA v4.8 - High-Severity HackerOne 6-Shard Recon, Service Audit & Reporting Pipeline
+name: NOVA v4.9 - High-Severity HackerOne 6-Shard Recon, Service Audit & Reporting Pipeline
 
 on:
   schedule:
@@ -74,7 +74,7 @@ jobs:
             --programs "$INPUT_PROGRAMS" \
             --github-output "$GITHUB_OUTPUT"
           {
-            echo "### NOVA v4.8 run #${{ github.run_number }} (High-Severity HackerOne 6-Shard Matrix)"
+            echo "### NOVA v4.9 run #${{ github.run_number }} (High-Severity HackerOne 6-Shard Matrix)"
             echo "- Target per shard: **$PER_SHARD**"
           } >> "$GITHUB_STEP_SUMMARY"
 
@@ -187,7 +187,7 @@ jobs:
             timeout 120s python3 scripts/nova.py monitor --program "$P" --merge-file "data/$P/subfinder.txt" || echo "[!] monitor timeout/error pada $P"
             timeout 150s python3 scripts/nova.py probe --program "$P" || echo "[!] probe timeout/error pada $P"
             timeout 240s python3 scripts/nova.py verify --program "$P" || echo "[!] verify timeout/error pada $P"
-            timeout 120s python3 scripts/nova.py diff --program "$P" || echo "[!] diff timeout/error pada $P"
+            timeout 140s python3 scripts/nova.py diff --program "$P" || echo "[!] diff timeout/error pada $P"
             for sf in state/"$P".*; do
               cp -f "$sf" shard_out/state/
             done
