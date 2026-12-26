@@ -1,4 +1,566 @@
 {
+ "https://v0.app/chat-static/_next/static/immutable/chunks/0j7lg1ce5a8l4.js": {
+  "last_url": "https://v0.app/chat-static/_next/static/immutable/chunks/0j7lg1ce5a8l4.js",
+  "sha256": "3e00b884df614a7fc0fc",
+  "routes": [
+   "/api/chat/integrations/oauth/initiate",
+   "/api/chat/integrations/oauth/status",
+   "/api/chat/integrations/slack-mcp/authorize",
+   "/api/v2/chats/:chatId/connect/status",
+   "/api/v2/internal/chats/:chatId/artifacts/:artifactId/preview",
+   "/api/v2/internal/chats/:chatId/artifacts/:artifactId/publish",
+   "/api/v2/internal/chats/:chatId/messages/:messageId/security-review-status",
+   "/api/v2/internal/chats/{param}/artifacts/{param}/download",
+   "/api/v2/internal/integrations/connect/services/",
+   "/api/v2/mcp-servers",
+   "/api/v2/mcp-servers/:mcpServerId"
+  ],
+  "graphql_ops": [],
+  "updated": "2026-12-26 07:45:16 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v28_swept": true,
+  "v50_js_audited": true
+ },
+ "https://v0.app/chat-static/_next/static/immutable/chunks/0zn9kcka934nd.js": {
+  "last_url": "https://v0.app/chat-static/_next/static/immutable/chunks/0zn9kcka934nd.js",
+  "sha256": "db3776978e754debf8e8",
+  "routes": [
+   "/api/v2/internal/chats/:chatId/agent-workspace/admin/resume",
+   "/api/v2/internal/chats/:chatId/agent-workspace/admin/sleep",
+   "/api/v2/internal/chats/:chatId/agent-workspace/create",
+   "/api/v2/internal/chats/:chatId/artifacts/:artifactId/publication",
+   "/api/v2/internal/chats/:chatId/artifacts/:artifactId/publish",
+   "/api/v2/internal/chats/:chatId/git-connection",
+   "/api/v2/internal/chats/:chatId/git-connection/reset-deleted-branch",
+   "/api/v2/internal/chats/:chatId/git/pushed-branch",
+   "/api/v2/internal/chats/:chatId/workspace-download",
+   "/api/v2/internal/deployments/:deploymentId/alias",
+   "/api/v2/internal/git-providers/:provider/pull-request",
+   "/api/v2/internal/projects/deployment-protection"
+  ],
+  "graphql_ops": [],
+  "updated": "2026-12-26 07:45:14 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v28_swept": true,
+  "v50_js_audited": true
+ },
+ "https://v0.app/chat-static/_next/static/immutable/chunks/0mueam9o7vaec.js": {
+  "last_url": "https://v0.app/chat-static/_next/static/immutable/chunks/0mueam9o7vaec.js",
+  "sha256": "7756584d219b062b5335",
+  "routes": [
+   "/api/plan",
+   "/api/v2/internal/chatgpt-allowance/models/:scopeId",
+   "/api/v2/internal/chats/:chatId/agent-workspace/blueprint",
+   "/api/v2/internal/chats/:chatId/agent-workspace/blueprint/write-access",
+   "/api/v2/internal/chats/:chatId/agent-workspace/services/:name/logs",
+   "/api/v2/internal/chats/:chatId/agent-workspace/tasks/:taskId",
+   "/api/v2/internal/chats/:chatId/agent-workspace/terminal",
+   "/api/v2/internal/chats/:chatId/deployment-suggestion-responses",
+   "/api/v2/internal/chats/:chatId/git-connection/reset-deleted-branch",
+   "/api/v2/internal/chats/:chatId/messages/:messageId/diff-stats",
+   "/api/v2/internal/chats/:chatId/project-chat-child-chats",
+   "/api/v2/internal/chats/:chatId/project-chat-overview",
+   "/api/v2/internal/chats/:chatId/reference-repositories",
+   "/api/v2/internal/chats/:chatId/repository-deployments",
+   "/api/v2/internal/chats/:chatId/snowflake-hosting/disable",
+   "/api/v2/internal/chats/{param}/agent-workspace/services/{param}/logs",
+   "/api/v2/internal/chats/{param}/agent-workspace/tasks/{param}",
+   "/api/v2/internal/chats/{param}/artifacts/{param}/download",
+   "/api/v2/internal/gateway-models",
+   "/api/v2/internal/git-providers/:provider/:namespace/:repo",
+   "/api/v2/internal/git-providers/:provider/:namespace/:repo/branches",
+   "/api/v2/internal/git-providers/:provider/repo-index",
+   "/api/v2/internal/integrations/connect/catalog",
+   "/api/v2/internal/integrations/marketplace/catalog",
+   "/api/v2/internal/integrations/vercel-postgres",
+   "/api/v2/internal/vm/open-stable"
+  ],
+  "graphql_ops": [],
+  "updated": "2026-12-26 07:45:13 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v28_swept": true,
+  "v50_js_audited": true
+ },
+ "https://v0.app/chat-static/_next/static/immutable/chunks/0ks0rgq02ge8u.js": {
+  "last_url": "https://v0.app/chat-static/_next/static/immutable/chunks/0ks0rgq02ge8u.js",
+  "sha256": "1298c2781ea89af4cce5",
+  "routes": [
+   "/api/plan",
+   "/api/v2/internal/chatgpt-allowance/models/:scopeId",
+   "/api/v2/internal/chats/:chatId/agent-workspace/blueprint",
+   "/api/v2/internal/chats/:chatId/agent-workspace/blueprint/write-access",
+   "/api/v2/internal/chats/:chatId/agent-workspace/services/:name/logs",
+   "/api/v2/internal/chats/:chatId/agent-workspace/tasks/:taskId",
+   "/api/v2/internal/chats/:chatId/agent-workspace/terminal",
+   "/api/v2/internal/chats/:chatId/deployment-suggestion-responses",
+   "/api/v2/internal/chats/:chatId/git-connection/reset-deleted-branch",
+   "/api/v2/internal/chats/:chatId/messages/:messageId/diff-stats",
+   "/api/v2/internal/chats/:chatId/project-chat-child-chats",
+   "/api/v2/internal/chats/:chatId/project-chat-overview",
+   "/api/v2/internal/chats/:chatId/reference-repositories",
+   "/api/v2/internal/chats/:chatId/repository-deployments",
+   "/api/v2/internal/chats/:chatId/snowflake-hosting/disable",
+   "/api/v2/internal/chats/{param}/agent-workspace/services/{param}/logs",
+   "/api/v2/internal/chats/{param}/agent-workspace/tasks/{param}",
+   "/api/v2/internal/chats/{param}/artifacts/{param}/download",
+   "/api/v2/internal/gateway-models",
+   "/api/v2/internal/git-providers/:provider/:namespace/:repo",
+   "/api/v2/internal/git-providers/:provider/:namespace/:repo/branches",
+   "/api/v2/internal/git-providers/:provider/repo-index",
+   "/api/v2/internal/integrations/connect/catalog",
+   "/api/v2/internal/integrations/marketplace/catalog",
+   "/api/v2/internal/integrations/vercel-postgres",
+   "/api/v2/internal/vm/open-stable"
+  ],
+  "graphql_ops": [],
+  "updated": "2026-12-26 07:45:12 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v28_swept": true,
+  "v50_js_audited": true
+ },
+ "https://v0.app/chat-static/_next/static/immutable/chunks/0m-xqwgl3jkex.js": {
+  "last_url": "https://v0.app/chat-static/_next/static/immutable/chunks/0m-xqwgl3jkex.js",
+  "sha256": "f04196bbc9b2fb9c4651",
+  "routes": [
+   "/api/plan",
+   "/api/v2/internal/chatgpt-allowance/models/:scopeId",
+   "/api/v2/internal/chats/:chatId/agent-workspace/blueprint",
+   "/api/v2/internal/chats/:chatId/agent-workspace/blueprint/write-access",
+   "/api/v2/internal/chats/:chatId/agent-workspace/services/:name/logs",
+   "/api/v2/internal/chats/:chatId/agent-workspace/tasks/:taskId",
+   "/api/v2/internal/chats/:chatId/agent-workspace/terminal",
+   "/api/v2/internal/chats/:chatId/deployment-suggestion-responses",
+   "/api/v2/internal/chats/:chatId/git-connection/reset-deleted-branch",
+   "/api/v2/internal/chats/:chatId/messages/:messageId/diff-stats",
+   "/api/v2/internal/chats/:chatId/project-chat-child-chats",
+   "/api/v2/internal/chats/:chatId/project-chat-overview",
+   "/api/v2/internal/chats/:chatId/reference-repositories",
+   "/api/v2/internal/chats/:chatId/repository-deployments",
+   "/api/v2/internal/chats/:chatId/snowflake-hosting/disable",
+   "/api/v2/internal/chats/{param}/agent-workspace/services/{param}/logs",
+   "/api/v2/internal/chats/{param}/agent-workspace/tasks/{param}",
+   "/api/v2/internal/chats/{param}/artifacts/{param}/download",
+   "/api/v2/internal/gateway-models",
+   "/api/v2/internal/git-providers/:provider/:namespace/:repo",
+   "/api/v2/internal/git-providers/:provider/:namespace/:repo/branches",
+   "/api/v2/internal/git-providers/:provider/repo-index",
+   "/api/v2/internal/integrations/connect/catalog",
+   "/api/v2/internal/integrations/marketplace/catalog",
+   "/api/v2/internal/integrations/vercel-postgres",
+   "/api/v2/internal/vm/open-stable"
+  ],
+  "graphql_ops": [],
+  "updated": "2026-12-26 07:45:10 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v28_swept": true,
+  "v50_js_audited": true
+ },
+ "https://v0.app/chat-static/_next/static/immutable/chunks/01clczv4n72ia.js": {
+  "last_url": "https://v0.app/chat-static/_next/static/immutable/chunks/01clczv4n72ia.js",
+  "sha256": "398b67f53841c5293dec",
+  "routes": [
+   "/api/plan",
+   "/api/v2/internal/chatgpt-allowance/models/:scopeId",
+   "/api/v2/internal/chats/:chatId/agent-workspace/blueprint",
+   "/api/v2/internal/chats/:chatId/agent-workspace/blueprint/write-access",
+   "/api/v2/internal/chats/:chatId/agent-workspace/services/:name/logs",
+   "/api/v2/internal/chats/:chatId/agent-workspace/tasks/:taskId",
+   "/api/v2/internal/chats/:chatId/agent-workspace/terminal",
+   "/api/v2/internal/chats/:chatId/deployment-suggestion-responses",
+   "/api/v2/internal/chats/:chatId/git-connection/reset-deleted-branch",
+   "/api/v2/internal/chats/:chatId/messages/:messageId/diff-stats",
+   "/api/v2/internal/chats/:chatId/project-chat-child-chats",
+   "/api/v2/internal/chats/:chatId/project-chat-overview",
+   "/api/v2/internal/chats/:chatId/reference-repositories",
+   "/api/v2/internal/chats/:chatId/repository-deployments",
+   "/api/v2/internal/chats/:chatId/snowflake-hosting/disable",
+   "/api/v2/internal/chats/{param}/agent-workspace/services/{param}/logs",
+   "/api/v2/internal/chats/{param}/agent-workspace/tasks/{param}",
+   "/api/v2/internal/chats/{param}/artifacts/{param}/download",
+   "/api/v2/internal/gateway-models",
+   "/api/v2/internal/git-providers/:provider/:namespace/:repo",
+   "/api/v2/internal/git-providers/:provider/:namespace/:repo/branches",
+   "/api/v2/internal/git-providers/:provider/repo-index",
+   "/api/v2/internal/integrations/connect/catalog",
+   "/api/v2/internal/integrations/marketplace/catalog",
+   "/api/v2/internal/integrations/vercel-postgres",
+   "/api/v2/internal/vm/open-stable"
+  ],
+  "graphql_ops": [],
+  "updated": "2026-12-26 07:45:08 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v28_swept": true,
+  "v50_js_audited": true
+ },
+ "https://v0.app/chat-static/_next/static/immutable/chunks/0cl6_gi5xid-c.js": {
+  "last_url": "https://v0.app/chat-static/_next/static/immutable/chunks/0cl6_gi5xid-c.js",
+  "sha256": "098c4942931a1db5d7d9",
+  "routes": [
+   "/api/plan",
+   "/api/v2/internal/chatgpt-allowance/models/:scopeId",
+   "/api/v2/internal/chats/:chatId/agent-workspace/blueprint",
+   "/api/v2/internal/chats/:chatId/agent-workspace/blueprint/write-access",
+   "/api/v2/internal/chats/:chatId/agent-workspace/services/:name/logs",
+   "/api/v2/internal/chats/:chatId/agent-workspace/tasks/:taskId",
+   "/api/v2/internal/chats/:chatId/agent-workspace/terminal",
+   "/api/v2/internal/chats/:chatId/deployment-suggestion-responses",
+   "/api/v2/internal/chats/:chatId/git-connection/reset-deleted-branch",
+   "/api/v2/internal/chats/:chatId/messages/:messageId/diff-stats",
+   "/api/v2/internal/chats/:chatId/project-chat-child-chats",
+   "/api/v2/internal/chats/:chatId/project-chat-overview",
+   "/api/v2/internal/chats/:chatId/reference-repositories",
+   "/api/v2/internal/chats/:chatId/repository-deployments",
+   "/api/v2/internal/chats/:chatId/snowflake-hosting/disable",
+   "/api/v2/internal/chats/{param}/agent-workspace/services/{param}/logs",
+   "/api/v2/internal/chats/{param}/agent-workspace/tasks/{param}",
+   "/api/v2/internal/chats/{param}/artifacts/{param}/download",
+   "/api/v2/internal/gateway-models",
+   "/api/v2/internal/git-providers/:provider/:namespace/:repo",
+   "/api/v2/internal/git-providers/:provider/:namespace/:repo/branches",
+   "/api/v2/internal/git-providers/:provider/repo-index",
+   "/api/v2/internal/integrations/connect/catalog",
+   "/api/v2/internal/integrations/marketplace/catalog",
+   "/api/v2/internal/integrations/vercel-postgres",
+   "/api/v2/internal/vm/open-stable"
+  ],
+  "graphql_ops": [],
+  "updated": "2026-12-26 07:45:06 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v28_swept": true,
+  "v50_js_audited": true
+ },
+ "https://community.vercel.com/vc-ap-9bd325/_next/static/immutable/chunks/2qsosdv572wo_.js": {
+  "last_url": "https://community.vercel.com/vc-ap-9bd325/_next/static/immutable/chunks/2qsosdv572wo_.js",
+  "sha256": "a2094a48b218d3ad3fa3",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-26 07:45:05 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://community.vercel.com/vc-ap-9bd325/_next/static/immutable/chunks/1m0qplgqcyxrm.js": {
+  "last_url": "https://community.vercel.com/vc-ap-9bd325/_next/static/immutable/chunks/1m0qplgqcyxrm.js",
+  "sha256": "356edc84dca7429b3103",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-26 07:45:04 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://community.vercel.com/vc-ap-9bd325/_next/static/immutable/chunks/1m1swprf6qtzh.js": {
+  "last_url": "https://community.vercel.com/vc-ap-9bd325/_next/static/immutable/chunks/1m1swprf6qtzh.js",
+  "sha256": "fc09830e6f0d440e2e24",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-26 07:45:04 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://community.vercel.com/vc-ap-9bd325/_next/static/immutable/chunks/1o9rs9g9clt1e.js": {
+  "last_url": "https://community.vercel.com/vc-ap-9bd325/_next/static/immutable/chunks/1o9rs9g9clt1e.js",
+  "sha256": "ec79d1c715ad3667aa56",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-26 07:45:04 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://community.vercel.com/vc-ap-9bd325/_next/static/immutable/chunks/1r3-dd_1kk8r0.js": {
+  "last_url": "https://community.vercel.com/vc-ap-9bd325/_next/static/immutable/chunks/1r3-dd_1kk8r0.js",
+  "sha256": "78c95769d19c03abb370",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-26 07:45:04 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://community.vercel.com/vc-ap-9bd325/_next/static/immutable/chunks/1woqnwmjyswmj.js": {
+  "last_url": "https://community.vercel.com/vc-ap-9bd325/_next/static/immutable/chunks/1woqnwmjyswmj.js",
+  "sha256": "a68496b16cfcffe75bd2",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-26 07:45:04 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://community.vercel.com/vc-ap-9bd325/_next/static/immutable/chunks/2lc0yw_t0w2tu.js": {
+  "last_url": "https://community.vercel.com/vc-ap-9bd325/_next/static/immutable/chunks/2lc0yw_t0w2tu.js",
+  "sha256": "79e323461c790d6de2a9",
+  "routes": [
+   "/internal/api/avatars/{param}"
+  ],
+  "graphql_ops": [],
+  "updated": "2026-12-26 07:45:04 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true,
+  "v28_swept": true
+ },
+ "https://community.vercel.com/vc-ap-9bd325/_next/static/immutable/chunks/2leqgcqpjc47t.js": {
+  "last_url": "https://community.vercel.com/vc-ap-9bd325/_next/static/immutable/chunks/2leqgcqpjc47t.js",
+  "sha256": "434cdc167472d7ebd2e0",
+  "routes": [
+   "/internal/api/forum/notifications",
+   "/internal/api/workflow-runs/{param}"
+  ],
+  "graphql_ops": [],
+  "updated": "2026-12-26 07:45:04 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true,
+  "v28_swept": true
+ },
+ "https://community.vercel.com/vc-ap-9bd325/_next/static/immutable/chunks/0t297admehn7_.js": {
+  "last_url": "https://community.vercel.com/vc-ap-9bd325/_next/static/immutable/chunks/0t297admehn7_.js",
+  "sha256": "f78a4a29246d2be26c8c",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-26 07:45:03 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://community.vercel.com/vc-ap-9bd325/_next/static/immutable/chunks/0tjcdbnzh3bow.js": {
+  "last_url": "https://community.vercel.com/vc-ap-9bd325/_next/static/immutable/chunks/0tjcdbnzh3bow.js",
+  "sha256": "8bc6709301cfb496b7bd",
+  "routes": [
+   "/internal/api/forum/search-index"
+  ],
+  "graphql_ops": [],
+  "updated": "2026-12-26 07:45:03 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true,
+  "v28_swept": true
+ },
+ "https://community.vercel.com/vc-ap-9bd325/_next/static/immutable/chunks/0y1csvwkx0vb6.js": {
+  "last_url": "https://community.vercel.com/vc-ap-9bd325/_next/static/immutable/chunks/0y1csvwkx0vb6.js",
+  "sha256": "025d8d95d0a8bc8b201e",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-26 07:45:03 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://community.vercel.com/vc-ap-9bd325/_next/static/immutable/chunks/13wovixlg5aa2.js": {
+  "last_url": "https://community.vercel.com/vc-ap-9bd325/_next/static/immutable/chunks/13wovixlg5aa2.js",
+  "sha256": "8f992385b913b7f3f853",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-26 07:45:03 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://community.vercel.com/vc-ap-9bd325/_next/static/immutable/chunks/18h9dqvrs3gll.js": {
+  "last_url": "https://community.vercel.com/vc-ap-9bd325/_next/static/immutable/chunks/18h9dqvrs3gll.js",
+  "sha256": "f241dc2b6133e556faca",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-26 07:45:03 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://community.vercel.com/vc-ap-9bd325/_next/static/immutable/chunks/18wfdpcrhtr1i.js": {
+  "last_url": "https://community.vercel.com/vc-ap-9bd325/_next/static/immutable/chunks/18wfdpcrhtr1i.js",
+  "sha256": "b048097c381d53f1a526",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-26 07:45:03 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://community.vercel.com/vc-ap-9bd325/_next/static/immutable/chunks/1ah_uph3e6vx3.js": {
+  "last_url": "https://community.vercel.com/vc-ap-9bd325/_next/static/immutable/chunks/1ah_uph3e6vx3.js",
+  "sha256": "170aa0b1ba8effdc54bb",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-26 07:45:03 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://community.vercel.com/vc-ap-9bd325/_next/static/immutable/chunks/1fmj_-b7jcjb_.js": {
+  "last_url": "https://community.vercel.com/vc-ap-9bd325/_next/static/immutable/chunks/1fmj_-b7jcjb_.js",
+  "sha256": "d7f92b71d22d1589b814",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-26 07:45:03 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://community.vercel.com/vc-ap-9bd325/_next/static/immutable/chunks/1irfw3ygyx6i-.js": {
+  "last_url": "https://community.vercel.com/vc-ap-9bd325/_next/static/immutable/chunks/1irfw3ygyx6i-.js",
+  "sha256": "3e10169a58cff823e941",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-26 07:45:03 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://community.vercel.com/vc-ap-9bd325/_next/static/immutable/chunks/03vgbp32kgw3_.js": {
+  "last_url": "https://community.vercel.com/vc-ap-9bd325/_next/static/immutable/chunks/03vgbp32kgw3_.js",
+  "sha256": "a43bad931eb026a94b66",
+  "routes": [
+   "/internal/api/forum/search",
+   "/internal/api/members/{param}/vercel"
+  ],
+  "graphql_ops": [],
+  "updated": "2026-12-26 07:45:02 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true,
+  "v28_swept": true
+ },
+ "https://community.vercel.com/vc-ap-9bd325/_next/static/immutable/chunks/07vt9gttjp8eq.js": {
+  "last_url": "https://community.vercel.com/vc-ap-9bd325/_next/static/immutable/chunks/07vt9gttjp8eq.js",
+  "sha256": "46402bce37b2abfd1fcd",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-26 07:45:02 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://community.vercel.com/vc-ap-9bd325/_next/static/immutable/chunks/0dleb4_uvs07g.js": {
+  "last_url": "https://community.vercel.com/vc-ap-9bd325/_next/static/immutable/chunks/0dleb4_uvs07g.js",
+  "sha256": "641f621786883f3cc7d8",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-26 07:45:02 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://community.vercel.com/vc-ap-9bd325/_next/static/immutable/chunks/0shqop3gb4v5r.js": {
+  "last_url": "https://community.vercel.com/vc-ap-9bd325/_next/static/immutable/chunks/0shqop3gb4v5r.js",
+  "sha256": "5b4d70fa5ed66872a08e",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-26 07:45:02 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://community.vercel.com/vc-ap-9bd325/_next/static/immutable/chunks/0su2fvp9ead_2.js": {
+  "last_url": "https://community.vercel.com/vc-ap-9bd325/_next/static/immutable/chunks/0su2fvp9ead_2.js",
+  "sha256": "532fb5143bf57acc3daf",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-26 07:45:02 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://community.vercel.com/vc-ap-9bd325/_next/static/immutable/chunks/00twi7ciz5zy_.js": {
+  "last_url": "https://community.vercel.com/vc-ap-9bd325/_next/static/immutable/chunks/00twi7ciz5zy_.js",
+  "sha256": "8cfe4060d05dd577e504",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-26 07:44:59 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://community.vercel.com/vc-ap-9bd325/_next/static/immutable/chunks/03rt_f4r-q3r0.js": {
+  "last_url": "https://community.vercel.com/vc-ap-9bd325/_next/static/immutable/chunks/03rt_f4r-q3r0.js",
+  "sha256": "58deeef8af21d49ffb9d",
+  "routes": [
+   "/admin/design",
+   "/admin/emails",
+   "/admin/emails/{param}",
+   "/admin/moderation",
+   "/admin/review",
+   "/admin/users",
+   "/internal/chat",
+   "/internal/dashboard",
+   "/internal/live"
+  ],
+  "graphql_ops": [],
+  "updated": "2026-12-26 07:44:59 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true,
+  "v28_swept": true
+ },
+ "https://community.vercel.com/_next/static/immutable/chunks/3iixgupoe3id-.js": {
+  "last_url": "https://community.vercel.com/_next/static/immutable/chunks/3iixgupoe3id-.js",
+  "sha256": "0448e15dcad995566fb5",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-26 07:44:58 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://community.vercel.com/_next/static/immutable/chunks/33r6n7farzu7s.js": {
+  "last_url": "https://community.vercel.com/_next/static/immutable/chunks/33r6n7farzu7s.js",
+  "sha256": "3737c85314cfad51bfe1",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-26 07:44:57 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://community.vercel.com/_next/static/immutable/chunks/3fznn38r02cuq.js": {
+  "last_url": "https://community.vercel.com/_next/static/immutable/chunks/3fznn38r02cuq.js",
+  "sha256": "1a1460b8aac0bfacf07f",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-26 07:44:57 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://community.vercel.com/_next/static/immutable/chunks/1o9rs9g9clt1e.js": {
+  "last_url": "https://community.vercel.com/_next/static/immutable/chunks/1o9rs9g9clt1e.js",
+  "sha256": "ec79d1c715ad3667aa56",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-26 07:44:56 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://community.vercel.com/_next/static/immutable/chunks/2qsosdv572wo_.js": {
+  "last_url": "https://community.vercel.com/_next/static/immutable/chunks/2qsosdv572wo_.js",
+  "sha256": "a2094a48b218d3ad3fa3",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-26 07:44:56 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://telemetry.vercel.com/_next/static/immutable/chunks/3w_mq9sznoyrl.js": {
+  "last_url": "https://telemetry.vercel.com/_next/static/immutable/chunks/3w_mq9sznoyrl.js",
+  "sha256": "61fda34872278d9dd034",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-26 07:44:55 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
  "https://partners.vercel.com/_next/static/chunks/fcf0b95c8dda8a7a.js": {
   "last_url": "https://partners.vercel.com/_next/static/chunks/fcf0b95c8dda8a7a.js?dpl=dpl_9e5tHHgM5eeqiMx9dfpXJj4jg3su",
   "sha256": "a0b9b4444620d99cd9ef",
@@ -497,19 +1059,21 @@
    "/api/v2/internal/chats/:chatId/deployments/:deploymentId"
   ],
   "graphql_ops": [],
-  "updated": "2026-12-26 07:14:29 UTC",
+  "updated": "2026-12-26 07:45:47 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
-  "v28_swept": true
+  "v28_swept": true,
+  "v50_js_audited": true
  },
  "https://v0.app/chat-static/_next/static/immutable/chunks/0tj0zs0l5ndp7.js": {
   "last_url": "https://v0.app/chat-static/_next/static/immutable/chunks/0tj0zs0l5ndp7.js",
   "sha256": "07335d5db1016b3d0091",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-26 07:14:28 UTC",
+  "updated": "2026-12-26 07:45:47 UTC",
   "v47_js_audited": true,
-  "v48_js_audited": true
+  "v48_js_audited": true,
+  "v50_js_audited": true
  },
  "https://v0.app/chat-static/_next/static/immutable/chunks/31ybt_8azeu0y.js": {
   "last_url": "https://v0.app/chat-static/_next/static/immutable/chunks/31ybt_8azeu0y.js",
@@ -521,10 +1085,11 @@
    "/v1/report"
   ],
   "graphql_ops": [],
-  "updated": "2026-12-26 07:14:28 UTC",
+  "updated": "2026-12-26 07:45:47 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
-  "v28_swept": true
+  "v28_swept": true,
+  "v50_js_audited": true
  },
  "https://v0.app/chat-static/_next/static/immutable/chunks/29rs_o_hn_qdd.js": {
   "last_url": "https://v0.app/chat-static/_next/static/immutable/chunks/29rs_o_hn_qdd.js",
@@ -535,10 +1100,11 @@
    "/api/v2/internal/prompt-queue/kick"
   ],
   "graphql_ops": [],
-  "updated": "2026-12-26 07:14:28 UTC",
+  "updated": "2026-12-26 07:45:47 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
-  "v28_swept": true
+  "v28_swept": true,
+  "v50_js_audited": true
  },
  "https://v0.app/chat-static/_next/static/immutable/chunks/2acp_l7mtvsat.js": {
   "last_url": "https://v0.app/chat-static/_next/static/immutable/chunks/2acp_l7mtvsat.js",
@@ -549,19 +1115,21 @@
    "/api/v2/internal/teams/:teamId/settings"
   ],
   "graphql_ops": [],
-  "updated": "2026-12-26 07:14:28 UTC",
+  "updated": "2026-12-26 07:45:46 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
-  "v28_swept": true
+  "v28_swept": true,
+  "v50_js_audited": true
  },
  "https://v0.app/chat-static/_next/static/immutable/chunks/0se61zlgg53qz.js": {
   "last_url": "https://v0.app/chat-static/_next/static/immutable/chunks/0se61zlgg53qz.js",
   "sha256": "56613bfdd08fe9cc0cbd",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-26 07:14:28 UTC",
+  "updated": "2026-12-26 07:45:46 UTC",
   "v47_js_audited": true,
-  "v48_js_audited": true
+  "v48_js_audited": true,
+  "v50_js_audited": true
  },
  "https://v0.app/chat-static/_next/static/immutable/chunks/16hrs4i8qjrhi.js": {
   "last_url": "https://v0.app/chat-static/_next/static/immutable/chunks/16hrs4i8qjrhi.js",
@@ -579,10 +1147,11 @@
    "/api/v2/internal/git-providers/{param}/callback"
   ],
   "graphql_ops": [],
-  "updated": "2026-12-26 07:14:27 UTC",
+  "updated": "2026-12-26 07:45:45 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
-  "v28_swept": true
+  "v28_swept": true,
+  "v50_js_audited": true
  },
  "https://v0.app/chat-static/_next/static/immutable/chunks/0jqax5k230ts1.js": {
   "last_url": "https://v0.app/chat-static/_next/static/immutable/chunks/0jqax5k230ts1.js",
@@ -592,10 +1161,11 @@
    "/api/plan"
   ],
   "graphql_ops": [],
-  "updated": "2026-12-26 07:14:27 UTC",
+  "updated": "2026-12-26 07:45:45 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
-  "v28_swept": true
+  "v28_swept": true,
+  "v50_js_audited": true
  },
  "https://v0.app/chat-static/_next/static/immutable/chunks/0v3gk9arrov58.js": {
   "last_url": "https://v0.app/chat-static/_next/static/immutable/chunks/0v3gk9arrov58.js",
@@ -604,10 +1174,11 @@
    "/api/auth/login"
   ],
   "graphql_ops": [],
-  "updated": "2026-12-26 07:14:27 UTC",
+  "updated": "2026-12-26 07:45:45 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
-  "v28_swept": true
+  "v28_swept": true,
+  "v50_js_audited": true
  },
  "https://v0.app/chat-static/_next/static/immutable/chunks/2reikl1vhpqh_.js": {
   "last_url": "https://v0.app/chat-static/_next/static/immutable/chunks/2reikl1vhpqh_.js",
@@ -618,19 +1189,21 @@
    "/api/auth/validate"
   ],
   "graphql_ops": [],
-  "updated": "2026-12-26 07:14:27 UTC",
+  "updated": "2026-12-26 07:45:44 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
-  "v28_swept": true
+  "v28_swept": true,
+  "v50_js_audited": true
  },
  "https://v0.app/chat-static/_next/static/immutable/chunks/1h99axhh6h6sm.js": {
   "last_url": "https://v0.app/chat-static/_next/static/immutable/chunks/1h99axhh6h6sm.js",
   "sha256": "00762c5fdad99d6e507d",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-26 07:14:27 UTC",
+  "updated": "2026-12-26 07:45:44 UTC",
   "v47_js_audited": true,
-  "v48_js_audited": true
+  "v48_js_audited": true,
+  "v50_js_audited": true
  },
  "https://v0.app/chat-static/_next/static/immutable/chunks/2c9f8ht55k8ui.js": {
   "last_url": "https://v0.app/chat-static/_next/static/immutable/chunks/2c9f8ht55k8ui.js",
@@ -644,10 +1217,11 @@
    "/api/v2/internal/integrations/marketplace/install"
   ],
   "graphql_ops": [],
-  "updated": "2026-12-26 07:14:27 UTC",
+  "updated": "2026-12-26 07:45:43 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
-  "v28_swept": true
+  "v28_swept": true,
+  "v50_js_audited": true
  },
  "https://v0.app/chat-static/_next/static/immutable/chunks/27hz6-p37ljpj.js": {
   "last_url": "https://v0.app/chat-static/_next/static/immutable/chunks/27hz6-p37ljpj.js",
@@ -656,10 +1230,11 @@
    "/api/v2/internal/chats/:chatId/git/deployment-status"
   ],
   "graphql_ops": [],
-  "updated": "2026-12-26 07:14:27 UTC",
+  "updated": "2026-12-26 07:45:43 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
-  "v28_swept": true
+  "v28_swept": true,
+  "v50_js_audited": true
  },
  "https://v0.app/chat-static/_next/static/immutable/chunks/15qe2r16po8wo.js": {
   "last_url": "https://v0.app/chat-static/_next/static/immutable/chunks/15qe2r16po8wo.js",
@@ -668,19 +1243,21 @@
    "/api/auth/login"
   ],
   "graphql_ops": [],
-  "updated": "2026-12-26 07:14:26 UTC",
+  "updated": "2026-12-26 07:45:43 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
-  "v28_swept": true
+  "v28_swept": true,
+  "v50_js_audited": true
  },
  "https://v0.app/chat-static/_next/static/immutable/chunks/30xuy752pn3mk.js": {
   "last_url": "https://v0.app/chat-static/_next/static/immutable/chunks/30xuy752pn3mk.js",
   "sha256": "c7037ea10e12c0685373",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-26 07:14:26 UTC",
+  "updated": "2026-12-26 07:45:43 UTC",
   "v47_js_audited": true,
-  "v48_js_audited": true
+  "v48_js_audited": true,
+  "v50_js_audited": true
  },
  "https://v0.app/chat-static/_next/static/immutable/chunks/22sbup9x8lydw.js": {
   "last_url": "https://v0.app/chat-static/_next/static/immutable/chunks/22sbup9x8lydw.js",
@@ -689,82 +1266,91 @@
    "/api/auth/update"
   ],
   "graphql_ops": [],
-  "updated": "2026-12-26 07:14:26 UTC",
+  "updated": "2026-12-26 07:45:42 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
-  "v28_swept": true
+  "v28_swept": true,
+  "v50_js_audited": true
  },
  "https://v0.app/chat-static/_next/static/immutable/chunks/16q-59q39-1fn.js": {
   "last_url": "https://v0.app/chat-static/_next/static/immutable/chunks/16q-59q39-1fn.js",
   "sha256": "cb4c29347ed0f20043d3",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-26 07:14:26 UTC",
+  "updated": "2026-12-26 07:45:42 UTC",
   "v47_js_audited": true,
-  "v48_js_audited": true
+  "v48_js_audited": true,
+  "v50_js_audited": true
  },
  "https://v0.app/chat-static/_next/static/immutable/chunks/turbopack-19moiqelvvjt6.js": {
   "last_url": "https://v0.app/chat-static/_next/static/immutable/chunks/turbopack-19moiqelvvjt6.js",
   "sha256": "bfaa0afa879c7c09ba38",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-26 07:14:26 UTC",
+  "updated": "2026-12-26 07:45:42 UTC",
   "v47_js_audited": true,
-  "v48_js_audited": true
+  "v48_js_audited": true,
+  "v50_js_audited": true
  },
  "https://v0.app/chat-static/_next/static/immutable/chunks/42j3mw3wl0h9z.js": {
   "last_url": "https://v0.app/chat-static/_next/static/immutable/chunks/42j3mw3wl0h9z.js",
   "sha256": "ba0a09fea61bbafcc079",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-26 07:14:26 UTC",
+  "updated": "2026-12-26 07:45:42 UTC",
   "v47_js_audited": true,
-  "v48_js_audited": true
+  "v48_js_audited": true,
+  "v50_js_audited": true
  },
  "https://v0.app/chat-static/_next/static/immutable/chunks/1ld5g1eyli0wk.js": {
   "last_url": "https://v0.app/chat-static/_next/static/immutable/chunks/1ld5g1eyli0wk.js",
   "sha256": "17fbc1b30a290dbd24d7",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-26 07:14:26 UTC",
+  "updated": "2026-12-26 07:45:42 UTC",
   "v47_js_audited": true,
-  "v48_js_audited": true
+  "v48_js_audited": true,
+  "v50_js_audited": true
  },
  "https://v0.app/chat-static/_next/static/immutable/chunks/1mvi7dm4dxve2.js": {
   "last_url": "https://v0.app/chat-static/_next/static/immutable/chunks/1mvi7dm4dxve2.js",
   "sha256": "9281d773b98773ba0a13",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-26 07:14:25 UTC",
+  "updated": "2026-12-26 07:45:42 UTC",
   "v47_js_audited": true,
-  "v48_js_audited": true
+  "v48_js_audited": true,
+  "v50_js_audited": true
  },
  "https://v0.app/chat-static/_next/static/immutable/chunks/1g0n982y_yk3v.js": {
   "last_url": "https://v0.app/chat-static/_next/static/immutable/chunks/1g0n982y_yk3v.js",
   "sha256": "207eb4a5ca69c0e3d849",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-26 07:14:25 UTC",
+  "updated": "2026-12-26 07:45:41 UTC",
   "v47_js_audited": true,
-  "v48_js_audited": true
+  "v48_js_audited": true,
+  "v50_js_audited": true
  },
  "https://v0.app/chat-static/_next/static/immutable/chunks/0-9c_sxge02yr.js": {
   "last_url": "https://v0.app/chat-static/_next/static/immutable/chunks/0-9c_sxge02yr.js",
   "sha256": "aad46548c831ad6ee95e",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-26 07:14:25 UTC",
+  "updated": "2026-12-26 07:45:41 UTC",
   "v47_js_audited": true,
-  "v48_js_audited": true
+  "v48_js_audited": true,
+  "v50_js_audited": true
  },
  "https://datarequest.vercel.com/assets/vendor-df9d6f78f8a564bd9770ebdd3382249fdf62c9a27d5cbb0dd0040365ba20dcc6.js": {
   "last_url": "https://datarequest.vercel.com/assets/vendor-df9d6f78f8a564bd9770ebdd3382249fdf62c9a27d5cbb0dd0040365ba20dcc6.js",
-  "sha256": "b62268ea4cb4afa28184",
+  "sha256": "a00ddd846fbdde974b28",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-26 07:14:22 UTC",
+  "updated": "2026-12-26 07:45:49 UTC",
   "v47_js_audited": true,
-  "v48_js_audited": true
+  "v48_js_audited": true,
+  "v50_js_audited": true
  },
  "https://datarequest.vercel.com/assets/PrivacyRequestCenterPack-2c68d7dce64f0f054c036becc8185c7b0b0b2bbe9fb7a722086c66092f15bc7f.js": {
   "last_url": "https://datarequest.vercel.com/assets/PrivacyRequestCenterPack-2c68d7dce64f0f054c036becc8185c7b0b0b2bbe9fb7a722086c66092f15bc7f.js",
@@ -773,27 +1359,31 @@
    "/api/v2"
   ],
   "graphql_ops": [],
-  "updated": "2026-12-26 07:14:16 UTC",
+  "updated": "2026-12-26 07:45:48 UTC",
   "v47_js_audited": true,
-  "v48_js_audited": true
+  "v48_js_audited": true,
+  "v28_swept": true,
+  "v50_js_audited": true
  },
  "https://preact.examples.vercel.com/bundle.8eca2.js": {
   "last_url": "https://preact.examples.vercel.com/bundle.8eca2.js",
   "sha256": "b40aa3946897b3da1b94",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-26 07:14:15 UTC",
+  "updated": "2026-12-26 07:45:49 UTC",
   "v47_js_audited": true,
-  "v48_js_audited": true
+  "v48_js_audited": true,
+  "v50_js_audited": true
  },
  "https://preact.examples.vercel.com/bundle.9d1cc.esm.js": {
   "last_url": "https://preact.examples.vercel.com/bundle.9d1cc.esm.js",
   "sha256": "5cbe3b2861d32c43c260",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-26 07:14:15 UTC",
+  "updated": "2026-12-26 07:45:49 UTC",
   "v47_js_audited": true,
-  "v48_js_audited": true
+  "v48_js_audited": true,
+  "v50_js_audited": true
  },
  "https://v0.app/chat-static/_next/static/immutable/chunks/07fg4swifyrfe.js": {
   "last_url": "https://v0.app/chat-static/_next/static/immutable/chunks/07fg4swifyrfe.js",
@@ -894,43 +1484,6 @@
   ],
   "graphql_ops": [],
   "updated": "2026-12-24 18:28:46 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v28_swept": true
- },
- "https://v0.app/chat-static/_next/static/immutable/chunks/0cl6_gi5xid-c.js": {
-  "last_url": "https://v0.app/chat-static/_next/static/immutable/chunks/0cl6_gi5xid-c.js",
-  "sha256": "098c4942931a1db5d7d9",
-  "routes": [
-   "/api/plan",
-   "/api/v2/internal/chatgpt-allowance/models/:scopeId",
-   "/api/v2/internal/chats/:chatId/agent-workspace/blueprint",
-   "/api/v2/internal/chats/:chatId/agent-workspace/blueprint/write-access",
-   "/api/v2/internal/chats/:chatId/agent-workspace/services/:name/logs",
-   "/api/v2/internal/chats/:chatId/agent-workspace/tasks/:taskId",
-   "/api/v2/internal/chats/:chatId/agent-workspace/terminal",
-   "/api/v2/internal/chats/:chatId/deployment-suggestion-responses",
-   "/api/v2/internal/chats/:chatId/git-connection/reset-deleted-branch",
-   "/api/v2/internal/chats/:chatId/messages/:messageId/diff-stats",
-   "/api/v2/internal/chats/:chatId/project-chat-child-chats",
-   "/api/v2/internal/chats/:chatId/project-chat-overview",
-   "/api/v2/internal/chats/:chatId/reference-repositories",
-   "/api/v2/internal/chats/:chatId/repository-deployments",
-   "/api/v2/internal/chats/:chatId/snowflake-hosting/disable",
-   "/api/v2/internal/chats/{param}/agent-workspace/services/{param}/logs",
-   "/api/v2/internal/chats/{param}/agent-workspace/tasks/{param}",
-   "/api/v2/internal/chats/{param}/artifacts/{param}/download",
-   "/api/v2/internal/gateway-models",
-   "/api/v2/internal/git-providers/:provider/:namespace/:repo",
-   "/api/v2/internal/git-providers/:provider/:namespace/:repo/branches",
-   "/api/v2/internal/git-providers/:provider/repo-index",
-   "/api/v2/internal/integrations/connect/catalog",
-   "/api/v2/internal/integrations/marketplace/catalog",
-   "/api/v2/internal/integrations/vercel-postgres",
-   "/api/v2/internal/vm/open-stable"
-  ],
-  "graphql_ops": [],
-  "updated": "2026-12-24 18:28:43 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v28_swept": true
@@ -1073,66 +1626,6 @@
   "v48_js_audited": true,
   "v28_swept": true
  },
- "https://v0.app/chat-static/_next/static/immutable/chunks/01clczv4n72ia.js": {
-  "last_url": "https://v0.app/chat-static/_next/static/immutable/chunks/01clczv4n72ia.js",
-  "sha256": "398b67f53841c5293dec",
-  "routes": [
-   "/api/plan",
-   "/api/v2/internal/chatgpt-allowance/models/:scopeId",
-   "/api/v2/internal/chats/:chatId/agent-workspace/blueprint",
-   "/api/v2/internal/chats/:chatId/agent-workspace/blueprint/write-access",
-   "/api/v2/internal/chats/:chatId/agent-workspace/services/:name/logs",
-   "/api/v2/internal/chats/:chatId/agent-workspace/tasks/:taskId",
-   "/api/v2/internal/chats/:chatId/agent-workspace/terminal",
-   "/api/v2/internal/chats/:chatId/deployment-suggestion-responses",
-   "/api/v2/internal/chats/:chatId/git-connection/reset-deleted-branch",
-   "/api/v2/internal/chats/:chatId/messages/:messageId/diff-stats",
-   "/api/v2/internal/chats/:chatId/project-chat-child-chats",
-   "/api/v2/internal/chats/:chatId/project-chat-overview",
-   "/api/v2/internal/chats/:chatId/reference-repositories",
-   "/api/v2/internal/chats/:chatId/repository-deployments",
-   "/api/v2/internal/chats/:chatId/snowflake-hosting/disable",
-   "/api/v2/internal/chats/{param}/agent-workspace/services/{param}/logs",
-   "/api/v2/internal/chats/{param}/agent-workspace/tasks/{param}",
-   "/api/v2/internal/chats/{param}/artifacts/{param}/download",
-   "/api/v2/internal/gateway-models",
-   "/api/v2/internal/git-providers/:provider/:namespace/:repo",
-   "/api/v2/internal/git-providers/:provider/:namespace/:repo/branches",
-   "/api/v2/internal/git-providers/:provider/repo-index",
-   "/api/v2/internal/integrations/connect/catalog",
-   "/api/v2/internal/integrations/marketplace/catalog",
-   "/api/v2/internal/integrations/vercel-postgres",
-   "/api/v2/internal/vm/open-stable"
-  ],
-  "graphql_ops": [],
-  "updated": "2026-12-23 21:30:38 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v28_swept": true
- },
- "https://v0.app/chat-static/_next/static/immutable/chunks/0zn9kcka934nd.js": {
-  "last_url": "https://v0.app/chat-static/_next/static/immutable/chunks/0zn9kcka934nd.js",
-  "sha256": "db3776978e754debf8e8",
-  "routes": [
-   "/api/v2/internal/chats/:chatId/agent-workspace/admin/resume",
-   "/api/v2/internal/chats/:chatId/agent-workspace/admin/sleep",
-   "/api/v2/internal/chats/:chatId/agent-workspace/create",
-   "/api/v2/internal/chats/:chatId/artifacts/:artifactId/publication",
-   "/api/v2/internal/chats/:chatId/artifacts/:artifactId/publish",
-   "/api/v2/internal/chats/:chatId/git-connection",
-   "/api/v2/internal/chats/:chatId/git-connection/reset-deleted-branch",
-   "/api/v2/internal/chats/:chatId/git/pushed-branch",
-   "/api/v2/internal/chats/:chatId/workspace-download",
-   "/api/v2/internal/deployments/:deploymentId/alias",
-   "/api/v2/internal/git-providers/:provider/pull-request",
-   "/api/v2/internal/projects/deployment-protection"
-  ],
-  "graphql_ops": [],
-  "updated": "2026-12-23 20:50:45 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v28_swept": true
- },
  "https://v0.app/chat-static/_next/static/immutable/chunks/1n-d827nhtmhp.js": {
   "last_url": "https://v0.app/chat-static/_next/static/immutable/chunks/1n-d827nhtmhp.js",
   "sha256": "8bd75baa2a60249f07e8",
@@ -1179,28 +1672,6 @@
   "updated": "2026-12-23 19:37:10 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true
- },
- "https://v0.app/chat-static/_next/static/immutable/chunks/0j7lg1ce5a8l4.js": {
-  "last_url": "https://v0.app/chat-static/_next/static/immutable/chunks/0j7lg1ce5a8l4.js",
-  "sha256": "3e00b884df614a7fc0fc",
-  "routes": [
-   "/api/chat/integrations/oauth/initiate",
-   "/api/chat/integrations/oauth/status",
-   "/api/chat/integrations/slack-mcp/authorize",
-   "/api/v2/chats/:chatId/connect/status",
-   "/api/v2/internal/chats/:chatId/artifacts/:artifactId/preview",
-   "/api/v2/internal/chats/:chatId/artifacts/:artifactId/publish",
-   "/api/v2/internal/chats/:chatId/messages/:messageId/security-review-status",
-   "/api/v2/internal/chats/{param}/artifacts/{param}/download",
-   "/api/v2/internal/integrations/connect/services/",
-   "/api/v2/mcp-servers",
-   "/api/v2/mcp-servers/:mcpServerId"
-  ],
-  "graphql_ops": [],
-  "updated": "2026-12-23 19:37:10 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v28_swept": true
  },
  "https://v0.app/chat-static/_next/static/immutable/chunks/0-_d0rwsaxhtn.js": {
   "last_url": "https://v0.app/chat-static/_next/static/immutable/chunks/0-_d0rwsaxhtn.js",
@@ -1557,43 +2028,6 @@
   "updated": "2026-12-23 13:44:56 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true
- },
- "https://v0.app/chat-static/_next/static/immutable/chunks/0m-xqwgl3jkex.js": {
-  "last_url": "https://v0.app/chat-static/_next/static/immutable/chunks/0m-xqwgl3jkex.js",
-  "sha256": "f04196bbc9b2fb9c4651",
-  "routes": [
-   "/api/plan",
-   "/api/v2/internal/chatgpt-allowance/models/:scopeId",
-   "/api/v2/internal/chats/:chatId/agent-workspace/blueprint",
-   "/api/v2/internal/chats/:chatId/agent-workspace/blueprint/write-access",
-   "/api/v2/internal/chats/:chatId/agent-workspace/services/:name/logs",
-   "/api/v2/internal/chats/:chatId/agent-workspace/tasks/:taskId",
-   "/api/v2/internal/chats/:chatId/agent-workspace/terminal",
-   "/api/v2/internal/chats/:chatId/deployment-suggestion-responses",
-   "/api/v2/internal/chats/:chatId/git-connection/reset-deleted-branch",
-   "/api/v2/internal/chats/:chatId/messages/:messageId/diff-stats",
-   "/api/v2/internal/chats/:chatId/project-chat-child-chats",
-   "/api/v2/internal/chats/:chatId/project-chat-overview",
-   "/api/v2/internal/chats/:chatId/reference-repositories",
-   "/api/v2/internal/chats/:chatId/repository-deployments",
-   "/api/v2/internal/chats/:chatId/snowflake-hosting/disable",
-   "/api/v2/internal/chats/{param}/agent-workspace/services/{param}/logs",
-   "/api/v2/internal/chats/{param}/agent-workspace/tasks/{param}",
-   "/api/v2/internal/chats/{param}/artifacts/{param}/download",
-   "/api/v2/internal/gateway-models",
-   "/api/v2/internal/git-providers/:provider/:namespace/:repo",
-   "/api/v2/internal/git-providers/:provider/:namespace/:repo/branches",
-   "/api/v2/internal/git-providers/:provider/repo-index",
-   "/api/v2/internal/integrations/connect/catalog",
-   "/api/v2/internal/integrations/marketplace/catalog",
-   "/api/v2/internal/integrations/vercel-postgres",
-   "/api/v2/internal/vm/open-stable"
-  ],
-  "graphql_ops": [],
-  "updated": "2026-12-23 12:04:31 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v28_swept": true
  },
  "https://v0.app/chat-static/_next/static/immutable/chunks/1id6j1wxyj3_r.js": {
   "last_url": "https://v0.app/chat-static/_next/static/immutable/chunks/1id6j1wxyj3_r.js",
@@ -2603,43 +3037,6 @@
   "v48_js_audited": true,
   "v28_swept": true
  },
- "https://v0.app/chat-static/_next/static/immutable/chunks/0ks0rgq02ge8u.js": {
-  "last_url": "https://v0.app/chat-static/_next/static/immutable/chunks/0ks0rgq02ge8u.js",
-  "sha256": "1298c2781ea89af4cce5",
-  "routes": [
-   "/api/plan",
-   "/api/v2/internal/chatgpt-allowance/models/:scopeId",
-   "/api/v2/internal/chats/:chatId/agent-workspace/blueprint",
-   "/api/v2/internal/chats/:chatId/agent-workspace/blueprint/write-access",
-   "/api/v2/internal/chats/:chatId/agent-workspace/services/:name/logs",
-   "/api/v2/internal/chats/:chatId/agent-workspace/tasks/:taskId",
-   "/api/v2/internal/chats/:chatId/agent-workspace/terminal",
-   "/api/v2/internal/chats/:chatId/deployment-suggestion-responses",
-   "/api/v2/internal/chats/:chatId/git-connection/reset-deleted-branch",
-   "/api/v2/internal/chats/:chatId/messages/:messageId/diff-stats",
-   "/api/v2/internal/chats/:chatId/project-chat-child-chats",
-   "/api/v2/internal/chats/:chatId/project-chat-overview",
-   "/api/v2/internal/chats/:chatId/reference-repositories",
-   "/api/v2/internal/chats/:chatId/repository-deployments",
-   "/api/v2/internal/chats/:chatId/snowflake-hosting/disable",
-   "/api/v2/internal/chats/{param}/agent-workspace/services/{param}/logs",
-   "/api/v2/internal/chats/{param}/agent-workspace/tasks/{param}",
-   "/api/v2/internal/chats/{param}/artifacts/{param}/download",
-   "/api/v2/internal/gateway-models",
-   "/api/v2/internal/git-providers/:provider/:namespace/:repo",
-   "/api/v2/internal/git-providers/:provider/:namespace/:repo/branches",
-   "/api/v2/internal/git-providers/:provider/repo-index",
-   "/api/v2/internal/integrations/connect/catalog",
-   "/api/v2/internal/integrations/marketplace/catalog",
-   "/api/v2/internal/integrations/vercel-postgres",
-   "/api/v2/internal/vm/open-stable"
-  ],
-  "graphql_ops": [],
-  "updated": "2026-12-21 16:06:25 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v28_swept": true
- },
  "https://v0.app/chat-static/_next/static/immutable/chunks/36-j6q487gd0r.js": {
   "last_url": "https://v0.app/chat-static/_next/static/immutable/chunks/36-j6q487gd0r.js",
   "sha256": "a6a744070e386d992c0f",
@@ -3058,392 +3455,6 @@
   ],
   "graphql_ops": [],
   "updated": "2026-12-18 19:59:06 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v28_swept": true
- },
- "https://v0.app/chat-static/_next/static/immutable/chunks/2zpv4senx9eoq.js": {
-  "last_url": "https://v0.app/chat-static/_next/static/immutable/chunks/2zpv4senx9eoq.js",
-  "sha256": "7e30d1096173ec43870f",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-18 19:59:06 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
- },
- "https://v0.app/chat-static/_next/static/immutable/chunks/33trq3o239owr.js": {
-  "last_url": "https://v0.app/chat-static/_next/static/immutable/chunks/33trq3o239owr.js",
-  "sha256": "972d67ee31ccfee407c3",
-  "routes": [
-   "/api/v2/internal/chats/:chatId/deployments/:deploymentId"
-  ],
-  "graphql_ops": [],
-  "updated": "2026-12-18 19:59:06 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v28_swept": true
- },
- "https://v0.app/chat-static/_next/static/immutable/chunks/2093lmwoco-xs.js": {
-  "last_url": "https://v0.app/chat-static/_next/static/immutable/chunks/2093lmwoco-xs.js",
-  "sha256": "20a67c094230c9d73585",
-  "routes": [
-   "/api/auth/login"
-  ],
-  "graphql_ops": [],
-  "updated": "2026-12-18 19:59:05 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v28_swept": true
- },
- "https://v0.app/chat-static/_next/static/immutable/chunks/1qyfqtszgw0n7.js": {
-  "last_url": "https://v0.app/chat-static/_next/static/immutable/chunks/1qyfqtszgw0n7.js",
-  "sha256": "b84c113787e52666b2cd",
-  "routes": [
-   "/api/v2/internal/chats/:chatId/git/deployment-status"
-  ],
-  "graphql_ops": [],
-  "updated": "2026-12-18 19:59:05 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v28_swept": true
- },
- "https://v0.app/chat-static/_next/static/immutable/chunks/15pb4ltwrb2ka.js": {
-  "last_url": "https://v0.app/chat-static/_next/static/immutable/chunks/15pb4ltwrb2ka.js",
-  "sha256": "e9ede79546b40db29245",
-  "routes": [
-   "/api/git/connection",
-   "/api/v2/internal/chats/:chatId/agent-workspace",
-   "/api/v2/internal/chats/:chatId/deployments",
-   "/api/v2/internal/chats/:chatId/diff-stats",
-   "/api/v2/internal/chats/:chatId/git/pull-request/comments",
-   "/api/v2/internal/chats/{param}/agent-workspace/code-snapshot"
-  ],
-  "graphql_ops": [],
-  "updated": "2026-12-18 18:37:56 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v28_swept": true
- },
- "https://v0.app/chat-static/_next/static/immutable/chunks/138yw5ukvpb1h.js": {
-  "last_url": "https://v0.app/chat-static/_next/static/immutable/chunks/138yw5ukvpb1h.js",
-  "sha256": "f0a4bfceecd8f9a3365c",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-18 16:55:00 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
- },
- "https://v0.app/chat-static/_next/static/immutable/chunks/13qfk041jxgaj.js": {
-  "last_url": "https://v0.app/chat-static/_next/static/immutable/chunks/13qfk041jxgaj.js",
-  "sha256": "d3d95e81a0103d0285ae",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-18 16:55:00 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
- },
- "https://v0.app/chat-static/_next/static/immutable/chunks/14o6ytym_-xbu.js": {
-  "last_url": "https://v0.app/chat-static/_next/static/immutable/chunks/14o6ytym_-xbu.js",
-  "sha256": "5ff641063dd4b75a6a4c",
-  "routes": [
-   "/api/git/connection",
-   "/api/v2/internal/chats/:chatId/artifacts/:artifactId/frame-url",
-   "/api/v2/internal/chats/:chatId/messages/:messageId/diff-stats"
-  ],
-  "graphql_ops": [],
-  "updated": "2026-12-18 16:55:00 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v28_swept": true
- },
- "https://v0.app/chat-static/_next/static/immutable/chunks/0n_f2egfvza76.js": {
-  "last_url": "https://v0.app/chat-static/_next/static/immutable/chunks/0n_f2egfvza76.js",
-  "sha256": "4f5b0b1cc409067cc442",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-18 16:54:53 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
- },
- "https://v0.app/chat-static/_next/static/immutable/chunks/0nj7dd88k7fhk.js": {
-  "last_url": "https://v0.app/chat-static/_next/static/immutable/chunks/0nj7dd88k7fhk.js",
-  "sha256": "7dc171516607bca32a61",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-18 16:54:53 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
- },
- "https://v0.app/chat-static/_next/static/immutable/chunks/22sz9rnd089sz.js": {
-  "last_url": "https://v0.app/chat-static/_next/static/immutable/chunks/22sz9rnd089sz.js",
-  "sha256": "c176f332229fa510eaba",
-  "routes": [
-   "/api/v2/internal/chats/:chatId/git/deployment-status"
-  ],
-  "graphql_ops": [],
-  "updated": "2026-12-18 13:45:16 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v28_swept": true
- },
- "https://v0.app/chat-static/_next/static/immutable/chunks/0mueam9o7vaec.js": {
-  "last_url": "https://v0.app/chat-static/_next/static/immutable/chunks/0mueam9o7vaec.js",
-  "sha256": "7756584d219b062b5335",
-  "routes": [
-   "/api/plan",
-   "/api/v2/internal/chatgpt-allowance/models/:scopeId",
-   "/api/v2/internal/chats/:chatId/agent-workspace/blueprint",
-   "/api/v2/internal/chats/:chatId/agent-workspace/blueprint/write-access",
-   "/api/v2/internal/chats/:chatId/agent-workspace/services/:name/logs",
-   "/api/v2/internal/chats/:chatId/agent-workspace/tasks/:taskId",
-   "/api/v2/internal/chats/:chatId/agent-workspace/terminal",
-   "/api/v2/internal/chats/:chatId/deployment-suggestion-responses",
-   "/api/v2/internal/chats/:chatId/git-connection/reset-deleted-branch",
-   "/api/v2/internal/chats/:chatId/messages/:messageId/diff-stats",
-   "/api/v2/internal/chats/:chatId/project-chat-child-chats",
-   "/api/v2/internal/chats/:chatId/project-chat-overview",
-   "/api/v2/internal/chats/:chatId/reference-repositories",
-   "/api/v2/internal/chats/:chatId/repository-deployments",
-   "/api/v2/internal/chats/:chatId/snowflake-hosting/disable",
-   "/api/v2/internal/chats/{param}/agent-workspace/services/{param}/logs",
-   "/api/v2/internal/chats/{param}/agent-workspace/tasks/{param}",
-   "/api/v2/internal/chats/{param}/artifacts/{param}/download",
-   "/api/v2/internal/gateway-models",
-   "/api/v2/internal/git-providers/:provider/:namespace/:repo",
-   "/api/v2/internal/git-providers/:provider/:namespace/:repo/branches",
-   "/api/v2/internal/git-providers/:provider/repo-index",
-   "/api/v2/internal/integrations/connect/catalog",
-   "/api/v2/internal/integrations/marketplace/catalog",
-   "/api/v2/internal/integrations/vercel-postgres",
-   "/api/v2/internal/vm/open-stable"
-  ],
-  "graphql_ops": [],
-  "updated": "2026-12-18 13:45:01 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v28_swept": true
- },
- "https://v0.app/chat-static/_next/static/immutable/chunks/0gpu-no4u_73c.js": {
-  "last_url": "https://v0.app/chat-static/_next/static/immutable/chunks/0gpu-no4u_73c.js",
-  "sha256": "4150848b52e62c0e2b76",
-  "routes": [
-   "/api/v2/internal/chats/{param}/code-edits/{param}"
-  ],
-  "graphql_ops": [],
-  "updated": "2026-12-18 13:44:59 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v28_swept": true
- },
- "https://v0.app/chat-static/_next/static/immutable/chunks/0c0hxoamwjsbw.js": {
-  "last_url": "https://v0.app/chat-static/_next/static/immutable/chunks/0c0hxoamwjsbw.js",
-  "sha256": "0973c1d64c88adc8e3c9",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-18 13:44:58 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
- },
- "https://v0.app/chat-static/_next/static/immutable/chunks/0fu58qug5-gky.js": {
-  "last_url": "https://v0.app/chat-static/_next/static/immutable/chunks/0fu58qug5-gky.js",
-  "sha256": "ae2df447eeb2d43deed8",
-  "routes": [
-   "/api/chat/deployment/project-domains",
-   "/api/git/deployment",
-   "/api/v2/internal/deployments/:deploymentId/logs",
-   "/api/v2/internal/git",
-   "/api/v2/internal/git-providers/:provider/:namespace/:repo/branches",
-   "/api/v2/internal/projects/:projectId/chats",
-   "/api/v2/internal/templates/editable"
-  ],
-  "graphql_ops": [],
-  "updated": "2026-12-18 13:44:58 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v28_swept": true
- },
- "https://v0.app/chat-static/_next/static/immutable/chunks/0a76bannmiyhi.js": {
-  "last_url": "https://v0.app/chat-static/_next/static/immutable/chunks/0a76bannmiyhi.js",
-  "sha256": "a2ab215caa246a9ff824",
-  "routes": [
-   "/api/git/latest-sha",
-   "/api/v2/internal/chats/:chatId/ci-checks",
-   "/api/v2/internal/chats/:chatId/deployments",
-   "/api/v2/internal/chats/:chatId/git-connection",
-   "/api/v2/internal/chats/:chatId/git/pull-requests",
-   "/api/v2/internal/chats/:chatId/git/status",
-   "/api/v2/internal/chats/:chatId/git/update-branch",
-   "/api/v2/internal/deployments/:deploymentId/errors",
-   "/api/v2/internal/git-providers/:provider/merge-pull-request",
-   "/api/v2/internal/git-providers/:provider/pull-request"
-  ],
-  "graphql_ops": [],
-  "updated": "2026-12-18 13:44:52 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v28_swept": true
- },
- "https://v0.app/chat-static/_next/static/immutable/chunks/074p8pegwb3-j.js": {
-  "last_url": "https://v0.app/chat-static/_next/static/immutable/chunks/074p8pegwb3-j.js",
-  "sha256": "dcf727043749d01e6c55",
-  "routes": [
-   "/api/chat/deployment/analytics/aggregate",
-   "/api/git/connection",
-   "/api/v2/internal/chats/:chatId/publish-flow",
-   "/api/v2/internal/chats/{param}/publish",
-   "/api/v2/internal/deployments/"
-  ],
-  "graphql_ops": [],
-  "updated": "2026-12-18 13:44:43 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v28_swept": true
- },
- "https://v0.app/chat-static/_next/static/immutable/chunks/04jf6untj7o9m.js": {
-  "last_url": "https://v0.app/chat-static/_next/static/immutable/chunks/04jf6untj7o9m.js",
-  "sha256": "d813db1d20ef016ea82a",
-  "routes": [
-   "/api/chat/chat/template/like",
-   "/api/skills/audit",
-   "/api/v2/internal/billing/credit-purchases/:intentId",
-   "/api/v2/internal/design-system-skills",
-   "/api/v2/internal/design-system-skills/:skillName/logo",
-   "/api/v2/internal/skills"
-  ],
-  "graphql_ops": [],
-  "updated": "2026-12-18 13:44:40 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v28_swept": true
- },
- "https://v0.app/chat-static/_next/static/immutable/chunks/00iz9vix8vt4m.js": {
-  "last_url": "https://v0.app/chat-static/_next/static/immutable/chunks/00iz9vix8vt4m.js",
-  "sha256": "d072af12508935ecb1eb",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-18 13:44:39 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
- },
- "https://v0.app/chat-static/_next/static/immutable/chunks/007lkzpg7q_e1.js": {
-  "last_url": "https://v0.app/chat-static/_next/static/immutable/chunks/007lkzpg7q_e1.js",
-  "sha256": "b6875896acb42d353714",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-18 13:44:37 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
- },
- "https://v0.app/chat-static/_next/static/immutable/chunks/42mcgi-q1h9z3.js": {
-  "last_url": "https://v0.app/chat-static/_next/static/immutable/chunks/42mcgi-q1h9z3.js",
-  "sha256": "fa9f46b5406b3e060a2d",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-18 12:48:25 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
- },
- "https://v0.app/chat-static/_next/static/immutable/chunks/29gg9pi005bt9.js": {
-  "last_url": "https://v0.app/chat-static/_next/static/immutable/chunks/29gg9pi005bt9.js",
-  "sha256": "6aa9cf34ec159a7704cc",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-18 12:48:25 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
- },
- "https://v0.app/chat-static/_next/static/immutable/chunks/3hw8rht-cst95.js": {
-  "last_url": "https://v0.app/chat-static/_next/static/immutable/chunks/3hw8rht-cst95.js",
-  "sha256": "e6aff699ee4ab769f93d",
-  "routes": [
-   "/api/v2/internal/chats/:chatId/deployments/:deploymentId"
-  ],
-  "graphql_ops": [],
-  "updated": "2026-12-18 12:48:23 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v28_swept": true
- },
- "https://v0.app/chat-static/_next/static/immutable/chunks/1dk-wahear589.js": {
-  "last_url": "https://v0.app/chat-static/_next/static/immutable/chunks/1dk-wahear589.js",
-  "sha256": "81f9cf45ff163ecac11d",
-  "routes": [
-   "/api/v2/internal/chats/:chatId/git/deployment-status"
-  ],
-  "graphql_ops": [],
-  "updated": "2026-12-18 12:48:22 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v28_swept": true
- },
- "https://v0.app/chat-static/_next/static/immutable/chunks/3ydss2s13sqx6.js": {
-  "last_url": "https://v0.app/chat-static/_next/static/immutable/chunks/3ydss2s13sqx6.js",
-  "sha256": "39aed6d7020d4c5c6ad9",
-  "routes": [
-   "/api/auth/update"
-  ],
-  "graphql_ops": [],
-  "updated": "2026-12-18 12:48:19 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v28_swept": true
- },
- "https://v0.app/chat-static/_next/static/immutable/chunks/393gkkuiyz9jm.js": {
-  "last_url": "https://v0.app/chat-static/_next/static/immutable/chunks/393gkkuiyz9jm.js",
-  "sha256": "7d7610cbd7eb0ecb1cd9",
-  "routes": [
-   "/api/chat/{param}/permissions/access-request"
-  ],
-  "graphql_ops": [],
-  "updated": "2026-12-18 09:09:22 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v28_swept": true
- },
- "https://v0.app/chat-static/_next/static/immutable/chunks/0m7csssp2g-j_.js": {
-  "last_url": "https://v0.app/chat-static/_next/static/immutable/chunks/0m7csssp2g-j_.js",
-  "sha256": "46edb78c8c62151048d3",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-18 09:09:22 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
- },
- "https://v0.app/chat-static/_next/static/immutable/chunks/18kacgxva9wfq.js": {
-  "last_url": "https://v0.app/chat-static/_next/static/immutable/chunks/18kacgxva9wfq.js",
-  "sha256": "04b03685b659d335d0dd",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-18 09:09:22 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
- },
- "https://v0.app/chat-static/_next/static/immutable/chunks/2w2506mwg29ey.js": {
-  "last_url": "https://v0.app/chat-static/_next/static/immutable/chunks/2w2506mwg29ey.js",
-  "sha256": "ffae7e90c1013c6a5a71",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-18 09:09:22 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
- },
- "https://v0.app/chat-static/_next/static/immutable/chunks/2atee2bqxtkj_.js": {
-  "last_url": "https://v0.app/chat-static/_next/static/immutable/chunks/2atee2bqxtkj_.js",
-  "sha256": "25b7dc99e7620c0f40d6",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-18 09:09:22 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
- },
- "https://v0.app/chat-static/_next/static/immutable/chunks/2ht7ar_f7g69a.js": {
-  "last_url": "https://v0.app/chat-static/_next/static/immutable/chunks/2ht7ar_f7g69a.js",
-  "sha256": "f72a105c580027148410",
-  "routes": [
-   "/api/v2/internal/chats/:chatId/restore"
-  ],
-  "graphql_ops": [],
-  "updated": "2026-12-18 09:09:22 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v28_swept": true
