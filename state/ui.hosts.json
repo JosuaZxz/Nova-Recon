@@ -2857,17 +2857,6 @@
   "interesting": true,
   "last_checked": "2026-12-26 03:46:03 UTC"
  },
- "core-api-gw.uid.alpha.ui.com": {
-  "url": "https://core-api-gw.uid.alpha.ui.com/",
-  "http_status": 200,
-  "title": "",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-26 09:31:05 UTC",
-  "v42_audited": true
- },
  "dev-store.ui.com": {
   "url": "https://dev-store.ui.com/password",
   "http_status": 200,
@@ -2876,7 +2865,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-26 06:59:49 UTC",
+  "last_checked": "2026-12-26 09:56:57 UTC",
   "v42_audited": true
  },
  "resolve-ha.proto.agents.stg.ui.com": {
@@ -2981,6 +2970,17 @@
   "v42_audited": true,
   "v47_audited": true,
   "v50_audited": true
+ },
+ "core-api-gw.uid.alpha.ui.com": {
+  "url": "https://core-api-gw.uid.alpha.ui.com/",
+  "http_status": 200,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-26 09:31:05 UTC",
+  "v42_audited": true
  },
  "cap-iot.dev.svc.ui.com": {
   "url": "https://cap-iot.dev.svc.ui.com/",
@@ -4791,729 +4791,6 @@
   "catchall": false,
   "interesting": true,
   "last_checked": "2026-12-11 01:58:49 UTC"
- },
- "admin.ecomm.stg.ui.com": {
-  "url": "https://admin.ecomm.stg.ui.com/",
-  "http_status": 403,
-  "title": "403 Forbidden",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-26 09:31:05 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "billing-admin.stg.ui.com": {
-  "url": "https://billing-admin.stg.ui.com/",
-  "http_status": 403,
-  "title": "ERROR: The request could not be satisfied",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-26 09:31:05 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "dev-unms-go.ubnt.com": {
-  "url": "https://dev-unms-go.ubnt.com/",
-  "http_status": 403,
-  "title": "403 Forbidden",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-26 09:31:05 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "icon-gen.stg.svc.ui.com": {
-  "url": "https://icon-gen.stg.svc.ui.com/",
-  "http_status": 403,
-  "title": "ERROR: The request could not be satisfied",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-26 09:31:05 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "casestudies.dev.ui.com": {
-  "url": "https://casestudies.dev.ui.com/",
-  "http_status": 403,
-  "title": "ERROR: The request could not be satisfied",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-26 09:31:05 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "cloudaccess-eu.dev.svc.ui.com": {
-  "url": "https://cloudaccess-eu.dev.svc.ui.com/",
-  "http_status": 403,
-  "title": "",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-26 09:31:05 UTC",
-  "v42_audited": true
- },
- "products.dev.ui.com": {
-  "url": "https://products.dev.ui.com/",
-  "http_status": 403,
-  "title": "403 Forbidden",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-26 09:31:05 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "fus-upload.stg.ui.com": {
-  "url": "https://fus-upload.stg.ui.com/",
-  "http_status": 403,
-  "title": "ERROR: The request could not be satisfied",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-26 09:31:05 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "directrma.stg.ui.com": {
-  "url": "https://directrma.stg.ui.com/",
-  "http_status": 403,
-  "title": "403 Forbidden",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-26 09:31:05 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "fw-download.stg.ui.com": {
-  "url": "https://fw-download.stg.ui.com/",
-  "http_status": 403,
-  "title": "",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-26 09:31:05 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "design.dev.ui.com": {
-  "url": "https://design.dev.ui.com/",
-  "http_status": 403,
-  "title": "ERROR: The request could not be satisfied",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-26 09:31:05 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "supplier.stg.ui.com": {
-  "url": "https://supplier.stg.ui.com/",
-  "http_status": 403,
-  "title": "ERROR: The request could not be satisfied",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-26 09:31:05 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "u5g-api.svc.ui.com": {
-  "url": "https://u5g-api.svc.ui.com/",
-  "http_status": 403,
-  "title": "403 Forbidden",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-26 09:31:05 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "api-gw.uid1.dev.ui.com": {
-  "url": "https://api-gw.uid1.dev.ui.com/",
-  "http_status": 403,
-  "title": "",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-26 09:31:05 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "fea.dev.ui.com": {
-  "url": "http://fea.dev.ui.com/",
-  "http_status": 403,
-  "title": "403 Forbidden",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-26 09:31:05 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "ecomm.dev.svc.ui.com": {
-  "url": "https://ecomm.dev.svc.ui.com/",
-  "http_status": 403,
-  "title": "403 Forbidden",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-26 09:31:05 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "rma.stg.svc.ui.com": {
-  "url": "https://rma.stg.svc.ui.com/",
-  "http_status": 403,
-  "title": "403 Forbidden",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-26 09:31:05 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "beta.unifi.dev.ui.com": {
-  "url": "https://beta.unifi.dev.ui.com/",
-  "http_status": 403,
-  "title": "ERROR: The request could not be satisfied",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-26 09:31:05 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "unifi-webhook.stg.svc.ui.com": {
-  "url": "https://unifi-webhook.stg.svc.ui.com/",
-  "http_status": 403,
-  "title": "403 Forbidden",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-26 09:31:05 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "device-api-pxy.stg.svc.ui.com": {
-  "url": "https://device-api-pxy.stg.svc.ui.com/",
-  "http_status": 403,
-  "title": "403 Forbidden",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-26 09:31:05 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "uicg.dev.svc.ui.com": {
-  "url": "https://uicg.dev.svc.ui.com/",
-  "http_status": 403,
-  "title": "403 Forbidden",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-26 09:31:05 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "tw.stg.ui.com": {
-  "url": "https://tw.stg.ui.com/",
-  "http_status": 403,
-  "title": "ERROR: The request could not be satisfied",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-26 09:31:05 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "personal-activity-read.dev.svc.ui.com": {
-  "url": "https://personal-activity-read.dev.svc.ui.com/",
-  "http_status": 403,
-  "title": "403 Forbidden",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-26 09:31:05 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "webhooks.storage.stg.svc.ui.com": {
-  "url": "https://webhooks.storage.stg.svc.ui.com/",
-  "http_status": 403,
-  "title": "",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-26 09:31:05 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "support-gpt.dev.svc.ui.com": {
-  "url": "https://support-gpt.dev.svc.ui.com/",
-  "http_status": 403,
-  "title": "403 Forbidden",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-26 09:31:05 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "unifi-xg.stg.ui.com": {
-  "url": "https://unifi-xg.stg.ui.com/",
-  "http_status": 403,
-  "title": "ERROR: The request could not be satisfied",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-26 09:31:05 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "talk-hosting.dev.svc.ui.com": {
-  "url": "https://talk-hosting.dev.svc.ui.com/",
-  "http_status": 403,
-  "title": "403 Forbidden",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-26 09:31:05 UTC",
-  "v42_audited": true
- },
- "blog.dev.ui.com": {
-  "url": "https://blog.dev.ui.com/",
-  "http_status": 403,
-  "title": "ERROR: The request could not be satisfied",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-26 09:31:05 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "creators.stg.ui.com": {
-  "url": "https://creators.stg.ui.com/",
-  "http_status": 403,
-  "title": "ERROR: The request could not be satisfied",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-26 09:31:05 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "tooljet.refurbishment.dev.svc.ui.com": {
-  "url": "https://tooljet.refurbishment.dev.svc.ui.com/",
-  "http_status": 403,
-  "title": "403 Forbidden",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-26 09:31:05 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "idh-cloud.stg.svc.ui.com": {
-  "url": "https://idh-cloud.stg.svc.ui.com/",
-  "http_status": 403,
-  "title": "ERROR: The request could not be satisfied",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-26 09:31:05 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "events.dev.svc.ui.com": {
-  "url": "https://events.dev.svc.ui.com/",
-  "http_status": 403,
-  "title": "ERROR: The request could not be satisfied",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-26 09:31:05 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "billing.dev.svc.ui.com": {
-  "url": "https://billing.dev.svc.ui.com/",
-  "http_status": 403,
-  "title": "403 Forbidden",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-26 09:31:05 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "fis.refurbishment.dev.svc.ui.com": {
-  "url": "https://fis.refurbishment.dev.svc.ui.com/",
-  "http_status": 403,
-  "title": "403 Forbidden",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-26 09:31:05 UTC",
-  "v42_audited": true
- },
- "webhooks.storage.dev.svc.ui.com": {
-  "url": "https://webhooks.storage.dev.svc.ui.com/",
-  "http_status": 403,
-  "title": "",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-26 09:31:05 UTC",
-  "v42_audited": true
- },
- "video.stg.ui.com": {
-  "url": "https://video.stg.ui.com/",
-  "http_status": 403,
-  "title": "ERROR: The request could not be satisfied",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-26 09:31:05 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "fabric.stg.svc.ui.com": {
-  "url": "https://fabric.stg.svc.ui.com/",
-  "http_status": 403,
-  "title": "ERROR: The request could not be satisfied",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-26 09:31:05 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "factory-report-generic.dev.svc.ui.com": {
-  "url": "https://factory-report-generic.dev.svc.ui.com/",
-  "http_status": 403,
-  "title": "403 Forbidden",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-26 09:31:05 UTC",
-  "v42_audited": true
- },
- "plm.stg.svc.ui.com": {
-  "url": "https://plm.stg.svc.ui.com/",
-  "http_status": 403,
-  "title": "403 Forbidden",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-26 09:31:05 UTC",
-  "v42_audited": true
- },
- "cdn.ips.dev.svc.ui.com": {
-  "url": "https://cdn.ips.dev.svc.ui.com/",
-  "http_status": 403,
-  "title": "",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-26 09:31:05 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "shared-ui-grafana.stg.svc.ui.com": {
-  "url": "https://shared-ui-grafana.stg.svc.ui.com/",
-  "http_status": 403,
-  "title": "403 Forbidden",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-26 09:31:05 UTC",
-  "v42_audited": true
- },
- "geo.dev.svc.ui.com": {
-  "url": "https://geo.dev.svc.ui.com/",
-  "http_status": 403,
-  "title": "ERROR: The request could not be satisfied",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-26 09:31:05 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "u5g-api.dev.svc.ui.com": {
-  "url": "https://u5g-api.dev.svc.ui.com/",
-  "http_status": 403,
-  "title": "403 Forbidden",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-26 09:31:05 UTC",
-  "v42_audited": true
- },
- "stg-nsbus.ubnt.com": {
-  "url": "https://stg-nsbus.ubnt.com/",
-  "http_status": 403,
-  "title": "403 Forbidden",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-26 09:31:05 UTC",
-  "v42_audited": true
- },
- "docs.stg.ui.com": {
-  "url": "https://docs.stg.ui.com/",
-  "http_status": 403,
-  "title": "ERROR: The request could not be satisfied",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-26 09:31:05 UTC",
-  "v42_audited": true
- },
- "new.stg.ui.com": {
-  "url": "https://new.stg.ui.com/",
-  "http_status": 403,
-  "title": "ERROR: The request could not be satisfied",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-26 09:31:05 UTC",
-  "v42_audited": true
- },
- "experts.dev.uisp.com": {
-  "url": "https://experts.dev.uisp.com/",
-  "http_status": 403,
-  "title": "ERROR: The request could not be satisfied",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-26 09:31:05 UTC",
-  "v42_audited": true
- },
- "microsites.stg.ui.com": {
-  "url": "https://microsites.stg.ui.com/",
-  "http_status": 403,
-  "title": "ERROR: The request could not be satisfied",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-26 09:31:05 UTC",
-  "v42_audited": true
- },
- "security.ui-microsite.dev.svc.ui.com": {
-  "url": "https://security.ui-microsite.dev.svc.ui.com/",
-  "http_status": 403,
-  "title": "403 Forbidden",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-26 09:31:05 UTC",
-  "v42_audited": true
- },
- "idp.dev.svc.ui.com": {
-  "url": "https://idp.dev.svc.ui.com/",
-  "http_status": 403,
-  "title": "ERROR: The request could not be satisfied",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-26 09:31:05 UTC",
-  "v42_audited": true
- },
- "stg.ui.com": {
-  "url": "https://stg.ui.com/",
-  "http_status": 403,
-  "title": "ERROR: The request could not be satisfied",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-26 09:31:05 UTC",
-  "v42_audited": true
- },
- "prospectus.stg.svc.ui.com": {
-  "url": "https://prospectus.stg.svc.ui.com/",
-  "http_status": 403,
-  "title": "ERROR: The request could not be satisfied",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-26 09:31:05 UTC",
-  "v42_audited": true
- },
- "factory.dev.svc.ui.com": {
-  "url": "https://factory.dev.svc.ui.com/",
-  "http_status": 403,
-  "title": "403 Forbidden",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-26 09:31:05 UTC",
-  "v42_audited": true
- },
- "nca-fabric-manager-api.dev.svc.ui.com": {
-  "url": "https://nca-fabric-manager-api.dev.svc.ui.com/",
-  "http_status": 403,
-  "title": "403 Forbidden",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-26 09:31:05 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "ecomm.dev.ui.com": {
-  "url": "https://ecomm.dev.ui.com/",
-  "http_status": 403,
-  "title": "403 Forbidden",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-26 09:31:05 UTC",
-  "v42_audited": true
- },
- "installer.stg.ui.com": {
-  "url": "https://installer.stg.ui.com/",
-  "http_status": 403,
-  "title": "ERROR: The request could not be satisfied",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-26 09:31:05 UTC",
-  "v42_audited": true
- },
- "direct.dev.ui.com": {
-  "url": "https://direct.dev.ui.com/",
-  "http_status": 403,
-  "title": "ERROR: The request could not be satisfied",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-26 09:31:05 UTC",
-  "v42_audited": true
- },
- "gpt.help.dev.ui.com": {
-  "url": "https://gpt.help.dev.ui.com/",
-  "http_status": 403,
-  "title": "ERROR: The request could not be satisfied",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-26 09:31:05 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "cdn.prospectus.dev.svc.ui.com": {
-  "url": "https://cdn.prospectus.dev.svc.ui.com/",
-  "http_status": 403,
-  "title": "ERROR: The request could not be satisfied",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-26 09:31:05 UTC",
-  "v42_audited": true
  },
  "dev-fw-download.ubnt.com": {
   "url": "https://dev-fw-download.ubnt.com/",
@@ -8731,8 +8008,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-26 06:59:49 UTC",
-  "v42_audited": true
+  "last_checked": "2026-12-26 09:56:57 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "inventory.dev.ui.com": {
   "url": "https://inventory.dev.ui.com/",
@@ -8778,8 +8057,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-26 06:59:49 UTC",
-  "v42_audited": true
+  "last_checked": "2026-12-26 09:56:57 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "stg-fw-update.ubnt.com": {
   "url": "https://stg-fw-update.ubnt.com/",
@@ -8849,8 +8130,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-26 06:59:49 UTC",
-  "v42_audited": true
+  "last_checked": "2026-12-26 09:56:57 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "cdn.partner.stg.svc.ui.com": {
   "url": "https://cdn.partner.stg.svc.ui.com/",
@@ -8860,8 +8143,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-26 06:59:49 UTC",
-  "v42_audited": true
+  "last_checked": "2026-12-26 09:56:57 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "installations.dev.ui.com": {
   "url": "https://installations.dev.ui.com/",
@@ -8871,8 +8156,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-26 06:59:49 UTC",
-  "v42_audited": true
+  "last_checked": "2026-12-26 09:56:57 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "protect.dev.svc.ui.com": {
   "url": "https://protect.dev.svc.ui.com/",
@@ -8882,8 +8169,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-26 06:59:49 UTC",
-  "v42_audited": true
+  "last_checked": "2026-12-26 09:56:57 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "unifi-tts.stg.svc.ui.com": {
   "url": "https://unifi-tts.stg.svc.ui.com/",
@@ -8893,8 +8182,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-26 06:59:49 UTC",
-  "v42_audited": true
+  "last_checked": "2026-12-26 09:56:57 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "ai-backend.stg.svc.ui.com": {
   "url": "https://ai-backend.stg.svc.ui.com/",
@@ -8904,8 +8195,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-26 06:59:49 UTC",
-  "v42_audited": true
+  "last_checked": "2026-12-26 09:56:57 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "icon-gen.dev.svc.ui.com": {
   "url": "https://icon-gen.dev.svc.ui.com/",
@@ -8915,8 +8208,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-26 06:59:49 UTC",
-  "v42_audited": true
+  "last_checked": "2026-12-26 09:56:57 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "prospectus.dev.svc.ui.com": {
   "url": "https://prospectus.dev.svc.ui.com/",
@@ -8926,8 +8221,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-26 06:59:49 UTC",
-  "v42_audited": true
+  "last_checked": "2026-12-26 09:56:57 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "vault.stg.ui.com": {
   "url": "https://vault.stg.ui.com/",
@@ -8937,8 +8234,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-26 06:59:49 UTC",
-  "v42_audited": true
+  "last_checked": "2026-12-26 09:56:57 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "casestudies.dev.svc.ui.com": {
   "url": "https://casestudies.dev.svc.ui.com/",
@@ -8948,8 +8247,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-26 06:59:49 UTC",
-  "v42_audited": true
+  "last_checked": "2026-12-26 09:56:57 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "migrationcenter.dev.ui.com": {
   "url": "https://migrationcenter.dev.ui.com/",
@@ -8959,8 +8260,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-26 06:59:49 UTC",
-  "v42_audited": true
+  "last_checked": "2026-12-26 09:56:57 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "security.ui-microsite.stg.svc.ui.com": {
   "url": "https://security.ui-microsite.stg.svc.ui.com/",
@@ -8982,8 +8285,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-26 06:59:49 UTC",
-  "v42_audited": true
+  "last_checked": "2026-12-26 09:56:57 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "rma.dev.svc.ui.com": {
   "url": "https://rma.dev.svc.ui.com/",
@@ -8993,8 +8298,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-26 06:59:49 UTC",
-  "v42_audited": true
+  "last_checked": "2026-12-26 09:56:57 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "partner.dev.ui.com": {
   "url": "https://partner.dev.ui.com/",
@@ -9004,8 +8311,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-26 06:59:49 UTC",
-  "v42_audited": true
+  "last_checked": "2026-12-26 09:56:57 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "console-audit-log.stg.svc.ui.com": {
   "url": "https://console-audit-log.stg.svc.ui.com/",
@@ -9015,8 +8324,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-26 06:59:49 UTC",
-  "v42_audited": true
+  "last_checked": "2026-12-26 09:56:57 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "uwc.stg.ui.com": {
   "url": "https://uwc.stg.ui.com/",
@@ -9026,8 +8337,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-26 06:59:49 UTC",
-  "v42_audited": true
+  "last_checked": "2026-12-26 09:56:57 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "personal-activity-write.dev.svc.ui.com": {
   "url": "https://personal-activity-write.dev.svc.ui.com/",
@@ -9037,8 +8350,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-26 06:59:49 UTC",
-  "v42_audited": true
+  "last_checked": "2026-12-26 09:56:57 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "alpha5.unifi.stg.ui.com": {
   "url": "https://alpha5.unifi.stg.ui.com/",
@@ -9048,8 +8363,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-26 06:59:49 UTC",
-  "v42_audited": true
+  "last_checked": "2026-12-26 09:56:57 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "newc79.uisp.com": {
   "url": "https://newc79.uisp.com/",
@@ -9118,14 +8435,16 @@
  },
  "bitdefender.cdn.ips.stg.svc.ui.com": {
   "url": "https://bitdefender.cdn.ips.stg.svc.ui.com/",
-  "http_status": 403,
-  "title": "403 Forbidden",
+  "http_status": 200,
+  "title": "",
   "redirect": "",
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-26 08:04:29 UTC",
-  "v42_audited": true
+  "last_checked": "2026-12-26 09:56:57 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "experts.stg.uisp.com": {
   "url": "https://experts.stg.uisp.com/",
@@ -9421,8 +8740,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-26 08:04:29 UTC",
-  "v42_audited": true
+  "last_checked": "2026-12-26 09:56:57 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "monitor.dev.ui.com": {
   "url": "https://monitor.dev.ui.com/",
@@ -9432,8 +8753,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-26 08:04:29 UTC",
-  "v42_audited": true
+  "last_checked": "2026-12-26 09:56:57 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "academy.dev.svc.ui.com": {
   "url": "https://academy.dev.svc.ui.com/",
@@ -9456,8 +8779,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-26 08:04:29 UTC",
-  "v42_audited": true
+  "last_checked": "2026-12-26 09:56:57 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "stg.uisp.com": {
   "url": "https://stg.uisp.com/",
@@ -9545,8 +8870,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-26 08:04:29 UTC",
-  "v42_audited": true
+  "last_checked": "2026-12-26 09:56:57 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "config-k8v8.uid.alpha.ui.com": {
   "url": "https://config-k8v8.uid.alpha.ui.com/",
@@ -9556,7 +8883,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-26 08:04:29 UTC",
+  "last_checked": "2026-12-26 09:56:57 UTC",
   "v42_audited": true
  },
  "beta.unifi.stg.ui.com": {
@@ -9580,8 +8907,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-26 08:04:29 UTC",
-  "v42_audited": true
+  "last_checked": "2026-12-26 09:56:57 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "uid.stg.ui.com": {
   "url": "https://uid.stg.ui.com/",
@@ -9604,7 +8933,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-26 08:04:29 UTC",
+  "last_checked": "2026-12-26 09:56:57 UTC",
   "v42_audited": true
  },
  "unifi.dev.ui.com": {
@@ -9615,8 +8944,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-26 08:04:29 UTC",
-  "v42_audited": true
+  "last_checked": "2026-12-26 09:56:57 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "cloudaccess.stg.svc.ui.com": {
   "url": "https://cloudaccess.stg.svc.ui.com/",
@@ -9626,7 +8957,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-26 08:04:29 UTC",
+  "last_checked": "2026-12-26 09:56:57 UTC",
   "v42_audited": true
  },
  "connect.dev.svc.ui.com": {
@@ -9650,7 +8981,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-26 08:04:29 UTC",
+  "last_checked": "2026-12-26 09:56:57 UTC",
   "v42_audited": true
  },
  "cdn.ips.stg.svc.ui.com": {
@@ -9687,8 +9018,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-26 08:04:29 UTC",
-  "v42_audited": true
+  "last_checked": "2026-12-26 09:56:57 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "elevation.dev.svc.ui.com": {
   "url": "https://elevation.dev.svc.ui.com/",
@@ -9698,8 +9031,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-26 08:04:29 UTC",
-  "v42_audited": true
+  "last_checked": "2026-12-26 09:56:57 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "image.icon-gen.dev.svc.ui.com": {
   "url": "https://image.icon-gen.dev.svc.ui.com/",
@@ -9709,8 +9044,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-26 08:04:29 UTC",
-  "v42_audited": true
+  "last_checked": "2026-12-26 09:56:57 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "unifi-protect.stg.ui.com": {
   "url": "https://unifi-protect.stg.ui.com/",
@@ -9720,8 +9057,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-26 08:04:29 UTC",
-  "v42_audited": true
+  "last_checked": "2026-12-26 09:56:57 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "protect.stg.ui.com": {
   "url": "https://protect.stg.ui.com/",
@@ -9731,8 +9070,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-26 08:04:29 UTC",
-  "v42_audited": true
+  "last_checked": "2026-12-26 09:56:57 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "cdn.prospectus.stg.svc.ui.com": {
   "url": "https://cdn.prospectus.stg.svc.ui.com/",
@@ -9742,8 +9083,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-26 08:04:29 UTC",
-  "v42_audited": true
+  "last_checked": "2026-12-26 09:56:57 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "ws-relay.dev.svc.ui.com": {
   "url": "https://ws-relay.dev.svc.ui.com/",
@@ -9753,8 +9096,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-26 08:04:29 UTC",
-  "v42_audited": true
+  "last_checked": "2026-12-26 09:56:57 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "solutions.dev.svc.ui.com": {
   "url": "https://solutions.dev.svc.ui.com/",
@@ -9764,7 +9109,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-26 08:04:29 UTC",
+  "last_checked": "2026-12-26 09:56:57 UTC",
   "v42_audited": true
  },
  "cdn.partner.svc.ui.com": {
@@ -9775,7 +9120,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-26 08:04:29 UTC",
+  "last_checked": "2026-12-26 09:56:57 UTC",
   "v42_audited": true
  },
  "pki.talk.dev.svc.ui.com": {
@@ -9786,7 +9131,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-26 08:04:29 UTC",
+  "last_checked": "2026-12-26 09:56:57 UTC",
   "v42_audited": true
  },
  "fus-admin-portal.stg.ui.com": {
@@ -9799,7 +9144,7 @@
   ],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-26 08:04:29 UTC",
+  "last_checked": "2026-12-26 09:56:57 UTC",
   "v42_audited": true
  },
  "nca-network-cloud.stg.svc.ui.com": {
@@ -9810,7 +9155,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-26 08:04:29 UTC",
+  "last_checked": "2026-12-26 09:56:57 UTC",
   "v42_audited": true
  },
  "migrationcenter.stg.ui.com": {
@@ -9821,8 +9166,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-26 08:04:29 UTC",
-  "v42_audited": true
+  "last_checked": "2026-12-26 09:56:57 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "billing-admin.ui.com": {
   "url": "https://billing-admin.ui.com/",
@@ -9832,8 +9179,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-26 08:04:29 UTC",
-  "v42_audited": true
+  "last_checked": "2026-12-26 09:56:57 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "homecorp.uisp.com": {
   "url": "https://homecorp.uisp.com/",
@@ -10272,7 +9621,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-26 08:37:57 UTC",
+  "last_checked": "2026-12-26 09:56:57 UTC",
   "v42_audited": true
  },
  "account.df.ui.com": {
@@ -10387,7 +9736,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-26 08:37:57 UTC",
+  "last_checked": "2026-12-26 09:56:57 UTC",
   "v42_audited": true
  },
  "sandbox.cdn.ips.svc.ui.com": {
@@ -10398,7 +9747,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-26 08:37:57 UTC",
+  "last_checked": "2026-12-26 09:56:57 UTC",
   "v42_audited": true
  },
  "unifi-afc-api.dev.svc.ui.com": {
@@ -10409,7 +9758,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-26 08:37:57 UTC",
+  "last_checked": "2026-12-26 09:56:57 UTC",
   "v42_audited": true
  },
  "case.dev.ui.com": {
@@ -10420,7 +9769,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-26 08:37:57 UTC",
+  "last_checked": "2026-12-26 09:56:57 UTC",
   "v42_audited": true
  },
  "ispdesign.dev.svc.ui.com": {
@@ -10431,7 +9780,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-26 08:37:57 UTC",
+  "last_checked": "2026-12-26 09:56:57 UTC",
   "v42_audited": true
  },
  "emails.preview.stg.svc.ui.com": {
@@ -10442,7 +9791,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-26 08:37:57 UTC",
+  "last_checked": "2026-12-26 09:56:57 UTC",
   "v42_audited": true
  },
  "pro.dev.svc.ui.com": {
@@ -10453,7 +9802,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-26 08:37:57 UTC",
+  "last_checked": "2026-12-26 09:56:57 UTC",
   "v42_audited": true
  },
  "www.stg.ui.com": {
@@ -10464,7 +9813,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-26 08:37:57 UTC",
+  "last_checked": "2026-12-26 09:56:57 UTC",
   "v42_audited": true
  },
  "u5g-api.stg.svc.ui.com": {
@@ -10475,7 +9824,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-26 08:37:57 UTC",
+  "last_checked": "2026-12-26 09:56:57 UTC",
   "v42_audited": true
  },
  "ai-gateway-reports.stg.svc.ui.com": {
@@ -10486,7 +9835,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-26 08:37:57 UTC",
+  "last_checked": "2026-12-26 09:56:57 UTC",
   "v42_audited": true
  },
  "dev-fw-update.ubnt.com": {
@@ -10497,7 +9846,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-26 08:37:57 UTC",
+  "last_checked": "2026-12-26 09:56:57 UTC",
   "v42_audited": true
  },
  "ai-gateway.stg.svc.ui.com": {
@@ -10508,7 +9857,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-26 08:37:57 UTC",
+  "last_checked": "2026-12-26 09:56:57 UTC",
   "v42_audited": true
  },
  "static.dev.ui.com": {
@@ -10532,7 +9881,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-26 08:37:57 UTC",
+  "last_checked": "2026-12-26 09:56:57 UTC",
   "v42_audited": true
  },
  "protect-cv-report.stg.svc.ui.com": {
@@ -10722,6 +10071,729 @@
   "v42_audited": true,
   "v47_audited": true,
   "v50_audited": true
+ },
+ "admin.ecomm.stg.ui.com": {
+  "url": "https://admin.ecomm.stg.ui.com/",
+  "http_status": 403,
+  "title": "403 Forbidden",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-26 09:31:05 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "billing-admin.stg.ui.com": {
+  "url": "https://billing-admin.stg.ui.com/",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-26 09:31:05 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "dev-unms-go.ubnt.com": {
+  "url": "https://dev-unms-go.ubnt.com/",
+  "http_status": 403,
+  "title": "403 Forbidden",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-26 09:31:05 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "icon-gen.stg.svc.ui.com": {
+  "url": "https://icon-gen.stg.svc.ui.com/",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-26 09:31:05 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "casestudies.dev.ui.com": {
+  "url": "https://casestudies.dev.ui.com/",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-26 09:31:05 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "cloudaccess-eu.dev.svc.ui.com": {
+  "url": "https://cloudaccess-eu.dev.svc.ui.com/",
+  "http_status": 403,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-26 09:31:05 UTC",
+  "v42_audited": true
+ },
+ "products.dev.ui.com": {
+  "url": "https://products.dev.ui.com/",
+  "http_status": 403,
+  "title": "403 Forbidden",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-26 09:31:05 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "fus-upload.stg.ui.com": {
+  "url": "https://fus-upload.stg.ui.com/",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-26 09:31:05 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "directrma.stg.ui.com": {
+  "url": "https://directrma.stg.ui.com/",
+  "http_status": 403,
+  "title": "403 Forbidden",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-26 09:31:05 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "fw-download.stg.ui.com": {
+  "url": "https://fw-download.stg.ui.com/",
+  "http_status": 403,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-26 09:31:05 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "design.dev.ui.com": {
+  "url": "https://design.dev.ui.com/",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-26 09:31:05 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "supplier.stg.ui.com": {
+  "url": "https://supplier.stg.ui.com/",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-26 09:31:05 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "u5g-api.svc.ui.com": {
+  "url": "https://u5g-api.svc.ui.com/",
+  "http_status": 403,
+  "title": "403 Forbidden",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-26 09:31:05 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "api-gw.uid1.dev.ui.com": {
+  "url": "https://api-gw.uid1.dev.ui.com/",
+  "http_status": 403,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-26 09:31:05 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "fea.dev.ui.com": {
+  "url": "http://fea.dev.ui.com/",
+  "http_status": 403,
+  "title": "403 Forbidden",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-26 09:31:05 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "ecomm.dev.svc.ui.com": {
+  "url": "https://ecomm.dev.svc.ui.com/",
+  "http_status": 403,
+  "title": "403 Forbidden",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-26 09:31:05 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "rma.stg.svc.ui.com": {
+  "url": "https://rma.stg.svc.ui.com/",
+  "http_status": 403,
+  "title": "403 Forbidden",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-26 09:31:05 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "beta.unifi.dev.ui.com": {
+  "url": "https://beta.unifi.dev.ui.com/",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-26 09:31:05 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "unifi-webhook.stg.svc.ui.com": {
+  "url": "https://unifi-webhook.stg.svc.ui.com/",
+  "http_status": 403,
+  "title": "403 Forbidden",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-26 09:31:05 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "device-api-pxy.stg.svc.ui.com": {
+  "url": "https://device-api-pxy.stg.svc.ui.com/",
+  "http_status": 403,
+  "title": "403 Forbidden",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-26 09:31:05 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "uicg.dev.svc.ui.com": {
+  "url": "https://uicg.dev.svc.ui.com/",
+  "http_status": 403,
+  "title": "403 Forbidden",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-26 09:31:05 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "tw.stg.ui.com": {
+  "url": "https://tw.stg.ui.com/",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-26 09:31:05 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "personal-activity-read.dev.svc.ui.com": {
+  "url": "https://personal-activity-read.dev.svc.ui.com/",
+  "http_status": 403,
+  "title": "403 Forbidden",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-26 09:31:05 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "webhooks.storage.stg.svc.ui.com": {
+  "url": "https://webhooks.storage.stg.svc.ui.com/",
+  "http_status": 403,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-26 09:31:05 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "support-gpt.dev.svc.ui.com": {
+  "url": "https://support-gpt.dev.svc.ui.com/",
+  "http_status": 403,
+  "title": "403 Forbidden",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-26 09:31:05 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "unifi-xg.stg.ui.com": {
+  "url": "https://unifi-xg.stg.ui.com/",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-26 09:31:05 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "talk-hosting.dev.svc.ui.com": {
+  "url": "https://talk-hosting.dev.svc.ui.com/",
+  "http_status": 403,
+  "title": "403 Forbidden",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-26 09:31:05 UTC",
+  "v42_audited": true
+ },
+ "blog.dev.ui.com": {
+  "url": "https://blog.dev.ui.com/",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-26 09:31:05 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "creators.stg.ui.com": {
+  "url": "https://creators.stg.ui.com/",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-26 09:31:05 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "tooljet.refurbishment.dev.svc.ui.com": {
+  "url": "https://tooljet.refurbishment.dev.svc.ui.com/",
+  "http_status": 403,
+  "title": "403 Forbidden",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-26 09:31:05 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "idh-cloud.stg.svc.ui.com": {
+  "url": "https://idh-cloud.stg.svc.ui.com/",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-26 09:31:05 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "events.dev.svc.ui.com": {
+  "url": "https://events.dev.svc.ui.com/",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-26 09:31:05 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "billing.dev.svc.ui.com": {
+  "url": "https://billing.dev.svc.ui.com/",
+  "http_status": 403,
+  "title": "403 Forbidden",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-26 09:31:05 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "fis.refurbishment.dev.svc.ui.com": {
+  "url": "https://fis.refurbishment.dev.svc.ui.com/",
+  "http_status": 403,
+  "title": "403 Forbidden",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-26 09:31:05 UTC",
+  "v42_audited": true
+ },
+ "webhooks.storage.dev.svc.ui.com": {
+  "url": "https://webhooks.storage.dev.svc.ui.com/",
+  "http_status": 403,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-26 09:31:05 UTC",
+  "v42_audited": true
+ },
+ "video.stg.ui.com": {
+  "url": "https://video.stg.ui.com/",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-26 09:31:05 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "fabric.stg.svc.ui.com": {
+  "url": "https://fabric.stg.svc.ui.com/",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-26 09:31:05 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "factory-report-generic.dev.svc.ui.com": {
+  "url": "https://factory-report-generic.dev.svc.ui.com/",
+  "http_status": 403,
+  "title": "403 Forbidden",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-26 09:31:05 UTC",
+  "v42_audited": true
+ },
+ "plm.stg.svc.ui.com": {
+  "url": "https://plm.stg.svc.ui.com/",
+  "http_status": 403,
+  "title": "403 Forbidden",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-26 09:31:05 UTC",
+  "v42_audited": true
+ },
+ "cdn.ips.dev.svc.ui.com": {
+  "url": "https://cdn.ips.dev.svc.ui.com/",
+  "http_status": 403,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-26 09:31:05 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "shared-ui-grafana.stg.svc.ui.com": {
+  "url": "https://shared-ui-grafana.stg.svc.ui.com/",
+  "http_status": 403,
+  "title": "403 Forbidden",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-26 09:31:05 UTC",
+  "v42_audited": true
+ },
+ "geo.dev.svc.ui.com": {
+  "url": "https://geo.dev.svc.ui.com/",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-26 09:31:05 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "u5g-api.dev.svc.ui.com": {
+  "url": "https://u5g-api.dev.svc.ui.com/",
+  "http_status": 403,
+  "title": "403 Forbidden",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-26 09:31:05 UTC",
+  "v42_audited": true
+ },
+ "stg-nsbus.ubnt.com": {
+  "url": "https://stg-nsbus.ubnt.com/",
+  "http_status": 403,
+  "title": "403 Forbidden",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-26 09:31:05 UTC",
+  "v42_audited": true
+ },
+ "docs.stg.ui.com": {
+  "url": "https://docs.stg.ui.com/",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-26 09:31:05 UTC",
+  "v42_audited": true
+ },
+ "new.stg.ui.com": {
+  "url": "https://new.stg.ui.com/",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-26 09:31:05 UTC",
+  "v42_audited": true
+ },
+ "experts.dev.uisp.com": {
+  "url": "https://experts.dev.uisp.com/",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-26 09:31:05 UTC",
+  "v42_audited": true
+ },
+ "microsites.stg.ui.com": {
+  "url": "https://microsites.stg.ui.com/",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-26 09:31:05 UTC",
+  "v42_audited": true
+ },
+ "security.ui-microsite.dev.svc.ui.com": {
+  "url": "https://security.ui-microsite.dev.svc.ui.com/",
+  "http_status": 403,
+  "title": "403 Forbidden",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-26 09:31:05 UTC",
+  "v42_audited": true
+ },
+ "idp.dev.svc.ui.com": {
+  "url": "https://idp.dev.svc.ui.com/",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-26 09:31:05 UTC",
+  "v42_audited": true
+ },
+ "stg.ui.com": {
+  "url": "https://stg.ui.com/",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-26 09:31:05 UTC",
+  "v42_audited": true
+ },
+ "prospectus.stg.svc.ui.com": {
+  "url": "https://prospectus.stg.svc.ui.com/",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-26 09:31:05 UTC",
+  "v42_audited": true
+ },
+ "factory.dev.svc.ui.com": {
+  "url": "https://factory.dev.svc.ui.com/",
+  "http_status": 403,
+  "title": "403 Forbidden",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-26 09:31:05 UTC",
+  "v42_audited": true
+ },
+ "nca-fabric-manager-api.dev.svc.ui.com": {
+  "url": "https://nca-fabric-manager-api.dev.svc.ui.com/",
+  "http_status": 403,
+  "title": "403 Forbidden",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-26 09:31:05 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "ecomm.dev.ui.com": {
+  "url": "https://ecomm.dev.ui.com/",
+  "http_status": 403,
+  "title": "403 Forbidden",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-26 09:31:05 UTC",
+  "v42_audited": true
+ },
+ "installer.stg.ui.com": {
+  "url": "https://installer.stg.ui.com/",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-26 09:31:05 UTC",
+  "v42_audited": true
+ },
+ "direct.dev.ui.com": {
+  "url": "https://direct.dev.ui.com/",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-26 09:31:05 UTC",
+  "v42_audited": true
+ },
+ "gpt.help.dev.ui.com": {
+  "url": "https://gpt.help.dev.ui.com/",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-26 09:31:05 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "cdn.prospectus.dev.svc.ui.com": {
+  "url": "https://cdn.prospectus.dev.svc.ui.com/",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-26 09:31:05 UTC",
+  "v42_audited": true
  },
  "77c88216-07d0-420d-a1f6-52f3d9e34206.unifi-hosting.ui.com": {
   "url": "https://77c88216-07d0-420d-a1f6-52f3d9e34206.unifi-hosting.ui.com/",
