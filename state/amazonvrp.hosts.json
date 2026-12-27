@@ -2040,44 +2040,6 @@
   "v42_audited": true,
   "v47_audited": true
  },
- "jenkins.ap-southeast-2.console.aws.amazon.com": {
-  "url": "https://jenkins.ap-southeast-2.console.aws.amazon.com/console/home",
-  "http_status": 200,
-  "title": "",
-  "redirect": "https://jenkins.ap-southeast-2.console.aws.amazon.com/console/home",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-27 05:35:30 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "files.ap-south-1.console.aws.amazon.com": {
-  "url": "https://files.ap-south-1.console.aws.amazon.com/console/home",
-  "http_status": 200,
-  "title": "",
-  "redirect": "https://files.ap-south-1.console.aws.amazon.com/console/home",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-27 05:35:30 UTC",
-  "v42_audited": true,
-  "v47_audited": true
- },
- "439376188362-c7djmtmz.us-west-2.console.aws.amazon.com": {
-  "url": "https://439376188362-c7djmtmz.us-west-2.console.aws.amazon.com/console/home",
-  "http_status": 200,
-  "title": "",
-  "redirect": "https://439376188362-c7djmtmz.us-west-2.console.aws.amazon.com/console/home",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-27 05:35:30 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
  "emailonly.cupid-na.idprism-auth.amazon.com": {
   "url": "https://emailonly.cupid-na.idprism-auth.amazon.com/",
   "http_status": 200,
@@ -2141,37 +2103,6 @@
   "v42_audited": true,
   "v47_audited": true
  },
- "439376188362-dwdo6bj7.us-east-1.console.aws.amazon.com": {
-  "url": "https://439376188362-dwdo6bj7.us-east-1.console.aws.amazon.com/console/home",
-  "http_status": 200,
-  "title": "",
-  "redirect": "https://439376188362-dwdo6bj7.us-east-1.console.aws.amazon.com/console/home",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-27 05:35:30 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "alum.beta.docs.amazon.com": {
-  "url": "https://alum.beta.docs.amazon.com/",
-  "http_status": 200,
-  "title": "Employee Documents Portal",
-  "redirect": "",
-  "scripts": [
-   "https://alum.beta.docs.amazon.com/static/react@17.0.2/react.production.min.js",
-   "https://alum.beta.docs.amazon.com/static/single-spa@5.9.4/single-spa.min.js",
-   "https://alum.beta.docs.amazon.com/static/systemjs@6.8.3/extras/amd.min.js",
-   "https://alum.beta.docs.amazon.com/static/systemjs@6.8.3/system.min.js"
-  ],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-27 05:35:30 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
  "gc-eu-preprod.amazon.com": {
   "url": "https://gc-eu-preprod.amazon.com/",
   "http_status": 200,
@@ -2183,58 +2114,6 @@
   "last_checked": "2026-12-22 07:07:17 UTC",
   "v42_audited": true,
   "v47_audited": true
- },
- "ktpx-preprod-eu.amazon.com": {
-  "url": "https://ktpx-preprod-eu.amazon.com/",
-  "http_status": 200,
-  "title": "",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-27 05:35:30 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "sellingpartnerapi-eu.amazon.com": {
-  "url": "https://sellingpartnerapi-eu.amazon.com/",
-  "http_status": 200,
-  "title": "",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-27 05:35:30 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "edge.ap-southeast-2.console-api.aws.amazon.com": {
-  "url": "https://edge.ap-southeast-2.console-api.aws.amazon.com/console/home",
-  "http_status": 200,
-  "title": "",
-  "redirect": "https://edge.ap-southeast-2.console-api.aws.amazon.com/console/home",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-27 05:35:30 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "mx.eu-west-1.console.aws.amazon.com": {
-  "url": "https://mx.eu-west-1.console.aws.amazon.com/console/home",
-  "http_status": 200,
-  "title": "",
-  "redirect": "https://mx.eu-west-1.console.aws.amazon.com/console/home",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-27 05:35:30 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
  },
  "switchyard-eu-preprod.amazon.com": {
   "url": "https://switchyard-eu-preprod.amazon.com/",
@@ -2248,110 +2127,6 @@
   "v42_audited": true,
   "v47_audited": true
  },
- "339713050878-bo7rj5vb.eu-north-1.console.aws.amazon.com": {
-  "url": "https://339713050878-bo7rj5vb.eu-north-1.console.aws.amazon.com/console/home",
-  "http_status": 200,
-  "title": "",
-  "redirect": "https://339713050878-bo7rj5vb.eu-north-1.console.aws.amazon.com/console/home",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-27 05:35:30 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "remote.eu-west-3.console.aws.amazon.com": {
-  "url": "https://remote.eu-west-3.console.aws.amazon.com/console/home",
-  "http_status": 200,
-  "title": "",
-  "redirect": "https://remote.eu-west-3.console.aws.amazon.com/console/home",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-27 05:35:30 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "590631588950-hd4jmjdz.eu-north-1.console.aws.amazon.com": {
-  "url": "https://590631588950-hd4jmjdz.eu-north-1.console.aws.amazon.com/console/home",
-  "http_status": 200,
-  "title": "",
-  "redirect": "https://590631588950-hd4jmjdz.eu-north-1.console.aws.amazon.com/console/home",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-27 05:35:30 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "597387703180-tab5zezk.ap-southeast-1.console.aws.amazon.com": {
-  "url": "https://597387703180-tab5zezk.ap-southeast-1.console.aws.amazon.com/console/home",
-  "http_status": 200,
-  "title": "",
-  "redirect": "https://597387703180-tab5zezk.ap-southeast-1.console.aws.amazon.com/console/home",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-27 05:35:30 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "wildcard.eu-central-1.console.aws.amazon.com": {
-  "url": "https://wildcard.eu-central-1.console.aws.amazon.com/console/home",
-  "http_status": 200,
-  "title": "",
-  "redirect": "https://wildcard.eu-central-1.console.aws.amazon.com/console/home",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-27 05:35:30 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "wildcard.eu-south-1.console-api.aws.amazon.com": {
-  "url": "https://wildcard.eu-south-1.console-api.aws.amazon.com/console/home",
-  "http_status": 200,
-  "title": "",
-  "redirect": "https://wildcard.eu-south-1.console-api.aws.amazon.com/console/home",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-27 05:35:30 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "208817819835-z2ljgg3d.us-east-1.console.aws.amazon.com": {
-  "url": "https://208817819835-z2ljgg3d.us-east-1.console.aws.amazon.com/console/home",
-  "http_status": 200,
-  "title": "",
-  "redirect": "https://208817819835-z2ljgg3d.us-east-1.console.aws.amazon.com/console/home",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-27 05:35:30 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "439376188362-4nxca7ac.us-east-2.console.aws.amazon.com": {
-  "url": "https://439376188362-4nxca7ac.us-east-2.console.aws.amazon.com/console/home",
-  "http_status": 200,
-  "title": "",
-  "redirect": "https://439376188362-4nxca7ac.us-east-2.console.aws.amazon.com/console/home",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-27 05:35:30 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
  "origin-predepart-api.amazon.com": {
   "url": "https://origin-predepart-api.amazon.com/",
   "http_status": 200,
@@ -2363,74 +2138,6 @@
   "last_checked": "2026-12-22 12:14:12 UTC",
   "v42_audited": true,
   "v47_audited": true
- },
- "shop.health.console.aws.amazon.com": {
-  "url": "https://shop.health.console.aws.amazon.com/console/home",
-  "http_status": 200,
-  "title": "",
-  "redirect": "https://shop.health.console.aws.amazon.com/console/home",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-27 05:35:30 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "www.panel.amazon.nl": {
-  "url": "https://www.panel.amazon.nl/",
-  "http_status": 200,
-  "title": "Amazon Shopper Panel",
-  "redirect": "",
-  "scripts": [
-   "https://www.panel.amazon.nl/tobii/tobii.min.js",
-   "https://www.panel.amazon.nl/what-input/what-input.min.js"
-  ],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-27 05:35:30 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "393232200455-j3dret46.us-east-2.console.aws.amazon.com": {
-  "url": "https://393232200455-j3dret46.us-east-2.console.aws.amazon.com/console/home",
-  "http_status": 200,
-  "title": "",
-  "redirect": "https://393232200455-j3dret46.us-east-2.console.aws.amazon.com/console/home",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-27 05:35:30 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "010526239008-hr5txt4r.us-east-1.console.aws.amazon.com": {
-  "url": "https://010526239008-hr5txt4r.us-east-1.console.aws.amazon.com/console/home",
-  "http_status": 200,
-  "title": "",
-  "redirect": "https://010526239008-hr5txt4r.us-east-1.console.aws.amazon.com/console/home",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-27 05:35:30 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "590631588950-m2joepgi.us-east-2.console.aws.amazon.com": {
-  "url": "https://590631588950-m2joepgi.us-east-2.console.aws.amazon.com/console/home",
-  "http_status": 200,
-  "title": "",
-  "redirect": "https://590631588950-m2joepgi.us-east-2.console.aws.amazon.com/console/home",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-27 05:35:30 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
  },
  "arrossapollosso.cupid-na.idprism-auth.amazon.com": {
   "url": "https://arrossapollosso.cupid-na.idprism-auth.amazon.com/",
@@ -2449,58 +2156,6 @@
   "v42_audited": true,
   "v47_audited": true
  },
- "video.ca-central-1.console.aws.amazon.com": {
-  "url": "https://video.ca-central-1.console.aws.amazon.com/console/home",
-  "http_status": 200,
-  "title": "",
-  "redirect": "https://video.ca-central-1.console.aws.amazon.com/console/home",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-27 05:35:30 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "118169265204-6rd2ac7v.eu-north-1.console.aws.amazon.com": {
-  "url": "https://118169265204-6rd2ac7v.eu-north-1.console.aws.amazon.com/console/home",
-  "http_status": 200,
-  "title": "",
-  "redirect": "https://118169265204-6rd2ac7v.eu-north-1.console.aws.amazon.com/console/home",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-27 05:35:30 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "439376188362-jh7vnzat.us-west-2.console.aws.amazon.com": {
-  "url": "https://439376188362-jh7vnzat.us-west-2.console.aws.amazon.com/console/home",
-  "http_status": 200,
-  "title": "",
-  "redirect": "https://439376188362-jh7vnzat.us-west-2.console.aws.amazon.com/console/home",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-27 05:35:30 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "010526239008-hr5txt4r.eu-north-1.console.aws.amazon.com": {
-  "url": "https://010526239008-hr5txt4r.eu-north-1.console.aws.amazon.com/console/home",
-  "http_status": 200,
-  "title": "",
-  "redirect": "https://010526239008-hr5txt4r.eu-north-1.console.aws.amazon.com/console/home",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-27 05:35:30 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
  "img.idprism-auth.amazon.com": {
   "url": "https://img.idprism-auth.amazon.com/",
   "http_status": 200,
@@ -2518,163 +2173,6 @@
   "v42_audited": true,
   "v47_audited": true
  },
- "app.ca-central-1.console.aws.amazon.com": {
-  "url": "https://app.ca-central-1.console.aws.amazon.com/console/home",
-  "http_status": 200,
-  "title": "",
-  "redirect": "https://app.ca-central-1.console.aws.amazon.com/console/home",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-27 05:35:30 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "339713050878-4ev4ecof.us-east-1.console.aws.amazon.com": {
-  "url": "https://339713050878-4ev4ecof.us-east-1.console.aws.amazon.com/console/home",
-  "http_status": 200,
-  "title": "",
-  "redirect": "https://339713050878-4ev4ecof.us-east-1.console.aws.amazon.com/console/home",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-27 05:35:30 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "597387703180-tab5zezk.eu-west-2.console.aws.amazon.com": {
-  "url": "https://597387703180-tab5zezk.eu-west-2.console.aws.amazon.com/console/home",
-  "http_status": 200,
-  "title": "",
-  "redirect": "https://597387703180-tab5zezk.eu-west-2.console.aws.amazon.com/console/home",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-27 05:35:30 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "905418468773-6datbebr.eu-west-1.console.aws.amazon.com": {
-  "url": "https://905418468773-6datbebr.eu-west-1.console.aws.amazon.com/console/home",
-  "http_status": 200,
-  "title": "",
-  "redirect": "https://905418468773-6datbebr.eu-west-1.console.aws.amazon.com/console/home",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-27 05:35:30 UTC",
-  "v42_audited": true,
-  "v47_audited": true
- },
- "s3.eu-west-1.console.aws.amazon.com": {
-  "url": "https://s3.eu-west-1.console.aws.amazon.com/s3",
-  "http_status": 200,
-  "title": "",
-  "redirect": "https://s3.eu-west-1.console.aws.amazon.com/s3",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-27 05:35:30 UTC",
-  "v42_audited": true,
-  "v47_audited": true
- },
- "wildcard.us-west-2.console.aws.amazon.com": {
-  "url": "https://wildcard.us-west-2.console.aws.amazon.com/console/home",
-  "http_status": 200,
-  "title": "",
-  "redirect": "https://wildcard.us-west-2.console.aws.amazon.com/console/home",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-27 05:35:30 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "v1.eu-west-1.console.aws.amazon.com": {
-  "url": "https://v1.eu-west-1.console.aws.amazon.com/console/home",
-  "http_status": 200,
-  "title": "",
-  "redirect": "https://v1.eu-west-1.console.aws.amazon.com/console/home",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-27 05:35:30 UTC",
-  "v42_audited": true,
-  "v47_audited": true
- },
- "410594074916-4n547dte.eu-west-2.console.aws.amazon.com": {
-  "url": "https://410594074916-4n547dte.eu-west-2.console.aws.amazon.com/console/home",
-  "http_status": 200,
-  "title": "",
-  "redirect": "https://410594074916-4n547dte.eu-west-2.console.aws.amazon.com/console/home",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-27 05:35:30 UTC",
-  "v42_audited": true,
-  "v47_audited": true
- },
- "157088858309-ffvjuvp6.us-east-1.console.aws.amazon.com": {
-  "url": "https://157088858309-ffvjuvp6.us-east-1.console.aws.amazon.com/console/home",
-  "http_status": 200,
-  "title": "",
-  "redirect": "https://157088858309-ffvjuvp6.us-east-1.console.aws.amazon.com/console/home",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-27 05:35:30 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "410594074916-4kcoxpj3.us-east-2.console.aws.amazon.com": {
-  "url": "https://410594074916-4kcoxpj3.us-east-2.console.aws.amazon.com/console/home",
-  "http_status": 200,
-  "title": "",
-  "redirect": "https://410594074916-4kcoxpj3.us-east-2.console.aws.amazon.com/console/home",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-27 05:35:30 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "beta.docs.amazon.com": {
-  "url": "https://beta.docs.amazon.com/",
-  "http_status": 200,
-  "title": "Employee Documents Portal",
-  "redirect": "",
-  "scripts": [
-   "https://beta.docs.amazon.com/static/react@17.0.2/react.production.min.js",
-   "https://beta.docs.amazon.com/static/single-spa@5.9.4/single-spa.min.js",
-   "https://beta.docs.amazon.com/static/systemjs@6.8.3/extras/amd.min.js",
-   "https://beta.docs.amazon.com/static/systemjs@6.8.3/system.min.js"
-  ],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-27 05:35:30 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "prometheus.ca-central-1.console.aws.amazon.com": {
-  "url": "https://prometheus.ca-central-1.console.aws.amazon.com/console/home",
-  "http_status": 200,
-  "title": "",
-  "redirect": "https://prometheus.ca-central-1.console.aws.amazon.com/console/home",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-27 05:35:30 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
  "shopper-panel-receipts-eu.amazon.com": {
   "url": "https://shopper-panel-receipts-eu.amazon.com/",
   "http_status": 200,
@@ -2684,43 +2182,6 @@
   "catchall": true,
   "interesting": true,
   "last_checked": "2026-12-22 16:22:19 UTC",
-  "v42_audited": true,
-  "v47_audited": true
- },
- "analytics.ca-central-1.console.aws.amazon.com": {
-  "url": "https://analytics.ca-central-1.console.aws.amazon.com/console/home",
-  "http_status": 200,
-  "title": "",
-  "redirect": "https://analytics.ca-central-1.console.aws.amazon.com/console/home",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-27 05:35:30 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "410594074916-2a6cfu6z.eu-west-2.console.aws.amazon.com": {
-  "url": "https://410594074916-2a6cfu6z.eu-west-2.console.aws.amazon.com/console/home",
-  "http_status": 200,
-  "title": "",
-  "redirect": "https://410594074916-2a6cfu6z.eu-west-2.console.aws.amazon.com/console/home",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-27 05:35:30 UTC",
-  "v42_audited": true,
-  "v47_audited": true
- },
- "182399708059-oxldxfz4.eu-north-1.console.aws.amazon.com": {
-  "url": "https://182399708059-oxldxfz4.eu-north-1.console.aws.amazon.com/console/home",
-  "http_status": 200,
-  "title": "",
-  "redirect": "https://182399708059-oxldxfz4.eu-north-1.console.aws.amazon.com/console/home",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-27 05:35:30 UTC",
   "v42_audited": true,
   "v47_audited": true
  },
@@ -2736,55 +2197,6 @@
   "v42_audited": true,
   "v47_audited": true
  },
- "files.ap-southeast-2.console-api.aws.amazon.com": {
-  "url": "https://files.ap-southeast-2.console-api.aws.amazon.com/console/home",
-  "http_status": 200,
-  "title": "",
-  "redirect": "https://files.ap-southeast-2.console-api.aws.amazon.com/console/home",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-27 05:35:30 UTC",
-  "v42_audited": true,
-  "v47_audited": true
- },
- "410594074916-4kcoxpj3.eu-west-1.console.aws.amazon.com": {
-  "url": "https://410594074916-4kcoxpj3.eu-west-1.console.aws.amazon.com/console/home",
-  "http_status": 200,
-  "title": "",
-  "redirect": "https://410594074916-4kcoxpj3.eu-west-1.console.aws.amazon.com/console/home",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-27 05:35:30 UTC",
-  "v42_audited": true,
-  "v47_audited": true
- },
- "wildcard.eu-central-2.console.aws.amazon.com": {
-  "url": "https://wildcard.eu-central-2.console.aws.amazon.com/console/home",
-  "http_status": 200,
-  "title": "",
-  "redirect": "https://wildcard.eu-central-2.console.aws.amazon.com/console/home",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-27 05:35:30 UTC",
-  "v42_audited": true,
-  "v47_audited": true
- },
- "p13n-abebooks-na-v3.amazon.com": {
-  "url": "https://p13n-abebooks-na-v3.amazon.com/",
-  "http_status": 200,
-  "title": "",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-27 05:35:30 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
  "payments-eu.amazon.com": {
   "url": "https://payments-eu.amazon.com/",
   "http_status": 200,
@@ -2794,18 +2206,6 @@
   "catchall": true,
   "interesting": true,
   "last_checked": "2026-12-22 16:22:19 UTC",
-  "v42_audited": true,
-  "v47_audited": true
- },
- "static.gamma-prime-apis.amazon.com": {
-  "url": "https://static.gamma-prime-apis.amazon.com/",
-  "http_status": 200,
-  "title": "Index Page",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-27 05:35:30 UTC",
   "v42_audited": true,
   "v47_audited": true
  },
@@ -2820,54 +2220,6 @@
   "catchall": true,
   "interesting": true,
   "last_checked": "2026-12-22 16:22:19 UTC",
-  "v42_audited": true,
-  "v47_audited": true
- },
- "portal.eu-west-3.console.aws.amazon.com": {
-  "url": "https://portal.eu-west-3.console.aws.amazon.com/console/home",
-  "http_status": 200,
-  "title": "",
-  "redirect": "https://portal.eu-west-3.console.aws.amazon.com/console/home",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-27 05:35:30 UTC",
-  "v42_audited": true,
-  "v47_audited": true
- },
- "ads.af-south-1.console.aws.amazon.com": {
-  "url": "https://ads.af-south-1.console.aws.amazon.com/console/home",
-  "http_status": 200,
-  "title": "",
-  "redirect": "https://ads.af-south-1.console.aws.amazon.com/console/home",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-27 05:35:30 UTC",
-  "v42_audited": true,
-  "v47_audited": true
- },
- "ns3.af-south-1.console.aws.amazon.com": {
-  "url": "https://ns3.af-south-1.console.aws.amazon.com/console/home",
-  "http_status": 200,
-  "title": "",
-  "redirect": "https://ns3.af-south-1.console.aws.amazon.com/console/home",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-27 05:35:30 UTC",
-  "v42_audited": true,
-  "v47_audited": true
- },
- "ci.ap-south-1.console.aws.amazon.com": {
-  "url": "https://ci.ap-south-1.console.aws.amazon.com/console/home",
-  "http_status": 200,
-  "title": "",
-  "redirect": "https://ci.ap-south-1.console.aws.amazon.com/console/home",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-27 05:35:30 UTC",
   "v42_audited": true,
   "v47_audited": true
  },
@@ -2888,114 +2240,6 @@
   "v42_audited": true,
   "v47_audited": true
  },
- "smtp.eu-west-1.console.aws.amazon.com": {
-  "url": "https://smtp.eu-west-1.console.aws.amazon.com/console/home",
-  "http_status": 200,
-  "title": "",
-  "redirect": "https://smtp.eu-west-1.console.aws.amazon.com/console/home",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-27 05:35:30 UTC",
-  "v42_audited": true,
-  "v47_audited": true
- },
- "managedssh-preview.us-west-2.console.aws.amazon.com": {
-  "url": "https://managedssh-preview.us-west-2.console.aws.amazon.com/console/home",
-  "http_status": 200,
-  "title": "",
-  "redirect": "https://managedssh-preview.us-west-2.console.aws.amazon.com/console/home",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-27 05:35:30 UTC",
-  "v42_audited": true,
-  "v47_audited": true
- },
- "597387703180-tab5zezk.ap-southeast-2.console.aws.amazon.com": {
-  "url": "https://597387703180-tab5zezk.ap-southeast-2.console.aws.amazon.com/console/home",
-  "http_status": 200,
-  "title": "",
-  "redirect": "https://597387703180-tab5zezk.ap-southeast-2.console.aws.amazon.com/console/home",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-27 05:35:30 UTC",
-  "v42_audited": true,
-  "v47_audited": true
- },
- "p13n-abebooks-na-v2.amazon.com": {
-  "url": "https://p13n-abebooks-na-v2.amazon.com/",
-  "http_status": 200,
-  "title": "",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-27 05:35:30 UTC",
-  "v42_audited": true,
-  "v47_audited": true
- },
- "054267740449-fsaeub3w.us-west-2.console.aws.amazon.com": {
-  "url": "https://054267740449-fsaeub3w.us-west-2.console.aws.amazon.com/console/home",
-  "http_status": 200,
-  "title": "",
-  "redirect": "https://054267740449-fsaeub3w.us-west-2.console.aws.amazon.com/console/home",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-27 05:35:30 UTC",
-  "v42_audited": true,
-  "v47_audited": true
- },
- "wildcard.eu-south-2.console.aws.amazon.com": {
-  "url": "https://wildcard.eu-south-2.console.aws.amazon.com/console/home",
-  "http_status": 200,
-  "title": "",
-  "redirect": "https://wildcard.eu-south-2.console.aws.amazon.com/console/home",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-27 05:35:30 UTC",
-  "v42_audited": true,
-  "v47_audited": true
- },
- "video.ap-northeast-3.console.aws.amazon.com": {
-  "url": "https://video.ap-northeast-3.console.aws.amazon.com/console/home",
-  "http_status": 200,
-  "title": "",
-  "redirect": "https://video.ap-northeast-3.console.aws.amazon.com/console/home",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-27 05:35:30 UTC",
-  "v42_audited": true,
-  "v47_audited": true
- },
- "static.eu-west-1.console-api.aws.amazon.com": {
-  "url": "https://static.eu-west-1.console-api.aws.amazon.com/console/home",
-  "http_status": 200,
-  "title": "",
-  "redirect": "https://static.eu-west-1.console-api.aws.amazon.com/console/home",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-27 05:35:30 UTC",
-  "v42_audited": true,
-  "v47_audited": true
- },
- "339713050878-6iy5hywy.eu-north-1.console.aws.amazon.com": {
-  "url": "https://339713050878-6iy5hywy.eu-north-1.console.aws.amazon.com/console/home",
-  "http_status": 200,
-  "title": "",
-  "redirect": "https://339713050878-6iy5hywy.eu-north-1.console.aws.amazon.com/console/home",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-27 05:35:30 UTC",
-  "v42_audited": true,
-  "v47_audited": true
- },
  "artelescope.cupid-na.idprism-auth.amazon.com": {
   "url": "https://artelescope.cupid-na.idprism-auth.amazon.com/",
   "http_status": 200,
@@ -3013,18 +2257,6 @@
   "v42_audited": true,
   "v47_audited": true
  },
- "439376188362-c7djmtmz.ap-south-1.console.aws.amazon.com": {
-  "url": "https://439376188362-c7djmtmz.ap-south-1.console.aws.amazon.com/console/home",
-  "http_status": 200,
-  "title": "",
-  "redirect": "https://439376188362-c7djmtmz.ap-south-1.console.aws.amazon.com/console/home",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-27 05:35:30 UTC",
-  "v42_audited": true,
-  "v47_audited": true
- },
  "wildcard.eu-west-1.console-api.aws.amazon.com": {
   "url": "https://wildcard.eu-west-1.console-api.aws.amazon.com/console/home",
   "http_status": 200,
@@ -3033,9 +2265,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-22 16:45:25 UTC",
+  "last_checked": "2026-12-27 06:38:33 UTC",
   "v42_audited": true,
-  "v47_audited": true
+  "v47_audited": true,
+  "v50_audited": true
  },
  "teamcenter.cupid-na.idprism-auth.amazon.com": {
   "url": "https://teamcenter.cupid-na.idprism-auth.amazon.com/",
@@ -3062,7 +2295,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-22 16:45:25 UTC",
+  "last_checked": "2026-12-27 06:38:33 UTC",
   "v42_audited": true,
   "v47_audited": true
  },
@@ -3074,7 +2307,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-22 16:45:25 UTC",
+  "last_checked": "2026-12-27 06:38:33 UTC",
   "v42_audited": true,
   "v47_audited": true
  },
@@ -3086,7 +2319,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-22 16:45:25 UTC",
+  "last_checked": "2026-12-27 06:38:33 UTC",
   "v42_audited": true,
   "v47_audited": true
  },
@@ -3098,9 +2331,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-22 16:45:25 UTC",
+  "last_checked": "2026-12-27 06:38:33 UTC",
   "v42_audited": true,
-  "v47_audited": true
+  "v47_audited": true,
+  "v50_audited": true
  },
  "999481247834-lef4y6q4.eu-west-2.console.aws.amazon.com": {
   "url": "https://999481247834-lef4y6q4.eu-west-2.console.aws.amazon.com/console/home",
@@ -3110,9 +2344,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-22 16:45:25 UTC",
+  "last_checked": "2026-12-27 06:38:33 UTC",
   "v42_audited": true,
-  "v47_audited": true
+  "v47_audited": true,
+  "v50_audited": true
  },
  "439376188362-4nxca7ac.eu-west-2.console.aws.amazon.com": {
   "url": "https://439376188362-4nxca7ac.eu-west-2.console.aws.amazon.com/console/home",
@@ -3122,9 +2357,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-22 16:45:25 UTC",
+  "last_checked": "2026-12-27 06:38:33 UTC",
   "v42_audited": true,
-  "v47_audited": true
+  "v47_audited": true,
+  "v50_audited": true
  },
  "origin-sandbox-mercury.amazon.com": {
   "url": "https://origin-sandbox-mercury.amazon.com/",
@@ -3134,9 +2370,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-22 16:45:25 UTC",
+  "last_checked": "2026-12-27 06:38:33 UTC",
   "v42_audited": true,
-  "v47_audited": true
+  "v47_audited": true,
+  "v50_audited": true
  },
  "wildcard.sa-east-1.console-api.aws.amazon.com": {
   "url": "https://wildcard.sa-east-1.console-api.aws.amazon.com/console/home",
@@ -3146,7 +2383,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-22 16:45:25 UTC",
+  "last_checked": "2026-12-27 06:38:33 UTC",
   "v42_audited": true,
   "v47_audited": true
  },
@@ -3170,9 +2407,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-22 16:45:25 UTC",
+  "last_checked": "2026-12-27 06:38:33 UTC",
   "v42_audited": true,
-  "v47_audited": true
+  "v47_audited": true,
+  "v50_audited": true
  },
  "private.eu-central-1.console-api.aws.amazon.com": {
   "url": "https://private.eu-central-1.console-api.aws.amazon.com/console/home",
@@ -3182,7 +2420,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-22 16:45:25 UTC",
+  "last_checked": "2026-12-27 06:38:33 UTC",
   "v42_audited": true,
   "v47_audited": true
  },
@@ -3194,9 +2432,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-22 16:45:25 UTC",
+  "last_checked": "2026-12-27 06:38:33 UTC",
   "v42_audited": true,
-  "v47_audited": true
+  "v47_audited": true,
+  "v50_audited": true
  },
  "stats.ap-southeast-2.console.aws.amazon.com": {
   "url": "https://stats.ap-southeast-2.console.aws.amazon.com/console/home",
@@ -3206,7 +2445,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-22 16:45:25 UTC",
+  "last_checked": "2026-12-27 06:38:33 UTC",
   "v42_audited": true,
   "v47_audited": true
  },
@@ -3218,9 +2457,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-22 16:45:25 UTC",
+  "last_checked": "2026-12-27 06:38:33 UTC",
   "v42_audited": true,
-  "v47_audited": true
+  "v47_audited": true,
+  "v50_audited": true
  },
  "339713050878-6iy5hywy.ap-southeast-2.console.aws.amazon.com": {
   "url": "https://339713050878-6iy5hywy.ap-southeast-2.console.aws.amazon.com/console/home",
@@ -3230,7 +2470,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-22 16:45:25 UTC",
+  "last_checked": "2026-12-27 06:38:33 UTC",
   "v42_audited": true,
   "v47_audited": true
  },
@@ -3242,9 +2482,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-22 19:30:54 UTC",
+  "last_checked": "2026-12-27 06:38:33 UTC",
   "v42_audited": true,
-  "v47_audited": true
+  "v47_audited": true,
+  "v50_audited": true
  },
  "switchyard-na-preprod.amazon.com": {
   "url": "https://switchyard-na-preprod.amazon.com/",
@@ -3266,9 +2507,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-22 19:30:54 UTC",
+  "last_checked": "2026-12-27 06:38:33 UTC",
   "v42_audited": true,
-  "v47_audited": true
+  "v47_audited": true,
+  "v50_audited": true
  },
  "v3.eu-north-1.console-api.aws.amazon.com": {
   "url": "https://v3.eu-north-1.console-api.aws.amazon.com/console/home",
@@ -3278,7 +2520,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-22 19:30:54 UTC",
+  "last_checked": "2026-12-27 06:38:33 UTC",
   "v42_audited": true,
   "v47_audited": true
  },
@@ -3290,7 +2532,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-22 19:30:54 UTC",
+  "last_checked": "2026-12-27 06:38:33 UTC",
   "v42_audited": true,
   "v47_audited": true
  },
@@ -3302,7 +2544,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-22 19:30:54 UTC",
+  "last_checked": "2026-12-27 06:38:33 UTC",
   "v42_audited": true,
   "v47_audited": true
  },
@@ -4559,9 +3801,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-26 07:07:56 UTC",
+  "last_checked": "2026-12-27 06:38:33 UTC",
   "v42_audited": true,
-  "v47_audited": true
+  "v47_audited": true,
+  "v50_audited": true
  },
  "na-api-alexa.amazon.com": {
   "url": "https://na-api-alexa.amazon.com/",
@@ -4571,9 +3814,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-26 07:07:56 UTC",
+  "last_checked": "2026-12-27 06:38:33 UTC",
   "v42_audited": true,
-  "v47_audited": true
+  "v47_audited": true,
+  "v50_audited": true
  },
  "payeecentral.amazon.com": {
   "url": "https://payeecentral.amazon.com/",
@@ -4585,9 +3829,10 @@
   ],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-26 07:07:56 UTC",
+  "last_checked": "2026-12-27 06:38:33 UTC",
   "v42_audited": true,
-  "v47_audited": true
+  "v47_audited": true,
+  "v50_audited": true
  },
  "www.panel.amazon.co.uk": {
   "url": "https://www.panel.amazon.co.uk/",
@@ -4600,9 +3845,10 @@
   ],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-26 07:07:56 UTC",
+  "last_checked": "2026-12-27 06:38:33 UTC",
   "v42_audited": true,
-  "v47_audited": true
+  "v47_audited": true,
+  "v50_audited": true
  },
  "sandbox.alexa.amazon.com": {
   "url": "https://sandbox.alexa.amazon.com/",
@@ -4612,9 +3858,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-26 07:07:56 UTC",
+  "last_checked": "2026-12-27 06:38:33 UTC",
   "v42_audited": true,
-  "v47_audited": true
+  "v47_audited": true,
+  "v50_audited": true
  },
  "ca-central-1.console.aws.amazon.com": {
   "url": "https://ca-central-1.console.aws.amazon.com/console/home",
@@ -4624,9 +3871,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-26 07:07:56 UTC",
+  "last_checked": "2026-12-27 06:38:33 UTC",
   "v42_audited": true,
-  "v47_audited": true
+  "v47_audited": true,
+  "v50_audited": true
  },
  "preprod.alexa.amazon.co.jp": {
   "url": "https://preprod.alexa.amazon.co.jp/",
@@ -4636,9 +3884,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-26 07:07:56 UTC",
+  "last_checked": "2026-12-27 06:38:33 UTC",
   "v42_audited": true,
-  "v47_audited": true
+  "v47_audited": true,
+  "v50_audited": true
  },
  "www.panel.amazon.com": {
   "url": "https://www.panel.amazon.com/",
@@ -4651,9 +3900,10 @@
   ],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-26 07:07:56 UTC",
+  "last_checked": "2026-12-27 06:38:33 UTC",
   "v42_audited": true,
-  "v47_audited": true
+  "v47_audited": true,
+  "v50_audited": true
  },
  "storyplayerbeta-photos.amazon.it": {
   "url": "https://storyplayerbeta-photos.amazon.it/",
@@ -4666,9 +3916,10 @@
   ],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-26 07:07:56 UTC",
+  "last_checked": "2026-12-27 06:38:33 UTC",
   "v42_audited": true,
-  "v47_audited": true
+  "v47_audited": true,
+  "v50_audited": true
  },
  "storyplayerbeta-photos.amazon.co.jp": {
   "url": "https://storyplayerbeta-photos.amazon.co.jp/",
@@ -4681,9 +3932,10 @@
   ],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-26 07:07:56 UTC",
+  "last_checked": "2026-12-27 06:38:33 UTC",
   "v42_audited": true,
-  "v47_audited": true
+  "v47_audited": true,
+  "v50_audited": true
  },
  "sandbox.na.business-api.amazon.com": {
   "url": "https://sandbox.na.business-api.amazon.com/",
@@ -4693,9 +3945,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-26 07:07:56 UTC",
+  "last_checked": "2026-12-27 06:38:33 UTC",
   "v42_audited": true,
-  "v47_audited": true
+  "v47_audited": true,
+  "v50_audited": true
  },
  "associates.amazon.ca": {
   "url": "https://associates.amazon.ca/",
@@ -4705,9 +3958,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-26 07:07:56 UTC",
+  "last_checked": "2026-12-27 06:38:33 UTC",
   "v42_audited": true,
-  "v47_audited": true
+  "v47_audited": true,
+  "v50_audited": true
  },
  "developer.amazon.com": {
   "url": "https://developer.amazon.com/",
@@ -4717,9 +3971,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-26 07:07:56 UTC",
+  "last_checked": "2026-12-27 06:38:33 UTC",
   "v42_audited": true,
-  "v47_audited": true
+  "v47_audited": true,
+  "v50_audited": true
  },
  "logistics-extern-preprod.amazon.com.mx": {
   "url": "https://logistics-extern-preprod.amazon.com.mx/",
@@ -4729,9 +3984,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-26 07:07:56 UTC",
+  "last_checked": "2026-12-27 06:38:33 UTC",
   "v42_audited": true,
-  "v47_audited": true
+  "v47_audited": true,
+  "v50_audited": true
  },
  "storyplayerbeta-photos.amazon.ca": {
   "url": "https://storyplayerbeta-photos.amazon.ca/",
@@ -4744,9 +4000,10 @@
   ],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-26 07:07:56 UTC",
+  "last_checked": "2026-12-27 06:38:33 UTC",
   "v42_audited": true,
-  "v47_audited": true
+  "v47_audited": true,
+  "v50_audited": true
  },
  "eu.business-api.amazon.com": {
   "url": "https://eu.business-api.amazon.com/",
@@ -4756,9 +4013,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-26 07:07:56 UTC",
+  "last_checked": "2026-12-27 06:38:33 UTC",
   "v42_audited": true,
-  "v47_audited": true
+  "v47_audited": true,
+  "v50_audited": true
  },
  "contentpartners.amazon.com": {
   "url": "https://contentpartners.amazon.com/",
@@ -4770,9 +4028,10 @@
   ],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-26 07:07:56 UTC",
+  "last_checked": "2026-12-27 06:38:33 UTC",
   "v42_audited": true,
-  "v47_audited": true
+  "v47_audited": true,
+  "v50_audited": true
  },
  "author.amazon.de": {
   "url": "https://author.amazon.de/",
@@ -4782,9 +4041,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-26 07:07:56 UTC",
+  "last_checked": "2026-12-27 06:38:33 UTC",
   "v42_audited": true,
-  "v47_audited": true
+  "v47_audited": true,
+  "v50_audited": true
  },
  "sandbox.eu.business-api.amazon.com": {
   "url": "https://sandbox.eu.business-api.amazon.com/",
@@ -4794,9 +4054,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-26 07:07:56 UTC",
+  "last_checked": "2026-12-27 06:38:33 UTC",
   "v42_audited": true,
-  "v47_audited": true
+  "v47_audited": true,
+  "v50_audited": true
  },
  "sewalungma-test.amazon.com": {
   "url": "https://sewalungma-test.amazon.com/",
@@ -4806,9 +4067,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-26 07:07:56 UTC",
+  "last_checked": "2026-12-27 06:38:33 UTC",
   "v42_audited": true,
-  "v47_audited": true
+  "v47_audited": true,
+  "v50_audited": true
  },
  "api-onebox.us-east-2.quicksight.aws.amazon.com": {
   "url": "https://api-onebox.us-east-2.quicksight.aws.amazon.com:443/sn/start",
@@ -4818,9 +4080,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-26 07:07:56 UTC",
+  "last_checked": "2026-12-27 06:38:33 UTC",
   "v42_audited": true,
-  "v47_audited": true
+  "v47_audited": true,
+  "v50_audited": true
  },
  "panel.amazon.co.uk": {
   "url": "https://panel.amazon.co.uk/",
@@ -4833,7 +4096,7 @@
   ],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-26 07:07:56 UTC",
+  "last_checked": "2026-12-27 06:38:33 UTC",
   "v42_audited": true,
   "v47_audited": true
  },
@@ -4845,9 +4108,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-26 07:07:56 UTC",
+  "last_checked": "2026-12-27 06:38:33 UTC",
   "v42_audited": true,
-  "v47_audited": true
+  "v47_audited": true,
+  "v50_audited": true
  },
  "borealis-ags-preprod.amazon.com": {
   "url": "https://borealis-ags-preprod.amazon.com/",
@@ -4857,9 +4121,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-26 07:07:56 UTC",
+  "last_checked": "2026-12-27 06:38:33 UTC",
   "v42_audited": true,
-  "v47_audited": true
+  "v47_audited": true,
+  "v50_audited": true
  },
  "console.aws.amazon.com": {
   "url": "https://console.aws.amazon.com/console/home",
@@ -4869,7 +4134,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-26 07:07:56 UTC",
+  "last_checked": "2026-12-27 06:38:33 UTC",
   "v42_audited": true,
   "v47_audited": true
  },
@@ -4885,7 +4150,7 @@
   ],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-26 07:07:56 UTC",
+  "last_checked": "2026-12-27 06:38:33 UTC",
   "v42_audited": true,
   "v47_audited": true
  },
@@ -4897,7 +4162,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-26 07:07:56 UTC",
+  "last_checked": "2026-12-27 06:38:33 UTC",
   "v42_audited": true,
   "v47_audited": true
  },
@@ -4909,7 +4174,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-26 07:07:56 UTC",
+  "last_checked": "2026-12-27 06:38:33 UTC",
   "v42_audited": true,
   "v47_audited": true
  },
@@ -4925,7 +4190,7 @@
   ],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-26 07:07:56 UTC",
+  "last_checked": "2026-12-27 06:38:33 UTC",
   "v42_audited": true,
   "v47_audited": true
  },
@@ -4940,9 +4205,10 @@
   ],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-26 07:07:56 UTC",
+  "last_checked": "2026-12-27 06:38:33 UTC",
   "v42_audited": true,
-  "v47_audited": true
+  "v47_audited": true,
+  "v50_audited": true
  },
  "us-east-1.console-api.aws.amazon.com": {
   "url": "https://us-east-1.console-api.aws.amazon.com/console/home",
@@ -4952,7 +4218,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-26 07:07:56 UTC",
+  "last_checked": "2026-12-27 06:38:33 UTC",
   "v42_audited": true,
   "v47_audited": true
  },
@@ -4964,9 +4230,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-26 07:07:56 UTC",
+  "last_checked": "2026-12-27 06:38:33 UTC",
   "v42_audited": true,
-  "v47_audited": true
+  "v47_audited": true,
+  "v50_audited": true
  },
  "bob-dispatch-preprod-eu.amazon.com": {
   "url": "https://bob-dispatch-preprod-eu.amazon.com/",
@@ -4976,7 +4243,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-26 07:07:56 UTC",
+  "last_checked": "2026-12-27 06:38:33 UTC",
   "v42_audited": true,
   "v47_audited": true
  },
@@ -4988,7 +4255,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-26 07:07:56 UTC",
+  "last_checked": "2026-12-27 06:38:33 UTC",
   "v42_audited": true,
   "v47_audited": true
  },
@@ -5000,7 +4267,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-26 07:07:56 UTC",
+  "last_checked": "2026-12-27 06:38:33 UTC",
   "v42_audited": true,
   "v47_audited": true
  },
@@ -5973,7 +5240,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-26 09:10:55 UTC",
+  "last_checked": "2026-12-27 06:38:33 UTC",
   "v42_audited": true,
   "v47_audited": true
  },
@@ -5985,7 +5252,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-26 09:10:55 UTC",
+  "last_checked": "2026-12-27 06:38:33 UTC",
   "v42_audited": true,
   "v47_audited": true
  },
@@ -5997,7 +5264,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-26 09:10:55 UTC",
+  "last_checked": "2026-12-27 06:38:33 UTC",
   "v42_audited": true,
   "v47_audited": true
  },
@@ -6009,7 +5276,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-26 09:10:55 UTC",
+  "last_checked": "2026-12-27 06:38:33 UTC",
   "v42_audited": true,
   "v47_audited": true
  },
@@ -6021,7 +5288,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-26 09:10:55 UTC",
+  "last_checked": "2026-12-27 06:38:33 UTC",
   "v42_audited": true,
   "v47_audited": true
  },
@@ -13568,6 +12835,774 @@
   "catchall": false,
   "interesting": true,
   "last_checked": "2026-12-27 01:00:56 UTC",
+  "v42_audited": true,
+  "v47_audited": true
+ },
+ "jenkins.ap-southeast-2.console.aws.amazon.com": {
+  "url": "https://jenkins.ap-southeast-2.console.aws.amazon.com/console/home",
+  "http_status": 200,
+  "title": "",
+  "redirect": "https://jenkins.ap-southeast-2.console.aws.amazon.com/console/home",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-27 05:35:30 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "files.ap-south-1.console.aws.amazon.com": {
+  "url": "https://files.ap-south-1.console.aws.amazon.com/console/home",
+  "http_status": 200,
+  "title": "",
+  "redirect": "https://files.ap-south-1.console.aws.amazon.com/console/home",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-27 05:35:30 UTC",
+  "v42_audited": true,
+  "v47_audited": true
+ },
+ "439376188362-c7djmtmz.us-west-2.console.aws.amazon.com": {
+  "url": "https://439376188362-c7djmtmz.us-west-2.console.aws.amazon.com/console/home",
+  "http_status": 200,
+  "title": "",
+  "redirect": "https://439376188362-c7djmtmz.us-west-2.console.aws.amazon.com/console/home",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-27 05:35:30 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "439376188362-dwdo6bj7.us-east-1.console.aws.amazon.com": {
+  "url": "https://439376188362-dwdo6bj7.us-east-1.console.aws.amazon.com/console/home",
+  "http_status": 200,
+  "title": "",
+  "redirect": "https://439376188362-dwdo6bj7.us-east-1.console.aws.amazon.com/console/home",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-27 05:35:30 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "alum.beta.docs.amazon.com": {
+  "url": "https://alum.beta.docs.amazon.com/",
+  "http_status": 200,
+  "title": "Employee Documents Portal",
+  "redirect": "",
+  "scripts": [
+   "https://alum.beta.docs.amazon.com/static/react@17.0.2/react.production.min.js",
+   "https://alum.beta.docs.amazon.com/static/single-spa@5.9.4/single-spa.min.js",
+   "https://alum.beta.docs.amazon.com/static/systemjs@6.8.3/extras/amd.min.js",
+   "https://alum.beta.docs.amazon.com/static/systemjs@6.8.3/system.min.js"
+  ],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-27 05:35:30 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "ktpx-preprod-eu.amazon.com": {
+  "url": "https://ktpx-preprod-eu.amazon.com/",
+  "http_status": 200,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-27 05:35:30 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "sellingpartnerapi-eu.amazon.com": {
+  "url": "https://sellingpartnerapi-eu.amazon.com/",
+  "http_status": 200,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-27 05:35:30 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "edge.ap-southeast-2.console-api.aws.amazon.com": {
+  "url": "https://edge.ap-southeast-2.console-api.aws.amazon.com/console/home",
+  "http_status": 200,
+  "title": "",
+  "redirect": "https://edge.ap-southeast-2.console-api.aws.amazon.com/console/home",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-27 05:35:30 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "mx.eu-west-1.console.aws.amazon.com": {
+  "url": "https://mx.eu-west-1.console.aws.amazon.com/console/home",
+  "http_status": 200,
+  "title": "",
+  "redirect": "https://mx.eu-west-1.console.aws.amazon.com/console/home",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-27 05:35:30 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "339713050878-bo7rj5vb.eu-north-1.console.aws.amazon.com": {
+  "url": "https://339713050878-bo7rj5vb.eu-north-1.console.aws.amazon.com/console/home",
+  "http_status": 200,
+  "title": "",
+  "redirect": "https://339713050878-bo7rj5vb.eu-north-1.console.aws.amazon.com/console/home",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-27 05:35:30 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "remote.eu-west-3.console.aws.amazon.com": {
+  "url": "https://remote.eu-west-3.console.aws.amazon.com/console/home",
+  "http_status": 200,
+  "title": "",
+  "redirect": "https://remote.eu-west-3.console.aws.amazon.com/console/home",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-27 05:35:30 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "590631588950-hd4jmjdz.eu-north-1.console.aws.amazon.com": {
+  "url": "https://590631588950-hd4jmjdz.eu-north-1.console.aws.amazon.com/console/home",
+  "http_status": 200,
+  "title": "",
+  "redirect": "https://590631588950-hd4jmjdz.eu-north-1.console.aws.amazon.com/console/home",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-27 05:35:30 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "597387703180-tab5zezk.ap-southeast-1.console.aws.amazon.com": {
+  "url": "https://597387703180-tab5zezk.ap-southeast-1.console.aws.amazon.com/console/home",
+  "http_status": 200,
+  "title": "",
+  "redirect": "https://597387703180-tab5zezk.ap-southeast-1.console.aws.amazon.com/console/home",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-27 05:35:30 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "wildcard.eu-central-1.console.aws.amazon.com": {
+  "url": "https://wildcard.eu-central-1.console.aws.amazon.com/console/home",
+  "http_status": 200,
+  "title": "",
+  "redirect": "https://wildcard.eu-central-1.console.aws.amazon.com/console/home",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-27 05:35:30 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "wildcard.eu-south-1.console-api.aws.amazon.com": {
+  "url": "https://wildcard.eu-south-1.console-api.aws.amazon.com/console/home",
+  "http_status": 200,
+  "title": "",
+  "redirect": "https://wildcard.eu-south-1.console-api.aws.amazon.com/console/home",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-27 05:35:30 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "208817819835-z2ljgg3d.us-east-1.console.aws.amazon.com": {
+  "url": "https://208817819835-z2ljgg3d.us-east-1.console.aws.amazon.com/console/home",
+  "http_status": 200,
+  "title": "",
+  "redirect": "https://208817819835-z2ljgg3d.us-east-1.console.aws.amazon.com/console/home",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-27 05:35:30 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "439376188362-4nxca7ac.us-east-2.console.aws.amazon.com": {
+  "url": "https://439376188362-4nxca7ac.us-east-2.console.aws.amazon.com/console/home",
+  "http_status": 200,
+  "title": "",
+  "redirect": "https://439376188362-4nxca7ac.us-east-2.console.aws.amazon.com/console/home",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-27 05:35:30 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "shop.health.console.aws.amazon.com": {
+  "url": "https://shop.health.console.aws.amazon.com/console/home",
+  "http_status": 200,
+  "title": "",
+  "redirect": "https://shop.health.console.aws.amazon.com/console/home",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-27 05:35:30 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "www.panel.amazon.nl": {
+  "url": "https://www.panel.amazon.nl/",
+  "http_status": 200,
+  "title": "Amazon Shopper Panel",
+  "redirect": "",
+  "scripts": [
+   "https://www.panel.amazon.nl/tobii/tobii.min.js",
+   "https://www.panel.amazon.nl/what-input/what-input.min.js"
+  ],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-27 05:35:30 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "393232200455-j3dret46.us-east-2.console.aws.amazon.com": {
+  "url": "https://393232200455-j3dret46.us-east-2.console.aws.amazon.com/console/home",
+  "http_status": 200,
+  "title": "",
+  "redirect": "https://393232200455-j3dret46.us-east-2.console.aws.amazon.com/console/home",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-27 05:35:30 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "010526239008-hr5txt4r.us-east-1.console.aws.amazon.com": {
+  "url": "https://010526239008-hr5txt4r.us-east-1.console.aws.amazon.com/console/home",
+  "http_status": 200,
+  "title": "",
+  "redirect": "https://010526239008-hr5txt4r.us-east-1.console.aws.amazon.com/console/home",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-27 05:35:30 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "590631588950-m2joepgi.us-east-2.console.aws.amazon.com": {
+  "url": "https://590631588950-m2joepgi.us-east-2.console.aws.amazon.com/console/home",
+  "http_status": 200,
+  "title": "",
+  "redirect": "https://590631588950-m2joepgi.us-east-2.console.aws.amazon.com/console/home",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-27 05:35:30 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "video.ca-central-1.console.aws.amazon.com": {
+  "url": "https://video.ca-central-1.console.aws.amazon.com/console/home",
+  "http_status": 200,
+  "title": "",
+  "redirect": "https://video.ca-central-1.console.aws.amazon.com/console/home",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-27 05:35:30 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "118169265204-6rd2ac7v.eu-north-1.console.aws.amazon.com": {
+  "url": "https://118169265204-6rd2ac7v.eu-north-1.console.aws.amazon.com/console/home",
+  "http_status": 200,
+  "title": "",
+  "redirect": "https://118169265204-6rd2ac7v.eu-north-1.console.aws.amazon.com/console/home",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-27 05:35:30 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "439376188362-jh7vnzat.us-west-2.console.aws.amazon.com": {
+  "url": "https://439376188362-jh7vnzat.us-west-2.console.aws.amazon.com/console/home",
+  "http_status": 200,
+  "title": "",
+  "redirect": "https://439376188362-jh7vnzat.us-west-2.console.aws.amazon.com/console/home",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-27 05:35:30 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "010526239008-hr5txt4r.eu-north-1.console.aws.amazon.com": {
+  "url": "https://010526239008-hr5txt4r.eu-north-1.console.aws.amazon.com/console/home",
+  "http_status": 200,
+  "title": "",
+  "redirect": "https://010526239008-hr5txt4r.eu-north-1.console.aws.amazon.com/console/home",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-27 05:35:30 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "app.ca-central-1.console.aws.amazon.com": {
+  "url": "https://app.ca-central-1.console.aws.amazon.com/console/home",
+  "http_status": 200,
+  "title": "",
+  "redirect": "https://app.ca-central-1.console.aws.amazon.com/console/home",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-27 05:35:30 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "339713050878-4ev4ecof.us-east-1.console.aws.amazon.com": {
+  "url": "https://339713050878-4ev4ecof.us-east-1.console.aws.amazon.com/console/home",
+  "http_status": 200,
+  "title": "",
+  "redirect": "https://339713050878-4ev4ecof.us-east-1.console.aws.amazon.com/console/home",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-27 05:35:30 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "597387703180-tab5zezk.eu-west-2.console.aws.amazon.com": {
+  "url": "https://597387703180-tab5zezk.eu-west-2.console.aws.amazon.com/console/home",
+  "http_status": 200,
+  "title": "",
+  "redirect": "https://597387703180-tab5zezk.eu-west-2.console.aws.amazon.com/console/home",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-27 05:35:30 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "905418468773-6datbebr.eu-west-1.console.aws.amazon.com": {
+  "url": "https://905418468773-6datbebr.eu-west-1.console.aws.amazon.com/console/home",
+  "http_status": 200,
+  "title": "",
+  "redirect": "https://905418468773-6datbebr.eu-west-1.console.aws.amazon.com/console/home",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-27 05:35:30 UTC",
+  "v42_audited": true,
+  "v47_audited": true
+ },
+ "s3.eu-west-1.console.aws.amazon.com": {
+  "url": "https://s3.eu-west-1.console.aws.amazon.com/s3",
+  "http_status": 200,
+  "title": "",
+  "redirect": "https://s3.eu-west-1.console.aws.amazon.com/s3",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-27 05:35:30 UTC",
+  "v42_audited": true,
+  "v47_audited": true
+ },
+ "wildcard.us-west-2.console.aws.amazon.com": {
+  "url": "https://wildcard.us-west-2.console.aws.amazon.com/console/home",
+  "http_status": 200,
+  "title": "",
+  "redirect": "https://wildcard.us-west-2.console.aws.amazon.com/console/home",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-27 05:35:30 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "v1.eu-west-1.console.aws.amazon.com": {
+  "url": "https://v1.eu-west-1.console.aws.amazon.com/console/home",
+  "http_status": 200,
+  "title": "",
+  "redirect": "https://v1.eu-west-1.console.aws.amazon.com/console/home",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-27 05:35:30 UTC",
+  "v42_audited": true,
+  "v47_audited": true
+ },
+ "410594074916-4n547dte.eu-west-2.console.aws.amazon.com": {
+  "url": "https://410594074916-4n547dte.eu-west-2.console.aws.amazon.com/console/home",
+  "http_status": 200,
+  "title": "",
+  "redirect": "https://410594074916-4n547dte.eu-west-2.console.aws.amazon.com/console/home",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-27 05:35:30 UTC",
+  "v42_audited": true,
+  "v47_audited": true
+ },
+ "157088858309-ffvjuvp6.us-east-1.console.aws.amazon.com": {
+  "url": "https://157088858309-ffvjuvp6.us-east-1.console.aws.amazon.com/console/home",
+  "http_status": 200,
+  "title": "",
+  "redirect": "https://157088858309-ffvjuvp6.us-east-1.console.aws.amazon.com/console/home",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-27 05:35:30 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "410594074916-4kcoxpj3.us-east-2.console.aws.amazon.com": {
+  "url": "https://410594074916-4kcoxpj3.us-east-2.console.aws.amazon.com/console/home",
+  "http_status": 200,
+  "title": "",
+  "redirect": "https://410594074916-4kcoxpj3.us-east-2.console.aws.amazon.com/console/home",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-27 05:35:30 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "beta.docs.amazon.com": {
+  "url": "https://beta.docs.amazon.com/",
+  "http_status": 200,
+  "title": "Employee Documents Portal",
+  "redirect": "",
+  "scripts": [
+   "https://beta.docs.amazon.com/static/react@17.0.2/react.production.min.js",
+   "https://beta.docs.amazon.com/static/single-spa@5.9.4/single-spa.min.js",
+   "https://beta.docs.amazon.com/static/systemjs@6.8.3/extras/amd.min.js",
+   "https://beta.docs.amazon.com/static/systemjs@6.8.3/system.min.js"
+  ],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-27 05:35:30 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "prometheus.ca-central-1.console.aws.amazon.com": {
+  "url": "https://prometheus.ca-central-1.console.aws.amazon.com/console/home",
+  "http_status": 200,
+  "title": "",
+  "redirect": "https://prometheus.ca-central-1.console.aws.amazon.com/console/home",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-27 05:35:30 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "analytics.ca-central-1.console.aws.amazon.com": {
+  "url": "https://analytics.ca-central-1.console.aws.amazon.com/console/home",
+  "http_status": 200,
+  "title": "",
+  "redirect": "https://analytics.ca-central-1.console.aws.amazon.com/console/home",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-27 05:35:30 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "410594074916-2a6cfu6z.eu-west-2.console.aws.amazon.com": {
+  "url": "https://410594074916-2a6cfu6z.eu-west-2.console.aws.amazon.com/console/home",
+  "http_status": 200,
+  "title": "",
+  "redirect": "https://410594074916-2a6cfu6z.eu-west-2.console.aws.amazon.com/console/home",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-27 05:35:30 UTC",
+  "v42_audited": true,
+  "v47_audited": true
+ },
+ "182399708059-oxldxfz4.eu-north-1.console.aws.amazon.com": {
+  "url": "https://182399708059-oxldxfz4.eu-north-1.console.aws.amazon.com/console/home",
+  "http_status": 200,
+  "title": "",
+  "redirect": "https://182399708059-oxldxfz4.eu-north-1.console.aws.amazon.com/console/home",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-27 05:35:30 UTC",
+  "v42_audited": true,
+  "v47_audited": true
+ },
+ "files.ap-southeast-2.console-api.aws.amazon.com": {
+  "url": "https://files.ap-southeast-2.console-api.aws.amazon.com/console/home",
+  "http_status": 200,
+  "title": "",
+  "redirect": "https://files.ap-southeast-2.console-api.aws.amazon.com/console/home",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-27 05:35:30 UTC",
+  "v42_audited": true,
+  "v47_audited": true
+ },
+ "410594074916-4kcoxpj3.eu-west-1.console.aws.amazon.com": {
+  "url": "https://410594074916-4kcoxpj3.eu-west-1.console.aws.amazon.com/console/home",
+  "http_status": 200,
+  "title": "",
+  "redirect": "https://410594074916-4kcoxpj3.eu-west-1.console.aws.amazon.com/console/home",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-27 05:35:30 UTC",
+  "v42_audited": true,
+  "v47_audited": true
+ },
+ "wildcard.eu-central-2.console.aws.amazon.com": {
+  "url": "https://wildcard.eu-central-2.console.aws.amazon.com/console/home",
+  "http_status": 200,
+  "title": "",
+  "redirect": "https://wildcard.eu-central-2.console.aws.amazon.com/console/home",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-27 05:35:30 UTC",
+  "v42_audited": true,
+  "v47_audited": true
+ },
+ "p13n-abebooks-na-v3.amazon.com": {
+  "url": "https://p13n-abebooks-na-v3.amazon.com/",
+  "http_status": 200,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-27 05:35:30 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "static.gamma-prime-apis.amazon.com": {
+  "url": "https://static.gamma-prime-apis.amazon.com/",
+  "http_status": 200,
+  "title": "Index Page",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-27 05:35:30 UTC",
+  "v42_audited": true,
+  "v47_audited": true
+ },
+ "portal.eu-west-3.console.aws.amazon.com": {
+  "url": "https://portal.eu-west-3.console.aws.amazon.com/console/home",
+  "http_status": 200,
+  "title": "",
+  "redirect": "https://portal.eu-west-3.console.aws.amazon.com/console/home",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-27 05:35:30 UTC",
+  "v42_audited": true,
+  "v47_audited": true
+ },
+ "ads.af-south-1.console.aws.amazon.com": {
+  "url": "https://ads.af-south-1.console.aws.amazon.com/console/home",
+  "http_status": 200,
+  "title": "",
+  "redirect": "https://ads.af-south-1.console.aws.amazon.com/console/home",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-27 05:35:30 UTC",
+  "v42_audited": true,
+  "v47_audited": true
+ },
+ "ns3.af-south-1.console.aws.amazon.com": {
+  "url": "https://ns3.af-south-1.console.aws.amazon.com/console/home",
+  "http_status": 200,
+  "title": "",
+  "redirect": "https://ns3.af-south-1.console.aws.amazon.com/console/home",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-27 05:35:30 UTC",
+  "v42_audited": true,
+  "v47_audited": true
+ },
+ "ci.ap-south-1.console.aws.amazon.com": {
+  "url": "https://ci.ap-south-1.console.aws.amazon.com/console/home",
+  "http_status": 200,
+  "title": "",
+  "redirect": "https://ci.ap-south-1.console.aws.amazon.com/console/home",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-27 05:35:30 UTC",
+  "v42_audited": true,
+  "v47_audited": true
+ },
+ "smtp.eu-west-1.console.aws.amazon.com": {
+  "url": "https://smtp.eu-west-1.console.aws.amazon.com/console/home",
+  "http_status": 200,
+  "title": "",
+  "redirect": "https://smtp.eu-west-1.console.aws.amazon.com/console/home",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-27 05:35:30 UTC",
+  "v42_audited": true,
+  "v47_audited": true
+ },
+ "managedssh-preview.us-west-2.console.aws.amazon.com": {
+  "url": "https://managedssh-preview.us-west-2.console.aws.amazon.com/console/home",
+  "http_status": 200,
+  "title": "",
+  "redirect": "https://managedssh-preview.us-west-2.console.aws.amazon.com/console/home",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-27 05:35:30 UTC",
+  "v42_audited": true,
+  "v47_audited": true
+ },
+ "597387703180-tab5zezk.ap-southeast-2.console.aws.amazon.com": {
+  "url": "https://597387703180-tab5zezk.ap-southeast-2.console.aws.amazon.com/console/home",
+  "http_status": 200,
+  "title": "",
+  "redirect": "https://597387703180-tab5zezk.ap-southeast-2.console.aws.amazon.com/console/home",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-27 05:35:30 UTC",
+  "v42_audited": true,
+  "v47_audited": true
+ },
+ "p13n-abebooks-na-v2.amazon.com": {
+  "url": "https://p13n-abebooks-na-v2.amazon.com/",
+  "http_status": 200,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-27 05:35:30 UTC",
+  "v42_audited": true,
+  "v47_audited": true
+ },
+ "054267740449-fsaeub3w.us-west-2.console.aws.amazon.com": {
+  "url": "https://054267740449-fsaeub3w.us-west-2.console.aws.amazon.com/console/home",
+  "http_status": 200,
+  "title": "",
+  "redirect": "https://054267740449-fsaeub3w.us-west-2.console.aws.amazon.com/console/home",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-27 05:35:30 UTC",
+  "v42_audited": true,
+  "v47_audited": true
+ },
+ "wildcard.eu-south-2.console.aws.amazon.com": {
+  "url": "https://wildcard.eu-south-2.console.aws.amazon.com/console/home",
+  "http_status": 200,
+  "title": "",
+  "redirect": "https://wildcard.eu-south-2.console.aws.amazon.com/console/home",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-27 05:35:30 UTC",
+  "v42_audited": true,
+  "v47_audited": true
+ },
+ "video.ap-northeast-3.console.aws.amazon.com": {
+  "url": "https://video.ap-northeast-3.console.aws.amazon.com/console/home",
+  "http_status": 200,
+  "title": "",
+  "redirect": "https://video.ap-northeast-3.console.aws.amazon.com/console/home",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-27 05:35:30 UTC",
+  "v42_audited": true,
+  "v47_audited": true
+ },
+ "static.eu-west-1.console-api.aws.amazon.com": {
+  "url": "https://static.eu-west-1.console-api.aws.amazon.com/console/home",
+  "http_status": 200,
+  "title": "",
+  "redirect": "https://static.eu-west-1.console-api.aws.amazon.com/console/home",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-27 05:35:30 UTC",
+  "v42_audited": true,
+  "v47_audited": true
+ },
+ "339713050878-6iy5hywy.eu-north-1.console.aws.amazon.com": {
+  "url": "https://339713050878-6iy5hywy.eu-north-1.console.aws.amazon.com/console/home",
+  "http_status": 200,
+  "title": "",
+  "redirect": "https://339713050878-6iy5hywy.eu-north-1.console.aws.amazon.com/console/home",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-27 05:35:30 UTC",
+  "v42_audited": true,
+  "v47_audited": true
+ },
+ "439376188362-c7djmtmz.ap-south-1.console.aws.amazon.com": {
+  "url": "https://439376188362-c7djmtmz.ap-south-1.console.aws.amazon.com/console/home",
+  "http_status": 200,
+  "title": "",
+  "redirect": "https://439376188362-c7djmtmz.ap-south-1.console.aws.amazon.com/console/home",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-27 05:35:30 UTC",
   "v42_audited": true,
   "v47_audited": true
  },
