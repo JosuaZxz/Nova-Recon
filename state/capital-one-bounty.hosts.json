@@ -1,10 +1,10 @@
 {
- "_last_passive_date": "2026-12-27",
+ "_last_passive_date": "2026-12-28",
  "_seeded": true,
- "_last_wayback_date": "2026-12-27",
+ "_last_wayback_date": "2026-12-28",
  "_last_scope_hash": "9c38103194d8482b",
  "_seed_offset": 29828,
- "_last_passive_ts": 1798402519,
+ "_last_passive_ts": 1798418683,
  "forgotsew-weighted-waf-ite.aws-stsd-dqa.capitalonegslbex.com": {
   "url": "https://forgotsew-weighted-waf-ite.aws-stsd-dqa.capitalonegslbex.com/",
   "http_status": 503,
@@ -3838,13 +3838,19 @@
  },
  "integrations-manageexpenses.capitalone.com": {
   "url": "https://integrations-manageexpenses.capitalone.com/",
-  "http_status": 502,
-  "title": "502 Bad Gateway",
+  "http_status": 200,
+  "title": "",
   "redirect": "",
-  "scripts": [],
-  "catchall": false,
+  "scripts": [
+   "https://integrations-manageexpenses.capitalone.com/main.9d6ee88f371ebf48.js",
+   "https://integrations-manageexpenses.capitalone.com/runtime.cee9fba49fe48aa5.js"
+  ],
+  "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-25 11:37:28 UTC"
+  "last_checked": "2026-12-28 00:46:49 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "creditkeeper-qa.capitalone.com": {
   "url": "https://creditkeeper-qa.capitalone.com/",
@@ -6549,7 +6555,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-25 01:44:08 UTC"
+  "last_checked": "2026-12-28 00:46:49 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "qa-copp.capitalone.com": {
   "url": "https://qa-copp.capitalone.com/",
@@ -6576,7 +6585,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-25 01:44:08 UTC"
+  "last_checked": "2026-12-28 00:46:49 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "vr-guesty-qa-travel.capitalone.com": {
   "url": "https://vr-guesty-qa-travel.capitalone.com/",
@@ -6586,7 +6598,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-25 01:44:08 UTC"
+  "last_checked": "2026-12-28 00:46:49 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "dnstest.aws-coreservices-prod.capitalonegslbex.com": {
   "url": "http://dnstest.aws-coreservices-prod.capitalonegslbex.com/",
@@ -6596,7 +6611,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-25 03:37:25 UTC"
+  "last_checked": "2026-12-28 00:46:49 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "ease-staging-main.cf8e40b84d.capitalonegslbex.com": {
   "url": "https://ease-staging-main.cf8e40b84d.capitalonegslbex.com/",
@@ -6619,7 +6637,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-25 03:37:25 UTC"
+  "last_checked": "2026-12-28 00:46:49 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "eds-consumer-qa-3-1.41ba7e303f.capitalonegslbex.com": {
   "url": "http://eds-consumer-qa-3-1.41ba7e303f.capitalonegslbex.com/",
@@ -6642,7 +6663,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-25 03:37:25 UTC"
+  "last_checked": "2026-12-28 00:46:49 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "acs-browser-qa.d7e98b8416.capitalonegslbex.com": {
   "url": "http://acs-browser-qa.d7e98b8416.capitalonegslbex.com/",
@@ -6665,7 +6689,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-25 03:37:25 UTC"
+  "last_checked": "2026-12-28 00:46:49 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "vr-stripe-qa-travel.capitalone.com": {
   "url": "https://vr-stripe-qa-travel.capitalone.com/",
@@ -6675,7 +6702,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-25 03:37:25 UTC"
+  "last_checked": "2026-12-28 00:46:49 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "apply-cloud-dev.capitalone.com": {
   "url": "https://apply-cloud-dev.capitalone.com/",
@@ -6698,7 +6728,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-25 07:17:04 UTC"
+  "last_checked": "2026-12-28 00:46:49 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "mbot-qa.41fc2c247b.capitalonegslbex.com": {
   "url": "https://mbot-qa.41fc2c247b.capitalonegslbex.com/",
@@ -6708,7 +6741,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-25 07:17:04 UTC"
+  "last_checked": "2026-12-28 00:46:49 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "coaf-cust-vfcn-mfe-qa.0bae284dd5.capitalonegslbex.com": {
   "url": "https://coaf-cust-vfcn-mfe-qa.0bae284dd5.capitalonegslbex.com/",
@@ -6734,7 +6770,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-25 07:17:04 UTC"
+  "last_checked": "2026-12-28 00:46:49 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "payment-vcc-webhooks-travel.capitalone.com": {
   "url": "https://payment-vcc-webhooks-travel.capitalone.com/",
@@ -6744,7 +6783,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-25 07:17:04 UTC"
+  "last_checked": "2026-12-28 00:46:49 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "forgots-waf-qa.41fc2c247b.capitalonegslbex.com": {
   "url": "https://forgots-waf-qa.41fc2c247b.capitalonegslbex.com/",
@@ -6754,7 +6796,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-25 10:26:47 UTC"
+  "last_checked": "2026-12-28 00:46:49 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "dapp-twixt-spruce-shape-api.aws-card-dqa.capitalonegslbex.com": {
   "url": "https://dapp-twixt-spruce-shape-api.aws-card-dqa.capitalonegslbex.com/",
@@ -6764,7 +6809,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-25 10:26:47 UTC"
+  "last_checked": "2026-12-28 00:46:49 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "mobile-qa1.capitalone.com": {
   "url": "https://mobile-qa1.capitalone.com/",
@@ -6774,7 +6822,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-25 10:26:47 UTC"
+  "last_checked": "2026-12-28 00:46:49 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "authuat-slingshot-uat.capitalone.com": {
   "url": "https://authuat-slingshot-uat.capitalone.com/",
@@ -6784,7 +6835,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-25 10:26:47 UTC"
+  "last_checked": "2026-12-28 00:46:49 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "authapi-tc.capitalone.com": {
   "url": "https://authapi-tc.capitalone.com/",
@@ -6833,7 +6887,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-25 10:26:47 UTC"
+  "last_checked": "2026-12-28 00:46:49 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "api-an-it.capitalone.com": {
   "url": "https://api-an-it.capitalone.com/",
@@ -6856,7 +6913,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-25 11:37:28 UTC"
+  "last_checked": "2026-12-28 00:46:49 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "auth-slingshot.aws-cof-prd-drr-system.capitalonegslbex.com": {
   "url": "https://auth-slingshot.aws-cof-prd-drr-system.capitalonegslbex.com/",
@@ -6866,7 +6926,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-25 11:37:28 UTC"
+  "last_checked": "2026-12-28 00:46:49 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "agreements-api-prod.bbec26a4c1.capitalonegslbex.com": {
   "url": "http://agreements-api-prod.bbec26a4c1.capitalonegslbex.com/",
@@ -6889,7 +6952,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-25 11:37:28 UTC"
+  "last_checked": "2026-12-28 00:46:49 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "ca-dapp-web-shape-qa.19d2778e41.capitalonegslbex.com": {
   "url": "https://ca-dapp-web-shape-qa.19d2778e41.capitalonegslbex.com/",
@@ -6912,7 +6978,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-25 11:37:28 UTC"
+  "last_checked": "2026-12-28 00:46:49 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "dealer-reporting.capitalone.com": {
   "url": "https://dealer-reporting.capitalone.com/",
@@ -6961,7 +7030,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-25 11:37:28 UTC"
+  "last_checked": "2026-12-28 00:46:49 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "inventory-analytics-ui-qa.f86ce04c7f.capitalonegslbex.com": {
   "url": "http://inventory-analytics-ui-qa.f86ce04c7f.capitalonegslbex.com/",
@@ -7010,7 +7082,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-25 16:31:05 UTC"
+  "last_checked": "2026-12-28 00:46:49 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "bluetarp-smartview.aws-cof-qa-bluetarp.capitalonegslbex.com": {
   "url": "http://bluetarp-smartview.aws-cof-qa-bluetarp.capitalonegslbex.com/",
@@ -7133,7 +7208,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-25 16:31:05 UTC"
+  "last_checked": "2026-12-28 00:46:49 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "search.capitalone.com": {
   "url": "http://search.capitalone.com/",
@@ -14139,7 +14217,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-25 16:31:05 UTC"
+  "last_checked": "2026-12-28 00:46:49 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "dnstest.aws-cof-retail-core-pub-pcd-waf-ue1.capitalonegslbex.com": {
   "url": "http://dnstest.aws-cof-retail-core-pub-pcd-waf-ue1.capitalonegslbex.com/",
@@ -14149,7 +14230,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-25 16:31:05 UTC"
+  "last_checked": "2026-12-28 00:46:49 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "mycard-mobile-staging.aws-cb-core-pcat1.capitalonegslbex.com": {
   "url": "http://mycard-mobile-staging.aws-cb-core-pcat1.capitalonegslbex.com/",
@@ -14172,7 +14256,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-25 16:31:05 UTC"
+  "last_checked": "2026-12-28 00:46:49 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "dnstest.aws-cof-card-core-pub-cde-waf-ue1.capitalonegslbex.com": {
   "url": "http://dnstest.aws-cof-card-core-pub-cde-waf-ue1.capitalonegslbex.com/",
@@ -14182,7 +14269,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-25 16:31:05 UTC"
+  "last_checked": "2026-12-28 00:46:49 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "textmessaging.capitalone.ca": {
   "url": "http://textmessaging.capitalone.ca/",
@@ -14480,7 +14570,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-25 18:19:42 UTC"
+  "last_checked": "2026-12-28 00:46:49 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "api-zt-it.eff35ab3ec.capitalonegslbex.com": {
   "url": "http://api-zt-it.eff35ab3ec.capitalonegslbex.com/",
@@ -14490,7 +14583,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-25 18:19:42 UTC"
+  "last_checked": "2026-12-28 00:46:49 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "test.aws-cb-core-pcat1.capitalonegslbex.com": {
   "url": "http://test.aws-cb-core-pcat1.capitalonegslbex.com/",
@@ -14536,7 +14632,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-25 18:19:42 UTC"
+  "last_checked": "2026-12-28 00:46:49 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "signin-ite-east-traffic.aws-cof-eppt-core-pub-qa-waf-ue1.capitalonegslbex.com": {
   "url": "http://signin-ite-east-traffic.aws-cof-eppt-core-pub-qa-waf-ue1.capitalonegslbex.com/",
@@ -14546,7 +14645,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-25 18:19:42 UTC"
+  "last_checked": "2026-12-28 00:46:49 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "api-zt-it-east.eff35ab3ec.capitalonegslbex.com": {
   "url": "http://api-zt-it-east.eff35ab3ec.capitalonegslbex.com/",
@@ -14556,7 +14658,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-25 18:19:42 UTC"
+  "last_checked": "2026-12-28 00:46:49 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "dnstest.aws-cof-st-core-pub-pcd-waf-uw2.capitalonegslbex.com": {
   "url": "http://dnstest.aws-cof-st-core-pub-pcd-waf-uw2.capitalonegslbex.com/",
@@ -14566,7 +14671,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-25 18:46:22 UTC"
+  "last_checked": "2026-12-28 00:46:49 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "dnstest.aws-cof-cyber-core-pub-qa-waf-uw2.capitalonegslbex.com": {
   "url": "http://dnstest.aws-cof-cyber-core-pub-qa-waf-uw2.capitalonegslbex.com/",
@@ -14576,7 +14684,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-25 18:46:22 UTC"
+  "last_checked": "2026-12-28 00:46:49 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "dnstest.aws-sharedtech-powerup-precde.capitalonegslbex.com": {
   "url": "http://dnstest.aws-sharedtech-powerup-precde.capitalonegslbex.com/",
@@ -14586,7 +14697,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-25 18:46:22 UTC"
+  "last_checked": "2026-12-28 00:46:49 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "oao-weighted-shape.aws-rb-dqa.capitalonegslbex.com": {
   "url": "http://oao-weighted-shape.aws-rb-dqa.capitalonegslbex.com/",
@@ -14596,7 +14710,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-25 18:46:22 UTC"
+  "last_checked": "2026-12-28 00:46:49 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "dnstest.aws-cof-retail-core-pub-cde-waf-ue1.capitalonegslbex.com": {
   "url": "http://dnstest.aws-cof-retail-core-pub-cde-waf-ue1.capitalonegslbex.com/",
@@ -14606,7 +14723,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-25 18:46:22 UTC"
+  "last_checked": "2026-12-28 00:46:49 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "dnstest.aws-shzl-dqa.capitalonegslbex.com": {
   "url": "http://dnstest.aws-shzl-dqa.capitalonegslbex.com/",
@@ -14616,7 +14736,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-25 18:46:22 UTC"
+  "last_checked": "2026-12-28 00:46:49 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "mozart-weighted-shape.aws-cof-qa-bluetarp.capitalonegslbex.com": {
   "url": "http://mozart-weighted-shape.aws-cof-qa-bluetarp.capitalonegslbex.com/",
@@ -14649,7 +14772,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-25 22:13:41 UTC"
+  "last_checked": "2026-12-28 00:46:49 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "dnstest.aws-cof-fs-core-pub-prod-waf.capitalonegslbex.com": {
   "url": "http://dnstest.aws-cof-fs-core-pub-prod-waf.capitalonegslbex.com/",
@@ -14659,7 +14785,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-25 22:13:41 UTC"
+  "last_checked": "2026-12-28 00:46:49 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "dnstest.aws-cof-eppt-core-pub-qa-waf-ue1.capitalonegslbex.com": {
   "url": "http://dnstest.aws-cof-eppt-core-pub-qa-waf-ue1.capitalonegslbex.com/",
@@ -14669,7 +14798,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-25 22:13:41 UTC"
+  "last_checked": "2026-12-28 00:46:49 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "dnstest.aws-cof-card-core-pub-pcd-waf-ue1.capitalonegslbex.com": {
   "url": "http://dnstest.aws-cof-card-core-pub-pcd-waf-ue1.capitalonegslbex.com/",
@@ -14679,7 +14811,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-25 22:13:41 UTC"
+  "last_checked": "2026-12-28 00:46:49 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "dnstest.aws-cof-uk-core-pub-prd-waf-ew2.capitalonegslbex.com": {
   "url": "http://dnstest.aws-cof-uk-core-pub-prd-waf-ew2.capitalonegslbex.com/",
@@ -14689,7 +14824,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-25 22:13:41 UTC"
+  "last_checked": "2026-12-28 00:46:49 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "ease-qa-qa-cf.c4cb9d5567.capitalonegslbex.com": {
   "url": "http://ease-qa-qa-cf.c4cb9d5567.capitalonegslbex.com/",
@@ -14712,7 +14850,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-25 23:41:32 UTC"
+  "last_checked": "2026-12-28 00:46:49 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "dnstest.aws-cof-uk-core-pub-pcd-waf-ew2.capitalonegslbex.com": {
   "url": "http://dnstest.aws-cof-uk-core-pub-pcd-waf-ew2.capitalonegslbex.com/",
@@ -14722,7 +14863,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-25 23:41:32 UTC"
+  "last_checked": "2026-12-28 00:46:49 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "vb-weighted-shape-prod.0c45f1a58a.capitalonegslbex.com": {
   "url": "http://vb-weighted-shape-prod.0c45f1a58a.capitalonegslbex.com/",
@@ -14745,7 +14889,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-25 23:41:32 UTC"
+  "last_checked": "2026-12-28 00:46:49 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "dnstest.aws-cof-st-core-pub-cde-waf-ue1.capitalonegslbex.com": {
   "url": "http://dnstest.aws-cof-st-core-pub-cde-waf-ue1.capitalonegslbex.com/",
@@ -14755,7 +14902,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-25 23:41:32 UTC"
+  "last_checked": "2026-12-28 00:46:49 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "dnstest.aws-cof-prd-bainpersonservices.capitalonegslbex.com": {
   "url": "http://dnstest.aws-cof-prd-bainpersonservices.capitalonegslbex.com/",
@@ -14765,7 +14915,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-25 23:41:32 UTC"
+  "last_checked": "2026-12-28 00:46:49 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "dnstest.aws-inno.capitalonegslbex.com": {
   "url": "http://dnstest.aws-inno.capitalonegslbex.com/",
@@ -14775,7 +14928,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-25 23:41:32 UTC"
+  "last_checked": "2026-12-28 00:46:49 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "click-cmb.35a41a7037.capitalonegslbex.com": {
   "url": "http://click-cmb.35a41a7037.capitalonegslbex.com/",
@@ -14805,7 +14961,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-25 23:41:32 UTC"
+  "last_checked": "2026-12-28 00:46:49 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "dnstest.aws-cof-cyber-core-apps-prd.capitalonegslbex.com": {
   "url": "http://dnstest.aws-cof-cyber-core-apps-prd.capitalonegslbex.com/",
@@ -14815,7 +14974,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-25 23:41:32 UTC"
+  "last_checked": "2026-12-28 00:46:49 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "dnstest.aws-cof-st-mosaic-apps-eea-prd.capitalonegslbex.com": {
   "url": "http://dnstest.aws-cof-st-mosaic-apps-eea-prd.capitalonegslbex.com/",
@@ -14825,7 +14987,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-26 01:41:47 UTC"
+  "last_checked": "2026-12-28 00:46:49 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "dnstest.aws-cof-cml-core-pub-qa-waf-uw2.capitalonegslbex.com": {
   "url": "http://dnstest.aws-cof-cml-core-pub-qa-waf-uw2.capitalonegslbex.com/",
@@ -14835,7 +15000,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-26 01:41:47 UTC"
+  "last_checked": "2026-12-28 00:46:49 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "dnstest.aws-cof-cml-core-pub-cde-waf-uw2.capitalonegslbex.com": {
   "url": "http://dnstest.aws-cof-cml-core-pub-cde-waf-uw2.capitalonegslbex.com/",
@@ -14845,7 +15013,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-26 01:41:47 UTC"
+  "last_checked": "2026-12-28 00:46:49 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "dnstest.aws-cof-retail-core-pub-prd-waf-ue1.capitalonegslbex.com": {
   "url": "http://dnstest.aws-cof-retail-core-pub-prd-waf-ue1.capitalonegslbex.com/",
@@ -14855,7 +15026,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-26 01:41:47 UTC"
+  "last_checked": "2026-12-28 00:46:49 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "dnstest.aws-hzl-dqa.capitalonegslbex.com": {
   "url": "http://dnstest.aws-hzl-dqa.capitalonegslbex.com/",
@@ -15625,7 +15799,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-25 07:17:04 UTC"
+  "last_checked": "2026-12-28 00:46:49 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "dnstest.aws-cof-cmlzt-core-pub-prd-waf-uw2.capitalonegslbex.com": {
   "url": "http://dnstest.aws-cof-cmlzt-core-pub-prd-waf-uw2.capitalonegslbex.com/",
@@ -15635,7 +15812,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-25 18:19:42 UTC"
+  "last_checked": "2026-12-28 00:46:49 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "clyde-shape-external-qa.aws-card-pcat1.capitalonegslbex.com": {
   "url": "http://clyde-shape-external-qa.aws-card-pcat1.capitalonegslbex.com/",
@@ -15645,7 +15825,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-25 22:13:41 UTC"
+  "last_checked": "2026-12-28 00:46:49 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "refi-digital-host-app-ui.dc9979a6f7.capitalonegslbex.com": {
   "url": "http://refi-digital-host-app-ui.dc9979a6f7.capitalonegslbex.com/",
