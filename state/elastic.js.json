@@ -1,4 +1,104 @@
 {
+ "https://cloud-heroku.elastic.co/init.app.HASH.js": {
+  "last_url": "https://cloud-heroku.elastic.co/init.app.33d8cc2a4b0d6ee08d25.js",
+  "sha256": "b390dd2bbdf9a4932432",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-28 10:08:42 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://found-heroku.elastic.co/init.app.HASH.js": {
+  "last_url": "https://found-heroku.elastic.co/init.app.33d8cc2a4b0d6ee08d25.js",
+  "sha256": "b390dd2bbdf9a4932432",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-28 10:08:39 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://www.elastic.co/elastic-nav.js": {
+  "last_url": "https://www.elastic.co/elastic-nav.js",
+  "sha256": "e8d5cae70ea4ec253014",
+  "routes": [
+   "/api/autosuggest"
+  ],
+  "graphql_ops": [],
+  "updated": "2026-12-28 10:08:38 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v28_swept": true,
+  "v50_js_audited": true
+ },
+ "https://certified.elastic.co/assets/js/prerender-flags.js": {
+  "last_url": "https://certified.elastic.co/assets/js/prerender-flags.js",
+  "sha256": "63352d4178f9f016ee59",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-28 10:08:37 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://certified.elastic.co/assets/js/google-api-config.js": {
+  "last_url": "https://certified.elastic.co/assets/js/google-api-config.js",
+  "sha256": "9e3ad3c04da564a1acaa",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-28 10:08:37 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://certified.elastic.co/assets/js/unsupported-browser.js": {
+  "last_url": "https://certified.elastic.co/assets/js/unsupported-browser.js",
+  "sha256": "0e8d8029a54865d20962",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-28 10:08:37 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://credentials.elastic.co/main.HASH.js": {
+  "last_url": "https://credentials.elastic.co/main.494bb45288ce598a.js",
+  "sha256": "3a1a1c3bed9599180b24",
+  "routes": [
+   "/auth/get_user_detail_from_one_time_token",
+   "/billing/contract/:id",
+   "/billing/contracts",
+   "/billing/invoices",
+   "/billing/status",
+   "/users/{param}",
+   "/v1/accounts",
+   "/v1/accounts/users",
+   "/v1/auth/user/handoff_code",
+   "/v1/credential-net/credential_analytics/linkedin_certificate_added",
+   "/v1/credential-net/credential_analytics/linkedin_certificate_shared",
+   "/v1/credential-net/credential_analytics/track_link",
+   "/v1/credential-net/users/whoami",
+   "/v1/recipient",
+   "/v1/recipient/features"
+  ],
+  "graphql_ops": [],
+  "updated": "2026-12-28 10:08:33 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true,
+  "v28_swept": true
+ },
+ "https://credentials.elastic.co/runtime.HASH.js": {
+  "last_url": "https://credentials.elastic.co/runtime.46e2b4cc4237bbc9.js",
+  "sha256": "71d0ef0099340af1e519",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-28 10:08:32 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
  "https://docs-edge.elastic.dev/docs/_static/chunk-queryClient-y8cwpjzY.js": {
   "last_url": "https://docs-edge.elastic.dev/docs/_static/chunk-queryClient-y8cwpjzY.js",
   "sha256": "d5278430fa3f6e3c7acd",
@@ -206,19 +306,6 @@
   "updated": "2026-12-28 07:38:31 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
-  "v50_js_audited": true
- },
- "https://www.elastic.co/elastic-nav.js": {
-  "last_url": "https://www.elastic.co/elastic-nav.js",
-  "sha256": "e8d5cae70ea4ec253014",
-  "routes": [
-   "/api/autosuggest"
-  ],
-  "graphql_ops": [],
-  "updated": "2026-12-28 07:38:28 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v28_swept": true,
   "v50_js_audited": true
  },
  "https://docs-edge.elastic.dev/docs/_static/main-JOrNwCkE.js": {
@@ -4109,41 +4196,6 @@
   "v47_js_audited": true,
   "v48_js_audited": true
  },
- "https://credentials.elastic.co/main.HASH.js": {
-  "last_url": "https://credentials.elastic.co/main.1cf5781049f27007.js",
-  "sha256": "bd3ec55108f1be3b1d5d",
-  "routes": [
-   "/auth/get_user_detail_from_one_time_token",
-   "/billing/contract/:id",
-   "/billing/contracts",
-   "/billing/invoices",
-   "/billing/status",
-   "/users/{param}",
-   "/v1/accounts",
-   "/v1/accounts/users",
-   "/v1/auth/user/handoff_code",
-   "/v1/credential-net/credential_analytics/linkedin_certificate_added",
-   "/v1/credential-net/credential_analytics/linkedin_certificate_shared",
-   "/v1/credential-net/credential_analytics/track_link",
-   "/v1/credential-net/users/whoami",
-   "/v1/recipient",
-   "/v1/recipient/features"
-  ],
-  "graphql_ops": [],
-  "updated": "2026-12-19 00:33:33 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v28_swept": true
- },
- "https://credentials.elastic.co/runtime.HASH.js": {
-  "last_url": "https://credentials.elastic.co/runtime.120de63df8e24558.js",
-  "sha256": "ddb40c49782e5c19c25a",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-19 00:33:32 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
- },
  "https://arbiter.elastic.dev/_next/static/chunks/763-HASH.js": {
   "last_url": "https://arbiter.elastic.dev/_next/static/chunks/763-6e1c51f082ca4bcb.js",
   "sha256": "2a3520b518ae435c51e0",
@@ -4826,50 +4878,5 @@
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v28_swept": true
- },
- "https://vendor-review.elastic.co/assets/vendor-openapi-react-query-DoCscloe.js": {
-  "last_url": "https://vendor-review.elastic.co/assets/vendor-openapi-react-query-DoCscloe.js",
-  "sha256": "52a67f8e7f9fa6d8eb25",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-17 09:42:23 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
- },
- "https://vendor-review.elastic.co/assets/config-DtMYT9Qf.js": {
-  "last_url": "https://vendor-review.elastic.co/assets/config-DtMYT9Qf.js",
-  "sha256": "a24668044399ef8670d3",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-17 09:42:23 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
- },
- "https://vendor-review.elastic.co/assets/vendor-next-intl-DLYL11tZ.js": {
-  "last_url": "https://vendor-review.elastic.co/assets/vendor-next-intl-DLYL11tZ.js",
-  "sha256": "d7bf2d70c526f64a4104",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-17 09:42:22 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
- },
- "https://vendor-review.elastic.co/assets/config-WjOMfF7L.js": {
-  "last_url": "https://vendor-review.elastic.co/assets/config-WjOMfF7L.js",
-  "sha256": "736666c3a197512fcf6d",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-17 09:42:22 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
- },
- "https://vendor-review.elastic.co/assets/vendor-openapi-fetch-DsxQrrcJ.js": {
-  "last_url": "https://vendor-review.elastic.co/assets/vendor-openapi-fetch-DsxQrrcJ.js",
-  "sha256": "a8859c6302aebb5e2037",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-17 09:42:22 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
  }
 }
