@@ -185,12 +185,16 @@ def deterministic_fp_check(finding: dict) -> tuple[bool, str]:
     if ftype == "graphql":
         return True, "GraphQL introspection alone without proven unauthenticated sensitive data leak is Informative (P5)"
 
-    if ftype == "cors" and finding.get("severity_hint") != "high":
-        return True, "CORS reflection without Access-Control-Allow-Credentials: true"
-
     res_ev = (finding.get("response_evidence") or "").lower()
     ev_txt = (finding.get("evidence") or "").lower()
     url_l = (finding.get("url") or "").lower()
+    if ftype == "cors":
+        if finding.get("severity_hint") != "high":
+            return True, "CORS reflection without Access-Control-Allow-Credentials: true"
+        compact_cors = re.sub(r"\s+", "", res_ev)
+        if '"documentation_url":' in compact_cors and not any(m in compact_cors for m in _OFFCHAIN_PII_OR_SECRET_MARKERS):
+            return True, "CORS reflection on public documentation pointer stub without sensitive user data"
+
     if any(marker in res_ev or marker in ev_txt for marker in WAF_OR_LOGIN_NOISE):
         return True, "WAF block or challenge page detected in response evidence"
 
@@ -656,7 +660,7 @@ def _adversarial_skeptic_check(finding: dict, draft: dict) -> tuple[bool, str]:
         "You are a notoriously strict Senior HackerOne Security Triager reviewing a draft submission.\n"
         "Your default stance is N/A or Informative unless the raw HTTP/DNS response proves concrete, unauthenticated, non-public impact.\n\n"
         "REJECT (accept_for_bounty=false) if EITHER is true:\n"
-        "1. is_public_by_design=true: The exposed data is intentionally public by design (e.g., non-custodial crypto/blockchain mirror-node or RPC on-chain balances/public keys/stakes, public crypto market tickers/assets, WordPress /wp-json/wp/v2/ author slugs without emails, OIDC/JWKS /.well-known/ discovery, pre-login auth discovery, health checks, anonymous telemetry/guest tokens, or public client-side SDK/publishable keys).\n"
+        "1. is_public_by_design=true: The exposed data is intentionally public by design (e.g., non-custodial crypto/blockchain mirror-node or RPC on-chain balances/public keys/stakes, public crypto market tickers/assets, WordPress /wp-json/wp/v2/ author slugs without emails, OIDC/JWKS /.well-known/ discovery, pre-login auth discovery, health checks, anonymous telemetry/guest tokens, public client-side SDK/publishable keys, or CORS reflection on a public root/documentation stub or Authorization-header API where only CDN/WAF cookies such as __cf_bm/_cfuvid/AWSALB appear).\n"
         "2. relies_on_unproven_speculation=true: The proposed impact claims account impersonation, auth bypass, or private data access when the actual response_evidence contains zero off-chain user PII, zero verified private credentials, and zero proven unauthorized action.\n\n"
         "Return ONLY valid JSON:\n"
         "{\n"
@@ -735,6 +739,7 @@ def validate_and_draft_report(finding: dict) -> dict | None:
         "   - A secret/key is a public client-side placeholder, dummy/example key, sourcemap node_modules package/filesystem hash string resembling a token prefix, public X/Twitter web-client Bearer token (Bearer AAAAA... on twimg.com/x.com/twitter.com or for /1.1/guest/activate.json), or intentional frontend telemetry/analytics key (PostHog phc_, Raygun rg4js, Dreamdata writeKey, Amplitude apiKey/experimentKey, Segment, Mixpanel, Sentry DSN, GTM, third-party UI library artifact).\n"
         "   - An unauth-api endpoint is merely pre-login UI discovery (such as /authmethods returning enabled providers like password: {enabled: true}, /pixel-auth telemetry tokens, or Craft CMS /actions/users/session-info guest CSRF tokens), standard unauthenticated health-check/status endpoints (e.g. HashiCorp Vault /v1/sys/health, /healthz, /readyz, version/cluster metadata without leaked secrets), public blockchain mirror-node/RPC/explorer APIs (Hedera /api/v1/accounts, EVM evm_address/public keys/on-chain balances, Bitcoin/Solana RPC), public crypto market tickers/orderbooks, WordPress /wp-json/wp/v2/users without private emails, OIDC/JWKS /.well-known/ endpoints, a public/anonymous guest JWT or identity-less telemetry JWT lacking sub/user_id/email/role/scope claims, a public social user profile list lacking email/phone/tokens, or public config.\n"
         "   - A subdomain takeover points to a non-claimable CDN/ELB, private *.map.fastly.net enterprise map, Freshdesk load balancer, Azure asuid TXT-locked/regional-hash hostname, GitHub Pages 404 on a domain with _github-pages-challenge-* TXT lock or active host-matching TLS certificate (Enterprise Private Pages), Vercel host with _vercel TXT lock, or apex domain without a claimable resource name, or an exposure is generic Go runtime /metrics without internal IPs or secrets.\n"
+        "   - A CORS finding only returns a trivial public/documentation JSON stub (e.g. {\"documentation_url\":...}), only sets CDN/WAF bot cookies (__cf_bm, _cfuvid, AWSALB, ak_bmsc), or targets a stateless API-key/Authorization-header API without proving cookie-authenticated access to sensitive user data.\n"
         "   - The finding is only informational/low-impact without meaningful Medium/High/Critical security impact (classify trivial/informational findings as 'low' or 'FALSE_POSITIVE').\n"
         "   - The finding could be intentionally public by design, or impact relies on unproven speculation beyond what the evidence directly proves.\n"
         "2. MARK AS VALID if the evidence shows:\n"
@@ -822,7 +827,7 @@ def validate_and_draft_report(finding: dict) -> dict | None:
         "remediation": parsed.get("remediation") or fallback["remediation"],
     }
 
-    if ftype in ("unauth-api", "js-secret", "cloud-exposure", "dependency-confusion"):
+    if ftype in ("unauth-api", "js-secret", "cloud-exposure", "dependency-confusion", "cors"):
         ok_skeptic, na_reason = _adversarial_skeptic_check(finding, draft)
         if not ok_skeptic:
             finding["_rejection_reason"] = f"Skeptic Triager rejected: {na_reason}"

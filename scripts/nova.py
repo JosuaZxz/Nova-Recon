@@ -257,21 +257,28 @@ def prioritize_hosts(names, policy: ProgramPolicy | None = None) -> list[str]:
 
 
 def _format_resp_evidence(resp, body_excerpt: str, max_headers: int = 8) -> str:
-    """Format HTTP status, key headers, and body excerpt for report evidence."""
+    """Format HTTP status, key headers (with safe cookie value redaction), and body excerpt."""
     hdr_lines = [f"HTTP/1.1 {resp.status_code}"]
     important = (
         "content-type",
         "server",
         "location",
+        "vary",
+        "set-cookie",
         "access-control-allow-origin",
         "access-control-allow-credentials",
+        "access-control-allow-headers",
         "x-powered-by",
         "content-length",
     )
     count = 0
     for k, v in resp.headers.items():
-        if k.lower() in important or count < max_headers:
-            hdr_lines.append(f"{k}: {v[:160]}")
+        kl = k.lower()
+        if kl in important or count < max_headers:
+            val_str = str(v)
+            if kl == "set-cookie":
+                val_str = re.sub(r"=([^;,\s]{10,})", lambda m: "=" + redact(m.group(1), 3), val_str)
+            hdr_lines.append(f"{k}: {val_str[:220]}")
             count += 1
     excerpt = body_excerpt.strip()[:900]
     return "\n".join(hdr_lines) + ("\n\n" + excerpt if excerpt else "")
@@ -1758,6 +1765,52 @@ def check_takeover(host: str, policy: ProgramPolicy) -> dict | None:
     return None
 
 
+_INFRA_COOKIE_PREFIXES = (
+    "__cf_bm", "_cfuvid", "cf_clearance", "__cfduid", "__cflb", "__cfruid",
+    "awsalb", "awsalbcors", "awsalbtg", "awsalbtgcors",
+    "ak_bmsc", "bm_sz", "bm_sv", "_abck", "akavpau_",
+    "incap_ses_", "visid_incap_", "nlbi_", "datadome",
+    "_ga", "_gid", "_gat", "_fbp", "_gcl_", "optimizely", "intercom-",
+    "ts01", "bigipserver", "route", "ingresses", "gcp-ia",
+)
+_COOKIE_ATTR_NAMES = {
+    "expires", "max-age", "domain", "path", "samesite", "priority", "version",
+}
+_TRIVIAL_CORS_STUB_KEYS = {
+    "documentation_url", "docs", "docs_url", "doc_url", "version", "status",
+    "ok", "healthy", "health", "service", "name", "message", "msg",
+    "env", "environment", "timestamp", "time", "uptime", "build", "commit", "revision",
+}
+
+
+def _has_app_session_cookie(set_cookie_header: str) -> bool:
+    """Return True if Set-Cookie includes a non-CDN/non-WAF application cookie."""
+    if not set_cookie_header:
+        return False
+    # Split combined Set-Cookie headers safely without breaking on comma inside Expires=Tue, 29 Dec...
+    parts = re.split(r",\s*(?=[A-Za-z0-9_.\-]+=)", set_cookie_header.strip())
+    for raw_part in parts:
+        name = raw_part.split("=", 1)[0].strip().lower()
+        if not name or name in _COOKIE_ATTR_NAMES or " " in name:
+            continue
+        if any(name == pfx or name.startswith(pfx) for pfx in _INFRA_COOKIE_PREFIXES):
+            continue
+        return True
+    return False
+
+
+def _is_trivial_public_cors_stub(body: str) -> bool:
+    """Return True when a JSON body is only a small public metadata/documentation stub."""
+    try:
+        parsed = json.loads(body)
+    except Exception:
+        return False
+    if isinstance(parsed, dict) and 0 < len(parsed) <= 3:
+        if all(str(k).lower() in _TRIVIAL_CORS_STUB_KEYS for k in parsed):
+            return True
+    return False
+
+
 def check_cors(url: str) -> dict | None:
     """Check arbitrary and prefix/suffix regex-bypass Origin reflection WITH Credentials: true on sensitive responses."""
     parsed = urlparse(url)
@@ -1782,13 +1835,18 @@ def check_cors(url: str) -> dict | None:
             # Empty 0-byte root pings or generic OK healthchecks (e.g. Algolia DSN nodes) leak no session data.
             if len(body) < 30 or body.lower() in ('{}', '[]', '{"status":"ok"}', 'ok'):
                 return None
-            if is_public_blockchain_or_ticker_json(body, url):
+            if is_public_blockchain_or_ticker_json(body, url) or _is_trivial_public_cors_stub(body):
                 return None
             vary = r.headers.get("Vary", "").lower()
             set_cookie = r.headers.get("Set-Cookie", "")
-            has_sensitive_data = any(m in body.lower() for m in API_SENSITIVE_MARKERS)
-            if not has_sensitive_data and not set_cookie and "cookie" not in vary:
-                return None
+            acah = r.headers.get("Access-Control-Allow-Headers", "").lower()
+            has_real_sensitive = _has_real_sensitive_json_data(body) and not _is_public_guest_jwt(body)
+            has_app_cookie = _has_app_session_cookie(set_cookie)
+            if not has_real_sensitive:
+                if not (has_app_cookie or "cookie" in vary):
+                    return None
+                if len(body) < 80 or "authorization" in acah:
+                    return None
             return {
                 "type": "cors",
                 "url": url,

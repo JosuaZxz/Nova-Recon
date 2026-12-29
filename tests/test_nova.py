@@ -3994,6 +3994,89 @@ class TestNovaV22(unittest.TestCase):
                 nova.cmd_monitor(argparse.Namespace(program="demo", merge_file=None))
                 self.assertEqual(len(calls), 2)
 
+    def test_cors_rejects_cloudflare_bot_cookie_and_doc_stub_and_requires_skeptic_pass(self):
+        self.assertFalse(
+            nova._has_app_session_cookie(
+                "__cf_bm=abc123; HttpOnly; SameSite=None; Domain=vhx.tv; Expires=Tue, 29 Dec 2026 09:59:52 GMT, "
+                "_cfuvid=xyz789; HttpOnly; Domain=vhx.tv"
+            )
+        )
+        self.assertFalse(nova._has_app_session_cookie("AWSALB=token123; Path=/, ak_bmsc=bot456; Path=/"))
+        self.assertTrue(
+            nova._has_app_session_cookie(
+                "__cf_bm=abc123; Expires=Tue, 29 Dec 2026 09:59:52 GMT, _app_session=secret999; HttpOnly"
+            )
+        )
+
+        def fake_vhx_cors(url, extra_headers=None, **kwargs):
+            origin = (extra_headers or {}).get("Origin", "")
+            r = MagicMock()
+            r.status_code = 200
+            r.headers = {
+                "Content-Type": "application/json; charset=utf-8",
+                "Access-Control-Allow-Origin": origin,
+                "Access-Control-Allow-Credentials": "true",
+                "Access-Control-Allow-Headers": "Accept, Authorization, Content-Type",
+                "Vary": "Accept-Encoding, Origin",
+                "Set-Cookie": "__cf_bm=abc1234567890; HttpOnly; Expires=Tue, 29 Dec 2026 09:59:52 GMT, _cfuvid=xyz9876543210; Path=/",
+            }
+            r._nova_body = b'{"documentation_url":"http://dev.vhx.tv"}'
+            return r, None
+
+        with patch.object(nova, "http_get", side_effect=fake_vhx_cors):
+            self.assertIsNone(nova.check_cors("https://api.vhx.tv/"))
+
+        # Deterministic pre-filter must also reject doc-stub CORS if ever handed to AI validator.
+        is_fp, _ = ai_brief.deterministic_fp_check(
+            {
+                "type": "cors",
+                "url": "https://api.vhx.tv",
+                "severity_hint": "high",
+                "response_evidence": 'HTTP/1.1 200\naccess-control-allow-credentials: true\n\n{"documentation_url":"http://dev.vhx.tv"}',
+            }
+        )
+        self.assertTrue(is_fp)
+
+        # Pass 2 Skeptic Triager must execute for CORS candidates.
+        cors_cand = {
+            "program": "demo",
+            "type": "cors",
+            "url": "https://api.demo.org/v1/profile",
+            "host": "api.demo.org",
+            "severity_hint": "high",
+            "confidence": "strong",
+            "evidence": "ACAO reflects untrusted Origin + Credentials: true",
+            "request_evidence": "GET /v1/profile HTTP/1.1\nHost: api.demo.org\nOrigin: https://evil.example",
+            "response_evidence": 'HTTP/1.1 200\nAccess-Control-Allow-Origin: https://evil.example\nAccess-Control-Allow-Credentials: true\n\n{"email":"ceo@demo.org","role":"owner"}',
+        }
+        pass1_valid = {
+            "public_by_design_check": "private user profile",
+            "proven_without_speculation": True,
+            "verdict": "VALID",
+            "confidence_score": 92,
+            "rejection_reason": "",
+            "title": "CORS Credentialed Leak on api.demo.org",
+            "severity": "high",
+            "summary": "CORS reflects origin with credentials.",
+            "technical_analysis": "Confirmed live.",
+            "steps_to_reproduce": ["1. Fetch with credentials"],
+            "impact": "Reads user profile.",
+            "remediation": "Restrict Origin allowlist.",
+        }
+        pass2_reject = {
+            "is_public_by_design": False,
+            "relies_on_unproven_speculation": True,
+            "accept_for_bounty": False,
+            "triager_confidence": 40,
+            "na_reason": "Speculative cookie auth without proof",
+        }
+        with (
+            patch.dict("os.environ", {"NVIDIA_API_KEY": "nv-key"}),
+            patch("ai_brief._query_llm_providers", side_effect=[pass1_valid, pass2_reject]) as m_llm,
+        ):
+            self.assertIsNone(ai_brief.validate_and_draft_report(cors_cand))
+            self.assertEqual(m_llm.call_count, 2)
+
 
 if __name__ == "__main__":
     unittest.main()
