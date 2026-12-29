@@ -1,4 +1,4 @@
-name: NOVA v5.1 - High-Severity HackerOne 6-Shard Recon, Service Audit & Reporting Pipeline
+name: NOVA v5.2 - High-Severity HackerOne 6-Shard Recon, White-Box Commit Auditor & Reporting Pipeline
 
 on:
   schedule:
@@ -74,7 +74,7 @@ jobs:
             --programs "$INPUT_PROGRAMS" \
             --github-output "$GITHUB_OUTPUT"
           {
-            echo "### NOVA v5.1 run #${{ github.run_number }} (High-Severity HackerOne 6-Shard Matrix)"
+            echo "### NOVA v5.2 run #${{ github.run_number }} (High-Severity HackerOne 6-Shard + White-Box Auditor)"
             echo "- Target per shard: **$PER_SHARD**"
           } >> "$GITHUB_STEP_SUMMARY"
 
@@ -208,8 +208,62 @@ jobs:
           retention-days: 1
           if-no-files-found: ignore
 
+  whitebox:
+    needs: prepare
+    if: always() && needs.prepare.result == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      PYTHONUNBUFFERED: "1"
+      FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: "true"
+      GITHUB_TOKEN: ${{ github.token }}
+      NVIDIA_API_KEY: ${{ secrets.NVIDIA_API_KEY }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+
+      - name: Download prepared targets
+        continue-on-error: true
+        uses: actions/download-artifact@v4
+        with:
+          name: prep-targets
+          path: .
+
+      - name: Setup Python
+        run: |
+          python3 -V
+          python3 -m pip install --quiet --disable-pip-version-check requests
+
+      - name: White-Box Static Commit Auditor (HackerOne SOURCE_CODE)
+        run: |
+          mkdir -p shard_out/state shard_out/findings
+          touch /tmp/wb_start_marker
+          timeout 360s python3 scripts/nova.py whitebox --max-repos 40 --max-commits 3 --max-ai-reviews 25 --budget 300 || echo "[!] whitebox timeout/error"
+          shopt -s nullglob
+          [ -f state/_whitebox_state.json ] && cp -f state/_whitebox_state.json shard_out/state/
+          for sf in state/*.findings.txt; do
+            if [ "$sf" -nt /tmp/wb_start_marker ]; then
+              cp -f "$sf" shard_out/state/
+            fi
+          done
+          if [ -d findings ]; then
+            cp -r findings/. shard_out/findings/
+          fi
+
+      - name: Upload whitebox output
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: shard-output-whitebox
+          path: shard_out/
+          retention-days: 1
+          if-no-files-found: ignore
+
   finalize:
-    needs: [prepare, scan]
+    needs: [prepare, scan, whitebox]
     if: always() && needs.prepare.result == 'success'
     runs-on: ubuntu-latest
     timeout-minutes: 15
@@ -261,7 +315,30 @@ jobs:
                       continue
                   for sub_name in ("state", "findings"):
                       src_sub = shard_dir / sub_name
-                      if src_sub.exists():
+                      if not src_sub.exists():
+                          continue
+                      if sub_name == "state":
+                          dest_state = root / "state"
+                          dest_state.mkdir(parents=True, exist_ok=True)
+                          for sf in src_sub.iterdir():
+                              if not sf.is_file():
+                                  continue
+                              dst = dest_state / sf.name
+                              if sf.name.endswith(".findings.txt") and dst.exists():
+                                  merged = sorted(
+                                      {
+                                          ln.strip()
+                                          for ln in (
+                                              dst.read_text(encoding="utf-8", errors="ignore").splitlines()
+                                              + sf.read_text(encoding="utf-8", errors="ignore").splitlines()
+                                          )
+                                          if ln.strip()
+                                      }
+                                  )
+                                  dst.write_text("\n".join(merged) + ("\n" if merged else ""), encoding="utf-8")
+                              else:
+                                  shutil.copy2(sf, dst)
+                      else:
                           shutil.copytree(src_sub, root / sub_name, dirs_exist_ok=True)
               shutil.rmtree(art_root, ignore_errors=True)
           PY

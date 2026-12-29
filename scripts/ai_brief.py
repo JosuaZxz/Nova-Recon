@@ -47,6 +47,8 @@ DIRECT_IMPACT_TYPES = (
     "cloud-exposure",
     "supply-chain-script",
     "dependency-confusion",
+    "code-audit",
+    "code-secret",
 )
 ALLOWED_REPORT_SEVERITIES = {"medium", "high", "critical"}
 
@@ -198,7 +200,7 @@ def deterministic_fp_check(finding: dict) -> tuple[bool, str]:
     if any(marker in res_ev or marker in ev_txt for marker in WAF_OR_LOGIN_NOISE):
         return True, "WAF block or challenge page detected in response evidence"
 
-    if ftype == "js-secret":
+    if ftype in ("js-secret", "code-secret"):
         if is_public_client_key(
             finding.get("evidence", ""),
             "",
@@ -316,6 +318,8 @@ def _fallback_draft(finding: dict) -> dict:
         "cloud-exposure": f"Publicly Accessible Cloud Storage / Firebase Database Referenced in JS ({url})",
         "supply-chain-script": f"Hijackable External Script Import (<script src>) on In-Scope Page ({url})",
         "dependency-confusion": f"Unclaimed Public NPM Package Referenced in Exposed Build Metadata ({url})",
+        "code-audit": f"Static Code Security Defect Introduced in Commit on {finding.get('host', prog)}",
+        "code-secret": f"Hardcoded Credential Committed to Public Repository on {finding.get('host', prog)}",
     }
     impacts = {
         "exposure": (
@@ -370,6 +374,14 @@ def _fallback_draft(finding: dict) -> dict:
             "Exposed package metadata or source maps reference an unscoped internal npm package name that does not exist "
             "on the public npm registry, creating a supply-chain dependency confusion risk during CI/CD builds."
         ),
+        "code-audit": (
+            "A recent commit in an in-scope source repository modifies security-sensitive logic in a way that "
+            "weakens access control, input validation, or cryptographic verification."
+        ),
+        "code-secret": (
+            "A backend credential or service token was committed to a public in-scope repository, exposing "
+            "associated infrastructure or third-party integrations until revoked and rotated."
+        ),
     }
     remediations = {
         "exposure": "Block public access to dotfiles, `.git`, `/actuator`, and debug endpoints at the reverse proxy / web server layer and rotate any exposed credentials.",
@@ -385,6 +397,8 @@ def _fallback_draft(finding: dict) -> dict:
         "cloud-exposure": "Restrict S3 bucket ACLs / bucket policies to disable public ListBucket access, or configure Firebase Security Rules to require authentication.",
         "supply-chain-script": "Remove the dead/abandoned <script src> tag immediately, self-host required scripts, and enforce Subresource Integrity (SRI) + strict CSP script-src.",
         "dependency-confusion": "Reserve internal package names under a private scoped npm organization (@company/pkg), remove exposed package.json/sourcemaps from public web roots, and pin private registry routing in .npmrc.",
+        "code-audit": "Fix the vulnerable code path identified in the commit diff, restore strict authorization/input validation, and add a regression unit test covering the boundary condition.",
+        "code-secret": "Revoke and rotate the committed credential immediately, remove secrets from source files, load them via environment/secret manager, and enable GitHub secret scanning push protection.",
     }
 
     return {
@@ -413,6 +427,8 @@ def _fallback_draft(finding: dict) -> dict:
 
 def _eligible_for_fallback(finding: dict) -> bool:
     """Only allow deterministic fallback reports for strong direct-impact bug categories."""
+    if finding.get("type") == "code-audit":
+        return False
     return (
         finding.get("confidence") in ("strong", "verified-live")
         and finding.get("type") in DIRECT_IMPACT_TYPES
@@ -646,32 +662,54 @@ def ai_classify_json_response(url: str, body_excerpt: str) -> tuple[bool, str]:
 
 def _adversarial_skeptic_check(finding: dict, draft: dict) -> tuple[bool, str]:
     """Run an adversarial HackerOne Senior Triager second pass against high-FP categories."""
+    ftype = finding.get("type", "")
+    is_code_review = ftype in ("code-audit", "code-secret")
+    min_conf = 88 if ftype == "code-audit" else 85
     skeptic_ctx = {
-        "type": finding.get("type", ""),
+        "type": ftype,
         "url": finding.get("url", ""),
         "host": finding.get("host", ""),
+        "file_path": finding.get("file_path", ""),
         "evidence": finding.get("evidence", ""),
         "request_evidence": (finding.get("request_evidence") or "")[:600],
-        "response_evidence": (finding.get("response_evidence") or "")[:1400],
+        "response_evidence": (finding.get("response_evidence") or "")[:2400 if is_code_review else 1400],
         "proposed_title": draft.get("title", ""),
         "proposed_impact": draft.get("impact", ""),
     }
-    skeptic_prompt = (
-        "You are a notoriously strict Senior HackerOne Security Triager reviewing a draft submission.\n"
-        "Your default stance is N/A or Informative unless the raw HTTP/DNS response proves concrete, unauthenticated, non-public impact.\n\n"
-        "REJECT (accept_for_bounty=false) if EITHER is true:\n"
-        "1. is_public_by_design=true: The exposed data is intentionally public by design (e.g., non-custodial crypto/blockchain mirror-node or RPC on-chain balances/public keys/stakes, public crypto market tickers/assets, WordPress /wp-json/wp/v2/ author slugs without emails, OIDC/JWKS /.well-known/ discovery, pre-login auth discovery, health checks, anonymous telemetry/guest tokens, public client-side SDK/publishable keys, or CORS reflection on a public root/documentation stub or Authorization-header API where only CDN/WAF cookies such as __cf_bm/_cfuvid/AWSALB appear).\n"
-        "2. relies_on_unproven_speculation=true: The proposed impact claims account impersonation, auth bypass, or private data access when the actual response_evidence contains zero off-chain user PII, zero verified private credentials, and zero proven unauthorized action.\n\n"
-        "Return ONLY valid JSON:\n"
-        "{\n"
-        '  "is_public_by_design": true or false,\n'
-        '  "relies_on_unproven_speculation": true or false,\n'
-        '  "accept_for_bounty": true or false,\n'
-        '  "triager_confidence": 0 to 100,\n'
-        '  "na_reason": "concise reason if rejected else empty string"\n'
-        "}\n\n"
-        f"DRAFT REVIEW DATA:\n{json.dumps(skeptic_ctx, ensure_ascii=False)}"
-    )
+    if is_code_review:
+        skeptic_prompt = (
+            "You are a notoriously strict Senior HackerOne Application Security Triager reviewing a static commit code-audit submission.\n"
+            "Your default stance is N/A or Informative unless the unified diff directly and unambiguously demonstrates a real security defect or live leaked credential.\n\n"
+            "REJECT (accept_for_bounty=false) if ANY of the following is true:\n"
+            "1. is_public_by_design=true: The finding is an intentional public config/key, test/fixture/example/documentation snippet, CLI/build helper, or non-security refactoring.\n"
+            "2. relies_on_unproven_speculation=true: The issue depends on unseen callers, upstream middleware, or unshown sanitizers outside the diff that could already enforce validation/auth; OR it is merely a defensive hardening/best-practice suggestion without a concrete vulnerable code path clearly visible in the diff lines.\n\n"
+            "Return ONLY valid JSON:\n"
+            "{\n"
+            '  "is_public_by_design": true or false,\n'
+            '  "relies_on_unproven_speculation": true or false,\n'
+            '  "accept_for_bounty": true or false,\n'
+            '  "triager_confidence": 0 to 100,\n'
+            '  "na_reason": "concise reason if rejected else empty string"\n'
+            "}\n\n"
+            f"DRAFT REVIEW DATA:\n{json.dumps(skeptic_ctx, ensure_ascii=False)}"
+        )
+    else:
+        skeptic_prompt = (
+            "You are a notoriously strict Senior HackerOne Security Triager reviewing a draft submission.\n"
+            "Your default stance is N/A or Informative unless the raw HTTP/DNS response proves concrete, unauthenticated, non-public impact.\n\n"
+            "REJECT (accept_for_bounty=false) if EITHER is true:\n"
+            "1. is_public_by_design=true: The exposed data is intentionally public by design (e.g., non-custodial crypto/blockchain mirror-node or RPC on-chain balances/public keys/stakes, public crypto market tickers/assets, WordPress /wp-json/wp/v2/ author slugs without emails, OIDC/JWKS /.well-known/ discovery, pre-login auth discovery, health checks, anonymous telemetry/guest tokens, public client-side SDK/publishable keys, or CORS reflection on a public root/documentation stub or Authorization-header API where only CDN/WAF cookies such as __cf_bm/_cfuvid/AWSALB appear).\n"
+            "2. relies_on_unproven_speculation=true: The proposed impact claims account impersonation, auth bypass, or private data access when the actual response_evidence contains zero off-chain user PII, zero verified private credentials, and zero proven unauthorized action.\n\n"
+            "Return ONLY valid JSON:\n"
+            "{\n"
+            '  "is_public_by_design": true or false,\n'
+            '  "relies_on_unproven_speculation": true or false,\n'
+            '  "accept_for_bounty": true or false,\n'
+            '  "triager_confidence": 0 to 100,\n'
+            '  "na_reason": "concise reason if rejected else empty string"\n'
+            "}\n\n"
+            f"DRAFT REVIEW DATA:\n{json.dumps(skeptic_ctx, ensure_ascii=False)}"
+        )
     res = _query_llm_providers(
         skeptic_prompt,
         max_tokens=500,
@@ -687,7 +725,7 @@ def _adversarial_skeptic_check(finding: dict, draft: dict) -> tuple[bool, str]:
     is_pub = bool(res.get("is_public_by_design"))
     is_spec = bool(res.get("relies_on_unproven_speculation"))
     accepted = bool(res.get("accept_for_bounty") is True)
-    if is_pub or is_spec or not accepted or conf < 85:
+    if is_pub or is_spec or not accepted or conf < min_conf:
         reason = str(res.get("na_reason") or "").strip() or (
             f"rejected by skeptic check (public={is_pub}, speculative={is_spec}, conf={conf})"
         )
@@ -718,62 +756,95 @@ def validate_and_draft_report(finding: dict) -> dict | None:
         return None
 
     ftype = finding.get("type", "")
+    is_code_audit = ftype == "code-audit"
     payload_ctx = {
         "program": finding.get("program", ""),
         "type": ftype,
         "url": finding.get("url", ""),
         "host": finding.get("host", ""),
+        "file_path": finding.get("file_path", ""),
         "evidence": finding.get("evidence", ""),
         "request_evidence": (finding.get("request_evidence") or "")[:900],
-        "response_evidence": (finding.get("response_evidence") or "")[:1500],
+        "response_evidence": (finding.get("response_evidence") or "")[:3600 if is_code_audit else 1500],
         "added_routes": finding.get("added_routes", [])[:15],
         "added_ops": finding.get("added_ops", [])[:15],
     }
 
-    prompt = (
-        "You are a Principal Bug Bounty Triage Auditor.\n"
-        "Evaluate the following candidate security finding and its raw HTTP/DNS evidence.\n\n"
-        "STRICT VALIDATION RULES:\n"
-        "1. REJECT AS FALSE_POSITIVE if:\n"
-        "   - The response is a generic HTML page, SPA catch-all, login redirect, or 403/401 WAF block.\n"
-        "   - A secret/key is a public client-side placeholder, dummy/example key, sourcemap node_modules package/filesystem hash string resembling a token prefix, public X/Twitter web-client Bearer token (Bearer AAAAA... on twimg.com/x.com/twitter.com or for /1.1/guest/activate.json), or intentional frontend telemetry/analytics key (PostHog phc_, Raygun rg4js, Dreamdata writeKey, Amplitude apiKey/experimentKey, Segment, Mixpanel, Sentry DSN, GTM, third-party UI library artifact).\n"
-        "   - An unauth-api endpoint is merely pre-login UI discovery (such as /authmethods returning enabled providers like password: {enabled: true}, /pixel-auth telemetry tokens, or Craft CMS /actions/users/session-info guest CSRF tokens), standard unauthenticated health-check/status endpoints (e.g. HashiCorp Vault /v1/sys/health, /healthz, /readyz, version/cluster metadata without leaked secrets), public blockchain mirror-node/RPC/explorer APIs (Hedera /api/v1/accounts, EVM evm_address/public keys/on-chain balances, Bitcoin/Solana RPC), public crypto market tickers/orderbooks, WordPress /wp-json/wp/v2/users without private emails, OIDC/JWKS /.well-known/ endpoints, a public/anonymous guest JWT or identity-less telemetry JWT lacking sub/user_id/email/role/scope claims, a public social user profile list lacking email/phone/tokens, or public config.\n"
-        "   - A subdomain takeover points to a non-claimable CDN/ELB, private *.map.fastly.net enterprise map, Freshdesk load balancer, Azure asuid TXT-locked/regional-hash hostname, GitHub Pages 404 on a domain with _github-pages-challenge-* TXT lock or active host-matching TLS certificate (Enterprise Private Pages), Vercel host with _vercel TXT lock, or apex domain without a claimable resource name, or an exposure is generic Go runtime /metrics without internal IPs or secrets.\n"
-        "   - A CORS finding only returns a trivial public/documentation JSON stub (e.g. {\"documentation_url\":...}), only sets CDN/WAF bot cookies (__cf_bm, _cfuvid, AWSALB, ak_bmsc), or targets a stateless API-key/Authorization-header API without proving cookie-authenticated access to sensitive user data.\n"
-        "   - The finding is only informational/low-impact without meaningful Medium/High/Critical security impact (classify trivial/informational findings as 'low' or 'FALSE_POSITIVE').\n"
-        "   - The finding could be intentionally public by design, or impact relies on unproven speculation beyond what the evidence directly proves.\n"
-        "2. MARK AS VALID if the evidence shows:\n"
-        "   - service-exposure: unauthenticated internal engineering/telemetry/registry/AI services (Elasticsearch, Docker Registry /v2/_catalog, Harbor, Jenkins, Airflow, MLflow, Jupyter, Grafana datasources, Prometheus targets, Consul, Kubernetes API, CouchDB, Ray /api/cluster_status, Traefik /api/http/routers, Argo CD/Workflows, Qdrant /collections, Metabase unfinished setup-token, Ollama /api/tags, ChromaDB /api/v1/collections, Weaviate /v1/schema, Apache Superset /api/v1/dashboard/, Temporal /api/v1/namespaces, Prefect /api/admin/settings) returning valid non-HTML operational JSON/text.\n"
-        "   - Dual-DoH verified claimable dangling CNAME or broken NS delegation (SERVFAIL/REFUSED across independent resolvers with managed DNS provider NS while parent zone resolves).\n"
-        "   - Verified structured config/diagnostics exposure (/.env, /.git, /actuator/*, /actuator/httptrace, /actuator/httpexchanges, /terraform.tfstate, /WEB-INF/web.xml, /metrics, /appsettings.json, /docker-compose.yml, /.aws/credentials, /telescope/requests) or unclaimed S3 (NoSuchBucket) / first-party open S3, GCS, Azure Blob, DigitalOcean Spaces, Firebase Realtime DB, or Firebase Cloud Storage.\n"
-        "   - unauth-api: unauthenticated 200 OK REST, GraphQL, or Supabase PostgREST (missing RLS via public anon key) JSON responses returning real sensitive/internal off-chain user, tenant, or credential records.\n"
-        "   - Genuine leaked backend secrets (or SSR __NEXT_DATA__ token leaks, or verified active PATs/keys for GitHub, Slack, Stripe, SendGrid, OpenAI, HuggingFace, Mapbox, Vercel, DigitalOcean, Postman, HubSpot, Notion, Figma, Airtable, Atlassian, Supabase service_role), or stateful CORS reflection with credentials=true.\n"
-        "   - supply-chain-script: an in-scope HTML page actively imports an external <script src> from an unclaimed S3/Spaces bucket (NoSuchBucket), dual-DoH dangling claimable CNAME, or dual-DoH NXDOMAIN expired domain (A/NS/SOA all NXDOMAIN).\n"
-        "   - dependency-confusion: exposed package.json or first-party sourcemap referencing an unscoped internal package name verified as HTTP 404 on registry.npmjs.org.\n"
-        "3. Evaluate strictly from the live HTTP/DNS/JS evidence in CANDIDATE DATA. Never override or dismiss verified live DNS/HTTP observations using assumptions from pretraining memory, and never invent CVEs or facts not present in the input.\n"
-        "4. If VALID, write a clear, professional, ready-to-submit Bug Bounty Report (in English for platform submission, with concise Indonesian notes in steps if helpful).\n\n"
-        "Return ONLY valid JSON matching this schema:\n"
-        "{\n"
-        '  "public_by_design_check": "explicit check whether response could be public by design",\n'
-        '  "proven_without_speculation": true or false,\n'
-        '  "verdict": "VALID" or "FALSE_POSITIVE",\n'
-        '  "confidence_score": 0 to 100,\n'
-        '  "rejection_reason": "reason if FALSE_POSITIVE else empty string",\n'
-        '  "title": "Concise professional bug report title",\n'
-        '  "severity": "critical|high|medium|low",\n'
-        '  "summary": "Executive summary of the vulnerability",\n'
-        '  "technical_analysis": "Detailed explanation referencing the exact evidence",\n'
-        '  "steps_to_reproduce": ["1. Step one...", "2. Step two..."],\n'
-        '  "impact": "Concrete security and business impact",\n'
-        '  "remediation": "Actionable fix for the engineering team"\n'
-        "}\n\n"
-        f"CANDIDATE DATA:\n{json.dumps(payload_ctx, ensure_ascii=False)}"
-    )
+    if is_code_audit:
+        prompt = (
+            "You are a Principal Defensive Application Security Code Reviewer auditing a public git commit diff from an authorized open-source security program.\n"
+            "Evaluate ONLY the concrete source-code unified diff in CANDIDATE DATA.\n\n"
+            "STRICT STATIC CODE REVIEW RULES:\n"
+            "1. REJECT AS FALSE_POSITIVE if:\n"
+            "   - The concern is hypothetical or depends on unseen callers, upstream middleware, or unshown validation outside the diff.\n"
+            "   - The file is test, mock, example, documentation, build tooling, or local-only CLI code without security boundary impact.\n"
+            "   - The diff already contains safe guards (parameterized queries, allowlists, ownership checks, safe parsers) or is simply a harmless refactor.\n"
+            "   - The observation is only a low-severity hardening tip, code-style preference, or theoretical DoS.\n"
+            "2. MARK AS VALID ONLY when the unified diff directly and unambiguously introduces or exposes a concrete Medium/High/Critical security flaw (such as removed/broken access control or authorization checks, unsafe SQL/command construction on untrusted parameters, path traversal or archive extraction without boundary checks, unsafe deserialization, missing cryptographic/webhook signature verification, or a clear smart-contract authorization/accounting defect).\n"
+            "3. Ground every statement strictly in the diff lines present in CANDIDATE DATA. Never invent unseen files, functions, or CVEs.\n"
+            "4. If VALID, write a defensive code-review report with root-cause analysis referencing the exact file and diff lines, safe local code-level verification steps (e.g., code path trace or unit-test verification), concrete security impact, and a clear code-level remediation fix.\n\n"
+            "Return ONLY valid JSON matching this schema:\n"
+            "{\n"
+            '  "public_by_design_check": "check whether behavior is intended or non-security refactoring",\n'
+            '  "proven_without_speculation": true or false,\n'
+            '  "verdict": "VALID" or "FALSE_POSITIVE",\n'
+            '  "confidence_score": 0 to 100,\n'
+            '  "rejection_reason": "reason if FALSE_POSITIVE else empty string",\n'
+            '  "title": "Concise defensive security report title",\n'
+            '  "severity": "critical|high|medium|low",\n'
+            '  "summary": "Executive summary of the code defect",\n'
+            '  "technical_analysis": "Root-cause analysis referencing exact file and changed diff lines",\n'
+            '  "steps_to_reproduce": ["1. Review commit...", "2. Trace vulnerable path / run safe local unit check..."],\n'
+            '  "impact": "Concrete security impact",\n'
+            '  "remediation": "Actionable code-level fix and regression test recommendation"\n'
+            "}\n\n"
+            f"CANDIDATE DATA:\n{json.dumps(payload_ctx, ensure_ascii=False)}"
+        )
+    else:
+        prompt = (
+            "You are a Principal Bug Bounty Triage Auditor.\n"
+            "Evaluate the following candidate security finding and its raw HTTP/DNS evidence.\n\n"
+            "STRICT VALIDATION RULES:\n"
+            "1. REJECT AS FALSE_POSITIVE if:\n"
+            "   - The response is a generic HTML page, SPA catch-all, login redirect, or 403/401 WAF block.\n"
+            "   - A secret/key is a public client-side placeholder, dummy/example key, sourcemap node_modules package/filesystem hash string resembling a token prefix, public X/Twitter web-client Bearer token (Bearer AAAAA... on twimg.com/x.com/twitter.com or for /1.1/guest/activate.json), or intentional frontend telemetry/analytics key (PostHog phc_, Raygun rg4js, Dreamdata writeKey, Amplitude apiKey/experimentKey, Segment, Mixpanel, Sentry DSN, GTM, third-party UI library artifact).\n"
+            "   - An unauth-api endpoint is merely pre-login UI discovery (such as /authmethods returning enabled providers like password: {enabled: true}, /pixel-auth telemetry tokens, or Craft CMS /actions/users/session-info guest CSRF tokens), standard unauthenticated health-check/status endpoints (e.g. HashiCorp Vault /v1/sys/health, /healthz, /readyz, version/cluster metadata without leaked secrets), public blockchain mirror-node/RPC/explorer APIs (Hedera /api/v1/accounts, EVM evm_address/public keys/on-chain balances, Bitcoin/Solana RPC), public crypto market tickers/orderbooks, WordPress /wp-json/wp/v2/users without private emails, OIDC/JWKS /.well-known/ endpoints, a public/anonymous guest JWT or identity-less telemetry JWT lacking sub/user_id/email/role/scope claims, a public social user profile list lacking email/phone/tokens, or public config.\n"
+            "   - A subdomain takeover points to a non-claimable CDN/ELB, private *.map.fastly.net enterprise map, Freshdesk load balancer, Azure asuid TXT-locked/regional-hash hostname, GitHub Pages 404 on a domain with _github-pages-challenge-* TXT lock or active host-matching TLS certificate (Enterprise Private Pages), Vercel host with _vercel TXT lock, or apex domain without a claimable resource name, or an exposure is generic Go runtime /metrics without internal IPs or secrets.\n"
+            "   - A CORS finding only returns a trivial public/documentation JSON stub (e.g. {\"documentation_url\":...}), only sets CDN/WAF bot cookies (__cf_bm, _cfuvid, AWSALB, ak_bmsc), or targets a stateless API-key/Authorization-header API without proving cookie-authenticated access to sensitive user data.\n"
+            "   - The finding is only informational/low-impact without meaningful Medium/High/Critical security impact (classify trivial/informational findings as 'low' or 'FALSE_POSITIVE').\n"
+            "   - The finding could be intentionally public by design, or impact relies on unproven speculation beyond what the evidence directly proves.\n"
+            "2. MARK AS VALID if the evidence shows:\n"
+            "   - service-exposure: unauthenticated internal engineering/telemetry/registry/AI services (Elasticsearch, Docker Registry /v2/_catalog, Harbor, Jenkins, Airflow, MLflow, Jupyter, Grafana datasources, Prometheus targets, Consul, Kubernetes API, CouchDB, Ray /api/cluster_status, Traefik /api/http/routers, Argo CD/Workflows, Qdrant /collections, Metabase unfinished setup-token, Ollama /api/tags, ChromaDB /api/v1/collections, Weaviate /v1/schema, Apache Superset /api/v1/dashboard/, Temporal /api/v1/namespaces, Prefect /api/admin/settings) returning valid non-HTML operational JSON/text.\n"
+            "   - Dual-DoH verified claimable dangling CNAME or broken NS delegation (SERVFAIL/REFUSED across independent resolvers with managed DNS provider NS while parent zone resolves).\n"
+            "   - Verified structured config/diagnostics exposure (/.env, /.git, /actuator/*, /actuator/httptrace, /actuator/httpexchanges, /terraform.tfstate, /WEB-INF/web.xml, /metrics, /appsettings.json, /docker-compose.yml, /.aws/credentials, /telescope/requests) or unclaimed S3 (NoSuchBucket) / first-party open S3, GCS, Azure Blob, DigitalOcean Spaces, Firebase Realtime DB, or Firebase Cloud Storage.\n"
+            "   - unauth-api: unauthenticated 200 OK REST, GraphQL, or Supabase PostgREST (missing RLS via public anon key) JSON responses returning real sensitive/internal off-chain user, tenant, or credential records.\n"
+            "   - Genuine leaked backend secrets (including code-secret committed to a public in-scope repository, SSR __NEXT_DATA__ token leaks, or verified active PATs/keys for GitHub, Slack, Stripe, SendGrid, OpenAI, HuggingFace, Mapbox, Vercel, DigitalOcean, Postman, HubSpot, Notion, Figma, Airtable, Atlassian, Supabase service_role), or stateful CORS reflection with credentials=true.\n"
+            "   - supply-chain-script: an in-scope HTML page actively imports an external <script src> from an unclaimed S3/Spaces bucket (NoSuchBucket), dual-DoH dangling claimable CNAME, or dual-DoH NXDOMAIN expired domain (A/NS/SOA all NXDOMAIN).\n"
+            "   - dependency-confusion: exposed package.json or first-party sourcemap referencing an unscoped internal package name verified as HTTP 404 on registry.npmjs.org.\n"
+            "3. Evaluate strictly from the live HTTP/DNS/JS/commit evidence in CANDIDATE DATA. Never override or dismiss verified live observations using assumptions from pretraining memory, and never invent CVEs or facts not present in the input.\n"
+            "4. If VALID, write a clear, professional, ready-to-submit Bug Bounty Report (in English for platform submission, with concise Indonesian notes in steps if helpful).\n\n"
+            "Return ONLY valid JSON matching this schema:\n"
+            "{\n"
+            '  "public_by_design_check": "explicit check whether response could be public by design",\n'
+            '  "proven_without_speculation": true or false,\n'
+            '  "verdict": "VALID" or "FALSE_POSITIVE",\n'
+            '  "confidence_score": 0 to 100,\n'
+            '  "rejection_reason": "reason if FALSE_POSITIVE else empty string",\n'
+            '  "title": "Concise professional bug report title",\n'
+            '  "severity": "critical|high|medium|low",\n'
+            '  "summary": "Executive summary of the vulnerability",\n'
+            '  "technical_analysis": "Detailed explanation referencing the exact evidence",\n'
+            '  "steps_to_reproduce": ["1. Step one...", "2. Step two..."],\n'
+            '  "impact": "Concrete security and business impact",\n'
+            '  "remediation": "Actionable fix for the engineering team"\n'
+            "}\n\n"
+            f"CANDIDATE DATA:\n{json.dumps(payload_ctx, ensure_ascii=False)}"
+        )
 
     parsed = _query_llm_providers(prompt)
     if parsed is None:
-        if ftype in ("unauth-api", "cloud-exposure", "cors"):
-            finding["_rejection_reason"] = "AI validator unavailable; ambiguous API/cloud/CORS finding requires live AI verification"
+        if ftype in ("unauth-api", "cloud-exposure", "cors", "code-audit"):
+            finding["_rejection_reason"] = "AI validator unavailable; finding requires live AI verification"
             return None
         if _eligible_for_fallback(finding):
             fb = _fallback_draft(finding)
@@ -790,7 +861,7 @@ def validate_and_draft_report(finding: dict) -> dict | None:
         verdict = str(parsed.get("verdict", "")).upper()
         score = int(parsed.get("confidence_score") or 0)
     except Exception:
-        if ftype in ("unauth-api", "cloud-exposure", "cors"):
+        if ftype in ("unauth-api", "cloud-exposure", "cors", "code-audit"):
             finding["_rejection_reason"] = "AI validator returned malformed output; requires live AI verification"
             return None
         if _eligible_for_fallback(finding):
@@ -804,8 +875,9 @@ def validate_and_draft_report(finding: dict) -> dict | None:
         finding["_rejection_reason"] = "Fallback rejected malformed AI verdict"
         return None
 
-    if parsed.get("proven_without_speculation") is False or verdict == "FALSE_POSITIVE" or score < 85:
-        finding["_rejection_reason"] = parsed.get("rejection_reason") or f"AI score {score} < 85"
+    min_pass1_score = 88 if is_code_audit else 85
+    if parsed.get("proven_without_speculation") is False or verdict == "FALSE_POSITIVE" or score < min_pass1_score:
+        finding["_rejection_reason"] = parsed.get("rejection_reason") or f"AI score {score} < {min_pass1_score}"
         return None
 
     fallback = _fallback_draft(finding)
@@ -827,7 +899,7 @@ def validate_and_draft_report(finding: dict) -> dict | None:
         "remediation": parsed.get("remediation") or fallback["remediation"],
     }
 
-    if ftype in ("unauth-api", "js-secret", "cloud-exposure", "dependency-confusion", "cors"):
+    if ftype in ("unauth-api", "js-secret", "cloud-exposure", "dependency-confusion", "cors", "code-audit", "code-secret"):
         ok_skeptic, na_reason = _adversarial_skeptic_check(finding, draft)
         if not ok_skeptic:
             finding["_rejection_reason"] = f"Skeptic Triager rejected: {na_reason}"

@@ -2610,7 +2610,7 @@ class TestNovaV22(unittest.TestCase):
                 nova._record_hot_surface("mid_admin", new_hosts=["admin-api.mid.org"], new_routes=["/api/v1/users/{id}"])
                 digest = nova.build_hot_surface_digest(day)
 
-            self.assertIn("NOVA v5.1 LIVE HOT-SURFACE DIGEST", digest)
+            self.assertIn("NOVA v5.2 LIVE HOT-SURFACE DIGEST", digest)
             self.assertIn("NEW-SCOPE: *.zeta.io", digest)
             rows = [ln for ln in digest.splitlines() if ln.startswith("- ")]
             self.assertEqual(len(rows), 3)
@@ -3458,7 +3458,7 @@ class TestNovaV22(unittest.TestCase):
             self.assertEqual(len(gen_msgs), 0)
             self.assertEqual(len(data_msgs), 1)
             msg = data_msgs[0][1]
-            self.assertIn("NOVA v5.1 NEW-SCOPE FLASH", msg)
+            self.assertIn("NOVA v5.2 NEW-SCOPE FLASH", msg)
             self.assertIn("403 WAF-BLOCKED", msg)
             self.assertIn("200 LIVE", msg)
             self.assertEqual((sdir / "_last_new_scope_ts.txt").read_text(encoding="utf-8").strip(), "1797344668")
@@ -4076,6 +4076,336 @@ class TestNovaV22(unittest.TestCase):
         ):
             self.assertIsNone(ai_brief.validate_and_draft_report(cors_cand))
             self.assertEqual(m_llm.call_count, 2)
+
+    def test_scope_sync_extracts_paid_hackerone_source_code_repos_and_orgs(self):
+        import scope_sync
+
+        sample_feed = [
+            {
+                "handle": "acme_sec",
+                "name": "Acme Sec",
+                "url": "https://hackerone.com/acme_sec",
+                "submission_state": "open",
+                "offers_bounties": True,
+                "response_efficiency_percentage": 95,
+                "targets": {
+                    "in_scope": [
+                        {
+                            "asset_identifier": "*.acmesec.test",
+                            "asset_type": "WILDCARD",
+                            "eligible_for_submission": True,
+                            "eligible_for_bounty": True,
+                            "max_severity": "critical",
+                        },
+                        {
+                            "asset_identifier": "https://github.com/acme-sec/core-api.git",
+                            "asset_type": "SOURCE_CODE",
+                            "eligible_for_submission": True,
+                            "eligible_for_bounty": True,
+                            "max_severity": "critical",
+                        },
+                        {
+                            "asset_identifier": "https://github.com/orgs/acme-labs/repositories",
+                            "asset_type": "SOURCE_CODE",
+                            "eligible_for_submission": True,
+                            "eligible_for_bounty": True,
+                            "max_severity": "high",
+                        },
+                        {
+                            "asset_identifier": "https://github.com/acme-sec/excluded-demo",
+                            "asset_type": "SOURCE_CODE",
+                            "eligible_for_submission": True,
+                            "eligible_for_bounty": True,
+                            "max_severity": "high",
+                        },
+                        {
+                            "asset_identifier": "https://github.com/acme-sec/no-bounty-repo",
+                            "asset_type": "SOURCE_CODE",
+                            "eligible_for_submission": True,
+                            "eligible_for_bounty": False,
+                            "max_severity": "high",
+                        },
+                        {
+                            "asset_identifier": "https://github.com/acme-sec/low-sev-repo",
+                            "asset_type": "SOURCE_CODE",
+                            "eligible_for_submission": True,
+                            "eligible_for_bounty": True,
+                            "max_severity": "low",
+                        },
+                        {
+                            "asset_identifier": "https://gist.github.com/acme-sec/abc123",
+                            "asset_type": "SOURCE_CODE",
+                            "eligible_for_submission": True,
+                            "eligible_for_bounty": True,
+                            "max_severity": "high",
+                        },
+                    ],
+                    "out_of_scope": [
+                        {"asset_identifier": "https://github.com/acme-sec/excluded-demo"},
+                    ],
+                },
+            },
+            {
+                "handle": "google",
+                "name": "Google",
+                "url": "https://hackerone.com/google",
+                "submission_state": "open",
+                "offers_bounties": True,
+                "targets": {
+                    "in_scope": [
+                        {
+                            "asset_identifier": "https://github.com/google/chrome",
+                            "asset_type": "SOURCE_CODE",
+                            "eligible_for_submission": True,
+                            "eligible_for_bounty": True,
+                            "max_severity": "critical",
+                        }
+                    ],
+                    "out_of_scope": [],
+                },
+            },
+        ]
+
+        manifest = scope_sync._extract_hackerone_source_repos(sample_feed, now_ts=1798000000)
+        self.assertEqual([r["repo"] for r in manifest["repos"]], ["acme-sec/core-api"])
+        self.assertEqual(manifest["repos"][0]["program"], "acme_sec")
+        self.assertEqual([o["org"] for o in manifest["orgs"]], ["acme-labs"])
+
+        with tempfile.TemporaryDirectory() as tmp:
+            tdir = Path(tmp) / "targets"
+            resp = MagicMock()
+            resp.status_code = 200
+            resp.json.return_value = sample_feed
+            with patch.object(scope_sync.requests, "get", return_value=resp):
+                scope_sync.sync_paid_scopes(tdir, limit=10, platforms=("hackerone",))
+            saved_manifest = json.loads((tdir / "_source_repos.json").read_text(encoding="utf-8"))
+            self.assertEqual(len(saved_manifest["repos"]), 1)
+            self.assertEqual(len(saved_manifest["orgs"]), 1)
+
+    def test_whitebox_audit_detects_commit_secret_and_security_diff_with_cursor_dedupe(self):
+        import whitebox_audit
+
+        self.assertFalse(whitebox_audit.is_reviewable_source_file("tests/auth_test.py"))
+        self.assertFalse(whitebox_audit.is_reviewable_source_file("docs/security.md"))
+        self.assertFalse(whitebox_audit.is_reviewable_source_file("package-lock.json"))
+        self.assertTrue(whitebox_audit.is_reviewable_source_file("src/auth/middleware.py"))
+
+        raw_token = "dop_v1_" + "a8f3c91d4e72b6059a2e8c14d7f3b9012e4a6c8d9f01b2c3d4e5f6a7b8c9d0e1"
+        sha1 = "a1b2c3d4e5f60718293a4b5c6d7e8f9012345678"
+        now_ts = 1798500000.0
+        fresh_iso = "2026-12-28T10:00:00Z"
+
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            tdir, sdir, fdir = root / "targets", root / "state", root / "findings"
+            tdir.mkdir()
+            sdir.mkdir()
+            fdir.mkdir()
+            (tdir / "_source_repos.json").write_text(
+                json.dumps(
+                    {
+                        "updated_at": int(now_ts),
+                        "repos": [],
+                        "orgs": [
+                            {
+                                "program": "acme_sec",
+                                "org": "acme-labs",
+                                "max_severity": "critical",
+                                "program_url": "https://hackerone.com/acme_sec",
+                            }
+                        ],
+                    }
+                ),
+                encoding="utf-8",
+            )
+
+            detail_payload = {
+                "sha": sha1,
+                "html_url": f"https://github.com/acme-labs/gateway/commit/{sha1}",
+                "commit": {"message": "Refactor admin route middleware"},
+                "files": [
+                    {
+                        "filename": "tests/auth_test.py",
+                        "status": "modified",
+                        "patch": "@@ -1,2 +1,2 @@\n-require_auth()\n+pass\n",
+                    },
+                    {
+                        "filename": "src/auth/middleware.py",
+                        "status": "modified",
+                        "patch": (
+                            "@@ -14,6 +14,5 @@\n"
+                            "-    if not user.is_admin or not check_permission(user, tenant_id):\n"
+                            "-        raise PermissionError('forbidden')\n"
+                            "+    # temporary bypass for dashboard\n"
+                            "+    allow_all = True\n"
+                            "+    return handler(request)\n"
+                        ),
+                    },
+                    {
+                        "filename": "src/config/cloud.py",
+                        "status": "modified",
+                        "patch": f"@@ -1,1 +1,2 @@\n+DIGITALOCEAN_TOKEN = '{raw_token}'\n+REGION = 'nyc3'\n",
+                    },
+                ],
+            }
+
+            def fake_gh_requests_get(url, headers=None, params=None, timeout=12):
+                r = MagicMock()
+                r.status_code = 200
+                r.headers = {"X-RateLimit-Remaining": "950"}
+                if url.endswith("/orgs/acme-labs/repos"):
+                    r.json.return_value = [
+                        {"full_name": "acme-labs/old-fork", "fork": True, "archived": False},
+                        {"full_name": "acme-labs/gateway", "fork": False, "archived": False},
+                    ]
+                    return r
+                if url.endswith("/repos/acme-labs/gateway/commits"):
+                    r.json.return_value = [
+                        {
+                            "sha": sha1,
+                            "parents": [{"sha": "0000"}],
+                            "author": {"login": "alice"},
+                            "commit": {
+                                "message": "Refactor admin route middleware",
+                                "author": {"name": "Alice", "email": "alice@acme.test"},
+                                "committer": {"date": fresh_iso},
+                            },
+                        }
+                    ]
+                    return r
+                if url.endswith(f"/repos/acme-labs/gateway/commits/{sha1}"):
+                    r.json.return_value = detail_payload
+                    return r
+                r.status_code = 404
+                r.json.return_value = {}
+                return r
+
+            pass1_ok = {
+                "public_by_design_check": "production security flaw in commit diff",
+                "proven_without_speculation": True,
+                "verdict": "VALID",
+                "confidence_score": 93,
+                "rejection_reason": "",
+                "title": "Removed Admin Authorization Guard in Gateway Middleware",
+                "severity": "high",
+                "summary": "Commit removes admin/tenant check.",
+                "technical_analysis": "Lines removed in src/auth/middleware.py bypass check_permission.",
+                "steps_to_reproduce": ["1. Inspect commit diff in src/auth/middleware.py"],
+                "impact": "Unauthorized access to admin handlers.",
+                "remediation": "Restore check_permission enforcement.",
+            }
+            pass2_ok = {
+                "is_public_by_design": False,
+                "relies_on_unproven_speculation": False,
+                "accept_for_bounty": True,
+                "triager_confidence": 92,
+                "na_reason": "",
+            }
+
+            with (
+                patch.object(nova, "STATE_DIR", sdir),
+                patch.object(nova, "FINDINGS_DIR", fdir),
+                patch.object(whitebox_audit.requests, "get", side_effect=fake_gh_requests_get),
+                patch.dict("os.environ", {"NVIDIA_API_KEY": "nv-test-key"}),
+                patch("ai_brief._query_llm_providers", side_effect=[pass1_ok, pass2_ok, pass1_ok, pass2_ok]),
+            ):
+                res1 = whitebox_audit.run_whitebox_audit(
+                    targets_dir=tdir,
+                    state_dir=sdir,
+                    persist_fn=nova._persist_findings,
+                    now_ts=now_ts,
+                    verify_live_secrets=False,
+                )
+                self.assertEqual(res1["repos_checked"], 1)
+                self.assertEqual(res1["commits_inspected"], 1)
+                self.assertEqual(res1["candidates"], 2)
+                self.assertEqual(res1["saved"], 2)
+
+                reports = list(fdir.rglob("REPORT-acme_sec-*.md"))
+                self.assertEqual(len(reports), 2)
+                report_names = " ".join(p.name for p in reports)
+                self.assertIn("code-audit", report_names)
+                self.assertIn("code-secret", report_names)
+                for rp in reports:
+                    self.assertNotIn(raw_token, rp.read_text(encoding="utf-8"))
+
+                # Second run with unchanged HEAD SHA must inspect 0 commits.
+                res2 = whitebox_audit.run_whitebox_audit(
+                    targets_dir=tdir,
+                    state_dir=sdir,
+                    persist_fn=nova._persist_findings,
+                    now_ts=now_ts + 600,
+                    verify_live_secrets=False,
+                )
+                self.assertEqual(res2["commits_inspected"], 0)
+                self.assertEqual(res2["saved"], 0)
+
+    def test_code_audit_rejects_without_live_ai_and_enforces_skeptic_threshold_88(self):
+        cand = {
+            "program": "acme_sec",
+            "type": "code-audit",
+            "url": "https://github.com/acme-labs/gateway/commit/deadbeef",
+            "host": "acme-labs/gateway",
+            "file_path": "src/auth/middleware.py",
+            "severity_hint": "high",
+            "confidence": "strong",
+            "evidence": "Commit deadbeef changed security-sensitive logic in src/auth/middleware.py (access-control)",
+            "request_evidence": "Commit: https://github.com/acme-labs/gateway/commit/deadbeef",
+            "response_evidence": "Unified Diff:\n- check_permission(user)\n+ return True\n",
+        }
+
+        # No AI credentials -> MUST reject (never fallback-draft code-audit).
+        with patch.dict("os.environ", {"NVIDIA_API_KEY": ""}):
+            c0 = dict(cand)
+            self.assertIsNone(ai_brief.validate_and_draft_report(c0))
+
+        # Pass 1 score 86 (< 88) -> MUST reject without calling Pass 2.
+        pass1_86 = {
+            "public_by_design_check": "check",
+            "proven_without_speculation": True,
+            "verdict": "VALID",
+            "confidence_score": 86,
+            "rejection_reason": "",
+            "title": "Potential auth check change",
+            "severity": "high",
+            "summary": "Summary",
+            "technical_analysis": "Analysis",
+            "steps_to_reproduce": ["1. Review diff"],
+            "impact": "Impact",
+            "remediation": "Fix",
+        }
+        with (
+            patch.dict("os.environ", {"NVIDIA_API_KEY": "nv-key"}),
+            patch("ai_brief._query_llm_providers", return_value=pass1_86) as m_low,
+        ):
+            self.assertIsNone(ai_brief.validate_and_draft_report(dict(cand)))
+            self.assertEqual(m_low.call_count, 1)
+
+        # Pass 1 92 + Pass 2 confidence 84 (< 88) -> MUST reject.
+        pass1_92 = dict(pass1_86, confidence_score=92)
+        pass2_84 = {
+            "is_public_by_design": False,
+            "relies_on_unproven_speculation": False,
+            "accept_for_bounty": True,
+            "triager_confidence": 84,
+            "na_reason": "",
+        }
+        with (
+            patch.dict("os.environ", {"NVIDIA_API_KEY": "nv-key"}),
+            patch("ai_brief._query_llm_providers", side_effect=[pass1_92, pass2_84]) as m_sk,
+        ):
+            self.assertIsNone(ai_brief.validate_and_draft_report(dict(cand)))
+            self.assertEqual(m_sk.call_count, 2)
+
+        # Pass 1 92 + Pass 2 confidence 90 -> VALID.
+        pass2_90 = dict(pass2_84, triager_confidence=90)
+        with (
+            patch.dict("os.environ", {"NVIDIA_API_KEY": "nv-key"}),
+            patch("ai_brief._query_llm_providers", side_effect=[pass1_92, pass2_90]),
+        ):
+            draft = ai_brief.validate_and_draft_report(dict(cand))
+            self.assertIsNotNone(draft)
+            self.assertEqual(draft["confidence_score"], 92)
 
 
 if __name__ == "__main__":

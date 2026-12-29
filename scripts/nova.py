@@ -688,6 +688,10 @@ def _finding_dedupe_key(f: dict) -> str:
         return sha(f"{ftype}|{f.get('canonical_key', url)}|{delta}")
     if ftype == "js-secret":
         return sha(f"{ftype}|{canonical_js_key(url)}|{f.get('evidence', '')}")
+    if ftype == "code-audit":
+        return sha(f"{ftype}|{url}|{f.get('file_path', '')}")
+    if ftype == "code-secret":
+        return sha(f"{ftype}|{url}|{f.get('file_path', '')}|{f.get('evidence', '')}")
     if ftype == "host-change":
         return sha(f"{ftype}|{url}|{f.get('transition', '')}")
     return sha(f"{ftype}|{url}")
@@ -4017,7 +4021,7 @@ def build_hot_surface_digest(date: str | None = None) -> str:
     if not rows:
         return ""
     header = [
-        f"NOVA v5.1 LIVE HOT-SURFACE DIGEST ({day})",
+        f"NOVA v5.2 LIVE HOT-SURFACE DIGEST ({day})",
         "=" * 44,
         "Scope baru & aset/route JS prioritas hari ini (diurutkan berdasarkan sinyal tertinggi):",
         "",
@@ -4080,7 +4084,7 @@ def build_new_scope_flash(date: str | None = None, last_alert_ts: int = 0) -> tu
         return "", max_ts
 
     lines = [
-        f"NOVA v5.1 NEW-SCOPE FLASH ({day})",
+        f"NOVA v5.2 NEW-SCOPE FLASH ({day})",
         "=" * 40,
         "Scope/aset paid HackerOne baru terdeteksi di run terbaru & langsung diprioritaskan:",
         "",
@@ -4120,7 +4124,7 @@ def build_briefing(date: str | None = None, include_ai: bool = True) -> str:
     """Build daily Markdown briefing of AI-validated findings."""
     findings = collect_findings(date)
     lines = [
-        f"NOVA v5.1 VALIDATED BRIEFING - {date or today_str()}",
+        f"NOVA v5.2 VALIDATED BRIEFING - {date or today_str()}",
         "=" * 48,
     ]
     if not findings:
@@ -4691,6 +4695,21 @@ def cmd_run(args) -> None:
 
 # -------------------------------------------------------------------- CLI
 
+def cmd_whitebox(args) -> None:
+    """Run defensive static commit code review across paid HackerOne SOURCE_CODE repositories."""
+    from whitebox_audit import run_whitebox_audit
+
+    run_whitebox_audit(
+        targets_dir=TARGETS_DIR,
+        state_dir=STATE_DIR,
+        persist_fn=_persist_findings,
+        max_repos=args.max_repos,
+        max_commits_per_repo=args.max_commits,
+        max_ai_reviews=args.max_ai_reviews,
+        budget_seconds=args.budget,
+    )
+
+
 def sync_scopes_if_needed(
     targets_dir: Path,
     state_dir: Path,
@@ -4700,7 +4719,8 @@ def sync_scopes_if_needed(
 ) -> list[str]:
     """Refresh paid wildcard targets when uncached or older than stale_hours."""
     marker = state_dir / "_last_scope_sync.txt"
-    if stale_hours > 0 and marker.exists():
+    source_manifest = targets_dir / "_source_repos.json"
+    if stale_hours > 0 and marker.exists() and source_manifest.exists():
         try:
             last_ts = float(marker.read_text(encoding="utf-8", errors="ignore").strip() or "0")
             if (time.time() - last_ts) < stale_hours * 3600:
@@ -4794,6 +4814,13 @@ def main() -> None:
 
     s = sub.add_parser("pull-findings", help="dekripsi state/_findings_vault.enc ke folder findings/")
     s.set_defaults(func=cmd_pull_findings)
+
+    s = sub.add_parser("whitebox", help="audit statis commit terbaru repo open-source HackerOne berbayar")
+    s.add_argument("--max-repos", type=int, default=40)
+    s.add_argument("--max-commits", type=int, default=3)
+    s.add_argument("--max-ai-reviews", type=int, default=25)
+    s.add_argument("--budget", type=int, default=300)
+    s.set_defaults(func=cmd_whitebox)
 
     s = sub.add_parser("pick-batch", help="pilih batch program hybrid round-robin + antrean backlog")
     s.add_argument("--count", type=int, default=16)

@@ -158,6 +158,39 @@ OVERSATURATED_HANDLES = {
 
 SLUG_CLEAN_RE = re.compile(r"[^a-z0-9_-]+")
 HOST_TOKEN_RE = re.compile(r"(\*\.[a-z0-9][a-z0-9.-]+\.[a-z]{2,63}|[a-z0-9][a-z0-9.-]+\.[a-z]{2,63})", re.IGNORECASE)
+GH_OWNER_RE = re.compile(r"^[A-Za-z0-9](?:[A-Za-z0-9-]{0,37}[A-Za-z0-9])?$")
+GH_REPO_RE = re.compile(r"^[A-Za-z0-9._-]{1,100}$")
+GH_RESERVED_OWNERS = {
+    "apps",
+    "collections",
+    "enterprise",
+    "explore",
+    "features",
+    "issues",
+    "login",
+    "marketplace",
+    "notifications",
+    "pricing",
+    "pulls",
+    "search",
+    "security",
+    "settings",
+    "sponsors",
+    "topics",
+    "trending",
+    "users",
+}
+GH_RESERVED_REPOS = {
+    "issues",
+    "packages",
+    "people",
+    "projects",
+    "pulls",
+    "repositories",
+    "security",
+    "settings",
+    "teams",
+}
 NEW_SCOPES_TTL_SECONDS = 48 * 3600
 
 
@@ -250,6 +283,135 @@ def _extract_clean_host(raw: str, allow_wildcard: bool = True, reject_subpath: b
     if DOMAIN_RE.match(host):
         return None if _is_shared_suffix(host) else host
     return None
+
+
+def _parse_github_asset(raw: str) -> tuple[str | None, str | None]:
+    """Parse a GitHub URL or identifier into (owner/repo, None) or (None, org)."""
+    s = (raw or "").strip()
+    if not s or "github.com" not in s.lower():
+        return None, None
+    s = s.split("(", 1)[0].split(",", 1)[0].strip()
+    if s.lower().startswith("git@github.com:"):
+        path = s.split(":", 1)[1]
+    else:
+        url = s if "://" in s else f"https://{s}"
+        parsed = urlparse(url)
+        host = (parsed.hostname or "").lower().strip(".")
+        if host not in ("github.com", "www.github.com"):
+            return None, None
+        path = parsed.path or ""
+
+    segs = [seg.strip() for seg in path.strip("/").split("/") if seg.strip()]
+    if not segs:
+        return None, None
+
+    if segs[0].lower() == "orgs":
+        if len(segs) < 2:
+            return None, None
+        owner = segs[1]
+        if not GH_OWNER_RE.match(owner) or owner.lower() in GH_RESERVED_OWNERS:
+            return None, None
+        return None, owner
+
+    owner = segs[0]
+    if not GH_OWNER_RE.match(owner) or owner.lower() in GH_RESERVED_OWNERS:
+        return None, None
+
+    if len(segs) == 1 or segs[1] in ("*", "repositories"):
+        return None, owner
+
+    repo = segs[1]
+    if repo.lower().endswith(".git"):
+        repo = repo[:-4]
+    if "*" in repo or not GH_REPO_RE.match(repo) or repo.lower() in GH_RESERVED_REPOS:
+        return None, None
+    return f"{owner}/{repo}", None
+
+
+def _extract_hackerone_source_repos(data: list[dict], now_ts: float | None = None) -> dict:
+    """Extract paid, eligible, non-oversaturated HackerOne open-source GitHub repositories and orgs."""
+    sev_rank = {"critical": 0, "high": 1, "medium": 2}
+    repos_by_key: dict[str, dict] = {}
+    orgs_by_key: dict[str, dict] = {}
+
+    for p in data:
+        if p.get("submission_state") != "open" or not p.get("offers_bounties"):
+            continue
+        handle = _slugify(p.get("handle") or p.get("name") or "")
+        if not handle or handle in OVERSATURATED_HANDLES:
+            continue
+        prog_url = str(p.get("url") or f"https://hackerone.com/{handle}")
+        targets = p.get("targets") or {}
+
+        excluded_repos: set[str] = set()
+        excluded_orgs: set[str] = set()
+        for item in targets.get("out_of_scope") or []:
+            ident = str(item.get("asset_identifier") or "")
+            ex_repo, ex_org = _parse_github_asset(ident)
+            if ex_repo:
+                excluded_repos.add(ex_repo.lower())
+            if ex_org:
+                excluded_orgs.add(ex_org.lower())
+        for item in targets.get("in_scope") or []:
+            if not item.get("eligible_for_submission", True):
+                ident = str(item.get("asset_identifier") or "")
+                ex_repo, ex_org = _parse_github_asset(ident)
+                if ex_repo:
+                    excluded_repos.add(ex_repo.lower())
+                if ex_org:
+                    excluded_orgs.add(ex_org.lower())
+
+        for item in targets.get("in_scope") or []:
+            ident = str(item.get("asset_identifier") or "").strip()
+            atype = str(item.get("asset_type") or "").upper()
+            if not item.get("eligible_for_submission", True):
+                continue
+            if not item.get("eligible_for_bounty"):
+                continue
+            sev = str(item.get("max_severity") or "").lower()
+            if sev not in sev_rank:
+                continue
+            if atype not in ("SOURCE_CODE", "URL", "OTHER"):
+                continue
+            repo_name, org_name = _parse_github_asset(ident)
+            if repo_name:
+                rk = repo_name.lower()
+                if rk in excluded_repos or rk.split("/", 1)[0] in excluded_orgs:
+                    continue
+                prev = repos_by_key.get(rk)
+                if prev is None or sev_rank[sev] < sev_rank[prev["max_severity"]]:
+                    repos_by_key[rk] = {
+                        "program": handle,
+                        "repo": repo_name,
+                        "max_severity": sev,
+                        "program_url": prog_url,
+                    }
+            elif org_name:
+                ok = org_name.lower()
+                if ok in excluded_orgs:
+                    continue
+                prev = orgs_by_key.get(ok)
+                if prev is None or sev_rank[sev] < sev_rank[prev["max_severity"]]:
+                    orgs_by_key[ok] = {
+                        "program": handle,
+                        "org": org_name,
+                        "max_severity": sev,
+                        "program_url": prog_url,
+                    }
+
+    repos = sorted(
+        repos_by_key.values(),
+        key=lambda x: (sev_rank[x["max_severity"]], x["program"], x["repo"].lower()),
+    )
+    orgs = sorted(
+        orgs_by_key.values(),
+        key=lambda x: (sev_rank[x["max_severity"]], x["program"], x["org"].lower()),
+    )
+    return {
+        "updated_at": int(now_ts if now_ts is not None else time.time()),
+        "repos": repos,
+        "orgs": orgs,
+    }
 
 
 def _parse_hackerone(data: list[dict]) -> list[dict]:
@@ -501,9 +663,20 @@ def sync_paid_scopes(
         try:
             resp = requests.get(FEEDS[name], timeout=35)
             if resp.status_code == 200:
-                parsed = fn(resp.json())
+                payload = resp.json()
+                parsed = fn(payload)
                 print(f"[+] {name}: {len(parsed)} paid mid-tier wildcard programs matched")
                 candidates.extend(parsed)
+                if name == "hackerone" and isinstance(payload, list):
+                    src_manifest = _extract_hackerone_source_repos(payload)
+                    (targets_dir / "_source_repos.json").write_text(
+                        json.dumps(src_manifest, ensure_ascii=False, indent=1),
+                        encoding="utf-8",
+                    )
+                    print(
+                        f"[+] hackerone SOURCE_CODE: {len(src_manifest['repos'])} repos, "
+                        f"{len(src_manifest['orgs'])} orgs saved to targets/_source_repos.json"
+                    )
         except Exception as e:
             print(f"[!] {name} feed failed: {type(e).__name__}")
 
@@ -576,7 +749,7 @@ def sync_paid_scopes(
             focus_list.append(slug)
 
     focus_lines = [
-        "# Active Paid HackerOne Bug Bounty Focus List (NOVA v5.1)",
+        "# Active Paid HackerOne Bug Bounty Focus List (NOVA v5.2)",
         "# Filtered strictly for HackerOne offers_bounties=true scopes and official !exclude rules.",
         "",
         *focus_list[:limit],
