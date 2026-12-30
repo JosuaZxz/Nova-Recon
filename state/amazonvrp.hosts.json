@@ -1,10 +1,10 @@
 {
- "_last_passive_date": "2026-12-29",
+ "_last_passive_date": "2026-12-30",
  "_seeded": true,
- "_last_wayback_date": "2026-12-29",
+ "_last_wayback_date": "2026-12-30",
  "_last_scope_hash": "a5e5aa3153e4efab",
- "_seed_offset": 9443,
- "_last_passive_ts": 1798543294,
+ "_seed_offset": 10544,
+ "_last_passive_ts": 1798596648,
  "logistics-extern-preprod.amazon.com.br": {
   "url": "https://logistics-extern-preprod.amazon.com.br/",
   "http_status": 200,
@@ -14575,782 +14575,73 @@
   "v47_audited": true,
   "v50_audited": true
  },
- "guitar-webtools-preprod-eu.aka.amazon.com": {
-  "url": "https://guitar-webtools-preprod-eu.aka.amazon.com/",
-  "http_status": 307,
-  "title": "307 Temporary Redirect",
-  "redirect": "https://midway-auth.amazon.com/SSO/redirect?redirect_uri=https%3A%2F%2Fguitar-webtools-preprod-eu.aka.amazon.com%2F&client_id=https%3A%2F%2Fguitar-webtools-preprod-eu.aka.amazon.com%3A443&scope=openid",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-29 23:41:43 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "aws-status-admin-gamma-pdx.pdx.proxy.amazon.com": {
-  "url": "https://aws-status-admin-gamma-pdx.pdx.proxy.amazon.com/",
-  "http_status": 307,
-  "title": "307 Temporary Redirect",
-  "redirect": "https://midway-auth.amazon.com/SSO/redirect?redirect_uri=https%3A%2F%2Faws-status-admin-gamma-pdx.pdx.proxy.amazon.com%2F&client_id=https%3A%2F%2Faws-status-admin-gamma-pdx.pdx.proxy.amazon.com%3A443&",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-29 23:41:43 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "beauty-internal-web-eu-prod-dub.dub.proxy.amazon.com": {
-  "url": "https://beauty-internal-web-eu-prod-dub.dub.proxy.amazon.com/",
-  "http_status": 307,
-  "title": "307 Temporary Redirect",
-  "redirect": "https://midway-auth.amazon.com/SSO/redirect?redirect_uri=https%3A%2F%2Fbeauty-internal-web-eu-prod-dub.dub.proxy.amazon.com%2F&client_id=https%3A%2F%2Fbeauty-internal-web-eu-prod-dub.dub.proxy.amazon.",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-29 23:41:43 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "ubc-portal.aka.amazon.com": {
-  "url": "https://ubc-portal.aka.amazon.com/",
-  "http_status": 307,
-  "title": "307 Temporary Redirect",
-  "redirect": "https://midway-auth.amazon.com/SSO/redirect?redirect_uri=https%3A%2F%2Fubc-portal.aka.amazon.com%2F&client_id=https%3A%2F%2Fubc-portal.aka.amazon.com%3A443&scope=openid&sentry_handler_version=midwayga",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-29 23:41:43 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "elb-scope-beta-api.aka.amazon.com": {
-  "url": "https://elb-scope-beta-api.aka.amazon.com/",
-  "http_status": 307,
-  "title": "307 Temporary Redirect",
-  "redirect": "https://midway-auth.amazon.com/SSO/redirect?redirect_uri=https%3A%2F%2Felb-scope-beta-api.aka.amazon.com%2F&client_id=https%3A%2F%2Felb-scope-beta-api.aka.amazon.com%3A443&scope=openid&sentry_handler_",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-29 23:41:43 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "cade-dashboardtest.aka.amazon.com": {
-  "url": "https://cade-dashboardtest.aka.amazon.com/",
-  "http_status": 307,
-  "title": "307 Temporary Redirect",
-  "redirect": "https://midway-auth.amazon.com/SSO/redirect?redirect_uri=https%3A%2F%2Fcade-dashboardtest.aka.amazon.com%2F&client_id=https%3A%2F%2Fcade-dashboardtest.aka.amazon.com%3A443&scope=openid&sentry_handler_",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-29 23:41:43 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "preview-business-agents.amazon.de": {
-  "url": "https://preview-business-agents.amazon.de/",
-  "http_status": 404,
+ "eu-api-avs-idrs.amazon.es": {
+  "url": "https://eu-api-avs-idrs.amazon.es/",
+  "http_status": 200,
   "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": true,
+  "interesting": true,
+  "last_checked": "2026-12-30 02:11:08 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "www.panel.amazon.es": {
+  "url": "https://www.panel.amazon.es/",
+  "http_status": 200,
+  "title": "Amazon Shopper Panel",
+  "redirect": "",
+  "scripts": [
+   "https://www.panel.amazon.es/tobii/tobii.min.js",
+   "https://www.panel.amazon.es/what-input/what-input.min.js"
+  ],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-30 02:11:08 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "payments-sandbox.amazon.es": {
+  "url": "https://payments-sandbox.amazon.es/",
+  "http_status": 200,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": true,
+  "interesting": true,
+  "last_checked": "2026-12-30 02:11:08 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "panel.amazon.es": {
+  "url": "https://panel.amazon.es/",
+  "http_status": 200,
+  "title": "Amazon Shopper Panel",
+  "redirect": "",
+  "scripts": [
+   "https://panel.amazon.es/tobii/tobii.min.js",
+   "https://panel.amazon.es/what-input/what-input.min.js"
+  ],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-30 02:11:08 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "freightpartner.amazon.es": {
+  "url": "https://freightpartner.amazon.es/",
+  "http_status": 200,
+  "title": "Conviértete en Amazon Freight Partner",
   "redirect": "",
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-29 23:41:43 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "midway-auth-integ.aka.amazon.com": {
-  "url": "https://midway-auth-integ.aka.amazon.com/",
-  "http_status": 302,
-  "title": "",
-  "redirect": "https://midway-auth-integ.aka.amazon.com/login?next=%2F",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-29 23:41:43 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "luna-staging.amazon.co.uk": {
-  "url": "https://luna-staging.amazon.co.uk/",
-  "http_status": 302,
-  "title": "",
-  "redirect": "https://www.amazon.co.uk/ap/signin?openid.pape.max_auth_age=3600&openid.return_to=https%3A%2F%2Fluna-staging.amazon.co.uk%2F&openid.identity=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_sel",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-29 23:41:43 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "a4k-pre-prod.amazon.com": {
-  "url": "https://a4k-pre-prod.amazon.com/",
-  "http_status": 500,
-  "title": "We're sorry!",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-29 23:41:43 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "elbrus-test.amazon.com": {
-  "url": "https://elbrus-test.amazon.com/",
-  "http_status": 500,
-  "title": "We're sorry!",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-29 23:41:43 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "vigyapan-preprod.aka.amazon.com": {
-  "url": "https://vigyapan-preprod.aka.amazon.com/",
-  "http_status": 307,
-  "title": "307 Temporary Redirect",
-  "redirect": "https://midway-auth.amazon.com/SSO/redirect?redirect_uri=https%3A%2F%2Fvigyapan-preprod.aka.amazon.com%2F&client_id=https%3A%2F%2Fvigyapan-preprod.aka.amazon.com%3A443&scope=openid&sentry_handler_vers",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-29 23:41:43 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "payments-na.amazon.co.uk": {
-  "url": "https://payments-na.amazon.co.uk/",
-  "http_status": 301,
-  "title": "301 Moved Permanently",
-  "redirect": "https://pay.amazon.com/us/",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-29 23:41:43 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "aurora-ops-console-preprod-syd.syd.proxy.amazon.com": {
-  "url": "https://aurora-ops-console-preprod-syd.syd.proxy.amazon.com/",
-  "http_status": 307,
-  "title": "307 Temporary Redirect",
-  "redirect": "https://midway-auth.amazon.com/SSO/redirect?redirect_uri=https%3A%2F%2Faurora-ops-console-preprod-syd.syd.proxy.amazon.com%2F&client_id=https%3A%2F%2Faurora-ops-console-preprod-syd.syd.proxy.amazon.co",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-29 23:41:43 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "aws-kipuka-admin-prod-tcp-icn.aka.amazon.com": {
-  "url": "https://aws-kipuka-admin-prod-tcp-icn.aka.amazon.com/",
-  "http_status": 307,
-  "title": "307 Temporary Redirect",
-  "redirect": "https://midway-auth.amazon.com/SSO/redirect?redirect_uri=https%3A%2F%2Faws-kipuka-admin-prod-tcp-icn.aka.amazon.com%2F&client_id=https%3A%2F%2Faws-kipuka-admin-prod-tcp-icn.aka.amazon.com%3A443&scope=",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-29 23:41:43 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "brass-prod-awsauth-us-east-1.amazon.com": {
-  "url": "https://brass-prod-awsauth-us-east-1.amazon.com/",
-  "http_status": 404,
-  "title": "",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-29 23:41:43 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "awsmp-offer-devtools-website-iad.iad.proxy.amazon.com": {
-  "url": "https://awsmp-offer-devtools-website-iad.iad.proxy.amazon.com/",
-  "http_status": 307,
-  "title": "307 Temporary Redirect",
-  "redirect": "https://midway-auth.amazon.com/SSO/redirect?redirect_uri=https%3A%2F%2Fawsmp-offer-devtools-website-iad.iad.proxy.amazon.com%2F&client_id=https%3A%2F%2Fawsmp-offer-devtools-website-iad.iad.proxy.amazo",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-29 23:41:43 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "api-dashboard-cpt.ec2.amazon.com": {
-  "url": "https://api-dashboard-cpt.ec2.amazon.com/",
-  "http_status": 307,
-  "title": "307 Temporary Redirect",
-  "redirect": "https://midway-auth.amazon.com/SSO/redirect?redirect_uri=https%3A%2F%2Fapi-dashboard-cpt.ec2.amazon.com%2F&client_id=https%3A%2F%2Fapi-dashboard-cpt.ec2.amazon.com%3A443&scope=openid&sentry_handler_ve",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-29 23:41:43 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "abcps-na-kannadi-dashboard-iad.iad.proxy.amazon.com": {
-  "url": "https://abcps-na-kannadi-dashboard-iad.iad.proxy.amazon.com/",
-  "http_status": 307,
-  "title": "307 Temporary Redirect",
-  "redirect": "https://midway-auth.amazon.com/SSO/redirect?redirect_uri=https%3A%2F%2Fabcps-na-kannadi-dashboard-iad.iad.proxy.amazon.com%2F&client_id=https%3A%2F%2Fabcps-na-kannadi-dashboard-iad.iad.proxy.amazon.co",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-29 23:41:43 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "bxqa-beta-preflight.amazon.com": {
-  "url": "https://bxqa-beta-preflight.amazon.com/",
-  "http_status": 307,
-  "title": "307 Temporary Redirect",
-  "redirect": "https://midway-auth.amazon.com/SSO/redirect?redirect_uri=https%3A%2F%2Fbxqa-beta-preflight.amazon.com%2F&client_id=bxqa-beta-preflight.amazon.com%3A443&scope=openid&sentry_handler_version=midwaygatewa",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-29 23:41:43 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "ags-exports-internal-tool-na.integ.amazon.com": {
-  "url": "https://ags-exports-internal-tool-na.integ.amazon.com/",
-  "http_status": 307,
-  "title": "307 Temporary Redirect",
-  "redirect": "https://midway-auth.amazon.com/SSO/redirect?redirect_uri=https%3A%2F%2Fags-exports-internal-tool-na.integ.amazon.com%2F&client_id=ags-exports-internal-tool-na.integ.amazon.com%3A443&scope=openid&sentr",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-29 23:41:43 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "aft-identity-rubytesttool.integ.amazon.com": {
-  "url": "https://aft-identity-rubytesttool.integ.amazon.com/",
-  "http_status": 307,
-  "title": "307 Temporary Redirect",
-  "redirect": "https://midway-auth.amazon.com/SSO/redirect?redirect_uri=https%3A%2F%2Faft-identity-rubytesttool.integ.amazon.com%2F&client_id=https%3A%2F%2Faft-identity-rubytesttool.integ.amazon.com%3A443&scope=open",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-29 23:41:43 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "rsm-console-content-na.aka.amazon.com": {
-  "url": "https://rsm-console-content-na.aka.amazon.com/",
-  "http_status": 307,
-  "title": "307 Temporary Redirect",
-  "redirect": "https://midway-auth.amazon.com/SSO/redirect?redirect_uri=https%3A%2F%2Frsm-console-content-na.aka.amazon.com%2F&client_id=rsm-console-content-na.aka.amazon.com%3A443&scope=openid&sentry_handler_versio",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-29 23:41:43 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "ermc-infra-beta.aka.amazon.com": {
-  "url": "https://ermc-infra-beta.aka.amazon.com/",
-  "http_status": 307,
-  "title": "307 Temporary Redirect",
-  "redirect": "https://midway-auth.amazon.com/SSO/redirect?redirect_uri=https%3A%2F%2Fermc-infra-beta.aka.amazon.com%2F&client_id=https%3A%2F%2Fermc-infra-beta.aka.amazon.com%3A443&scope=openid&sentry_handler_versio",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-29 23:41:43 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "aescloudopstools-mechanic-staging-iad.aka.amazon.com": {
-  "url": "https://aescloudopstools-mechanic-staging-iad.aka.amazon.com/",
-  "http_status": 307,
-  "title": "307 Temporary Redirect",
-  "redirect": "https://midway-auth.amazon.com/SSO/redirect?redirect_uri=https%3A%2F%2Faescloudopstools-mechanic-staging-iad.aka.amazon.com%2F&client_id=https%3A%2F%2Faescloudopstools-mechanic-staging-iad.aka.amazon.",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-29 23:41:43 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "atcui-preprod.aka.amazon.com": {
-  "url": "https://atcui-preprod.aka.amazon.com/",
-  "http_status": 307,
-  "title": "307 Temporary Redirect",
-  "redirect": "https://midway-auth.amazon.com/SSO/redirect?redirect_uri=https%3A%2F%2Fatcui-preprod.aka.amazon.com%2F&client_id=https%3A%2F%2Fatcui-preprod.aka.amazon.com%3A443&scope=openid&sentry_handler_version=mi",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-29 23:41:43 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "buyingportal-cn.amazon.com": {
-  "url": "https://buyingportal-cn.amazon.com/",
-  "http_status": 307,
-  "title": "307 Temporary Redirect",
-  "redirect": "https://midway-auth.amazon.com/SSO/redirect?redirect_uri=https%3A%2F%2Fbuyingportal-cn.amazon.com%2F&client_id=https%3A%2F%2Fbuyingportal-cn.amazon.com%3A443&scope=openid&sentry_handler_version=midway",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-29 23:41:43 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "admiral-fe-internal-gamma-pdx.pdx.proxy.amazon.com": {
-  "url": "https://admiral-fe-internal-gamma-pdx.pdx.proxy.amazon.com/",
-  "http_status": 307,
-  "title": "307 Temporary Redirect",
-  "redirect": "https://midway-auth.amazon.com/SSO/redirect?redirect_uri=https%3A%2F%2Fadmiral-fe-internal-gamma-pdx.pdx.proxy.amazon.com%2F&client_id=https%3A%2F%2Fadmiral-fe-internal-gamma-pdx.pdx.proxy.amazon.com%",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-29 23:41:43 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "api-key.amazon.fr": {
-  "url": "https://api-key.amazon.fr/",
-  "http_status": 404,
-  "title": "",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-29 23:41:43 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "api-key.amazon.es": {
-  "url": "https://api-key.amazon.es/",
-  "http_status": 404,
-  "title": "",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-29 23:41:43 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "act-portal.legal.amazon.com": {
-  "url": "https://act-portal.legal.amazon.com/",
-  "http_status": 302,
-  "title": "",
-  "redirect": "https://idp.federate.amazon.com/api/oauth2/v1/authorize?client_id=prod.act.ext&redirect_uri=https%3A%2F%2Fact-portal.legal.amazon.com%2Foauth2%2Fidpresponse&response_type=code&scope=openid&state=eyJyZ",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-29 23:41:43 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "kor-portal.amazon.com": {
-  "url": "https://kor-portal.amazon.com/",
-  "http_status": 301,
-  "title": "301 Moved Permanently",
-  "redirect": "https://prod.kor-portal.hamlet.devices.amazon.dev:443/",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-29 23:41:43 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "internal-cdn.amazon.com": {
-  "url": "https://internal-cdn.amazon.com/",
-  "http_status": 307,
-  "title": "307 Temporary Redirect",
-  "redirect": "https://midway-auth.amazon.com/SSO/redirect?redirect_uri=https%3A%2F%2Finternal-cdn.amazon.com%2F&client_id=https%3A%2F%2Finternal-cdn.amazon.com%3A443&scope=openid&sentry_handler_version=midwaygatewa",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-29 23:41:43 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "midway-auth-itar.amazon.com": {
-  "url": "https://midway-auth-itar.amazon.com/",
-  "http_status": 302,
-  "title": "",
-  "redirect": "https://midway-auth-itar.amazon.com/login?next=%2F",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-29 23:41:43 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "cbrinternaldashboard-dub.dub.proxy.amazon.com": {
-  "url": "https://cbrinternaldashboard-dub.dub.proxy.amazon.com/",
-  "http_status": 307,
-  "title": "307 Temporary Redirect",
-  "redirect": "https://midway-auth.amazon.com/SSO/redirect?redirect_uri=https%3A%2F%2Fcbrinternaldashboard-dub.dub.proxy.amazon.com%2F&client_id=cbrinternaldashboard-dub.dub.proxy.amazon.com%3A443&scope=openid&sentr",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-29 23:41:43 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "man1-portal.amazon.com": {
-  "url": "https://man1-portal.amazon.com/",
-  "http_status": 307,
-  "title": "307 Temporary Redirect",
-  "redirect": "https://midway-auth.amazon.com/SSO/redirect?redirect_uri=https%3A%2F%2Fman1-portal.amazon.com%2F&client_id=https%3A%2F%2Fman1-portal.amazon.com%3A443&scope=openid&sentry_handler_version=midwaygateway&",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-29 23:41:43 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "del2-portal.amazon.com": {
-  "url": "https://del2-portal.amazon.com/",
-  "http_status": 307,
-  "title": "307 Temporary Redirect",
-  "redirect": "https://midway-auth.amazon.com/SSO/redirect?redirect_uri=https%3A%2F%2Fdel2-portal.amazon.com%2F&client_id=https%3A%2F%2Fdel2-portal.amazon.com%3A443&scope=openid&sentry_handler_version=midwaygateway&",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-29 23:41:43 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "trcs-fe-kannadi-dashboard.amazon.com": {
-  "url": "https://trcs-fe-kannadi-dashboard.amazon.com/",
-  "http_status": 307,
-  "title": "307 Temporary Redirect",
-  "redirect": "https://midway-auth.amazon.com/SSO/redirect?redirect_uri=https%3A%2F%2Ftrcs-fe-kannadi-dashboard.amazon.com%2F&client_id=https%3A%2F%2Ftrcs-fe-kannadi-dashboard.amazon.com%3A443&scope=openid&sentry_ha",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-29 23:41:43 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "tacacs-kibana-private-iad.iad.proxy.amazon.com": {
-  "url": "https://tacacs-kibana-private-iad.iad.proxy.amazon.com/",
-  "http_status": 307,
-  "title": "307 Temporary Redirect",
-  "redirect": "https://midway-auth.amazon.com/SSO/redirect?redirect_uri=https%3A%2F%2Ftacacs-kibana-private-iad.iad.proxy.amazon.com%2F&client_id=https%3A%2F%2Ftacacs-kibana-private-iad.iad.proxy.amazon.com%3A443&sc",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-29 23:41:43 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "na-sandbox-cretfc-tools-jlb-iad.iad.proxy.amazon.com": {
-  "url": "https://na-sandbox-cretfc-tools-jlb-iad.iad.proxy.amazon.com/",
-  "http_status": 307,
-  "title": "307 Temporary Redirect",
-  "redirect": "https://midway-auth.amazon.com/SSO/redirect?redirect_uri=https%3A%2F%2Fna-sandbox-cretfc-tools-jlb-iad.iad.proxy.amazon.com%2F&client_id=https%3A%2F%2Fna-sandbox-cretfc-tools-jlb-iad.iad.proxy.amazon.",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-29 23:41:43 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "table-subscription-service-preprod-iad.iad.proxy.amazon.com": {
-  "url": "https://table-subscription-service-preprod-iad.iad.proxy.amazon.com/",
-  "http_status": 307,
-  "title": "307 Temporary Redirect",
-  "redirect": "https://midway-auth.amazon.com/SSO/redirect?redirect_uri=https%3A%2F%2Ftable-subscription-service-preprod-iad.iad.proxy.amazon.com%2F&client_id=https%3A%2F%2Ftable-subscription-service-preprod-iad.iad",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-29 23:41:43 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "photon-ops-console-beta-pdx.pdx.proxy.amazon.com": {
-  "url": "https://photon-ops-console-beta-pdx.pdx.proxy.amazon.com/",
-  "http_status": 307,
-  "title": "307 Temporary Redirect",
-  "redirect": "https://midway-auth.amazon.com/SSO/redirect?redirect_uri=https%3A%2F%2Fphoton-ops-console-beta-pdx.pdx.proxy.amazon.com%2F&client_id=https%3A%2F%2Fphoton-ops-console-beta-pdx.pdx.proxy.amazon.com%3A44",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-29 23:41:43 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "whichbox-nrt-kannadi-dashboard-nrt.nrt.proxy.amazon.com": {
-  "url": "https://whichbox-nrt-kannadi-dashboard-nrt.nrt.proxy.amazon.com/",
-  "http_status": 307,
-  "title": "307 Temporary Redirect",
-  "redirect": "https://midway-auth.amazon.com/SSO/redirect?redirect_uri=https%3A%2F%2Fwhichbox-nrt-kannadi-dashboard-nrt.nrt.proxy.amazon.com%2F&client_id=https%3A%2F%2Fwhichbox-nrt-kannadi-dashboard-nrt.nrt.proxy.a",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-29 23:41:43 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "metrix-airflow-beta.integ.amazon.com": {
-  "url": "https://metrix-airflow-beta.integ.amazon.com/",
-  "http_status": 307,
-  "title": "307 Temporary Redirect",
-  "redirect": "https://midway-auth.amazon.com/SSO/redirect?redirect_uri=https%3A%2F%2Fmetrix-airflow-beta.integ.amazon.com%2F&client_id=https%3A%2F%2Fmetrix-airflow-beta.integ.amazon.com%3A443&scope=openid&sentry_ha",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-29 23:41:43 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "peopleportal-dev-d2.amazon.com": {
-  "url": "https://peopleportal-dev-d2.amazon.com/",
-  "http_status": 307,
-  "title": "307 Temporary Redirect",
-  "redirect": "https://idp-integ.federate.amazon.com/api/oauth2/v1/authorize?redirect_uri=https%3A%2F%2Fpeopleportal-dev-d2.hr.corp.amazon.com%2Findex.html&client_id=peopleportal-dev-d2&scope=openid&sentry_handler_v",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-29 23:41:43 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "fos-portal-cn.amazon.com": {
-  "url": "https://fos-portal-cn.amazon.com/",
-  "http_status": 307,
-  "title": "307 Temporary Redirect",
-  "redirect": "https://midway-auth.amazon.com/SSO/redirect?redirect_uri=https%3A%2F%2Ffos-portal-cn.amazon.com%2F&client_id=https%3A%2F%2Ffos-portal-cn.amazon.com%3A443&scope=openid&sentry_handler_version=midwaygate",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-29 23:41:43 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "tax-calc-test-ui-na-jlb-iad.iad.proxy.amazon.com": {
-  "url": "https://tax-calc-test-ui-na-jlb-iad.iad.proxy.amazon.com/",
-  "http_status": 307,
-  "title": "307 Temporary Redirect",
-  "redirect": "https://midway-auth.amazon.com/SSO/redirect?redirect_uri=https%3A%2F%2Ftax-calc-test-ui-na-jlb-iad.iad.proxy.amazon.com%2F&client_id=tax-calc-test-ui-na-jlb-iad.iad.proxy.amazon.com%3A443&scope=openid",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-29 23:41:43 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "ipc-bpe-v2-beta-jlb.integ.amazon.com": {
-  "url": "https://ipc-bpe-v2-beta-jlb.integ.amazon.com/",
-  "http_status": 307,
-  "title": "307 Temporary Redirect",
-  "redirect": "https://midway-auth.amazon.com/SSO/redirect?redirect_uri=https%3A%2F%2Fipc-bpe-v2-beta-jlb.integ.amazon.com%2F&client_id=https%3A%2F%2Fipc-bpe-v2-beta-jlb.integ.amazon.com%3A443&scope=openid&sentry_ha",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-29 23:41:43 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "foc-pc-invocing-uat1.integ.amazon.com": {
-  "url": "https://foc-pc-invocing-uat1.integ.amazon.com/",
-  "http_status": 307,
-  "title": "307 Temporary Redirect",
-  "redirect": "https://midway-auth.amazon.com/SSO/redirect?redirect_uri=https%3A%2F%2Ffoc-pc-invocing-uat1.integ.amazon.com%2F&client_id=https%3A%2F%2Ffoc-pc-invocing-uat1.integ.amazon.com%3A443&scope=openid&sentry_",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-29 23:41:43 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "px-portal-pdx.pdx.proxy.amazon.com": {
-  "url": "https://px-portal-pdx.pdx.proxy.amazon.com/",
-  "http_status": 307,
-  "title": "307 Temporary Redirect",
-  "redirect": "https://midway-auth.amazon.com/SSO/redirect?redirect_uri=https%3A%2F%2Fpx-portal-pdx.pdx.proxy.amazon.com%2F&client_id=px-portal-pdx.pdx.proxy.amazon.com%3A443&scope=openid&sentry_handler_version=midw",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-29 23:41:43 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "lily-developer-admin-website-pdx.pdx.proxy.amazon.com": {
-  "url": "https://lily-developer-admin-website-pdx.pdx.proxy.amazon.com/",
-  "http_status": 307,
-  "title": "307 Temporary Redirect",
-  "redirect": "https://midway-auth.amazon.com/SSO/redirect?redirect_uri=https%3A%2F%2Flily-developer-admin-website-pdx.pdx.proxy.amazon.com%2F&client_id=https%3A%2F%2Flily-developer-admin-website-pdx.pdx.proxy.amazo",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-29 23:41:43 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "spark-utilities-v2-iad.iad.proxy.amazon.com": {
-  "url": "https://spark-utilities-v2-iad.iad.proxy.amazon.com/",
-  "http_status": 307,
-  "title": "307 Temporary Redirect",
-  "redirect": "https://midway-auth.amazon.com/SSO/redirect?redirect_uri=https%3A%2F%2Fspark-utilities-v2-iad.iad.proxy.amazon.com%2F&client_id=spark-utilities-v2-iad.iad.proxy.amazon.com%3A443&scope=openid&sentry_ha",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-29 23:41:43 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "warp-core-oob-eu-preprod-dub.dub.proxy.amazon.com": {
-  "url": "https://warp-core-oob-eu-preprod-dub.dub.proxy.amazon.com/",
-  "http_status": 307,
-  "title": "307 Temporary Redirect",
-  "redirect": "https://midway-auth.amazon.com/SSO/redirect?redirect_uri=https%3A%2F%2Fwarp-core-oob-eu-preprod-dub.dub.proxy.amazon.com%2F&client_id=warp-core-oob-eu-preprod-dub.dub.proxy.amazon.com%3A443&scope=open",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-29 23:41:43 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "personalitycms-gateway-na-gamma-2-iad.iad.proxy.amazon.com": {
-  "url": "https://personalitycms-gateway-na-gamma-2-iad.iad.proxy.amazon.com/",
-  "http_status": 307,
-  "title": "307 Temporary Redirect",
-  "redirect": "https://midway-auth.amazon.com/SSO/redirect?redirect_uri=https%3A%2F%2Fpersonalitycms-gateway-na-gamma-2-iad.iad.proxy.amazon.com%2F&client_id=https%3A%2F%2Fpersonalitycms-gateway-na-gamma-2-iad.iad.p",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-29 23:41:43 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "sxmonitoringux-beta-jlb.integ.amazon.com": {
-  "url": "https://sxmonitoringux-beta-jlb.integ.amazon.com/",
-  "http_status": 307,
-  "title": "307 Temporary Redirect",
-  "redirect": "https://midway-auth.amazon.com/SSO/redirect?redirect_uri=https%3A%2F%2Fsxmonitoringux-beta-jlb.integ.amazon.com%2F&client_id=sxmonitoringux-beta-jlb.integ.amazon.com%3A443&scope=openid&sentry_handler_",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-29 23:41:43 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "globalwalletadmin.amazon.com": {
-  "url": "https://globalwalletadmin.amazon.com/",
-  "http_status": 307,
-  "title": "307 Temporary Redirect",
-  "redirect": "https://midway-auth.amazon.com/SSO/redirect?redirect_uri=https%3A%2F%2Fglobalwalletadmin.amazon.com%2F&client_id=globalwalletadmin.amazon.com%3A443&scope=openid&sentry_handler_version=midwaygateway&re",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-29 23:41:43 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "emf-operator-console-gamma-cell1-sin.sin.proxy.amazon.com": {
-  "url": "https://emf-operator-console-gamma-cell1-sin.sin.proxy.amazon.com/",
-  "http_status": 307,
-  "title": "307 Temporary Redirect",
-  "redirect": "https://midway-auth.amazon.com/SSO/redirect?redirect_uri=https%3A%2F%2Femf-operator-console-gamma-cell1-sin.sin.proxy.amazon.com%2F&client_id=https%3A%2F%2Femf-operator-console-gamma-cell1-sin.sin.pro",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-29 23:41:43 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "stax-console-prod-pdx.pdx.proxy.amazon.com": {
-  "url": "https://stax-console-prod-pdx.pdx.proxy.amazon.com/",
-  "http_status": 307,
-  "title": "307 Temporary Redirect",
-  "redirect": "https://midway-auth.amazon.com/SSO/redirect?redirect_uri=https%3A%2F%2Fstax-console-prod-pdx.pdx.proxy.amazon.com%2F&client_id=https%3A%2F%2Fstax-console-prod-pdx.pdx.proxy.amazon.com%3A443&scope=open",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-29 23:41:43 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "sable-management.vipinteg.amazon.com": {
-  "url": "https://sable-management.vipinteg.amazon.com/",
-  "http_status": 307,
-  "title": "307 Temporary Redirect",
-  "redirect": "https://midway-auth.amazon.com/SSO/redirect?redirect_uri=https%3A%2F%2Fsable-management.vipinteg.amazon.com%2F&client_id=https%3A%2F%2Fsable-management.vipinteg.amazon.com%3A443&scope=openid&sentry_ha",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-29 23:41:43 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "bls-tester-server-iad.iad.proxy.amazon.com": {
-  "url": "https://bls-tester-server-iad.iad.proxy.amazon.com/",
-  "http_status": 307,
-  "title": "307 Temporary Redirect",
-  "redirect": "https://idp-integ.federate.amazon.com/api/oauth2/v1/authorize?redirect_uri=https%3A%2F%2Fbls-tester-server-iad.iad.proxy.amazon.com%2Flogin%2Foauth2%2Fcode%2Famazon-federate&client_id=bls-tester&scope",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-29 23:41:43 UTC",
+  "last_checked": "2026-12-30 02:11:08 UTC",
   "v42_audited": true,
   "v47_audited": true,
   "v50_audited": true
@@ -15363,9 +14654,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 02:26:03 UTC",
+  "last_checked": "2026-12-30 02:13:20 UTC",
   "v42_audited": true,
-  "v47_audited": true
+  "v47_audited": true,
+  "v50_audited": true
  },
  "maa4-portal.amazon.com": {
   "url": "https://maa4-portal.amazon.com/",
@@ -15375,9 +14667,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 02:26:03 UTC",
+  "last_checked": "2026-12-30 02:13:20 UTC",
   "v42_audited": true,
-  "v47_audited": true
+  "v47_audited": true,
+  "v50_audited": true
  },
  "boson-eu-beta.integ.amazon.com": {
   "url": "https://boson-eu-beta.integ.amazon.com/",
@@ -15387,9 +14680,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 02:26:03 UTC",
+  "last_checked": "2026-12-30 02:13:20 UTC",
   "v42_audited": true,
-  "v47_audited": true
+  "v47_audited": true,
+  "v50_audited": true
  },
  "account-p2k-uk-alpha.integ.amazon.com": {
   "url": "https://account-p2k-uk-alpha.integ.amazon.com/",
@@ -15399,9 +14693,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 02:26:03 UTC",
+  "last_checked": "2026-12-30 02:13:20 UTC",
   "v42_audited": true,
-  "v47_audited": true
+  "v47_audited": true,
+  "v50_audited": true
  },
  "dns-manage-web-gamma.iad.proxy.amazon.com": {
   "url": "https://dns-manage-web-gamma.iad.proxy.amazon.com/",
@@ -15411,9 +14706,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 02:26:03 UTC",
+  "last_checked": "2026-12-30 02:13:20 UTC",
   "v42_audited": true,
-  "v47_audited": true
+  "v47_audited": true,
+  "v50_audited": true
  },
  "contract-central-beta.integ.amazon.com": {
   "url": "https://contract-central-beta.integ.amazon.com/",
@@ -15423,9 +14719,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 02:26:03 UTC",
+  "last_checked": "2026-12-30 02:13:20 UTC",
   "v42_audited": true,
-  "v47_audited": true
+  "v47_audited": true,
+  "v50_audited": true
  },
  "dealmanagement-pdx.pdx.proxy.amazon.com": {
   "url": "https://dealmanagement-pdx.pdx.proxy.amazon.com/",
@@ -15435,9 +14732,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 02:26:03 UTC",
+  "last_checked": "2026-12-30 02:13:20 UTC",
   "v42_audited": true,
-  "v47_audited": true
+  "v47_audited": true,
+  "v50_audited": true
  },
  "fba-inbound-uiss-console-fe-jlb.integ.amazon.com": {
   "url": "https://fba-inbound-uiss-console-fe-jlb.integ.amazon.com/",
@@ -15447,9 +14745,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 02:26:03 UTC",
+  "last_checked": "2026-12-30 02:13:20 UTC",
   "v42_audited": true,
-  "v47_audited": true
+  "v47_audited": true,
+  "v50_audited": true
  },
  "vendorcentral-portal-au.integ.amazon.com": {
   "url": "https://vendorcentral-portal-au.integ.amazon.com/",
@@ -15459,9 +14758,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 02:26:03 UTC",
+  "last_checked": "2026-12-30 02:13:20 UTC",
   "v42_audited": true,
-  "v47_audited": true
+  "v47_audited": true,
+  "v50_audited": true
  },
  "console-fe-benefits.integ.amazon.com": {
   "url": "https://console-fe-benefits.integ.amazon.com/",
@@ -15471,9 +14771,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 02:26:03 UTC",
+  "last_checked": "2026-12-30 02:13:20 UTC",
   "v42_audited": true,
-  "v47_audited": true
+  "v47_audited": true,
+  "v50_audited": true
  },
  "fba-reimbursement-console-eu-tcp-dub.dub.proxy.amazon.com": {
   "url": "https://fba-reimbursement-console-eu-tcp-dub.dub.proxy.amazon.com/",
@@ -15483,9 +14784,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 02:26:03 UTC",
+  "last_checked": "2026-12-30 02:13:20 UTC",
   "v42_audited": true,
-  "v47_audited": true
+  "v47_audited": true,
+  "v50_audited": true
  },
  "verto-author-controlplane-beta-pdx-midway.integ.amazon.com": {
   "url": "https://verto-author-controlplane-beta-pdx-midway.integ.amazon.com/",
@@ -15495,9 +14797,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 02:26:03 UTC",
+  "last_checked": "2026-12-30 02:13:20 UTC",
   "v42_audited": true,
-  "v47_audited": true
+  "v47_audited": true,
+  "v50_audited": true
  },
  "shipwindowportal-na-iad.iad.proxy.amazon.com": {
   "url": "https://shipwindowportal-na-iad.iad.proxy.amazon.com/",
@@ -15507,9 +14810,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 02:26:03 UTC",
+  "last_checked": "2026-12-30 02:13:20 UTC",
   "v42_audited": true,
-  "v47_audited": true
+  "v47_audited": true,
+  "v50_audited": true
  },
  "logistics-sa-preprod.dub.xcorp.amazon.com": {
   "url": "https://logistics-sa-preprod.dub.xcorp.amazon.com/",
@@ -15519,9 +14823,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 02:26:03 UTC",
+  "last_checked": "2026-12-30 02:13:20 UTC",
   "v42_audited": true,
-  "v47_audited": true
+  "v47_audited": true,
+  "v50_audited": true
  },
  "percolate-analytics-beta-cerebro-iad.iad.proxy.amazon.com": {
   "url": "https://percolate-analytics-beta-cerebro-iad.iad.proxy.amazon.com/",
@@ -15531,9 +14836,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 02:26:03 UTC",
+  "last_checked": "2026-12-30 02:13:20 UTC",
   "v42_audited": true,
-  "v47_audited": true
+  "v47_audited": true,
+  "v50_audited": true
  },
  "ifs-dash-gamma-iad.iad.proxy.amazon.com": {
   "url": "https://ifs-dash-gamma-iad.iad.proxy.amazon.com/",
@@ -15543,9 +14849,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 02:26:03 UTC",
+  "last_checked": "2026-12-30 02:13:20 UTC",
   "v42_audited": true,
-  "v47_audited": true
+  "v47_audited": true,
+  "v50_audited": true
  },
  "wildcard.sa-east-1-failover.console-gamma.aws-dev.amazon.com": {
   "url": "https://wildcard.sa-east-1-failover.console-gamma.aws-dev.amazon.com/",
@@ -15555,7 +14862,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 02:26:03 UTC"
+  "last_checked": "2026-12-30 02:13:20 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "bigmesh-sandbox1.integ.amazon.com": {
   "url": "https://bigmesh-sandbox1.integ.amazon.com/",
@@ -15565,9 +14875,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 02:26:03 UTC",
+  "last_checked": "2026-12-30 02:13:20 UTC",
   "v42_audited": true,
-  "v47_audited": true
+  "v47_audited": true,
+  "v50_audited": true
  },
  "dsps-preprod.iad.proxy.amazon.com": {
   "url": "https://dsps-preprod.iad.proxy.amazon.com/",
@@ -15577,9 +14888,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 02:26:03 UTC",
+  "last_checked": "2026-12-30 02:13:20 UTC",
   "v42_audited": true,
-  "v47_audited": true
+  "v47_audited": true,
+  "v50_audited": true
  },
  "acp-dashboard-fe.integ.amazon.com": {
   "url": "https://acp-dashboard-fe.integ.amazon.com/",
@@ -15589,9 +14901,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 02:26:03 UTC",
+  "last_checked": "2026-12-30 02:13:20 UTC",
   "v42_audited": true,
-  "v47_audited": true
+  "v47_audited": true,
+  "v50_audited": true
  },
  "crews-elasticsearch-kibana-pdx.pdx.proxy.amazon.com": {
   "url": "https://crews-elasticsearch-kibana-pdx.pdx.proxy.amazon.com/",
@@ -15601,9 +14914,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 02:26:03 UTC",
+  "last_checked": "2026-12-30 02:13:20 UTC",
   "v42_audited": true,
-  "v47_audited": true
+  "v47_audited": true,
+  "v50_audited": true
  },
  "ec2-deployment-staging.amazon.com": {
   "url": "https://ec2-deployment-staging.amazon.com/",
@@ -15613,9 +14927,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 02:26:03 UTC",
+  "last_checked": "2026-12-30 02:13:20 UTC",
   "v42_audited": true,
-  "v47_audited": true
+  "v47_audited": true,
+  "v50_audited": true
  },
  "membership-contract-portal-fe-pdx.pdx.proxy.amazon.com": {
   "url": "https://membership-contract-portal-fe-pdx.pdx.proxy.amazon.com/",
@@ -15625,9 +14940,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 02:26:03 UTC",
+  "last_checked": "2026-12-30 02:13:20 UTC",
   "v42_audited": true,
-  "v47_audited": true
+  "v47_audited": true,
+  "v50_audited": true
  },
  "ihm-coulson-pregamma-jlb-pdx.pdx.proxy.amazon.com": {
   "url": "https://ihm-coulson-pregamma-jlb-pdx.pdx.proxy.amazon.com/",
@@ -15637,9 +14953,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 02:26:03 UTC",
+  "last_checked": "2026-12-30 02:13:20 UTC",
   "v42_audited": true,
-  "v47_audited": true
+  "v47_audited": true,
+  "v50_audited": true
  },
  "occentral-preprod-jlb.integ.amazon.com": {
   "url": "https://occentral-preprod-jlb.integ.amazon.com/",
@@ -15649,9 +14966,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 02:26:03 UTC",
+  "last_checked": "2026-12-30 02:13:20 UTC",
   "v42_audited": true,
-  "v47_audited": true
+  "v47_audited": true,
+  "v50_audited": true
  },
  "preprod-datadecoration-eu-dub-jlb-dub.dub.proxy.amazon.com": {
   "url": "https://preprod-datadecoration-eu-dub-jlb-dub.dub.proxy.amazon.com/",
@@ -15661,9 +14979,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 02:26:03 UTC",
+  "last_checked": "2026-12-30 02:13:20 UTC",
   "v42_audited": true,
-  "v47_audited": true
+  "v47_audited": true,
+  "v50_audited": true
  },
  "canary.act-shell-ui-playwright.eu.prod.app.act.legal.amazon.com": {
   "url": "https://canary.act-shell-ui-playwright.eu.prod.app.act.legal.amazon.com/",
@@ -15673,9 +14992,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 02:26:03 UTC",
+  "last_checked": "2026-12-30 02:13:20 UTC",
   "v42_audited": true,
-  "v47_audited": true
+  "v47_audited": true,
+  "v50_audited": true
  },
  "eu-icqa-dachs.integ.amazon.com": {
   "url": "https://eu-icqa-dachs.integ.amazon.com/",
@@ -15685,9 +15005,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 02:26:03 UTC",
+  "last_checked": "2026-12-30 02:13:20 UTC",
   "v42_audited": true,
-  "v47_audited": true
+  "v47_audited": true,
+  "v50_audited": true
  },
  "ist1-portal.amazon.com": {
   "url": "https://ist1-portal.amazon.com/",
@@ -15697,9 +15018,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 02:26:03 UTC",
+  "last_checked": "2026-12-30 02:13:20 UTC",
   "v42_audited": true,
-  "v47_audited": true
+  "v47_audited": true,
+  "v50_audited": true
  },
  "lbdashboard-bjs.amazon.com": {
   "url": "https://lbdashboard-bjs.amazon.com/",
@@ -15709,9 +15031,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 02:26:03 UTC",
+  "last_checked": "2026-12-30 02:13:20 UTC",
   "v42_audited": true,
-  "v47_audited": true
+  "v47_audited": true,
+  "v50_audited": true
  },
  "digit-d3-cef.signin.aws.amazon.com": {
   "url": "https://digit-d3-cef.signin.aws.amazon.com/",
@@ -15721,9 +15044,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 02:26:03 UTC",
+  "last_checked": "2026-12-30 02:13:20 UTC",
   "v42_audited": true,
-  "v47_audited": true
+  "v47_audited": true,
+  "v50_audited": true
  },
  "ms3-cn-kannadi-dashboard-pek.pek.proxy.amazon.com": {
   "url": "https://ms3-cn-kannadi-dashboard-pek.pek.proxy.amazon.com/",
@@ -15733,9 +15057,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 02:26:03 UTC",
+  "last_checked": "2026-12-30 02:13:20 UTC",
   "v42_audited": true,
-  "v47_audited": true
+  "v47_audited": true,
+  "v50_audited": true
  },
  "mechanic-ssops-prod-be-t1-nrt-nrt.nrt.proxy.amazon.com": {
   "url": "https://mechanic-ssops-prod-be-t1-nrt-nrt.nrt.proxy.amazon.com/",
@@ -15745,9 +15070,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 02:26:03 UTC",
+  "last_checked": "2026-12-30 02:13:20 UTC",
   "v42_audited": true,
-  "v47_audited": true
+  "v47_audited": true,
+  "v50_audited": true
  },
  "cd-core-cdgeps-beta-eu.integ.amazon.com": {
   "url": "https://cd-core-cdgeps-beta-eu.integ.amazon.com/",
@@ -15757,9 +15083,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 02:26:03 UTC",
+  "last_checked": "2026-12-30 02:13:20 UTC",
   "v42_audited": true,
-  "v47_audited": true
+  "v47_audited": true,
+  "v50_audited": true
  },
  "imdb-video-view-elasticsearch-iad.iad.proxy.amazon.com": {
   "url": "https://imdb-video-view-elasticsearch-iad.iad.proxy.amazon.com/",
@@ -15769,9 +15096,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 02:26:03 UTC",
+  "last_checked": "2026-12-30 02:13:20 UTC",
   "v42_audited": true,
-  "v47_audited": true
+  "v47_audited": true,
+  "v50_audited": true
  },
  "fba-inbd-defect-console-na-gamma-iad.iad.proxy.amazon.com": {
   "url": "https://fba-inbd-defect-console-na-gamma-iad.iad.proxy.amazon.com/",
@@ -15781,9 +15109,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 02:26:03 UTC",
+  "last_checked": "2026-12-30 02:13:20 UTC",
   "v42_audited": true,
-  "v47_audited": true
+  "v47_audited": true,
+  "v50_audited": true
  },
  "graceweb-dev-iad.iad.proxy.amazon.com": {
   "url": "https://graceweb-dev-iad.iad.proxy.amazon.com/",
@@ -15793,9 +15122,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 02:26:03 UTC",
+  "last_checked": "2026-12-30 02:13:20 UTC",
   "v42_audited": true,
-  "v47_audited": true
+  "v47_audited": true,
+  "v50_audited": true
  },
  "ets-management-console-sin.sin.proxy.amazon.com": {
   "url": "https://ets-management-console-sin.sin.proxy.amazon.com/",
@@ -15805,9 +15135,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 02:26:03 UTC",
+  "last_checked": "2026-12-30 02:13:20 UTC",
   "v42_audited": true,
-  "v47_audited": true
+  "v47_audited": true,
+  "v50_audited": true
  },
  "kumocredentials-beta.amazon.com": {
   "url": "https://kumocredentials-beta.amazon.com/",
@@ -15817,9 +15148,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 02:26:03 UTC",
+  "last_checked": "2026-12-30 02:13:20 UTC",
   "v42_audited": true,
-  "v47_audited": true
+  "v47_audited": true,
+  "v50_audited": true
  },
  "payeecentral-sif.integ.amazon.com": {
   "url": "https://payeecentral-sif.integ.amazon.com/",
@@ -15829,9 +15161,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 02:26:03 UTC",
+  "last_checked": "2026-12-30 02:13:20 UTC",
   "v42_audited": true,
-  "v47_audited": true
+  "v47_audited": true,
+  "v50_audited": true
  },
  "ets-management-console-iad.iad.proxy.amazon.com": {
   "url": "https://ets-management-console-iad.iad.proxy.amazon.com/",
@@ -15841,9 +15174,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 02:26:03 UTC",
+  "last_checked": "2026-12-30 02:13:20 UTC",
   "v42_audited": true,
-  "v47_audited": true
+  "v47_audited": true,
+  "v50_audited": true
  },
  "payment-contract-ui-fe.integ.amazon.com": {
   "url": "https://payment-contract-ui-fe.integ.amazon.com/",
@@ -15853,9 +15187,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 02:26:03 UTC",
+  "last_checked": "2026-12-30 02:13:20 UTC",
   "v42_audited": true,
-  "v47_audited": true
+  "v47_audited": true,
+  "v50_audited": true
  },
  "minions-beta-pdx.pdx.proxy.amazon.com": {
   "url": "https://minions-beta-pdx.pdx.proxy.amazon.com/",
@@ -15865,9 +15200,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 02:26:03 UTC",
+  "last_checked": "2026-12-30 02:13:20 UTC",
   "v42_audited": true,
-  "v47_audited": true
+  "v47_audited": true,
+  "v50_audited": true
  },
  "unified-portal-eu-dub.dub.proxy.amazon.com": {
   "url": "https://unified-portal-eu-dub.dub.proxy.amazon.com/",
@@ -15877,9 +15213,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 02:26:03 UTC",
+  "last_checked": "2026-12-30 02:13:20 UTC",
   "v42_audited": true,
-  "v47_audited": true
+  "v47_audited": true,
+  "v50_audited": true
  },
  "kyc-investigation-portal-gamma-dub.dub.proxy.amazon.com": {
   "url": "https://kyc-investigation-portal-gamma-dub.dub.proxy.amazon.com/",
@@ -15889,9 +15226,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 02:26:03 UTC",
+  "last_checked": "2026-12-30 02:13:20 UTC",
   "v42_audited": true,
-  "v47_audited": true
+  "v47_audited": true,
+  "v50_audited": true
  },
  "logistics-sg-preprod-pdx.pdx.proxy.amazon.com": {
   "url": "https://logistics-sg-preprod-pdx.pdx.proxy.amazon.com/",
@@ -15901,9 +15239,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 02:26:03 UTC",
+  "last_checked": "2026-12-30 02:13:20 UTC",
   "v42_audited": true,
-  "v47_audited": true
+  "v47_audited": true,
+  "v50_audited": true
  },
  "b2b-console.amazon.com": {
   "url": "https://b2b-console.amazon.com/",
@@ -15913,9 +15252,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 02:26:03 UTC",
+  "last_checked": "2026-12-30 02:13:20 UTC",
   "v42_audited": true,
-  "v47_audited": true
+  "v47_audited": true,
+  "v50_audited": true
  },
  "dtb-portal-beta.integ.amazon.com": {
   "url": "https://dtb-portal-beta.integ.amazon.com/",
@@ -15925,9 +15265,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 02:26:03 UTC",
+  "last_checked": "2026-12-30 02:13:20 UTC",
   "v42_audited": true,
-  "v47_audited": true
+  "v47_audited": true,
+  "v50_audited": true
  },
  "quickpay-alpha.integ.amazon.com": {
   "url": "https://quickpay-alpha.integ.amazon.com/",
@@ -15937,9 +15278,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 02:26:03 UTC",
+  "last_checked": "2026-12-30 02:13:20 UTC",
   "v42_audited": true,
-  "v47_audited": true
+  "v47_audited": true,
+  "v50_audited": true
  },
  "emf-operator-console-beta-cell5-pdx.pdx.proxy.amazon.com": {
   "url": "https://emf-operator-console-beta-cell5-pdx.pdx.proxy.amazon.com/",
@@ -15949,9 +15291,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 02:26:03 UTC",
+  "last_checked": "2026-12-30 02:13:20 UTC",
   "v42_audited": true,
-  "v47_audited": true
+  "v47_audited": true,
+  "v50_audited": true
  },
  "cad-eu-dev-jlb.integ.amazon.com": {
   "url": "https://cad-eu-dev-jlb.integ.amazon.com/",
@@ -15961,9 +15304,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 02:26:03 UTC",
+  "last_checked": "2026-12-30 02:13:20 UTC",
   "v42_audited": true,
-  "v47_audited": true
+  "v47_audited": true,
+  "v50_audited": true
  },
  "cps-dashboard-gamma.amazon.com": {
   "url": "https://cps-dashboard-gamma.amazon.com/",
@@ -15973,9 +15317,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 02:26:03 UTC",
+  "last_checked": "2026-12-30 02:13:20 UTC",
   "v42_audited": true,
-  "v47_audited": true
+  "v47_audited": true,
+  "v50_audited": true
  },
  "lair-es-na-kibana-iad.iad.proxy.amazon.com": {
   "url": "https://lair-es-na-kibana-iad.iad.proxy.amazon.com/",
@@ -15985,9 +15330,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 02:26:03 UTC",
+  "last_checked": "2026-12-30 02:13:20 UTC",
   "v42_audited": true,
-  "v47_audited": true
+  "v47_audited": true,
+  "v50_audited": true
  },
  "modelrepoui-beta-jlb.integ.amazon.com": {
   "url": "https://modelrepoui-beta-jlb.integ.amazon.com/",
@@ -15997,9 +15343,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 02:26:03 UTC",
+  "last_checked": "2026-12-30 02:13:20 UTC",
   "v42_audited": true,
-  "v47_audited": true
+  "v47_audited": true,
+  "v50_audited": true
  },
  "state-manager-prod-2-dub.dub.proxy.amazon.com": {
   "url": "https://state-manager-prod-2-dub.dub.proxy.amazon.com/",
@@ -16009,9 +15356,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 02:26:03 UTC",
+  "last_checked": "2026-12-30 02:13:20 UTC",
   "v42_audited": true,
-  "v47_audited": true
+  "v47_audited": true,
+  "v50_audited": true
  },
  "gchelper-sandbox-na-jlb-l-iad.iad.proxy.amazon.com": {
   "url": "https://gchelper-sandbox-na-jlb-l-iad.iad.proxy.amazon.com/",
@@ -16021,9 +15369,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 02:26:03 UTC",
+  "last_checked": "2026-12-30 02:13:20 UTC",
   "v42_audited": true,
-  "v47_audited": true
+  "v47_audited": true,
+  "v50_audited": true
  },
  "ssofaast-mft.amazon.com": {
   "url": "https://ssofaast-mft.amazon.com/",
@@ -16033,9 +15382,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 02:26:03 UTC",
+  "last_checked": "2026-12-30 02:13:20 UTC",
   "v42_audited": true,
-  "v47_audited": true
+  "v47_audited": true,
+  "v50_audited": true
  },
  "boost-compass-portal-fe-pdx.pdx.proxy.amazon.com": {
   "url": "https://boost-compass-portal-fe-pdx.pdx.proxy.amazon.com/",
@@ -16045,9 +15395,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 02:26:03 UTC",
+  "last_checked": "2026-12-30 02:13:20 UTC",
   "v42_audited": true,
-  "v47_audited": true
+  "v47_audited": true,
+  "v50_audited": true
  },
  "halp-beta.amazon.com": {
   "url": "https://halp-beta.amazon.com/",
@@ -16057,9 +15408,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 02:26:03 UTC",
+  "last_checked": "2026-12-30 02:13:20 UTC",
   "v42_audited": true,
-  "v47_audited": true
+  "v47_audited": true,
+  "v50_audited": true
  },
  "hwa2-portal.amazon.com": {
   "url": "https://hwa2-portal.amazon.com/",
@@ -16069,9 +15421,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-19 02:26:03 UTC",
+  "last_checked": "2026-12-30 02:13:20 UTC",
   "v42_audited": true,
-  "v47_audited": true
+  "v47_audited": true,
+  "v50_audited": true
  },
  "creator.frizzle.v2.learn-alpha.amazon.com": {
   "url": "https://creator.frizzle.v2.learn-alpha.amazon.com/",
@@ -32657,6 +32010,721 @@
   "catchall": false,
   "interesting": true,
   "last_checked": "2026-12-29 21:40:47 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "guitar-webtools-preprod-eu.aka.amazon.com": {
+  "url": "https://guitar-webtools-preprod-eu.aka.amazon.com/",
+  "http_status": 307,
+  "title": "307 Temporary Redirect",
+  "redirect": "https://midway-auth.amazon.com/SSO/redirect?redirect_uri=https%3A%2F%2Fguitar-webtools-preprod-eu.aka.amazon.com%2F&client_id=https%3A%2F%2Fguitar-webtools-preprod-eu.aka.amazon.com%3A443&scope=openid",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-29 23:41:43 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "aws-status-admin-gamma-pdx.pdx.proxy.amazon.com": {
+  "url": "https://aws-status-admin-gamma-pdx.pdx.proxy.amazon.com/",
+  "http_status": 307,
+  "title": "307 Temporary Redirect",
+  "redirect": "https://midway-auth.amazon.com/SSO/redirect?redirect_uri=https%3A%2F%2Faws-status-admin-gamma-pdx.pdx.proxy.amazon.com%2F&client_id=https%3A%2F%2Faws-status-admin-gamma-pdx.pdx.proxy.amazon.com%3A443&",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-29 23:41:43 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "beauty-internal-web-eu-prod-dub.dub.proxy.amazon.com": {
+  "url": "https://beauty-internal-web-eu-prod-dub.dub.proxy.amazon.com/",
+  "http_status": 307,
+  "title": "307 Temporary Redirect",
+  "redirect": "https://midway-auth.amazon.com/SSO/redirect?redirect_uri=https%3A%2F%2Fbeauty-internal-web-eu-prod-dub.dub.proxy.amazon.com%2F&client_id=https%3A%2F%2Fbeauty-internal-web-eu-prod-dub.dub.proxy.amazon.",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-29 23:41:43 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "ubc-portal.aka.amazon.com": {
+  "url": "https://ubc-portal.aka.amazon.com/",
+  "http_status": 307,
+  "title": "307 Temporary Redirect",
+  "redirect": "https://midway-auth.amazon.com/SSO/redirect?redirect_uri=https%3A%2F%2Fubc-portal.aka.amazon.com%2F&client_id=https%3A%2F%2Fubc-portal.aka.amazon.com%3A443&scope=openid&sentry_handler_version=midwayga",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-29 23:41:43 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "elb-scope-beta-api.aka.amazon.com": {
+  "url": "https://elb-scope-beta-api.aka.amazon.com/",
+  "http_status": 307,
+  "title": "307 Temporary Redirect",
+  "redirect": "https://midway-auth.amazon.com/SSO/redirect?redirect_uri=https%3A%2F%2Felb-scope-beta-api.aka.amazon.com%2F&client_id=https%3A%2F%2Felb-scope-beta-api.aka.amazon.com%3A443&scope=openid&sentry_handler_",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-29 23:41:43 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "cade-dashboardtest.aka.amazon.com": {
+  "url": "https://cade-dashboardtest.aka.amazon.com/",
+  "http_status": 307,
+  "title": "307 Temporary Redirect",
+  "redirect": "https://midway-auth.amazon.com/SSO/redirect?redirect_uri=https%3A%2F%2Fcade-dashboardtest.aka.amazon.com%2F&client_id=https%3A%2F%2Fcade-dashboardtest.aka.amazon.com%3A443&scope=openid&sentry_handler_",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-29 23:41:43 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "preview-business-agents.amazon.de": {
+  "url": "https://preview-business-agents.amazon.de/",
+  "http_status": 404,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-29 23:41:43 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "midway-auth-integ.aka.amazon.com": {
+  "url": "https://midway-auth-integ.aka.amazon.com/",
+  "http_status": 302,
+  "title": "",
+  "redirect": "https://midway-auth-integ.aka.amazon.com/login?next=%2F",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-29 23:41:43 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "luna-staging.amazon.co.uk": {
+  "url": "https://luna-staging.amazon.co.uk/",
+  "http_status": 302,
+  "title": "",
+  "redirect": "https://www.amazon.co.uk/ap/signin?openid.pape.max_auth_age=3600&openid.return_to=https%3A%2F%2Fluna-staging.amazon.co.uk%2F&openid.identity=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_sel",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-29 23:41:43 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "a4k-pre-prod.amazon.com": {
+  "url": "https://a4k-pre-prod.amazon.com/",
+  "http_status": 500,
+  "title": "We're sorry!",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-29 23:41:43 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "elbrus-test.amazon.com": {
+  "url": "https://elbrus-test.amazon.com/",
+  "http_status": 500,
+  "title": "We're sorry!",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-29 23:41:43 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "vigyapan-preprod.aka.amazon.com": {
+  "url": "https://vigyapan-preprod.aka.amazon.com/",
+  "http_status": 307,
+  "title": "307 Temporary Redirect",
+  "redirect": "https://midway-auth.amazon.com/SSO/redirect?redirect_uri=https%3A%2F%2Fvigyapan-preprod.aka.amazon.com%2F&client_id=https%3A%2F%2Fvigyapan-preprod.aka.amazon.com%3A443&scope=openid&sentry_handler_vers",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-29 23:41:43 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "payments-na.amazon.co.uk": {
+  "url": "https://payments-na.amazon.co.uk/",
+  "http_status": 301,
+  "title": "301 Moved Permanently",
+  "redirect": "https://pay.amazon.com/us/",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-29 23:41:43 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "aurora-ops-console-preprod-syd.syd.proxy.amazon.com": {
+  "url": "https://aurora-ops-console-preprod-syd.syd.proxy.amazon.com/",
+  "http_status": 307,
+  "title": "307 Temporary Redirect",
+  "redirect": "https://midway-auth.amazon.com/SSO/redirect?redirect_uri=https%3A%2F%2Faurora-ops-console-preprod-syd.syd.proxy.amazon.com%2F&client_id=https%3A%2F%2Faurora-ops-console-preprod-syd.syd.proxy.amazon.co",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-29 23:41:43 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "aws-kipuka-admin-prod-tcp-icn.aka.amazon.com": {
+  "url": "https://aws-kipuka-admin-prod-tcp-icn.aka.amazon.com/",
+  "http_status": 307,
+  "title": "307 Temporary Redirect",
+  "redirect": "https://midway-auth.amazon.com/SSO/redirect?redirect_uri=https%3A%2F%2Faws-kipuka-admin-prod-tcp-icn.aka.amazon.com%2F&client_id=https%3A%2F%2Faws-kipuka-admin-prod-tcp-icn.aka.amazon.com%3A443&scope=",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-29 23:41:43 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "brass-prod-awsauth-us-east-1.amazon.com": {
+  "url": "https://brass-prod-awsauth-us-east-1.amazon.com/",
+  "http_status": 404,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-29 23:41:43 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "awsmp-offer-devtools-website-iad.iad.proxy.amazon.com": {
+  "url": "https://awsmp-offer-devtools-website-iad.iad.proxy.amazon.com/",
+  "http_status": 307,
+  "title": "307 Temporary Redirect",
+  "redirect": "https://midway-auth.amazon.com/SSO/redirect?redirect_uri=https%3A%2F%2Fawsmp-offer-devtools-website-iad.iad.proxy.amazon.com%2F&client_id=https%3A%2F%2Fawsmp-offer-devtools-website-iad.iad.proxy.amazo",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-29 23:41:43 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "api-dashboard-cpt.ec2.amazon.com": {
+  "url": "https://api-dashboard-cpt.ec2.amazon.com/",
+  "http_status": 307,
+  "title": "307 Temporary Redirect",
+  "redirect": "https://midway-auth.amazon.com/SSO/redirect?redirect_uri=https%3A%2F%2Fapi-dashboard-cpt.ec2.amazon.com%2F&client_id=https%3A%2F%2Fapi-dashboard-cpt.ec2.amazon.com%3A443&scope=openid&sentry_handler_ve",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-29 23:41:43 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "abcps-na-kannadi-dashboard-iad.iad.proxy.amazon.com": {
+  "url": "https://abcps-na-kannadi-dashboard-iad.iad.proxy.amazon.com/",
+  "http_status": 307,
+  "title": "307 Temporary Redirect",
+  "redirect": "https://midway-auth.amazon.com/SSO/redirect?redirect_uri=https%3A%2F%2Fabcps-na-kannadi-dashboard-iad.iad.proxy.amazon.com%2F&client_id=https%3A%2F%2Fabcps-na-kannadi-dashboard-iad.iad.proxy.amazon.co",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-29 23:41:43 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "bxqa-beta-preflight.amazon.com": {
+  "url": "https://bxqa-beta-preflight.amazon.com/",
+  "http_status": 307,
+  "title": "307 Temporary Redirect",
+  "redirect": "https://midway-auth.amazon.com/SSO/redirect?redirect_uri=https%3A%2F%2Fbxqa-beta-preflight.amazon.com%2F&client_id=bxqa-beta-preflight.amazon.com%3A443&scope=openid&sentry_handler_version=midwaygatewa",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-29 23:41:43 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "ags-exports-internal-tool-na.integ.amazon.com": {
+  "url": "https://ags-exports-internal-tool-na.integ.amazon.com/",
+  "http_status": 307,
+  "title": "307 Temporary Redirect",
+  "redirect": "https://midway-auth.amazon.com/SSO/redirect?redirect_uri=https%3A%2F%2Fags-exports-internal-tool-na.integ.amazon.com%2F&client_id=ags-exports-internal-tool-na.integ.amazon.com%3A443&scope=openid&sentr",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-29 23:41:43 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "aft-identity-rubytesttool.integ.amazon.com": {
+  "url": "https://aft-identity-rubytesttool.integ.amazon.com/",
+  "http_status": 307,
+  "title": "307 Temporary Redirect",
+  "redirect": "https://midway-auth.amazon.com/SSO/redirect?redirect_uri=https%3A%2F%2Faft-identity-rubytesttool.integ.amazon.com%2F&client_id=https%3A%2F%2Faft-identity-rubytesttool.integ.amazon.com%3A443&scope=open",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-29 23:41:43 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "rsm-console-content-na.aka.amazon.com": {
+  "url": "https://rsm-console-content-na.aka.amazon.com/",
+  "http_status": 307,
+  "title": "307 Temporary Redirect",
+  "redirect": "https://midway-auth.amazon.com/SSO/redirect?redirect_uri=https%3A%2F%2Frsm-console-content-na.aka.amazon.com%2F&client_id=rsm-console-content-na.aka.amazon.com%3A443&scope=openid&sentry_handler_versio",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-29 23:41:43 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "ermc-infra-beta.aka.amazon.com": {
+  "url": "https://ermc-infra-beta.aka.amazon.com/",
+  "http_status": 307,
+  "title": "307 Temporary Redirect",
+  "redirect": "https://midway-auth.amazon.com/SSO/redirect?redirect_uri=https%3A%2F%2Fermc-infra-beta.aka.amazon.com%2F&client_id=https%3A%2F%2Fermc-infra-beta.aka.amazon.com%3A443&scope=openid&sentry_handler_versio",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-29 23:41:43 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "aescloudopstools-mechanic-staging-iad.aka.amazon.com": {
+  "url": "https://aescloudopstools-mechanic-staging-iad.aka.amazon.com/",
+  "http_status": 307,
+  "title": "307 Temporary Redirect",
+  "redirect": "https://midway-auth.amazon.com/SSO/redirect?redirect_uri=https%3A%2F%2Faescloudopstools-mechanic-staging-iad.aka.amazon.com%2F&client_id=https%3A%2F%2Faescloudopstools-mechanic-staging-iad.aka.amazon.",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-29 23:41:43 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "atcui-preprod.aka.amazon.com": {
+  "url": "https://atcui-preprod.aka.amazon.com/",
+  "http_status": 307,
+  "title": "307 Temporary Redirect",
+  "redirect": "https://midway-auth.amazon.com/SSO/redirect?redirect_uri=https%3A%2F%2Fatcui-preprod.aka.amazon.com%2F&client_id=https%3A%2F%2Fatcui-preprod.aka.amazon.com%3A443&scope=openid&sentry_handler_version=mi",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-29 23:41:43 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "buyingportal-cn.amazon.com": {
+  "url": "https://buyingportal-cn.amazon.com/",
+  "http_status": 307,
+  "title": "307 Temporary Redirect",
+  "redirect": "https://midway-auth.amazon.com/SSO/redirect?redirect_uri=https%3A%2F%2Fbuyingportal-cn.amazon.com%2F&client_id=https%3A%2F%2Fbuyingportal-cn.amazon.com%3A443&scope=openid&sentry_handler_version=midway",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-29 23:41:43 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "admiral-fe-internal-gamma-pdx.pdx.proxy.amazon.com": {
+  "url": "https://admiral-fe-internal-gamma-pdx.pdx.proxy.amazon.com/",
+  "http_status": 307,
+  "title": "307 Temporary Redirect",
+  "redirect": "https://midway-auth.amazon.com/SSO/redirect?redirect_uri=https%3A%2F%2Fadmiral-fe-internal-gamma-pdx.pdx.proxy.amazon.com%2F&client_id=https%3A%2F%2Fadmiral-fe-internal-gamma-pdx.pdx.proxy.amazon.com%",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-29 23:41:43 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "api-key.amazon.fr": {
+  "url": "https://api-key.amazon.fr/",
+  "http_status": 404,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-29 23:41:43 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "api-key.amazon.es": {
+  "url": "https://api-key.amazon.es/",
+  "http_status": 404,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-29 23:41:43 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "act-portal.legal.amazon.com": {
+  "url": "https://act-portal.legal.amazon.com/",
+  "http_status": 302,
+  "title": "",
+  "redirect": "https://idp.federate.amazon.com/api/oauth2/v1/authorize?client_id=prod.act.ext&redirect_uri=https%3A%2F%2Fact-portal.legal.amazon.com%2Foauth2%2Fidpresponse&response_type=code&scope=openid&state=eyJyZ",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-29 23:41:43 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "kor-portal.amazon.com": {
+  "url": "https://kor-portal.amazon.com/",
+  "http_status": 301,
+  "title": "301 Moved Permanently",
+  "redirect": "https://prod.kor-portal.hamlet.devices.amazon.dev:443/",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-29 23:41:43 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "internal-cdn.amazon.com": {
+  "url": "https://internal-cdn.amazon.com/",
+  "http_status": 307,
+  "title": "307 Temporary Redirect",
+  "redirect": "https://midway-auth.amazon.com/SSO/redirect?redirect_uri=https%3A%2F%2Finternal-cdn.amazon.com%2F&client_id=https%3A%2F%2Finternal-cdn.amazon.com%3A443&scope=openid&sentry_handler_version=midwaygatewa",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-29 23:41:43 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "midway-auth-itar.amazon.com": {
+  "url": "https://midway-auth-itar.amazon.com/",
+  "http_status": 302,
+  "title": "",
+  "redirect": "https://midway-auth-itar.amazon.com/login?next=%2F",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-29 23:41:43 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "cbrinternaldashboard-dub.dub.proxy.amazon.com": {
+  "url": "https://cbrinternaldashboard-dub.dub.proxy.amazon.com/",
+  "http_status": 307,
+  "title": "307 Temporary Redirect",
+  "redirect": "https://midway-auth.amazon.com/SSO/redirect?redirect_uri=https%3A%2F%2Fcbrinternaldashboard-dub.dub.proxy.amazon.com%2F&client_id=cbrinternaldashboard-dub.dub.proxy.amazon.com%3A443&scope=openid&sentr",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-29 23:41:43 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "man1-portal.amazon.com": {
+  "url": "https://man1-portal.amazon.com/",
+  "http_status": 307,
+  "title": "307 Temporary Redirect",
+  "redirect": "https://midway-auth.amazon.com/SSO/redirect?redirect_uri=https%3A%2F%2Fman1-portal.amazon.com%2F&client_id=https%3A%2F%2Fman1-portal.amazon.com%3A443&scope=openid&sentry_handler_version=midwaygateway&",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-29 23:41:43 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "del2-portal.amazon.com": {
+  "url": "https://del2-portal.amazon.com/",
+  "http_status": 307,
+  "title": "307 Temporary Redirect",
+  "redirect": "https://midway-auth.amazon.com/SSO/redirect?redirect_uri=https%3A%2F%2Fdel2-portal.amazon.com%2F&client_id=https%3A%2F%2Fdel2-portal.amazon.com%3A443&scope=openid&sentry_handler_version=midwaygateway&",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-29 23:41:43 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "trcs-fe-kannadi-dashboard.amazon.com": {
+  "url": "https://trcs-fe-kannadi-dashboard.amazon.com/",
+  "http_status": 307,
+  "title": "307 Temporary Redirect",
+  "redirect": "https://midway-auth.amazon.com/SSO/redirect?redirect_uri=https%3A%2F%2Ftrcs-fe-kannadi-dashboard.amazon.com%2F&client_id=https%3A%2F%2Ftrcs-fe-kannadi-dashboard.amazon.com%3A443&scope=openid&sentry_ha",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-29 23:41:43 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "tacacs-kibana-private-iad.iad.proxy.amazon.com": {
+  "url": "https://tacacs-kibana-private-iad.iad.proxy.amazon.com/",
+  "http_status": 307,
+  "title": "307 Temporary Redirect",
+  "redirect": "https://midway-auth.amazon.com/SSO/redirect?redirect_uri=https%3A%2F%2Ftacacs-kibana-private-iad.iad.proxy.amazon.com%2F&client_id=https%3A%2F%2Ftacacs-kibana-private-iad.iad.proxy.amazon.com%3A443&sc",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-29 23:41:43 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "na-sandbox-cretfc-tools-jlb-iad.iad.proxy.amazon.com": {
+  "url": "https://na-sandbox-cretfc-tools-jlb-iad.iad.proxy.amazon.com/",
+  "http_status": 307,
+  "title": "307 Temporary Redirect",
+  "redirect": "https://midway-auth.amazon.com/SSO/redirect?redirect_uri=https%3A%2F%2Fna-sandbox-cretfc-tools-jlb-iad.iad.proxy.amazon.com%2F&client_id=https%3A%2F%2Fna-sandbox-cretfc-tools-jlb-iad.iad.proxy.amazon.",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-29 23:41:43 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "table-subscription-service-preprod-iad.iad.proxy.amazon.com": {
+  "url": "https://table-subscription-service-preprod-iad.iad.proxy.amazon.com/",
+  "http_status": 307,
+  "title": "307 Temporary Redirect",
+  "redirect": "https://midway-auth.amazon.com/SSO/redirect?redirect_uri=https%3A%2F%2Ftable-subscription-service-preprod-iad.iad.proxy.amazon.com%2F&client_id=https%3A%2F%2Ftable-subscription-service-preprod-iad.iad",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-29 23:41:43 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "photon-ops-console-beta-pdx.pdx.proxy.amazon.com": {
+  "url": "https://photon-ops-console-beta-pdx.pdx.proxy.amazon.com/",
+  "http_status": 307,
+  "title": "307 Temporary Redirect",
+  "redirect": "https://midway-auth.amazon.com/SSO/redirect?redirect_uri=https%3A%2F%2Fphoton-ops-console-beta-pdx.pdx.proxy.amazon.com%2F&client_id=https%3A%2F%2Fphoton-ops-console-beta-pdx.pdx.proxy.amazon.com%3A44",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-29 23:41:43 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "whichbox-nrt-kannadi-dashboard-nrt.nrt.proxy.amazon.com": {
+  "url": "https://whichbox-nrt-kannadi-dashboard-nrt.nrt.proxy.amazon.com/",
+  "http_status": 307,
+  "title": "307 Temporary Redirect",
+  "redirect": "https://midway-auth.amazon.com/SSO/redirect?redirect_uri=https%3A%2F%2Fwhichbox-nrt-kannadi-dashboard-nrt.nrt.proxy.amazon.com%2F&client_id=https%3A%2F%2Fwhichbox-nrt-kannadi-dashboard-nrt.nrt.proxy.a",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-29 23:41:43 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "metrix-airflow-beta.integ.amazon.com": {
+  "url": "https://metrix-airflow-beta.integ.amazon.com/",
+  "http_status": 307,
+  "title": "307 Temporary Redirect",
+  "redirect": "https://midway-auth.amazon.com/SSO/redirect?redirect_uri=https%3A%2F%2Fmetrix-airflow-beta.integ.amazon.com%2F&client_id=https%3A%2F%2Fmetrix-airflow-beta.integ.amazon.com%3A443&scope=openid&sentry_ha",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-29 23:41:43 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "peopleportal-dev-d2.amazon.com": {
+  "url": "https://peopleportal-dev-d2.amazon.com/",
+  "http_status": 307,
+  "title": "307 Temporary Redirect",
+  "redirect": "https://idp-integ.federate.amazon.com/api/oauth2/v1/authorize?redirect_uri=https%3A%2F%2Fpeopleportal-dev-d2.hr.corp.amazon.com%2Findex.html&client_id=peopleportal-dev-d2&scope=openid&sentry_handler_v",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-29 23:41:43 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "fos-portal-cn.amazon.com": {
+  "url": "https://fos-portal-cn.amazon.com/",
+  "http_status": 307,
+  "title": "307 Temporary Redirect",
+  "redirect": "https://midway-auth.amazon.com/SSO/redirect?redirect_uri=https%3A%2F%2Ffos-portal-cn.amazon.com%2F&client_id=https%3A%2F%2Ffos-portal-cn.amazon.com%3A443&scope=openid&sentry_handler_version=midwaygate",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-29 23:41:43 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "tax-calc-test-ui-na-jlb-iad.iad.proxy.amazon.com": {
+  "url": "https://tax-calc-test-ui-na-jlb-iad.iad.proxy.amazon.com/",
+  "http_status": 307,
+  "title": "307 Temporary Redirect",
+  "redirect": "https://midway-auth.amazon.com/SSO/redirect?redirect_uri=https%3A%2F%2Ftax-calc-test-ui-na-jlb-iad.iad.proxy.amazon.com%2F&client_id=tax-calc-test-ui-na-jlb-iad.iad.proxy.amazon.com%3A443&scope=openid",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-29 23:41:43 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "ipc-bpe-v2-beta-jlb.integ.amazon.com": {
+  "url": "https://ipc-bpe-v2-beta-jlb.integ.amazon.com/",
+  "http_status": 307,
+  "title": "307 Temporary Redirect",
+  "redirect": "https://midway-auth.amazon.com/SSO/redirect?redirect_uri=https%3A%2F%2Fipc-bpe-v2-beta-jlb.integ.amazon.com%2F&client_id=https%3A%2F%2Fipc-bpe-v2-beta-jlb.integ.amazon.com%3A443&scope=openid&sentry_ha",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-29 23:41:43 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "foc-pc-invocing-uat1.integ.amazon.com": {
+  "url": "https://foc-pc-invocing-uat1.integ.amazon.com/",
+  "http_status": 307,
+  "title": "307 Temporary Redirect",
+  "redirect": "https://midway-auth.amazon.com/SSO/redirect?redirect_uri=https%3A%2F%2Ffoc-pc-invocing-uat1.integ.amazon.com%2F&client_id=https%3A%2F%2Ffoc-pc-invocing-uat1.integ.amazon.com%3A443&scope=openid&sentry_",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-29 23:41:43 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "px-portal-pdx.pdx.proxy.amazon.com": {
+  "url": "https://px-portal-pdx.pdx.proxy.amazon.com/",
+  "http_status": 307,
+  "title": "307 Temporary Redirect",
+  "redirect": "https://midway-auth.amazon.com/SSO/redirect?redirect_uri=https%3A%2F%2Fpx-portal-pdx.pdx.proxy.amazon.com%2F&client_id=px-portal-pdx.pdx.proxy.amazon.com%3A443&scope=openid&sentry_handler_version=midw",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-29 23:41:43 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "lily-developer-admin-website-pdx.pdx.proxy.amazon.com": {
+  "url": "https://lily-developer-admin-website-pdx.pdx.proxy.amazon.com/",
+  "http_status": 307,
+  "title": "307 Temporary Redirect",
+  "redirect": "https://midway-auth.amazon.com/SSO/redirect?redirect_uri=https%3A%2F%2Flily-developer-admin-website-pdx.pdx.proxy.amazon.com%2F&client_id=https%3A%2F%2Flily-developer-admin-website-pdx.pdx.proxy.amazo",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-29 23:41:43 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "spark-utilities-v2-iad.iad.proxy.amazon.com": {
+  "url": "https://spark-utilities-v2-iad.iad.proxy.amazon.com/",
+  "http_status": 307,
+  "title": "307 Temporary Redirect",
+  "redirect": "https://midway-auth.amazon.com/SSO/redirect?redirect_uri=https%3A%2F%2Fspark-utilities-v2-iad.iad.proxy.amazon.com%2F&client_id=spark-utilities-v2-iad.iad.proxy.amazon.com%3A443&scope=openid&sentry_ha",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-29 23:41:43 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "warp-core-oob-eu-preprod-dub.dub.proxy.amazon.com": {
+  "url": "https://warp-core-oob-eu-preprod-dub.dub.proxy.amazon.com/",
+  "http_status": 307,
+  "title": "307 Temporary Redirect",
+  "redirect": "https://midway-auth.amazon.com/SSO/redirect?redirect_uri=https%3A%2F%2Fwarp-core-oob-eu-preprod-dub.dub.proxy.amazon.com%2F&client_id=warp-core-oob-eu-preprod-dub.dub.proxy.amazon.com%3A443&scope=open",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-29 23:41:43 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "personalitycms-gateway-na-gamma-2-iad.iad.proxy.amazon.com": {
+  "url": "https://personalitycms-gateway-na-gamma-2-iad.iad.proxy.amazon.com/",
+  "http_status": 307,
+  "title": "307 Temporary Redirect",
+  "redirect": "https://midway-auth.amazon.com/SSO/redirect?redirect_uri=https%3A%2F%2Fpersonalitycms-gateway-na-gamma-2-iad.iad.proxy.amazon.com%2F&client_id=https%3A%2F%2Fpersonalitycms-gateway-na-gamma-2-iad.iad.p",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-29 23:41:43 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "sxmonitoringux-beta-jlb.integ.amazon.com": {
+  "url": "https://sxmonitoringux-beta-jlb.integ.amazon.com/",
+  "http_status": 307,
+  "title": "307 Temporary Redirect",
+  "redirect": "https://midway-auth.amazon.com/SSO/redirect?redirect_uri=https%3A%2F%2Fsxmonitoringux-beta-jlb.integ.amazon.com%2F&client_id=sxmonitoringux-beta-jlb.integ.amazon.com%3A443&scope=openid&sentry_handler_",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-29 23:41:43 UTC",
   "v42_audited": true,
   "v47_audited": true,
   "v50_audited": true
