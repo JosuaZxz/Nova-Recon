@@ -4,7 +4,7 @@
   "sha256": "0973c1d64c88adc8e3c9",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-28 19:35:51 UTC",
+  "updated": "2026-12-29 23:47:09 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
@@ -16,40 +16,31 @@
    "/api/realtime-stt/session"
   ],
   "graphql_ops": [],
-  "updated": "2026-12-28 19:35:51 UTC",
+  "updated": "2026-12-29 23:47:08 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true,
   "v28_swept": true
+ },
+ "https://patient-gpt-demo.khealth-test.com/_next/static/chunks/0oyv04650-t2m.js": {
+  "last_url": "https://patient-gpt-demo.khealth-test.com/_next/static/chunks/0oyv04650-t2m.js",
+  "sha256": "4aae315999845467bc24",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-29 23:47:08 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
  },
  "https://patient-gpt-demo.khealth-test.com/_next/static/chunks/3i-ere87d1bbq.js": {
   "last_url": "https://patient-gpt-demo.khealth-test.com/_next/static/chunks/3i-ere87d1bbq.js",
   "sha256": "c0daf8a9fc14e2bbd842",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-28 19:35:50 UTC",
+  "updated": "2026-12-29 23:47:07 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
- },
- "https://patient-gpt-demo.khealth-test.com/_next/static/chunks/40e8tcqp11hwe.js": {
-  "last_url": "https://patient-gpt-demo.khealth-test.com/_next/static/chunks/40e8tcqp11hwe.js",
-  "sha256": "ef700c496911bfe7f47a",
-  "routes": [
-   "/api/chat/carryover",
-   "/api/home-suggestions",
-   "/api/session-policies"
-  ],
-  "graphql_ops": [
-   "CreatePatientGptChannel",
-   "CreateSession",
-   "CreateUploadUrl"
-  ],
-  "updated": "2026-12-28 19:35:50 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v50_js_audited": true,
-  "v28_swept": true
  },
  "https://patient-gpt-demo.khealth-test.com/_next/static/chunks/2meg4kjga96m-.js": {
   "last_url": "https://patient-gpt-demo.khealth-test.com/_next/static/chunks/2meg4kjga96m-.js",
@@ -77,7 +68,7 @@
    "PatientGptLatestCompletedHealthCheck",
    "RecentChannels"
   ],
-  "updated": "2026-12-28 19:35:49 UTC",
+  "updated": "2026-12-29 23:47:07 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true,
@@ -88,7 +79,7 @@
   "sha256": "9289e6468349761d17e7",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-28 19:35:48 UTC",
+  "updated": "2026-12-29 23:47:07 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
@@ -98,27 +89,7 @@
   "sha256": "d368af82ef5d795e523b",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-28 19:35:48 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v50_js_audited": true
- },
- "https://patient-gpt-demo.khealth-test.com/_next/static/chunks/2jfoyfm0d-gir.js": {
-  "last_url": "https://patient-gpt-demo.khealth-test.com/_next/static/chunks/2jfoyfm0d-gir.js",
-  "sha256": "56d6cdb94761484eb262",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-28 19:35:47 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v50_js_audited": true
- },
- "https://patient-gpt-demo.khealth-test.com/_next/static/chunks/2-kwx_98cdz4m.js": {
-  "last_url": "https://patient-gpt-demo.khealth-test.com/_next/static/chunks/2-kwx_98cdz4m.js",
-  "sha256": "dd723a9c2de13736b3f8",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-28 19:35:47 UTC",
+  "updated": "2026-12-29 23:47:07 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
@@ -135,11 +106,49 @@
    "UpdatePatientIdentifiers",
    "UpdateUserLocale"
   ],
-  "updated": "2026-12-28 19:35:47 UTC",
+  "updated": "2026-12-29 23:47:07 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true,
   "v28_swept": true
+ },
+ "https://patient-gpt-demo.khealth-test.com/_next/static/chunks/3-zvj1yf8mp12.js": {
+  "last_url": "https://patient-gpt-demo.khealth-test.com/_next/static/chunks/3-zvj1yf8mp12.js",
+  "sha256": "1efa36a03fac1d8d427c",
+  "routes": [
+   "/api/chat/carryover",
+   "/api/home-suggestions",
+   "/api/session-policies"
+  ],
+  "graphql_ops": [
+   "CreatePatientGptChannel",
+   "CreateSession",
+   "CreateUploadUrl"
+  ],
+  "updated": "2026-12-29 23:47:07 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://patient-gpt-demo.khealth-test.com/_next/static/chunks/2jfoyfm0d-gir.js": {
+  "last_url": "https://patient-gpt-demo.khealth-test.com/_next/static/chunks/2jfoyfm0d-gir.js",
+  "sha256": "56d6cdb94761484eb262",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-29 23:47:06 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://patient-gpt-demo.khealth-test.com/_next/static/chunks/2-kwx_98cdz4m.js": {
+  "last_url": "https://patient-gpt-demo.khealth-test.com/_next/static/chunks/2-kwx_98cdz4m.js",
+  "sha256": "dd723a9c2de13736b3f8",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-29 23:47:06 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
  },
  "https://patient-gpt-demo.khealth-test.com/_next/static/chunks/2ale9947rxviw.js": {
   "last_url": "https://patient-gpt-demo.khealth-test.com/_next/static/chunks/2ale9947rxviw.js",
@@ -149,7 +158,7 @@
    "/api/v1/public/chat/"
   ],
   "graphql_ops": [],
-  "updated": "2026-12-28 19:35:46 UTC",
+  "updated": "2026-12-29 23:47:06 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v28_swept": true,
@@ -164,7 +173,7 @@
    "/v1/traces"
   ],
   "graphql_ops": [],
-  "updated": "2026-12-28 19:35:46 UTC",
+  "updated": "2026-12-29 23:47:06 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v28_swept": true,
@@ -182,7 +191,7 @@
    "/api/v2/auth/patient"
   ],
   "graphql_ops": [],
-  "updated": "2026-12-28 19:35:46 UTC",
+  "updated": "2026-12-29 23:47:06 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v28_swept": true,
@@ -193,7 +202,7 @@
   "sha256": "b7adedd01cbf2e4d6d1b",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-28 19:35:46 UTC",
+  "updated": "2026-12-29 23:47:05 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
@@ -203,7 +212,7 @@
   "sha256": "5d325c6a763049c085cf",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-28 19:35:44 UTC",
+  "updated": "2026-12-29 23:47:05 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
@@ -267,7 +276,7 @@
    "/api/v2/webhooks/contentful"
   ],
   "graphql_ops": [],
-  "updated": "2026-12-28 19:35:43 UTC",
+  "updated": "2026-12-29 23:47:05 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v28_swept": true,
@@ -326,7 +335,7 @@
    "UpdateUserLocale",
    "UploadInsuranceCard"
   ],
-  "updated": "2026-12-28 19:35:43 UTC",
+  "updated": "2026-12-29 23:47:05 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
@@ -336,7 +345,7 @@
   "sha256": "6a730c9eef4025f9f8e4",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-28 19:35:43 UTC",
+  "updated": "2026-12-29 23:47:05 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
@@ -403,7 +412,7 @@
    "/v1/outbound/oauth/connect"
   ],
   "graphql_ops": [],
-  "updated": "2026-12-28 19:35:42 UTC",
+  "updated": "2026-12-29 23:47:04 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v28_swept": true,
@@ -414,7 +423,7 @@
   "sha256": "ee1e3fc2fbee372c3cb8",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-28 19:35:42 UTC",
+  "updated": "2026-12-29 23:47:04 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
@@ -424,7 +433,7 @@
   "sha256": "1f6ab716a6f71692564f",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-28 19:35:42 UTC",
+  "updated": "2026-12-29 23:47:04 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
@@ -438,7 +447,7 @@
   "graphql_ops": [
    "GetCurrentUserData"
   ],
-  "updated": "2026-12-28 19:35:42 UTC",
+  "updated": "2026-12-29 23:47:04 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v28_swept": true,
@@ -449,7 +458,7 @@
   "sha256": "72d8a4380150b5d28362",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-28 19:35:42 UTC",
+  "updated": "2026-12-29 23:47:04 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
@@ -466,7 +475,7 @@
    "/api/v2/auth/"
   ],
   "graphql_ops": [],
-  "updated": "2026-12-28 19:35:42 UTC",
+  "updated": "2026-12-29 23:47:04 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v28_swept": true,
@@ -479,7 +488,7 @@
    "/api/graphql"
   ],
   "graphql_ops": [],
-  "updated": "2026-12-28 19:35:42 UTC",
+  "updated": "2026-12-29 23:47:03 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v28_swept": true,
@@ -490,7 +499,7 @@
   "sha256": "21062744469956f8372f",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-28 19:35:42 UTC",
+  "updated": "2026-12-29 23:47:03 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
@@ -500,7 +509,7 @@
   "sha256": "a17a9d57e14035e3d32a",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-28 19:35:41 UTC",
+  "updated": "2026-12-29 23:47:03 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
@@ -510,7 +519,7 @@
   "sha256": "94d17d99ddd352192cd2",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-28 19:35:41 UTC",
+  "updated": "2026-12-29 23:47:03 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
@@ -520,31 +529,30 @@
   "sha256": "ea8d2d5678b403c6213d",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-28 19:35:41 UTC",
+  "updated": "2026-12-29 23:47:03 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
  },
- "https://patient-gpt-demo.khealth-test.com/_next/static/chunks/07g-cgaoljx0z.js": {
-  "last_url": "https://patient-gpt-demo.khealth-test.com/_next/static/chunks/07g-cgaoljx0z.js",
-  "sha256": "df58cde4623676f30d9d",
+ "https://patient-gpt-demo.khealth-test.com/_next/static/chunks/2yrq4kc5h59_y.js": {
+  "last_url": "https://patient-gpt-demo.khealth-test.com/_next/static/chunks/2yrq4kc5h59_y.js",
+  "sha256": "9fad4a3ae388633d90a0",
   "routes": [
    "/auth/callback",
    "/auth/complete"
   ],
   "graphql_ops": [],
-  "updated": "2026-12-28 19:35:40 UTC",
+  "updated": "2026-12-29 23:47:02 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
-  "v50_js_audited": true,
-  "v28_swept": true
+  "v50_js_audited": true
  },
  "https://patient-gpt-demo.khealth-test.com/_next/static/chunks/0wvs18o7d2avx.js": {
   "last_url": "https://patient-gpt-demo.khealth-test.com/_next/static/chunks/0wvs18o7d2avx.js",
   "sha256": "b2658400bd43f02c0fa0",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-28 19:35:39 UTC",
+  "updated": "2026-12-29 23:47:01 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
@@ -554,7 +562,7 @@
   "sha256": "66e032cae52ba031674c",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-28 19:35:39 UTC",
+  "updated": "2026-12-29 23:47:01 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
@@ -564,7 +572,7 @@
   "sha256": "0973c1d64c88adc8e3c9",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-29 21:42:07 UTC",
+  "updated": "2026-12-29 23:47:01 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
@@ -925,6 +933,26 @@
   "v28_swept": true,
   "v50_js_audited": true
  },
+ "https://marketing-app-hmh.khealth-test.com/_next/static/chunks/37zkbrcz-_v42.js": {
+  "last_url": "https://marketing-app-hmh.khealth-test.com/_next/static/chunks/37zkbrcz-_v42.js",
+  "sha256": "961f4ddf16f454b81d7c",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-29 21:42:11 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://marketing-app-hmh.khealth-test.com/_next/static/chunks/2c02_p5pbpttu.js": {
+  "last_url": "https://marketing-app-hmh.khealth-test.com/_next/static/chunks/2c02_p5pbpttu.js",
+  "sha256": "c9d4b7a8f6f78dea2bbb",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-29 21:42:11 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
  "https://marketing-app-northwell.khealth-test.com/_next/static/chunks/285izlmb1vghe.js": {
   "last_url": "https://marketing-app-northwell.khealth-test.com/_next/static/chunks/285izlmb1vghe.js",
   "sha256": "bf86fab942fe42098b07",
@@ -951,16 +979,6 @@
   "routes": [],
   "graphql_ops": [],
   "updated": "2026-12-29 21:42:10 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v50_js_audited": true
- },
- "https://marketing-app-hmh.khealth-test.com/_next/static/chunks/37zkbrcz-_v42.js": {
-  "last_url": "https://marketing-app-hmh.khealth-test.com/_next/static/chunks/37zkbrcz-_v42.js",
-  "sha256": "961f4ddf16f454b81d7c",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-29 21:42:11 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
@@ -1001,16 +1019,6 @@
   "routes": [],
   "graphql_ops": [],
   "updated": "2026-12-29 21:42:10 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v50_js_audited": true
- },
- "https://marketing-app-hmh.khealth-test.com/_next/static/chunks/2c02_p5pbpttu.js": {
-  "last_url": "https://marketing-app-hmh.khealth-test.com/_next/static/chunks/2c02_p5pbpttu.js",
-  "sha256": "c9d4b7a8f6f78dea2bbb",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-29 21:42:11 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
@@ -1090,22 +1098,32 @@
   "v48_js_audited": true,
   "v50_js_audited": true
  },
- "https://marketing-app-northwell.khealth-test.com/_next/static/chunks/37zkbrcz-_v42.js": {
-  "last_url": "https://marketing-app-northwell.khealth-test.com/_next/static/chunks/37zkbrcz-_v42.js",
-  "sha256": "961f4ddf16f454b81d7c",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-29 21:42:08 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v50_js_audited": true
- },
  "https://marketing-app-northwell.khealth-test.com/_next/static/chunks/3grpc2kpoqvft.js": {
   "last_url": "https://marketing-app-northwell.khealth-test.com/_next/static/chunks/3grpc2kpoqvft.js",
   "sha256": "8ae823a5bc7aa3051aac",
   "routes": [],
   "graphql_ops": [],
   "updated": "2026-12-29 21:42:09 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://marketing-app-northwell.khealth-test.com/_next/static/chunks/25pdlb9_3gb-8.js": {
+  "last_url": "https://marketing-app-northwell.khealth-test.com/_next/static/chunks/25pdlb9_3gb-8.js",
+  "sha256": "cd2d186b63343aedb37f",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-29 21:42:09 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://marketing-app-northwell.khealth-test.com/_next/static/chunks/37zkbrcz-_v42.js": {
+  "last_url": "https://marketing-app-northwell.khealth-test.com/_next/static/chunks/37zkbrcz-_v42.js",
+  "sha256": "961f4ddf16f454b81d7c",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-29 21:42:08 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
@@ -1148,19 +1166,29 @@
   "v28_swept": true,
   "v50_js_audited": true
  },
- "https://marketing-app-northwell.khealth-test.com/_next/static/chunks/25pdlb9_3gb-8.js": {
-  "last_url": "https://marketing-app-northwell.khealth-test.com/_next/static/chunks/25pdlb9_3gb-8.js",
-  "sha256": "cd2d186b63343aedb37f",
+ "https://marketing-app-northwell.khealth-test.com/_next/static/chunks/turbopack-3-ry682tkyiqk.js": {
+  "last_url": "https://marketing-app-northwell.khealth-test.com/_next/static/chunks/turbopack-3-ry682tkyiqk.js",
+  "sha256": "8bbb58cbfd4633c1d828",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-29 21:42:09 UTC",
+  "updated": "2026-12-29 21:42:08 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
  },
- "https://marketing-app-northwell.khealth-test.com/_next/static/chunks/turbopack-3-ry682tkyiqk.js": {
-  "last_url": "https://marketing-app-northwell.khealth-test.com/_next/static/chunks/turbopack-3-ry682tkyiqk.js",
-  "sha256": "8bbb58cbfd4633c1d828",
+ "https://marketing-app-northwell.khealth-test.com/_next/static/chunks/0o3f8u3al1zmy.js": {
+  "last_url": "https://marketing-app-northwell.khealth-test.com/_next/static/chunks/0o3f8u3al1zmy.js",
+  "sha256": "eaaf562f9391ced87d0d",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-29 21:42:08 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://marketing-app-northwell.khealth-test.com/_next/static/chunks/07evlg01i364h.js": {
+  "last_url": "https://marketing-app-northwell.khealth-test.com/_next/static/chunks/07evlg01i364h.js",
+  "sha256": "3058233b7cf5def19555",
   "routes": [],
   "graphql_ops": [],
   "updated": "2026-12-29 21:42:08 UTC",
@@ -1184,26 +1212,6 @@
   "routes": [],
   "graphql_ops": [],
   "updated": "2026-12-29 21:42:07 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v50_js_audited": true
- },
- "https://marketing-app-northwell.khealth-test.com/_next/static/chunks/0o3f8u3al1zmy.js": {
-  "last_url": "https://marketing-app-northwell.khealth-test.com/_next/static/chunks/0o3f8u3al1zmy.js",
-  "sha256": "eaaf562f9391ced87d0d",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-29 21:42:08 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v50_js_audited": true
- },
- "https://marketing-app-northwell.khealth-test.com/_next/static/chunks/07evlg01i364h.js": {
-  "last_url": "https://marketing-app-northwell.khealth-test.com/_next/static/chunks/07evlg01i364h.js",
-  "sha256": "3058233b7cf5def19555",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-29 21:42:08 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
@@ -1516,22 +1524,32 @@
   "v48_js_audited": true,
   "v50_js_audited": true
  },
- "https://marketing-app-mgb.khealth-test.com/_next/static/chunks/37zkbrcz-_v42.js": {
-  "last_url": "https://marketing-app-mgb.khealth-test.com/_next/static/chunks/37zkbrcz-_v42.js",
-  "sha256": "961f4ddf16f454b81d7c",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-29 17:20:43 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v50_js_audited": true
- },
  "https://marketing-app-mgb.khealth-test.com/_next/static/chunks/3grpc2kpoqvft.js": {
   "last_url": "https://marketing-app-mgb.khealth-test.com/_next/static/chunks/3grpc2kpoqvft.js",
   "sha256": "8ae823a5bc7aa3051aac",
   "routes": [],
   "graphql_ops": [],
   "updated": "2026-12-29 17:20:44 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://marketing-app-mgb.khealth-test.com/_next/static/chunks/25pdlb9_3gb-8.js": {
+  "last_url": "https://marketing-app-mgb.khealth-test.com/_next/static/chunks/25pdlb9_3gb-8.js",
+  "sha256": "cd2d186b63343aedb37f",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-29 17:20:44 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://marketing-app-mgb.khealth-test.com/_next/static/chunks/37zkbrcz-_v42.js": {
+  "last_url": "https://marketing-app-mgb.khealth-test.com/_next/static/chunks/37zkbrcz-_v42.js",
+  "sha256": "961f4ddf16f454b81d7c",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-29 17:20:43 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
@@ -1582,16 +1600,6 @@
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v28_swept": true,
-  "v50_js_audited": true
- },
- "https://marketing-app-mgb.khealth-test.com/_next/static/chunks/25pdlb9_3gb-8.js": {
-  "last_url": "https://marketing-app-mgb.khealth-test.com/_next/static/chunks/25pdlb9_3gb-8.js",
-  "sha256": "cd2d186b63343aedb37f",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-29 17:20:44 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
   "v50_js_audited": true
  },
  "https://marketing-app-mgb.khealth-test.com/_next/static/chunks/0o3f8u3al1zmy.js": {
@@ -1679,16 +1687,6 @@
   "v28_swept": true,
   "v50_js_audited": true
  },
- "https://marketing-app-mayo.khealth-test.com/_next/static/chunks/25pdlb9_3gb-8.js": {
-  "last_url": "https://marketing-app-mayo.khealth-test.com/_next/static/chunks/25pdlb9_3gb-8.js",
-  "sha256": "cd2d186b63343aedb37f",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-29 17:20:41 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v50_js_audited": true
- },
  "https://marketing-app-mayo.khealth-test.com/_next/static/chunks/285izlmb1vghe.js": {
   "last_url": "https://marketing-app-mayo.khealth-test.com/_next/static/chunks/285izlmb1vghe.js",
   "sha256": "bf86fab942fe42098b07",
@@ -1739,12 +1737,12 @@
   "v48_js_audited": true,
   "v50_js_audited": true
  },
- "https://marketing-app-mayo.khealth-test.com/_next/static/chunks/turbopack-3-ry682tkyiqk.js": {
-  "last_url": "https://marketing-app-mayo.khealth-test.com/_next/static/chunks/turbopack-3-ry682tkyiqk.js",
-  "sha256": "8bbb58cbfd4633c1d828",
+ "https://marketing-app-mayo.khealth-test.com/_next/static/chunks/25pdlb9_3gb-8.js": {
+  "last_url": "https://marketing-app-mayo.khealth-test.com/_next/static/chunks/25pdlb9_3gb-8.js",
+  "sha256": "cd2d186b63343aedb37f",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-29 17:20:40 UTC",
+  "updated": "2026-12-29 17:20:41 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
@@ -1755,16 +1753,6 @@
   "routes": [],
   "graphql_ops": [],
   "updated": "2026-12-29 17:20:41 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v50_js_audited": true
- },
- "https://marketing-app-mayo.khealth-test.com/_next/static/chunks/2c02_p5pbpttu.js": {
-  "last_url": "https://marketing-app-mayo.khealth-test.com/_next/static/chunks/2c02_p5pbpttu.js",
-  "sha256": "c9d4b7a8f6f78dea2bbb",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-29 17:20:40 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
@@ -1795,6 +1783,36 @@
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v28_swept": true,
+  "v50_js_audited": true
+ },
+ "https://marketing-app-mayo.khealth-test.com/_next/static/chunks/3grpc2kpoqvft.js": {
+  "last_url": "https://marketing-app-mayo.khealth-test.com/_next/static/chunks/3grpc2kpoqvft.js",
+  "sha256": "8ae823a5bc7aa3051aac",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-29 17:20:41 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://marketing-app-mayo.khealth-test.com/_next/static/chunks/turbopack-3-ry682tkyiqk.js": {
+  "last_url": "https://marketing-app-mayo.khealth-test.com/_next/static/chunks/turbopack-3-ry682tkyiqk.js",
+  "sha256": "8bbb58cbfd4633c1d828",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-29 17:20:40 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://marketing-app-mayo.khealth-test.com/_next/static/chunks/2c02_p5pbpttu.js": {
+  "last_url": "https://marketing-app-mayo.khealth-test.com/_next/static/chunks/2c02_p5pbpttu.js",
+  "sha256": "c9d4b7a8f6f78dea2bbb",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-29 17:20:40 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
   "v50_js_audited": true
  },
  "https://marketing-app-mayo.khealth-test.com/_next/static/chunks/1kexj4s7oxhs2.js": {
@@ -1833,16 +1851,6 @@
   "routes": [],
   "graphql_ops": [],
   "updated": "2026-12-29 17:20:40 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v50_js_audited": true
- },
- "https://marketing-app-mayo.khealth-test.com/_next/static/chunks/3grpc2kpoqvft.js": {
-  "last_url": "https://marketing-app-mayo.khealth-test.com/_next/static/chunks/3grpc2kpoqvft.js",
-  "sha256": "8ae823a5bc7aa3051aac",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-29 17:20:41 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
@@ -1987,22 +1995,22 @@
   "v48_js_audited": true,
   "v50_js_audited": true
  },
- "https://wiki.khealth.com/static/assets/ProfiledRoute.CnkhhH1p.js": {
-  "last_url": "https://wiki.khealth.com/static/assets/ProfiledRoute.CnkhhH1p.js",
-  "sha256": "62b361376589e5b5d591",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-29 13:54:46 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v50_js_audited": true
- },
  "https://wiki.khealth.com/static/assets/time.BWOwcc-k.js": {
   "last_url": "https://wiki.khealth.com/static/assets/time.BWOwcc-k.js",
   "sha256": "b1214404de486fa3b440",
   "routes": [],
   "graphql_ops": [],
   "updated": "2026-12-29 13:54:47 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://wiki.khealth.com/static/assets/ProfiledRoute.CnkhhH1p.js": {
+  "last_url": "https://wiki.khealth.com/static/assets/ProfiledRoute.CnkhhH1p.js",
+  "sha256": "62b361376589e5b5d591",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-29 13:54:46 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
@@ -2097,6 +2105,16 @@
   "v48_js_audited": true,
   "v50_js_audited": true
  },
+ "https://wiki.khealth.com/static/assets/usePrevious.D37t3uhD.js": {
+  "last_url": "https://wiki.khealth.com/static/assets/usePrevious.D37t3uhD.js",
+  "sha256": "16b35daa3662b8ed2048",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-29 13:54:45 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
  "https://wiki.khealth.com/static/assets/ErrorBoundary.2y-E2Bsl.js": {
   "last_url": "https://wiki.khealth.com/static/assets/ErrorBoundary.2y-E2Bsl.js",
   "sha256": "f597fe60a1392de08d09",
@@ -2113,16 +2131,6 @@
   "routes": [],
   "graphql_ops": [],
   "updated": "2026-12-29 13:54:44 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v50_js_audited": true
- },
- "https://wiki.khealth.com/static/assets/usePrevious.D37t3uhD.js": {
-  "last_url": "https://wiki.khealth.com/static/assets/usePrevious.D37t3uhD.js",
-  "sha256": "16b35daa3662b8ed2048",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-29 13:54:45 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
@@ -2335,22 +2343,22 @@
   "v28_swept": true,
   "v50_js_audited": true
  },
- "https://wiki.khealth.com/static/assets/date.BEew0l4t.js": {
-  "last_url": "https://wiki.khealth.com/static/assets/date.BEew0l4t.js",
-  "sha256": "a706629976e448280df5",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-29 13:54:39 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v50_js_audited": true
- },
  "https://wiki.khealth.com/static/assets/ApiClient.DdA8K-kh.js": {
   "last_url": "https://wiki.khealth.com/static/assets/ApiClient.DdA8K-kh.js",
   "sha256": "28f687bca45899dc2b18",
   "routes": [],
   "graphql_ops": [],
   "updated": "2026-12-29 13:54:40 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://wiki.khealth.com/static/assets/date.BEew0l4t.js": {
+  "last_url": "https://wiki.khealth.com/static/assets/date.BEew0l4t.js",
+  "sha256": "a706629976e448280df5",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2026-12-29 13:54:39 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
@@ -2487,6 +2495,133 @@
   "v48_js_audited": true,
   "v28_swept": true,
   "v50_js_audited": true
+ },
+ "https://patient-gpt-demo.khealth-test.com/_next/static/chunks/1cm3wzxm5a-yd.js": {
+  "last_url": "https://patient-gpt-demo.khealth-test.com/_next/static/chunks/1cm3wzxm5a-yd.js",
+  "sha256": "d21594dc6d824dfd2898",
+  "routes": [
+   "/api/realtime-stt/session",
+   "/api/session-policies"
+  ],
+  "graphql_ops": [
+   "CreatePatientGptChannel",
+   "CreateSession",
+   "CreateUploadUrl"
+  ],
+  "updated": "2026-12-29 03:23:05 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v28_swept": true,
+  "v50_js_audited": true
+ },
+ "https://patient-gpt-demo.khealth-test.com/_next/static/chunks/2co14wrzcdhpw.js": {
+  "last_url": "https://patient-gpt-demo.khealth-test.com/_next/static/chunks/2co14wrzcdhpw.js",
+  "sha256": "e4ac81f5104044db9132",
+  "routes": [
+   "/api/chat/carryover",
+   "/api/home-suggestions"
+  ],
+  "graphql_ops": [
+   "HealthCheckNextSteps",
+   "PatientGptCreateHealthCheck",
+   "PatientGptGeneratePcpMessage",
+   "PatientGptHealthCheckByIdWithPending",
+   "PatientGptHealthCheckExistence",
+   "PatientGptHealthCheckLanding",
+   "PatientGptHealthCheckSetCareGapCompleted",
+   "PatientGptLatestCompletedHealthCheck"
+  ],
+  "updated": "2026-12-28 22:31:17 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v28_swept": true,
+  "v50_js_audited": true
+ },
+ "https://patient-gpt-demo.khealth-test.com/_next/static/chunks/068wngh8itqef.js": {
+  "last_url": "https://patient-gpt-demo.khealth-test.com/_next/static/chunks/068wngh8itqef.js",
+  "sha256": "9d68f3df6f656ef06b97",
+  "routes": [
+   "/api/chat/carryover",
+   "/api/home-suggestions"
+  ],
+  "graphql_ops": [],
+  "updated": "2026-12-28 22:31:16 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v28_swept": true,
+  "v50_js_audited": true
+ },
+ "https://patient-gpt-demo.khealth-test.com/_next/static/chunks/1-1osmlarwi2q.js": {
+  "last_url": "https://patient-gpt-demo.khealth-test.com/_next/static/chunks/1-1osmlarwi2q.js",
+  "sha256": "7728be62e0de88c7336d",
+  "routes": [
+   "/api/realtime-stt/session",
+   "/api/session-policies"
+  ],
+  "graphql_ops": [
+   "CreatePatientGptChannel",
+   "CreateSession",
+   "CreateUploadUrl"
+  ],
+  "updated": "2026-12-28 21:17:24 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v28_swept": true,
+  "v50_js_audited": true
+ },
+ "https://patient-gpt-demo.khealth-test.com/_next/static/chunks/226_ghbv8q140.js": {
+  "last_url": "https://patient-gpt-demo.khealth-test.com/_next/static/chunks/226_ghbv8q140.js",
+  "sha256": "aca11f094e83ad95a1cb",
+  "routes": [
+   "/api/chats",
+   "/api/weight-management-v2"
+  ],
+  "graphql_ops": [
+   "DeleteChannelsByUserId",
+   "GetChannel",
+   "PatientGptDeleteChannelSidebar",
+   "PatientGptDeleteHealthCheckSidebar",
+   "PatientGptHealthChecksSidebar",
+   "RecentChannels"
+  ],
+  "updated": "2026-12-28 21:17:22 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v28_swept": true,
+  "v50_js_audited": true
+ },
+ "https://patient-gpt-demo.khealth-test.com/_next/static/chunks/40e8tcqp11hwe.js": {
+  "last_url": "https://patient-gpt-demo.khealth-test.com/_next/static/chunks/40e8tcqp11hwe.js",
+  "sha256": "ef700c496911bfe7f47a",
+  "routes": [
+   "/api/chat/carryover",
+   "/api/home-suggestions",
+   "/api/session-policies"
+  ],
+  "graphql_ops": [
+   "CreatePatientGptChannel",
+   "CreateSession",
+   "CreateUploadUrl"
+  ],
+  "updated": "2026-12-28 19:35:50 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true,
+  "v28_swept": true
+ },
+ "https://patient-gpt-demo.khealth-test.com/_next/static/chunks/07g-cgaoljx0z.js": {
+  "last_url": "https://patient-gpt-demo.khealth-test.com/_next/static/chunks/07g-cgaoljx0z.js",
+  "sha256": "df58cde4623676f30d9d",
+  "routes": [
+   "/auth/callback",
+   "/auth/complete"
+  ],
+  "graphql_ops": [],
+  "updated": "2026-12-28 19:35:40 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true,
+  "v28_swept": true
  },
  "https://patient-gpt-demo.khealth-test.com/_next/static/chunks/1bh40nqgj4m53.js": {
   "last_url": "https://patient-gpt-demo.khealth-test.com/_next/static/chunks/1bh40nqgj4m53.js",
@@ -3204,15 +3339,6 @@
   "v28_swept": true,
   "v50_js_audited": true
  },
- "https://patient-gpt-demo.khealth-test.com/_next/static/chunks/0oyv04650-t2m.js": {
-  "last_url": "https://patient-gpt-demo.khealth-test.com/_next/static/chunks/0oyv04650-t2m.js",
-  "sha256": "4aae315999845467bc24",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-24 18:22:45 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
- },
  "https://patient-gpt-demo.khealth-test.com/_next/static/chunks/216tubn-nnp5x.js": {
   "last_url": "https://patient-gpt-demo.khealth-test.com/_next/static/chunks/216tubn-nnp5x.js",
   "sha256": "befe7c44d6bda5104a6a",
@@ -3251,27 +3377,6 @@
   "updated": "2026-12-23 19:27:55 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true
- },
- "https://patient-gpt-demo.khealth-test.com/_next/static/chunks/226_ghbv8q140.js": {
-  "last_url": "https://patient-gpt-demo.khealth-test.com/_next/static/chunks/226_ghbv8q140.js",
-  "sha256": "aca11f094e83ad95a1cb",
-  "routes": [
-   "/api/chats",
-   "/api/weight-management-v2"
-  ],
-  "graphql_ops": [
-   "DeleteChannelsByUserId",
-   "GetChannel",
-   "PatientGptDeleteChannelSidebar",
-   "PatientGptDeleteHealthCheckSidebar",
-   "PatientGptHealthChecksSidebar",
-   "RecentChannels"
-  ],
-  "updated": "2026-12-28 21:17:22 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v28_swept": true,
-  "v50_js_audited": true
  },
  "https://wiki.khealth.com/static/assets/HStack.CgOm1j6Y.js": {
   "last_url": "https://wiki.khealth.com/static/assets/HStack.CgOm1j6Y.js",
@@ -3437,38 +3542,6 @@
   "v47_js_audited": true,
   "v48_js_audited": true
  },
- "https://patient-gpt-demo.khealth-test.com/_next/static/chunks/1-1osmlarwi2q.js": {
-  "last_url": "https://patient-gpt-demo.khealth-test.com/_next/static/chunks/1-1osmlarwi2q.js",
-  "sha256": "7728be62e0de88c7336d",
-  "routes": [
-   "/api/realtime-stt/session",
-   "/api/session-policies"
-  ],
-  "graphql_ops": [
-   "CreatePatientGptChannel",
-   "CreateSession",
-   "CreateUploadUrl"
-  ],
-  "updated": "2026-12-28 21:17:24 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v28_swept": true,
-  "v50_js_audited": true
- },
- "https://patient-gpt-demo.khealth-test.com/_next/static/chunks/068wngh8itqef.js": {
-  "last_url": "https://patient-gpt-demo.khealth-test.com/_next/static/chunks/068wngh8itqef.js",
-  "sha256": "9d68f3df6f656ef06b97",
-  "routes": [
-   "/api/chat/carryover",
-   "/api/home-suggestions"
-  ],
-  "graphql_ops": [],
-  "updated": "2026-12-28 22:31:16 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v28_swept": true,
-  "v50_js_audited": true
- },
  "https://patient-gpt-demo.khealth-test.com/_next/static/chunks/2bbrwke60lma4.js": {
   "last_url": "https://patient-gpt-demo.khealth-test.com/_next/static/chunks/2bbrwke60lma4.js",
   "sha256": "38bcb584925137746305",
@@ -3505,29 +3578,6 @@
   "v47_js_audited": true,
   "v48_js_audited": true
  },
- "https://patient-gpt-demo.khealth-test.com/_next/static/chunks/2co14wrzcdhpw.js": {
-  "last_url": "https://patient-gpt-demo.khealth-test.com/_next/static/chunks/2co14wrzcdhpw.js",
-  "sha256": "e4ac81f5104044db9132",
-  "routes": [
-   "/api/chat/carryover",
-   "/api/home-suggestions"
-  ],
-  "graphql_ops": [
-   "HealthCheckNextSteps",
-   "PatientGptCreateHealthCheck",
-   "PatientGptGeneratePcpMessage",
-   "PatientGptHealthCheckByIdWithPending",
-   "PatientGptHealthCheckExistence",
-   "PatientGptHealthCheckLanding",
-   "PatientGptHealthCheckSetCareGapCompleted",
-   "PatientGptLatestCompletedHealthCheck"
-  ],
-  "updated": "2026-12-28 22:31:17 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v28_swept": true,
-  "v50_js_audited": true
- },
  "https://patient-gpt-demo.khealth-test.com/_next/static/chunks/2wmdt9ze5bv4l.js": {
   "last_url": "https://patient-gpt-demo.khealth-test.com/_next/static/chunks/2wmdt9ze5bv4l.js",
   "sha256": "6cfd3a863429eace4233",
@@ -3545,24 +3595,6 @@
   "updated": "2026-12-19 01:33:35 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true
- },
- "https://patient-gpt-demo.khealth-test.com/_next/static/chunks/1cm3wzxm5a-yd.js": {
-  "last_url": "https://patient-gpt-demo.khealth-test.com/_next/static/chunks/1cm3wzxm5a-yd.js",
-  "sha256": "d21594dc6d824dfd2898",
-  "routes": [
-   "/api/realtime-stt/session",
-   "/api/session-policies"
-  ],
-  "graphql_ops": [
-   "CreatePatientGptChannel",
-   "CreateSession",
-   "CreateUploadUrl"
-  ],
-  "updated": "2026-12-29 03:23:05 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v28_swept": true,
-  "v50_js_audited": true
  },
  "https://patient-gpt-demo.khealth-test.com/_next/static/chunks/19ay30tkhgenh.js": {
   "last_url": "https://patient-gpt-demo.khealth-test.com/_next/static/chunks/19ay30tkhgenh.js",
@@ -4251,32 +4283,6 @@
    "CreateSession",
    "CreateUploadUrl"
   ],
-  "updated": "2026-12-18 22:24:23 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v28_swept": true
- },
- "https://patientgpt.k-test.northwellprimarycarenow.com/_next/static/chunks/0rhgbprnolwb0.js": {
-  "last_url": "https://patientgpt.k-test.northwellprimarycarenow.com/_next/static/chunks/0rhgbprnolwb0.js",
-  "sha256": "1c551e238db8cef24fee",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-18 22:24:23 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
- },
- "https://patientgpt.k-test.northwellprimarycarenow.com/_next/static/chunks/1jdulp2x21t3f.js": {
-  "last_url": "https://patientgpt.k-test.northwellprimarycarenow.com/_next/static/chunks/1jdulp2x21t3f.js",
-  "sha256": "aac497fe9049682dd546",
-  "routes": [
-   "/api/auth/logout",
-   "/api/auth/set",
-   "/api/heartbeat",
-   "/api/v2/auth/anonymous",
-   "/api/v2/auth/logout",
-   "/api/v2/auth/patient"
-  ],
-  "graphql_ops": [],
   "updated": "2026-12-18 22:24:23 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
