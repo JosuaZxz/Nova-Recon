@@ -23,7 +23,7 @@
   "last_checked": "2026-12-08 18:16:35 UTC"
  },
  "_last_scope_hash": "35180ef367b1e050",
- "_seed_offset": 30647,
+ "_seed_offset": 30691,
  "_last_passive_ts": 1798596737,
  "global.web.b.mi.com": {
   "url": "https://global.web.b.mi.com/",
@@ -17691,6 +17691,19 @@
   "v47_audited": true,
   "v50_audited": true
  },
+ "api.mipay.com": {
+  "url": "https://api.mipay.com/",
+  "http_status": 404,
+  "title": "404 Not Found",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-30 03:04:23 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
  "os.mi.com": {
   "url": "https://os.mi.com/",
   "http_status": 200,
@@ -21722,782 +21735,15 @@
   "v47_audited": true,
   "v50_audited": true
  },
- "usub.shop.mi.com": {
-  "url": "https://usub.shop.mi.com/",
-  "http_status": 308,
-  "title": "308 Permanent Redirect",
-  "redirect": "https://shop.mi.com/",
+ "ae9.tv.global.mi.com": {
+  "url": "https://ae9.tv.global.mi.com/",
+  "http_status": 200,
+  "title": "Welcome to OpenResty!",
+  "redirect": "",
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-30 02:15:22 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "web17901.shop.mi.com": {
-  "url": "https://web17901.shop.mi.com/",
-  "http_status": 308,
-  "title": "308 Permanent Redirect",
-  "redirect": "https://shop.mi.com/",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2026-12-30 02:15:22 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "www.vc.shop.mi.com": {
-  "url": "http://www.vc.shop.mi.com/",
-  "http_status": 308,
-  "title": "308 Permanent Redirect",
-  "redirect": "https://shop.mi.com/",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2026-12-30 02:15:22 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "www.fm.shop.mi.com": {
-  "url": "http://www.fm.shop.mi.com/",
-  "http_status": 308,
-  "title": "308 Permanent Redirect",
-  "redirect": "https://shop.mi.com/",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2026-12-30 02:15:22 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "voipa04d.shop.mi.com": {
-  "url": "https://voipa04d.shop.mi.com/",
-  "http_status": 308,
-  "title": "308 Permanent Redirect",
-  "redirect": "https://shop.mi.com/",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2026-12-30 02:15:22 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "web5950.shop.mi.com": {
-  "url": "https://web5950.shop.mi.com/",
-  "http_status": 308,
-  "title": "308 Permanent Redirect",
-  "redirect": "https://shop.mi.com/",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2026-12-30 02:15:22 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "windmill.shop.mi.com": {
-  "url": "https://windmill.shop.mi.com/",
-  "http_status": 308,
-  "title": "308 Permanent Redirect",
-  "redirect": "https://shop.mi.com/",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2026-12-30 02:15:22 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "voipa030.shop.mi.com": {
-  "url": "https://voipa030.shop.mi.com/",
-  "http_status": 308,
-  "title": "308 Permanent Redirect",
-  "redirect": "https://shop.mi.com/",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2026-12-30 02:15:22 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "web4592.shop.mi.com": {
-  "url": "https://web4592.shop.mi.com/",
-  "http_status": 308,
-  "title": "308 Permanent Redirect",
-  "redirect": "https://shop.mi.com/",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2026-12-30 02:15:22 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "lottery.shop.mi.com": {
-  "url": "https://lottery.shop.mi.com/",
-  "http_status": 308,
-  "title": "308 Permanent Redirect",
-  "redirect": "https://shop.mi.com/",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2026-12-30 02:15:22 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "web18606.shop.mi.com": {
-  "url": "https://web18606.shop.mi.com/",
-  "http_status": 308,
-  "title": "308 Permanent Redirect",
-  "redirect": "https://shop.mi.com/",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2026-12-30 02:15:22 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "web4287.shop.mi.com": {
-  "url": "https://web4287.shop.mi.com/",
-  "http_status": 308,
-  "title": "308 Permanent Redirect",
-  "redirect": "https://shop.mi.com/",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2026-12-30 02:15:22 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "wise.shop.mi.com": {
-  "url": "https://wise.shop.mi.com/",
-  "http_status": 308,
-  "title": "308 Permanent Redirect",
-  "redirect": "https://shop.mi.com/",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2026-12-30 02:15:22 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "web4427.shop.mi.com": {
-  "url": "https://web4427.shop.mi.com/",
-  "http_status": 308,
-  "title": "308 Permanent Redirect",
-  "redirect": "https://shop.mi.com/",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2026-12-30 02:15:22 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "mimosa.shop.mi.com": {
-  "url": "https://mimosa.shop.mi.com/",
-  "http_status": 308,
-  "title": "308 Permanent Redirect",
-  "redirect": "https://shop.mi.com/",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2026-12-30 02:15:22 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "www.financial.shop.mi.com": {
-  "url": "http://www.financial.shop.mi.com/",
-  "http_status": 308,
-  "title": "308 Permanent Redirect",
-  "redirect": "https://shop.mi.com/",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2026-12-30 02:15:22 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "irc.shop.mi.com": {
-  "url": "https://irc.shop.mi.com/",
-  "http_status": 308,
-  "title": "308 Permanent Redirect",
-  "redirect": "https://shop.mi.com/",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2026-12-30 02:15:22 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "war.shop.mi.com": {
-  "url": "https://war.shop.mi.com/",
-  "http_status": 308,
-  "title": "308 Permanent Redirect",
-  "redirect": "https://shop.mi.com/",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2026-12-30 02:15:22 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "bloom.shop.mi.com": {
-  "url": "https://bloom.shop.mi.com/",
-  "http_status": 308,
-  "title": "308 Permanent Redirect",
-  "redirect": "https://shop.mi.com/",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2026-12-30 02:15:22 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "olivier.shop.mi.com": {
-  "url": "https://olivier.shop.mi.com/",
-  "http_status": 308,
-  "title": "308 Permanent Redirect",
-  "redirect": "https://shop.mi.com/",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2026-12-30 02:15:22 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "relatorio.shop.mi.com": {
-  "url": "https://relatorio.shop.mi.com/",
-  "http_status": 308,
-  "title": "308 Permanent Redirect",
-  "redirect": "https://shop.mi.com/",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2026-12-30 02:15:22 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "web18883.shop.mi.com": {
-  "url": "https://web18883.shop.mi.com/",
-  "http_status": 308,
-  "title": "308 Permanent Redirect",
-  "redirect": "https://shop.mi.com/",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2026-12-30 02:15:22 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "bitrix.shop.mi.com": {
-  "url": "https://bitrix.shop.mi.com/",
-  "http_status": 308,
-  "title": "308 Permanent Redirect",
-  "redirect": "https://shop.mi.com/",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2026-12-30 02:15:22 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "sisa.shop.mi.com": {
-  "url": "https://sisa.shop.mi.com/",
-  "http_status": 308,
-  "title": "308 Permanent Redirect",
-  "redirect": "https://shop.mi.com/",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2026-12-30 02:15:22 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "psp.shop.mi.com": {
-  "url": "https://psp.shop.mi.com/",
-  "http_status": 308,
-  "title": "308 Permanent Redirect",
-  "redirect": "https://shop.mi.com/",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2026-12-30 02:15:22 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "ns90.shop.mi.com": {
-  "url": "https://ns90.shop.mi.com/",
-  "http_status": 308,
-  "title": "308 Permanent Redirect",
-  "redirect": "https://shop.mi.com/",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2026-12-30 02:15:22 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "path.shop.mi.com": {
-  "url": "https://path.shop.mi.com/",
-  "http_status": 308,
-  "title": "308 Permanent Redirect",
-  "redirect": "https://shop.mi.com/",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2026-12-30 02:15:22 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "moha.shop.mi.com": {
-  "url": "https://moha.shop.mi.com/",
-  "http_status": 308,
-  "title": "308 Permanent Redirect",
-  "redirect": "https://shop.mi.com/",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2026-12-30 02:15:22 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "web18023.shop.mi.com": {
-  "url": "https://web18023.shop.mi.com/",
-  "http_status": 308,
-  "title": "308 Permanent Redirect",
-  "redirect": "https://shop.mi.com/",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2026-12-30 02:15:22 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "web43.shop.mi.com": {
-  "url": "https://web43.shop.mi.com/",
-  "http_status": 308,
-  "title": "308 Permanent Redirect",
-  "redirect": "https://shop.mi.com/",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2026-12-30 02:15:22 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "web6109.shop.mi.com": {
-  "url": "https://web6109.shop.mi.com/",
-  "http_status": 308,
-  "title": "308 Permanent Redirect",
-  "redirect": "https://shop.mi.com/",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2026-12-30 02:15:22 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "rbl.shop.mi.com": {
-  "url": "https://rbl.shop.mi.com/",
-  "http_status": 308,
-  "title": "308 Permanent Redirect",
-  "redirect": "https://shop.mi.com/",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2026-12-30 02:15:22 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "web5149.shop.mi.com": {
-  "url": "https://web5149.shop.mi.com/",
-  "http_status": 308,
-  "title": "308 Permanent Redirect",
-  "redirect": "https://shop.mi.com/",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2026-12-30 02:15:22 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "www.international.shop.mi.com": {
-  "url": "http://www.international.shop.mi.com/",
-  "http_status": 308,
-  "title": "308 Permanent Redirect",
-  "redirect": "https://shop.mi.com/",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2026-12-30 02:15:22 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "www.contact.shop.mi.com": {
-  "url": "http://www.contact.shop.mi.com/",
-  "http_status": 308,
-  "title": "308 Permanent Redirect",
-  "redirect": "https://shop.mi.com/",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2026-12-30 02:15:22 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "web5555.shop.mi.com": {
-  "url": "https://web5555.shop.mi.com/",
-  "http_status": 308,
-  "title": "308 Permanent Redirect",
-  "redirect": "https://shop.mi.com/",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2026-12-30 02:15:22 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "postit.shop.mi.com": {
-  "url": "https://postit.shop.mi.com/",
-  "http_status": 308,
-  "title": "308 Permanent Redirect",
-  "redirect": "https://shop.mi.com/",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2026-12-30 02:15:22 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "kirakira.shop.mi.com": {
-  "url": "https://kirakira.shop.mi.com/",
-  "http_status": 308,
-  "title": "308 Permanent Redirect",
-  "redirect": "https://shop.mi.com/",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2026-12-30 02:15:22 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "bo.shop.mi.com": {
-  "url": "https://bo.shop.mi.com/",
-  "http_status": 308,
-  "title": "308 Permanent Redirect",
-  "redirect": "https://shop.mi.com/",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2026-12-30 02:15:22 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "ars.shop.mi.com": {
-  "url": "https://ars.shop.mi.com/",
-  "http_status": 308,
-  "title": "308 Permanent Redirect",
-  "redirect": "https://shop.mi.com/",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2026-12-30 02:15:22 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "computersa.shop.mi.com": {
-  "url": "https://computersa.shop.mi.com/",
-  "http_status": 308,
-  "title": "308 Permanent Redirect",
-  "redirect": "https://shop.mi.com/",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2026-12-30 02:15:22 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "keys.shop.mi.com": {
-  "url": "https://keys.shop.mi.com/",
-  "http_status": 308,
-  "title": "308 Permanent Redirect",
-  "redirect": "https://shop.mi.com/",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2026-12-30 02:15:22 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "l2tp-it.shop.mi.com": {
-  "url": "https://l2tp-it.shop.mi.com/",
-  "http_status": 308,
-  "title": "308 Permanent Redirect",
-  "redirect": "https://shop.mi.com/",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2026-12-30 02:15:22 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "web17122.shop.mi.com": {
-  "url": "https://web17122.shop.mi.com/",
-  "http_status": 308,
-  "title": "308 Permanent Redirect",
-  "redirect": "https://shop.mi.com/",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2026-12-30 02:15:22 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "kcc.shop.mi.com": {
-  "url": "https://kcc.shop.mi.com/",
-  "http_status": 308,
-  "title": "308 Permanent Redirect",
-  "redirect": "https://shop.mi.com/",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2026-12-30 02:15:22 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "tpm.shop.mi.com": {
-  "url": "https://tpm.shop.mi.com/",
-  "http_status": 308,
-  "title": "308 Permanent Redirect",
-  "redirect": "https://shop.mi.com/",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2026-12-30 02:15:22 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "webdisk.fr.shop.mi.com": {
-  "url": "http://webdisk.fr.shop.mi.com/",
-  "http_status": 308,
-  "title": "308 Permanent Redirect",
-  "redirect": "https://shop.mi.com/",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2026-12-30 02:15:22 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "nagios2.shop.mi.com": {
-  "url": "https://nagios2.shop.mi.com/",
-  "http_status": 308,
-  "title": "308 Permanent Redirect",
-  "redirect": "https://shop.mi.com/",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2026-12-30 02:15:22 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "web5491.shop.mi.com": {
-  "url": "https://web5491.shop.mi.com/",
-  "http_status": 308,
-  "title": "308 Permanent Redirect",
-  "redirect": "https://shop.mi.com/",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2026-12-30 02:15:22 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "libopac.shop.mi.com": {
-  "url": "https://libopac.shop.mi.com/",
-  "http_status": 308,
-  "title": "308 Permanent Redirect",
-  "redirect": "https://shop.mi.com/",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2026-12-30 02:15:22 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "web7274.shop.mi.com": {
-  "url": "https://web7274.shop.mi.com/",
-  "http_status": 308,
-  "title": "308 Permanent Redirect",
-  "redirect": "https://shop.mi.com/",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2026-12-30 02:15:22 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "timetable.shop.mi.com": {
-  "url": "https://timetable.shop.mi.com/",
-  "http_status": 308,
-  "title": "308 Permanent Redirect",
-  "redirect": "https://shop.mi.com/",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2026-12-30 02:15:22 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "www.director.shop.mi.com": {
-  "url": "http://www.director.shop.mi.com/",
-  "http_status": 308,
-  "title": "308 Permanent Redirect",
-  "redirect": "https://shop.mi.com/",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2026-12-30 02:15:22 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "wallpapers.shop.mi.com": {
-  "url": "https://wallpapers.shop.mi.com/",
-  "http_status": 308,
-  "title": "308 Permanent Redirect",
-  "redirect": "https://shop.mi.com/",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2026-12-30 02:15:22 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "cf155.conf.shop.mi.com": {
-  "url": "http://cf155.conf.shop.mi.com/",
-  "http_status": 308,
-  "title": "308 Permanent Redirect",
-  "redirect": "https://shop.mi.com/",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2026-12-30 02:15:22 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "webdisk.classifieds.shop.mi.com": {
-  "url": "http://webdisk.classifieds.shop.mi.com/",
-  "http_status": 308,
-  "title": "308 Permanent Redirect",
-  "redirect": "https://shop.mi.com/",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2026-12-30 02:15:22 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "web4142.shop.mi.com": {
-  "url": "https://web4142.shop.mi.com/",
-  "http_status": 308,
-  "title": "308 Permanent Redirect",
-  "redirect": "https://shop.mi.com/",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2026-12-30 02:15:22 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "shop3.shop.mi.com": {
-  "url": "https://shop3.shop.mi.com/",
-  "http_status": 308,
-  "title": "308 Permanent Redirect",
-  "redirect": "https://shop.mi.com/",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2026-12-30 02:15:22 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "web17137.shop.mi.com": {
-  "url": "https://web17137.shop.mi.com/",
-  "http_status": 308,
-  "title": "308 Permanent Redirect",
-  "redirect": "https://shop.mi.com/",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2026-12-30 02:15:22 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "www.mir.shop.mi.com": {
-  "url": "http://www.mir.shop.mi.com/",
-  "http_status": 308,
-  "title": "308 Permanent Redirect",
-  "redirect": "https://shop.mi.com/",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2026-12-30 02:15:22 UTC",
+  "last_checked": "2026-12-30 03:04:23 UTC",
   "v42_audited": true,
   "v47_audited": true,
   "v50_audited": true
@@ -22510,7 +21756,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-12 09:32:19 UTC"
+  "last_checked": "2026-12-30 03:07:25 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "www.hotel.shop.mi.com": {
   "url": "http://www.hotel.shop.mi.com/",
@@ -22520,7 +21769,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-12 09:32:19 UTC"
+  "last_checked": "2026-12-30 03:07:25 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "stor1.shop.mi.com": {
   "url": "https://stor1.shop.mi.com/",
@@ -22530,7 +21782,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-12 09:32:19 UTC"
+  "last_checked": "2026-12-30 03:07:25 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "web6772.shop.mi.com": {
   "url": "https://web6772.shop.mi.com/",
@@ -22540,7 +21795,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-12 09:32:19 UTC"
+  "last_checked": "2026-12-30 03:07:25 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "mario.shop.mi.com": {
   "url": "https://mario.shop.mi.com/",
@@ -22550,7 +21808,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-12 09:32:19 UTC"
+  "last_checked": "2026-12-30 03:07:25 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "cvs.shop.mi.com": {
   "url": "https://cvs.shop.mi.com/",
@@ -22560,7 +21821,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-12 09:32:19 UTC"
+  "last_checked": "2026-12-30 03:07:25 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "imap1.shop.mi.com": {
   "url": "https://imap1.shop.mi.com/",
@@ -22570,7 +21834,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-12 09:32:19 UTC"
+  "last_checked": "2026-12-30 03:07:25 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "kumi.shop.mi.com": {
   "url": "https://kumi.shop.mi.com/",
@@ -22580,7 +21847,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-12 09:32:19 UTC"
+  "last_checked": "2026-12-30 03:07:25 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "gay.shop.mi.com": {
   "url": "https://gay.shop.mi.com/",
@@ -22590,7 +21860,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-12 09:32:19 UTC"
+  "last_checked": "2026-12-30 03:07:25 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "ilearn.shop.mi.com": {
   "url": "https://ilearn.shop.mi.com/",
@@ -22600,7 +21873,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-12 09:32:19 UTC"
+  "last_checked": "2026-12-30 03:07:25 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "y2k.shop.mi.com": {
   "url": "https://y2k.shop.mi.com/",
@@ -22610,7 +21886,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-12 09:32:19 UTC"
+  "last_checked": "2026-12-30 03:07:25 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "web18787.shop.mi.com": {
   "url": "https://web18787.shop.mi.com/",
@@ -22620,7 +21899,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-12 09:32:19 UTC"
+  "last_checked": "2026-12-30 03:07:25 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "mpa.shop.mi.com": {
   "url": "https://mpa.shop.mi.com/",
@@ -22630,7 +21912,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-12 09:32:19 UTC"
+  "last_checked": "2026-12-30 03:07:25 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "fo.shop.mi.com": {
   "url": "https://fo.shop.mi.com/",
@@ -22640,7 +21925,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-12 09:32:19 UTC"
+  "last_checked": "2026-12-30 03:07:25 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "saratov.shop.mi.com": {
   "url": "https://saratov.shop.mi.com/",
@@ -22650,7 +21938,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-12 09:32:19 UTC"
+  "last_checked": "2026-12-30 03:07:25 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "images4.shop.mi.com": {
   "url": "https://images4.shop.mi.com/",
@@ -22660,7 +21951,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-12 09:32:19 UTC"
+  "last_checked": "2026-12-30 03:07:25 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "evans.shop.mi.com": {
   "url": "https://evans.shop.mi.com/",
@@ -22670,7 +21964,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-12 09:32:19 UTC"
+  "last_checked": "2026-12-30 03:07:25 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "bookshop.shop.mi.com": {
   "url": "https://bookshop.shop.mi.com/",
@@ -22680,7 +21977,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-12 09:32:19 UTC"
+  "last_checked": "2026-12-30 03:07:25 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "web3765.shop.mi.com": {
   "url": "https://web3765.shop.mi.com/",
@@ -22690,7 +21990,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-12 09:32:19 UTC"
+  "last_checked": "2026-12-30 03:07:25 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "jang3572.shop.mi.com": {
   "url": "https://jang3572.shop.mi.com/",
@@ -22700,7 +22003,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-12 09:32:19 UTC"
+  "last_checked": "2026-12-30 03:07:25 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "youth.shop.mi.com": {
   "url": "https://youth.shop.mi.com/",
@@ -22710,7 +22016,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-12 09:32:19 UTC"
+  "last_checked": "2026-12-30 03:07:25 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "dbs.shop.mi.com": {
   "url": "https://dbs.shop.mi.com/",
@@ -22720,7 +22029,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-12 09:32:19 UTC"
+  "last_checked": "2026-12-30 03:07:25 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "web17993.shop.mi.com": {
   "url": "https://web17993.shop.mi.com/",
@@ -22730,7 +22042,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-12 09:32:19 UTC"
+  "last_checked": "2026-12-30 03:07:25 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "min.shop.mi.com": {
   "url": "https://min.shop.mi.com/",
@@ -22740,7 +22055,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-12 09:32:19 UTC"
+  "last_checked": "2026-12-30 03:07:25 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "web3391.shop.mi.com": {
   "url": "https://web3391.shop.mi.com/",
@@ -22750,7 +22068,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-12 09:32:19 UTC"
+  "last_checked": "2026-12-30 03:07:25 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "agus.shop.mi.com": {
   "url": "https://agus.shop.mi.com/",
@@ -22760,7 +22081,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-12 09:32:19 UTC"
+  "last_checked": "2026-12-30 03:07:25 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "annex.shop.mi.com": {
   "url": "https://annex.shop.mi.com/",
@@ -22770,7 +22094,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-12 09:32:19 UTC"
+  "last_checked": "2026-12-30 03:07:25 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "musique.shop.mi.com": {
   "url": "https://musique.shop.mi.com/",
@@ -22780,7 +22107,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-12 09:32:19 UTC"
+  "last_checked": "2026-12-30 03:07:25 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "pavel.shop.mi.com": {
   "url": "https://pavel.shop.mi.com/",
@@ -22790,7 +22120,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-12 09:32:19 UTC"
+  "last_checked": "2026-12-30 03:07:25 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "mail12.shop.mi.com": {
   "url": "https://mail12.shop.mi.com/",
@@ -22800,7 +22133,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-12 09:32:19 UTC"
+  "last_checked": "2026-12-30 03:07:25 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "web5204.shop.mi.com": {
   "url": "https://web5204.shop.mi.com/",
@@ -22810,7 +22146,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-12 09:32:19 UTC"
+  "last_checked": "2026-12-30 03:07:25 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "web6823.shop.mi.com": {
   "url": "https://web6823.shop.mi.com/",
@@ -22820,7 +22159,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-12 09:32:19 UTC"
+  "last_checked": "2026-12-30 03:07:25 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "vkontakte.shop.mi.com": {
   "url": "https://vkontakte.shop.mi.com/",
@@ -22830,7 +22172,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-12 09:32:19 UTC"
+  "last_checked": "2026-12-30 03:07:25 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "web3530.shop.mi.com": {
   "url": "https://web3530.shop.mi.com/",
@@ -22840,7 +22185,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-12 09:32:19 UTC"
+  "last_checked": "2026-12-30 03:07:25 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "et.shop.mi.com": {
   "url": "https://et.shop.mi.com/",
@@ -22850,7 +22198,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-12 09:32:19 UTC"
+  "last_checked": "2026-12-30 03:07:25 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "federation.shop.mi.com": {
   "url": "https://federation.shop.mi.com/",
@@ -22860,7 +22211,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-12 09:32:19 UTC"
+  "last_checked": "2026-12-30 03:07:25 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "cuckoo.shop.mi.com": {
   "url": "https://cuckoo.shop.mi.com/",
@@ -22870,7 +22224,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-12 09:32:19 UTC"
+  "last_checked": "2026-12-30 03:07:25 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "cs4.shop.mi.com": {
   "url": "https://cs4.shop.mi.com/",
@@ -22880,7 +22237,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-12 09:32:19 UTC"
+  "last_checked": "2026-12-30 03:07:25 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "web17042.shop.mi.com": {
   "url": "https://web17042.shop.mi.com/",
@@ -22890,7 +22250,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-12 09:32:19 UTC"
+  "last_checked": "2026-12-30 03:07:25 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "freeworld.shop.mi.com": {
   "url": "https://freeworld.shop.mi.com/",
@@ -22900,7 +22263,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-12 09:32:19 UTC"
+  "last_checked": "2026-12-30 03:07:25 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "eco.shop.mi.com": {
   "url": "https://eco.shop.mi.com/",
@@ -22910,7 +22276,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-12 09:32:19 UTC"
+  "last_checked": "2026-12-30 03:07:25 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "backupmx.shop.mi.com": {
   "url": "https://backupmx.shop.mi.com/",
@@ -22920,7 +22289,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-12 09:32:19 UTC"
+  "last_checked": "2026-12-30 03:07:25 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "web18218.shop.mi.com": {
   "url": "https://web18218.shop.mi.com/",
@@ -22930,7 +22302,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-12 09:32:19 UTC"
+  "last_checked": "2026-12-30 03:07:25 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "bunny.shop.mi.com": {
   "url": "https://bunny.shop.mi.com/",
@@ -22940,7 +22315,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-12 09:32:19 UTC"
+  "last_checked": "2026-12-30 03:07:25 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "web10632.shop.mi.com": {
   "url": "https://web10632.shop.mi.com/",
@@ -22950,7 +22328,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-12 09:32:19 UTC"
+  "last_checked": "2026-12-30 03:07:25 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "nsk.shop.mi.com": {
   "url": "https://nsk.shop.mi.com/",
@@ -22960,7 +22341,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-12 09:32:19 UTC"
+  "last_checked": "2026-12-30 03:07:25 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "lojas.shop.mi.com": {
   "url": "https://lojas.shop.mi.com/",
@@ -22970,7 +22354,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-12 09:32:19 UTC"
+  "last_checked": "2026-12-30 03:07:25 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "d.i68.shop.mi.com": {
   "url": "http://d.i68.shop.mi.com/",
@@ -22980,7 +22367,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-12 09:32:19 UTC"
+  "last_checked": "2026-12-30 03:07:25 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "swim.shop.mi.com": {
   "url": "https://swim.shop.mi.com/",
@@ -22990,7 +22380,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-12 09:32:19 UTC"
+  "last_checked": "2026-12-30 03:07:25 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "web3680.shop.mi.com": {
   "url": "https://web3680.shop.mi.com/",
@@ -23000,7 +22393,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-12 09:32:19 UTC"
+  "last_checked": "2026-12-30 03:07:25 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "www.tracking.shop.mi.com": {
   "url": "http://www.tracking.shop.mi.com/",
@@ -23010,7 +22406,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-12 09:32:19 UTC"
+  "last_checked": "2026-12-30 03:07:25 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "adele.shop.mi.com": {
   "url": "https://adele.shop.mi.com/",
@@ -23020,7 +22419,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-12 09:32:19 UTC"
+  "last_checked": "2026-12-30 03:07:25 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "www.dms.shop.mi.com": {
   "url": "http://www.dms.shop.mi.com/",
@@ -23030,7 +22432,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-12 09:32:19 UTC"
+  "last_checked": "2026-12-30 03:07:25 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "minnie.shop.mi.com": {
   "url": "https://minnie.shop.mi.com/",
@@ -23040,7 +22445,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-12 09:32:19 UTC"
+  "last_checked": "2026-12-30 03:07:25 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "web18890.shop.mi.com": {
   "url": "https://web18890.shop.mi.com/",
@@ -23050,7 +22458,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-12 09:32:19 UTC"
+  "last_checked": "2026-12-30 03:07:25 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "spacewalk.shop.mi.com": {
   "url": "https://spacewalk.shop.mi.com/",
@@ -23060,7 +22471,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-12 09:32:19 UTC"
+  "last_checked": "2026-12-30 03:07:25 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "micros.shop.mi.com": {
   "url": "https://micros.shop.mi.com/",
@@ -23070,7 +22484,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-12 09:32:19 UTC"
+  "last_checked": "2026-12-30 03:07:25 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "switch1.shop.mi.com": {
   "url": "https://switch1.shop.mi.com/",
@@ -23080,7 +22497,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-12 09:32:19 UTC"
+  "last_checked": "2026-12-30 03:07:25 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "web18828.shop.mi.com": {
   "url": "https://web18828.shop.mi.com/",
@@ -23090,7 +22510,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-12 09:32:19 UTC"
+  "last_checked": "2026-12-30 03:07:25 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "web17744.shop.mi.com": {
   "url": "https://web17744.shop.mi.com/",
@@ -23100,7 +22523,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-12 09:32:19 UTC"
+  "last_checked": "2026-12-30 03:07:25 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "web13201.shop.mi.com": {
   "url": "https://web13201.shop.mi.com/",
@@ -32834,6 +32260,760 @@
   "catchall": false,
   "interesting": false,
   "last_checked": "2026-12-29 23:58:15 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "usub.shop.mi.com": {
+  "url": "https://usub.shop.mi.com/",
+  "http_status": 308,
+  "title": "308 Permanent Redirect",
+  "redirect": "https://shop.mi.com/",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-30 02:15:22 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "web17901.shop.mi.com": {
+  "url": "https://web17901.shop.mi.com/",
+  "http_status": 308,
+  "title": "308 Permanent Redirect",
+  "redirect": "https://shop.mi.com/",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-30 02:15:22 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "www.vc.shop.mi.com": {
+  "url": "http://www.vc.shop.mi.com/",
+  "http_status": 308,
+  "title": "308 Permanent Redirect",
+  "redirect": "https://shop.mi.com/",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-30 02:15:22 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "www.fm.shop.mi.com": {
+  "url": "http://www.fm.shop.mi.com/",
+  "http_status": 308,
+  "title": "308 Permanent Redirect",
+  "redirect": "https://shop.mi.com/",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-30 02:15:22 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "voipa04d.shop.mi.com": {
+  "url": "https://voipa04d.shop.mi.com/",
+  "http_status": 308,
+  "title": "308 Permanent Redirect",
+  "redirect": "https://shop.mi.com/",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-30 02:15:22 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "web5950.shop.mi.com": {
+  "url": "https://web5950.shop.mi.com/",
+  "http_status": 308,
+  "title": "308 Permanent Redirect",
+  "redirect": "https://shop.mi.com/",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-30 02:15:22 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "windmill.shop.mi.com": {
+  "url": "https://windmill.shop.mi.com/",
+  "http_status": 308,
+  "title": "308 Permanent Redirect",
+  "redirect": "https://shop.mi.com/",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-30 02:15:22 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "voipa030.shop.mi.com": {
+  "url": "https://voipa030.shop.mi.com/",
+  "http_status": 308,
+  "title": "308 Permanent Redirect",
+  "redirect": "https://shop.mi.com/",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-30 02:15:22 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "web4592.shop.mi.com": {
+  "url": "https://web4592.shop.mi.com/",
+  "http_status": 308,
+  "title": "308 Permanent Redirect",
+  "redirect": "https://shop.mi.com/",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-30 02:15:22 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "lottery.shop.mi.com": {
+  "url": "https://lottery.shop.mi.com/",
+  "http_status": 308,
+  "title": "308 Permanent Redirect",
+  "redirect": "https://shop.mi.com/",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-30 02:15:22 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "web18606.shop.mi.com": {
+  "url": "https://web18606.shop.mi.com/",
+  "http_status": 308,
+  "title": "308 Permanent Redirect",
+  "redirect": "https://shop.mi.com/",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-30 02:15:22 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "web4287.shop.mi.com": {
+  "url": "https://web4287.shop.mi.com/",
+  "http_status": 308,
+  "title": "308 Permanent Redirect",
+  "redirect": "https://shop.mi.com/",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-30 02:15:22 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "wise.shop.mi.com": {
+  "url": "https://wise.shop.mi.com/",
+  "http_status": 308,
+  "title": "308 Permanent Redirect",
+  "redirect": "https://shop.mi.com/",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-30 02:15:22 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "web4427.shop.mi.com": {
+  "url": "https://web4427.shop.mi.com/",
+  "http_status": 308,
+  "title": "308 Permanent Redirect",
+  "redirect": "https://shop.mi.com/",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-30 02:15:22 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "mimosa.shop.mi.com": {
+  "url": "https://mimosa.shop.mi.com/",
+  "http_status": 308,
+  "title": "308 Permanent Redirect",
+  "redirect": "https://shop.mi.com/",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-30 02:15:22 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "www.financial.shop.mi.com": {
+  "url": "http://www.financial.shop.mi.com/",
+  "http_status": 308,
+  "title": "308 Permanent Redirect",
+  "redirect": "https://shop.mi.com/",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-30 02:15:22 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "irc.shop.mi.com": {
+  "url": "https://irc.shop.mi.com/",
+  "http_status": 308,
+  "title": "308 Permanent Redirect",
+  "redirect": "https://shop.mi.com/",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-30 02:15:22 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "war.shop.mi.com": {
+  "url": "https://war.shop.mi.com/",
+  "http_status": 308,
+  "title": "308 Permanent Redirect",
+  "redirect": "https://shop.mi.com/",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-30 02:15:22 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "bloom.shop.mi.com": {
+  "url": "https://bloom.shop.mi.com/",
+  "http_status": 308,
+  "title": "308 Permanent Redirect",
+  "redirect": "https://shop.mi.com/",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-30 02:15:22 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "olivier.shop.mi.com": {
+  "url": "https://olivier.shop.mi.com/",
+  "http_status": 308,
+  "title": "308 Permanent Redirect",
+  "redirect": "https://shop.mi.com/",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-30 02:15:22 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "relatorio.shop.mi.com": {
+  "url": "https://relatorio.shop.mi.com/",
+  "http_status": 308,
+  "title": "308 Permanent Redirect",
+  "redirect": "https://shop.mi.com/",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-30 02:15:22 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "web18883.shop.mi.com": {
+  "url": "https://web18883.shop.mi.com/",
+  "http_status": 308,
+  "title": "308 Permanent Redirect",
+  "redirect": "https://shop.mi.com/",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-30 02:15:22 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "bitrix.shop.mi.com": {
+  "url": "https://bitrix.shop.mi.com/",
+  "http_status": 308,
+  "title": "308 Permanent Redirect",
+  "redirect": "https://shop.mi.com/",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-30 02:15:22 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "sisa.shop.mi.com": {
+  "url": "https://sisa.shop.mi.com/",
+  "http_status": 308,
+  "title": "308 Permanent Redirect",
+  "redirect": "https://shop.mi.com/",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-30 02:15:22 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "psp.shop.mi.com": {
+  "url": "https://psp.shop.mi.com/",
+  "http_status": 308,
+  "title": "308 Permanent Redirect",
+  "redirect": "https://shop.mi.com/",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-30 02:15:22 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "ns90.shop.mi.com": {
+  "url": "https://ns90.shop.mi.com/",
+  "http_status": 308,
+  "title": "308 Permanent Redirect",
+  "redirect": "https://shop.mi.com/",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-30 02:15:22 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "path.shop.mi.com": {
+  "url": "https://path.shop.mi.com/",
+  "http_status": 308,
+  "title": "308 Permanent Redirect",
+  "redirect": "https://shop.mi.com/",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-30 02:15:22 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "moha.shop.mi.com": {
+  "url": "https://moha.shop.mi.com/",
+  "http_status": 308,
+  "title": "308 Permanent Redirect",
+  "redirect": "https://shop.mi.com/",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-30 02:15:22 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "web18023.shop.mi.com": {
+  "url": "https://web18023.shop.mi.com/",
+  "http_status": 308,
+  "title": "308 Permanent Redirect",
+  "redirect": "https://shop.mi.com/",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-30 02:15:22 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "web43.shop.mi.com": {
+  "url": "https://web43.shop.mi.com/",
+  "http_status": 308,
+  "title": "308 Permanent Redirect",
+  "redirect": "https://shop.mi.com/",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-30 02:15:22 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "web6109.shop.mi.com": {
+  "url": "https://web6109.shop.mi.com/",
+  "http_status": 308,
+  "title": "308 Permanent Redirect",
+  "redirect": "https://shop.mi.com/",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-30 02:15:22 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "rbl.shop.mi.com": {
+  "url": "https://rbl.shop.mi.com/",
+  "http_status": 308,
+  "title": "308 Permanent Redirect",
+  "redirect": "https://shop.mi.com/",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-30 02:15:22 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "web5149.shop.mi.com": {
+  "url": "https://web5149.shop.mi.com/",
+  "http_status": 308,
+  "title": "308 Permanent Redirect",
+  "redirect": "https://shop.mi.com/",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-30 02:15:22 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "www.international.shop.mi.com": {
+  "url": "http://www.international.shop.mi.com/",
+  "http_status": 308,
+  "title": "308 Permanent Redirect",
+  "redirect": "https://shop.mi.com/",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-30 02:15:22 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "www.contact.shop.mi.com": {
+  "url": "http://www.contact.shop.mi.com/",
+  "http_status": 308,
+  "title": "308 Permanent Redirect",
+  "redirect": "https://shop.mi.com/",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-30 02:15:22 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "web5555.shop.mi.com": {
+  "url": "https://web5555.shop.mi.com/",
+  "http_status": 308,
+  "title": "308 Permanent Redirect",
+  "redirect": "https://shop.mi.com/",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-30 02:15:22 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "postit.shop.mi.com": {
+  "url": "https://postit.shop.mi.com/",
+  "http_status": 308,
+  "title": "308 Permanent Redirect",
+  "redirect": "https://shop.mi.com/",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-30 02:15:22 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "kirakira.shop.mi.com": {
+  "url": "https://kirakira.shop.mi.com/",
+  "http_status": 308,
+  "title": "308 Permanent Redirect",
+  "redirect": "https://shop.mi.com/",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-30 02:15:22 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "bo.shop.mi.com": {
+  "url": "https://bo.shop.mi.com/",
+  "http_status": 308,
+  "title": "308 Permanent Redirect",
+  "redirect": "https://shop.mi.com/",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-30 02:15:22 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "ars.shop.mi.com": {
+  "url": "https://ars.shop.mi.com/",
+  "http_status": 308,
+  "title": "308 Permanent Redirect",
+  "redirect": "https://shop.mi.com/",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-30 02:15:22 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "computersa.shop.mi.com": {
+  "url": "https://computersa.shop.mi.com/",
+  "http_status": 308,
+  "title": "308 Permanent Redirect",
+  "redirect": "https://shop.mi.com/",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-30 02:15:22 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "keys.shop.mi.com": {
+  "url": "https://keys.shop.mi.com/",
+  "http_status": 308,
+  "title": "308 Permanent Redirect",
+  "redirect": "https://shop.mi.com/",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-30 02:15:22 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "l2tp-it.shop.mi.com": {
+  "url": "https://l2tp-it.shop.mi.com/",
+  "http_status": 308,
+  "title": "308 Permanent Redirect",
+  "redirect": "https://shop.mi.com/",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-30 02:15:22 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "web17122.shop.mi.com": {
+  "url": "https://web17122.shop.mi.com/",
+  "http_status": 308,
+  "title": "308 Permanent Redirect",
+  "redirect": "https://shop.mi.com/",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-30 02:15:22 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "kcc.shop.mi.com": {
+  "url": "https://kcc.shop.mi.com/",
+  "http_status": 308,
+  "title": "308 Permanent Redirect",
+  "redirect": "https://shop.mi.com/",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-30 02:15:22 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "tpm.shop.mi.com": {
+  "url": "https://tpm.shop.mi.com/",
+  "http_status": 308,
+  "title": "308 Permanent Redirect",
+  "redirect": "https://shop.mi.com/",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-30 02:15:22 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "webdisk.fr.shop.mi.com": {
+  "url": "http://webdisk.fr.shop.mi.com/",
+  "http_status": 308,
+  "title": "308 Permanent Redirect",
+  "redirect": "https://shop.mi.com/",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-30 02:15:22 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "nagios2.shop.mi.com": {
+  "url": "https://nagios2.shop.mi.com/",
+  "http_status": 308,
+  "title": "308 Permanent Redirect",
+  "redirect": "https://shop.mi.com/",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-30 02:15:22 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "web5491.shop.mi.com": {
+  "url": "https://web5491.shop.mi.com/",
+  "http_status": 308,
+  "title": "308 Permanent Redirect",
+  "redirect": "https://shop.mi.com/",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-30 02:15:22 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "libopac.shop.mi.com": {
+  "url": "https://libopac.shop.mi.com/",
+  "http_status": 308,
+  "title": "308 Permanent Redirect",
+  "redirect": "https://shop.mi.com/",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-30 02:15:22 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "web7274.shop.mi.com": {
+  "url": "https://web7274.shop.mi.com/",
+  "http_status": 308,
+  "title": "308 Permanent Redirect",
+  "redirect": "https://shop.mi.com/",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-30 02:15:22 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "timetable.shop.mi.com": {
+  "url": "https://timetable.shop.mi.com/",
+  "http_status": 308,
+  "title": "308 Permanent Redirect",
+  "redirect": "https://shop.mi.com/",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-30 02:15:22 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "www.director.shop.mi.com": {
+  "url": "http://www.director.shop.mi.com/",
+  "http_status": 308,
+  "title": "308 Permanent Redirect",
+  "redirect": "https://shop.mi.com/",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-30 02:15:22 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "wallpapers.shop.mi.com": {
+  "url": "https://wallpapers.shop.mi.com/",
+  "http_status": 308,
+  "title": "308 Permanent Redirect",
+  "redirect": "https://shop.mi.com/",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-30 02:15:22 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "cf155.conf.shop.mi.com": {
+  "url": "http://cf155.conf.shop.mi.com/",
+  "http_status": 308,
+  "title": "308 Permanent Redirect",
+  "redirect": "https://shop.mi.com/",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-30 02:15:22 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "webdisk.classifieds.shop.mi.com": {
+  "url": "http://webdisk.classifieds.shop.mi.com/",
+  "http_status": 308,
+  "title": "308 Permanent Redirect",
+  "redirect": "https://shop.mi.com/",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-30 02:15:22 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "web4142.shop.mi.com": {
+  "url": "https://web4142.shop.mi.com/",
+  "http_status": 308,
+  "title": "308 Permanent Redirect",
+  "redirect": "https://shop.mi.com/",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-30 02:15:22 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "shop3.shop.mi.com": {
+  "url": "https://shop3.shop.mi.com/",
+  "http_status": 308,
+  "title": "308 Permanent Redirect",
+  "redirect": "https://shop.mi.com/",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2026-12-30 02:15:22 UTC",
   "v42_audited": true,
   "v47_audited": true,
   "v50_audited": true
