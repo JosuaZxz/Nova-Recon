@@ -690,7 +690,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-12 06:12:09 UTC"
+  "last_checked": "2026-12-31 22:01:16 UTC"
  },
  "_etcd-server-ssl.aa2.yelp.com": {
   "url": "http://_etcd-server-ssl.aa2.yelp.com/",
@@ -791,7 +791,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-13 08:37:35 UTC"
+  "last_checked": "2026-12-31 22:01:16 UTC"
  },
  "_dmarc.car-line.yelp.com": {
   "url": "http://_dmarc.car-line.yelp.com/",
@@ -1331,7 +1331,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2026-12-20 05:55:56 UTC"
+  "last_checked": "2026-12-31 22:01:16 UTC"
  },
  "_cisco-uds.car-line.yelp.com": {
   "url": "http://_cisco-uds.car-line.yelp.com/",
@@ -2394,7 +2394,7 @@
   "last_checked": "2026-12-30 03:20:32 UTC"
  },
  "_last_passive_ts": 1798742191,
- "_seed_offset": 7232,
+ "_seed_offset": 8234,
  "status.developer.yelp.com": {
   "url": "https://status.developer.yelp.com/",
   "http_status": 200,
@@ -20647,214 +20647,6 @@
   "v47_audited": true,
   "v50_audited": true
  },
- "cim-dev.jura-gw1.yelp.com": {
-  "url": "http://cim-dev.jura-gw1.yelp.com/",
-  "http_status": 410,
-  "title": "",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-31 21:28:54 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "gcom-product-find-qa.iutnb.yelp.com": {
-  "url": "http://gcom-product-find-qa.iutnb.yelp.com/",
-  "http_status": 410,
-  "title": "",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-31 21:28:54 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "danieapp.gridpp.yelp.com": {
-  "url": "http://danieapp.gridpp.yelp.com/",
-  "http_status": 410,
-  "title": "",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-31 21:28:54 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "factoriadigital.yelp.com": {
-  "url": "https://factoriadigital.yelp.com/",
-  "http_status": 429,
-  "title": "Too Many Requests",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-31 21:28:54 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "ptest.yelp.com": {
-  "url": "https://ptest.yelp.com/",
-  "http_status": 410,
-  "title": "Page Gone (410)",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-31 21:28:54 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "pre-prod.gridpp.yelp.com": {
-  "url": "http://pre-prod.gridpp.yelp.com/",
-  "http_status": 410,
-  "title": "",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-31 21:28:54 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "vtalkcorporate.comrestaurants.yelp.com": {
-  "url": "http://vtalkcorporate.comrestaurants.yelp.com/",
-  "http_status": 410,
-  "title": "",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-31 21:28:54 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "staging.fhg2.yelp.com": {
-  "url": "http://staging.fhg2.yelp.com/",
-  "http_status": 410,
-  "title": "",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-31 21:28:54 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "vpn.zmml.yelp.com": {
-  "url": "http://vpn.zmml.yelp.com/",
-  "http_status": 410,
-  "title": "",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-31 21:28:54 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "jluvexpress.yelp.com": {
-  "url": "https://jluvexpress.yelp.com/",
-  "http_status": 429,
-  "title": "Too Many Requests",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-31 21:28:54 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "dev.zmml.yelp.com": {
-  "url": "http://dev.zmml.yelp.com/",
-  "http_status": 410,
-  "title": "",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-31 21:28:54 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "kaitestover.yelp.com": {
-  "url": "https://kaitestover.yelp.com/",
-  "http_status": 429,
-  "title": "Too Many Requests",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-31 21:28:54 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "notification-payments.yelp.com": {
-  "url": "https://notification-payments.yelp.com/",
-  "http_status": 410,
-  "title": "Page Gone (410)",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-31 21:28:54 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "devonhuynh.yelp.com": {
-  "url": "https://devonhuynh.yelp.com/",
-  "http_status": 429,
-  "title": "Too Many Requests",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-31 21:28:54 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "sarqah.yelp.com": {
-  "url": "https://sarqah.yelp.com/",
-  "http_status": 429,
-  "title": "Too Many Requests",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-31 21:28:54 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "www.beta.yelp.com": {
-  "url": "http://www.beta.yelp.com/",
-  "http_status": 410,
-  "title": "",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-31 21:28:54 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
  "vpn.zdv.yelp.com": {
   "url": "http://vpn.zdv.yelp.com/",
   "http_status": 410,
@@ -21635,162 +21427,6 @@
   "v47_audited": true,
   "v50_audited": true
  },
- "devinisfake.yelp.com": {
-  "url": "https://devinisfake.yelp.com/",
-  "http_status": 410,
-  "title": "Page Gone (410)",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-31 21:28:54 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "hotnewcodecs.yelp.com": {
-  "url": "https://hotnewcodecs.yelp.com/",
-  "http_status": 429,
-  "title": "Too Many Requests",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-31 21:28:54 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "qavmgk.yelp.com": {
-  "url": "https://qavmgk.yelp.com/",
-  "http_status": 410,
-  "title": "Page Gone (410)",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-31 21:28:54 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "vendor-api.car-line.yelp.com": {
-  "url": "http://vendor-api.car-line.yelp.com/",
-  "http_status": 410,
-  "title": "",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-31 21:28:54 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "auth.fhg3.yelp.com": {
-  "url": "http://auth.fhg3.yelp.com/",
-  "http_status": 410,
-  "title": "",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-31 21:28:54 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "pre.kmf.yelp.com": {
-  "url": "http://pre.kmf.yelp.com/",
-  "http_status": 410,
-  "title": "",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-31 21:28:54 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "test.biz.yelp.com": {
-  "url": "https://test.biz.yelp.com/",
-  "http_status": 410,
-  "title": "",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-31 21:28:54 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "ks-inventory-api.zmc.yelp.com": {
-  "url": "http://ks-inventory-api.zmc.yelp.com/",
-  "http_status": 410,
-  "title": "",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-31 21:28:54 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "gcom-product-find-qa.ydyo.yelp.com": {
-  "url": "http://gcom-product-find-qa.ydyo.yelp.com/",
-  "http_status": 410,
-  "title": "",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-31 21:28:54 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "cpanel.zmc.yelp.com": {
-  "url": "http://cpanel.zmc.yelp.com/",
-  "http_status": 410,
-  "title": "",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-31 21:28:54 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "admin.kis.yelp.com": {
-  "url": "http://admin.kis.yelp.com/",
-  "http_status": 410,
-  "title": "",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-31 21:28:54 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "knowledgemanagement.afaceri.yelp.com": {
-  "url": "http://knowledgemanagement.afaceri.yelp.com/",
-  "http_status": 410,
-  "title": "",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-31 21:28:54 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
  "api.m.yelp.com": {
   "url": "https://api.m.yelp.com/",
   "http_status": 301,
@@ -21800,19 +21436,6 @@
   "catchall": false,
   "interesting": true,
   "last_checked": "2026-12-30 20:14:01 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "awsdashboard.fhg3.yelp.com": {
-  "url": "http://awsdashboard.fhg3.yelp.com/",
-  "http_status": 410,
-  "title": "",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-31 21:28:54 UTC",
   "v42_audited": true,
   "v47_audited": true,
   "v50_audited": true
@@ -21869,19 +21492,6 @@
   "v47_audited": true,
   "v50_audited": true
  },
- "preview.ydyo.yelp.com": {
-  "url": "http://preview.ydyo.yelp.com/",
-  "http_status": 410,
-  "title": "",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-31 21:28:54 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
  "newo.yelp.com": {
   "url": "https://newo.yelp.com/",
   "http_status": 301,
@@ -21891,32 +21501,6 @@
   "catchall": false,
   "interesting": true,
   "last_checked": "2026-12-30 20:14:01 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "abuse-report.yelp.com": {
-  "url": "https://abuse-report.yelp.com/",
-  "http_status": 410,
-  "title": "Page Gone (410)",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-31 21:28:54 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "vpn.car-line.yelp.com": {
-  "url": "http://vpn.car-line.yelp.com/",
-  "http_status": 410,
-  "title": "",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-31 21:28:54 UTC",
   "v42_audited": true,
   "v47_audited": true,
   "v50_audited": true
@@ -22714,227 +22298,6 @@
   "v47_audited": true,
   "v50_audited": true
  },
- "test333.yelp.com": {
-  "url": "https://test333.yelp.com/",
-  "http_status": 410,
-  "title": "Page Gone (410)",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-31 21:28:54 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "cuplogin.afaceri.yelp.com": {
-  "url": "http://cuplogin.afaceri.yelp.com/",
-  "http_status": 410,
-  "title": "",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-31 21:28:54 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "ks-inventory-apia.videocdn.yelp.com": {
-  "url": "http://ks-inventory-apia.videocdn.yelp.com/",
-  "http_status": 410,
-  "title": "",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-31 21:28:54 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "cdq-api.kis.yelp.com": {
-  "url": "http://cdq-api.kis.yelp.com/",
-  "http_status": 410,
-  "title": "",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-31 21:28:54 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "www.account.yelp.com": {
-  "url": "http://www.account.yelp.com/",
-  "http_status": 410,
-  "title": "",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-31 21:28:54 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "gws-api-sandbox.biz.yelp.com": {
-  "url": "https://gws-api-sandbox.biz.yelp.com/",
-  "http_status": 410,
-  "title": "",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-31 21:28:54 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "cim-dev.aa2.yelp.com": {
-  "url": "http://cim-dev.aa2.yelp.com/",
-  "http_status": 410,
-  "title": "",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-31 21:28:54 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "upload.graphql-mobile-api.yelp.com": {
-  "url": "http://upload.graphql-mobile-api.yelp.com/",
-  "http_status": 410,
-  "title": "",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-31 21:28:54 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "downloaddigitaldm.yelp.com": {
-  "url": "https://downloaddigitaldm.yelp.com/",
-  "http_status": 410,
-  "title": "Page Gone (410)",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-31 21:28:54 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "adviseauthor.combiz.yelp.com": {
-  "url": "http://adviseauthor.combiz.yelp.com/",
-  "http_status": 410,
-  "title": "",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-31 21:28:54 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "bollywoodnewsupdates.comofficialblog.yelp.com": {
-  "url": "http://bollywoodnewsupdates.comofficialblog.yelp.com/",
-  "http_status": 410,
-  "title": "",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-31 21:28:54 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "autodiscover.new.yelp.com": {
-  "url": "http://autodiscover.new.yelp.com/",
-  "http_status": 410,
-  "title": "",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-31 21:28:54 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "cpanel.zdv.yelp.com": {
-  "url": "http://cpanel.zdv.yelp.com/",
-  "http_status": 410,
-  "title": "",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-31 21:28:54 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "searchportal-dev.gridpp.yelp.com": {
-  "url": "http://searchportal-dev.gridpp.yelp.com/",
-  "http_status": 410,
-  "title": "",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-31 21:28:54 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "gcom-product-find-dev.iutnb.yelp.com": {
-  "url": "http://gcom-product-find-dev.iutnb.yelp.com/",
-  "http_status": 410,
-  "title": "",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-31 21:28:54 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "preprod.yelp.com": {
-  "url": "https://preprod.yelp.com/",
-  "http_status": 410,
-  "title": "Page Gone (410)",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-31 21:28:54 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "nstest.yelp.com": {
-  "url": "https://nstest.yelp.com/",
-  "http_status": 410,
-  "title": "Page Gone (410)",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-31 21:28:54 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
  "marianscissors.yelp.com": {
   "url": "https://marianscissors.yelp.com/",
   "http_status": 301,
@@ -22961,32 +22324,6 @@
   "v47_audited": true,
   "v50_audited": true
  },
- "newhdcodecs.yelp.com": {
-  "url": "https://newhdcodecs.yelp.com/",
-  "http_status": 410,
-  "title": "Page Gone (410)",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-31 21:28:54 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "cim-data-quality-qa.m.yelp.com": {
-  "url": "https://cim-data-quality-qa.m.yelp.com/",
-  "http_status": 410,
-  "title": "",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-31 21:28:54 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
  "dryheatpress.yelp.com": {
   "url": "https://dryheatpress.yelp.com/",
   "http_status": 301,
@@ -23000,32 +22337,6 @@
   "v47_audited": true,
   "v50_audited": true
  },
- "vendor-api.fhg3.yelp.com": {
-  "url": "http://vendor-api.fhg3.yelp.com/",
-  "http_status": 410,
-  "title": "",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-31 21:28:54 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "sv01.yelp.com": {
-  "url": "https://sv01.yelp.com/",
-  "http_status": 410,
-  "title": "Page Gone (410)",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-31 21:28:54 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
  "datatyy86mrye.yelp.com": {
   "url": "https://datatyy86mrye.yelp.com/",
   "http_status": 301,
@@ -23035,32 +22346,6 @@
   "catchall": false,
   "interesting": true,
   "last_checked": "2026-12-30 23:18:28 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "nginx-newest1.fhg2.yelp.com": {
-  "url": "http://nginx-newest1.fhg2.yelp.com/",
-  "http_status": 410,
-  "title": "",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-31 21:28:54 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "knowledgemanagementa.zmml.yelp.com": {
-  "url": "http://knowledgemanagementa.zmml.yelp.com/",
-  "http_status": 410,
-  "title": "",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-31 21:28:54 UTC",
   "v42_audited": true,
   "v47_audited": true,
   "v50_audited": true
@@ -23091,19 +22376,6 @@
   "v47_audited": true,
   "v50_audited": true
  },
- "sigadmin.yelp.com": {
-  "url": "https://sigadmin.yelp.com/",
-  "http_status": 429,
-  "title": "Too Many Requests",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-31 21:28:54 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
  "laurennewman.yelp.com": {
   "url": "https://laurennewman.yelp.com/",
   "http_status": 301,
@@ -23117,32 +22389,6 @@
   "v47_audited": true,
   "v50_audited": true
  },
- "nginx-newest.fhg2.yelp.com": {
-  "url": "http://nginx-newest.fhg2.yelp.com/",
-  "http_status": 410,
-  "title": "",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-31 21:28:54 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "ks-inventory-api.fef.yelp.com": {
-  "url": "http://ks-inventory-api.fef.yelp.com/",
-  "http_status": 410,
-  "title": "",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-31 21:28:54 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
  "karendatangel.yelp.com": {
   "url": "https://karendatangel.yelp.com/",
   "http_status": 301,
@@ -23152,32 +22398,6 @@
   "catchall": false,
   "interesting": true,
   "last_checked": "2026-12-30 23:18:28 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "ks-limits-api.ydyo.yelp.com": {
-  "url": "http://ks-limits-api.ydyo.yelp.com/",
-  "http_status": 410,
-  "title": "",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-31 21:28:54 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "ayust-14413.dev.yelp.com.yelp.com": {
-  "url": "http://ayust-14413.dev.yelp.com.yelp.com/",
-  "http_status": 410,
-  "title": "",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-31 21:28:54 UTC",
   "v42_audited": true,
   "v47_audited": true,
   "v50_audited": true
@@ -23203,7 +22423,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-30 23:18:28 UTC"
+  "last_checked": "2026-12-31 22:01:28 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "searchportal.kis.yelp.com": {
   "url": "http://searchportal.kis.yelp.com/",
@@ -23213,7 +22436,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-30 23:18:28 UTC"
+  "last_checked": "2026-12-31 22:01:28 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "cms3.yelp.com": {
   "url": "https://cms3.yelp.com/",
@@ -23223,17 +22449,23 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-30 23:18:28 UTC"
+  "last_checked": "2026-12-31 22:01:28 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "administrationo.yelp.com": {
   "url": "https://administrationo.yelp.com/",
-  "http_status": 410,
-  "title": "Page Gone (410)",
+  "http_status": 429,
+  "title": "Too Many Requests",
   "redirect": "",
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-30 23:18:28 UTC"
+  "last_checked": "2026-12-31 22:01:28 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "wwwnew.yelp.com": {
   "url": "https://wwwnew.yelp.com/",
@@ -23243,7 +22475,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-30 23:18:28 UTC"
+  "last_checked": "2026-12-31 22:01:28 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "test12.yelp.com": {
   "url": "https://test12.yelp.com/",
@@ -23260,33 +22495,42 @@
  },
  "database2i.yelp.com": {
   "url": "https://database2i.yelp.com/",
-  "http_status": 410,
-  "title": "Page Gone (410)",
+  "http_status": 429,
+  "title": "Too Many Requests",
   "redirect": "",
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-30 23:18:28 UTC"
+  "last_checked": "2026-12-31 22:01:28 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "catpretends.yelp.com": {
   "url": "https://catpretends.yelp.com/",
-  "http_status": 410,
-  "title": "Page Gone (410)",
+  "http_status": 429,
+  "title": "Too Many Requests",
   "redirect": "",
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-30 23:18:28 UTC"
+  "last_checked": "2026-12-31 22:01:28 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "cim-api-deve.yelp.com": {
   "url": "https://cim-api-deve.yelp.com/",
-  "http_status": 410,
-  "title": "Page Gone (410)",
+  "http_status": 429,
+  "title": "Too Many Requests",
   "redirect": "",
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-30 23:18:28 UTC"
+  "last_checked": "2026-12-31 22:01:28 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "cim-geo-dev.exseed.yelp.com": {
   "url": "http://cim-geo-dev.exseed.yelp.com/",
@@ -23296,17 +22540,23 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-30 23:18:28 UTC"
+  "last_checked": "2026-12-31 22:01:28 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "evaluation.yelp.com": {
   "url": "https://evaluation.yelp.com/",
-  "http_status": 410,
-  "title": "Page Gone (410)",
+  "http_status": 429,
+  "title": "Too Many Requests",
   "redirect": "",
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-30 23:18:28 UTC"
+  "last_checked": "2026-12-31 22:01:28 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "auth3.yelp.com": {
   "url": "https://auth3.yelp.com/",
@@ -23316,7 +22566,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-30 23:18:28 UTC"
+  "last_checked": "2026-12-31 22:01:28 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "gws-api-sandbox.afaceri.yelp.com": {
   "url": "http://gws-api-sandbox.afaceri.yelp.com/",
@@ -23326,7 +22579,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-30 23:18:28 UTC"
+  "last_checked": "2026-12-31 22:01:28 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "www.new1.yelp.com": {
   "url": "http://www.new1.yelp.com/",
@@ -23336,7 +22592,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-30 23:18:28 UTC"
+  "last_checked": "2026-12-31 22:01:28 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "www.cms.yelp.com": {
   "url": "http://www.cms.yelp.com/",
@@ -23346,17 +22605,23 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-30 23:18:28 UTC"
+  "last_checked": "2026-12-31 22:01:28 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "www-dev5.yelp.com": {
   "url": "https://www-dev5.yelp.com/",
-  "http_status": 410,
-  "title": "Page Gone (410)",
+  "http_status": 429,
+  "title": "Too Many Requests",
   "redirect": "",
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-30 23:18:28 UTC"
+  "last_checked": "2026-12-31 22:01:28 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "test17.yelp.com": {
   "url": "https://test17.yelp.com/",
@@ -23366,7 +22631,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-30 23:18:28 UTC"
+  "last_checked": "2026-12-31 22:01:28 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "app.zmml.yelp.com": {
   "url": "http://app.zmml.yelp.com/",
@@ -23376,7 +22644,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-30 23:18:28 UTC"
+  "last_checked": "2026-12-31 22:01:28 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "cim-api.zmml.yelp.com": {
   "url": "http://cim-api.zmml.yelp.com/",
@@ -23386,7 +22657,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-30 23:18:28 UTC"
+  "last_checked": "2026-12-31 22:01:28 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "capital.yelp.com": {
   "url": "https://capital.yelp.com/",
@@ -23409,7 +22683,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-30 23:18:28 UTC"
+  "last_checked": "2026-12-31 22:01:28 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "enjoynewcodecs.yelp.com": {
   "url": "https://enjoynewcodecs.yelp.com/",
@@ -23419,7 +22696,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-30 23:18:28 UTC"
+  "last_checked": "2026-12-31 22:01:28 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "gws-qa.yelp.com": {
   "url": "https://gws-qa.yelp.com/",
@@ -23429,7 +22709,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-30 23:18:28 UTC"
+  "last_checked": "2026-12-31 22:01:28 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "new3.yelp.com": {
   "url": "https://new3.yelp.com/",
@@ -23439,7 +22722,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-30 23:18:28 UTC"
+  "last_checked": "2026-12-31 22:01:28 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "gws-api-sandbox.bnsc.yelp.com": {
   "url": "http://gws-api-sandbox.bnsc.yelp.com/",
@@ -23449,7 +22735,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-30 23:18:28 UTC"
+  "last_checked": "2026-12-31 22:01:28 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "newfern.yelp.com": {
   "url": "https://newfern.yelp.com/",
@@ -23472,7 +22761,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-30 23:18:28 UTC"
+  "last_checked": "2026-12-31 22:01:28 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "admin.testopia.yelp.com": {
   "url": "http://admin.testopia.yelp.com/",
@@ -23482,7 +22774,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-30 23:18:28 UTC"
+  "last_checked": "2026-12-31 22:01:28 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "preview.biz.yelp.com": {
   "url": "https://preview.biz.yelp.com/",
@@ -23492,7 +22787,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-30 23:18:28 UTC"
+  "last_checked": "2026-12-31 22:01:28 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "danieapp.bnsc.yelp.com": {
   "url": "http://danieapp.bnsc.yelp.com/",
@@ -23502,7 +22800,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-30 23:18:28 UTC"
+  "last_checked": "2026-12-31 22:01:28 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "akamai-test-originu.iutnb.yelp.com": {
   "url": "http://akamai-test-originu.iutnb.yelp.com/",
@@ -23512,7 +22813,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-30 23:18:28 UTC"
+  "last_checked": "2026-12-31 22:01:28 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "badnewsdan.yelp.com": {
   "url": "https://badnewsdan.yelp.com/",
@@ -23535,7 +22839,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-30 23:18:28 UTC"
+  "last_checked": "2026-12-31 22:01:28 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "mmainnewjersey.yelp.com": {
   "url": "https://mmainnewjersey.yelp.com/",
@@ -23558,17 +22865,23 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-30 23:18:28 UTC"
+  "last_checked": "2026-12-31 22:01:28 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "graduationln.yelp.com": {
   "url": "https://graduationln.yelp.com/",
-  "http_status": 410,
-  "title": "Page Gone (410)",
+  "http_status": 429,
+  "title": "Too Many Requests",
   "redirect": "",
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-30 23:18:28 UTC"
+  "last_checked": "2026-12-31 22:01:28 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "nginx-newest1.m.yelp.com": {
   "url": "https://nginx-newest1.m.yelp.com/",
@@ -23578,7 +22891,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-30 23:18:28 UTC"
+  "last_checked": "2026-12-31 22:01:28 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "winewhore.yelp.com": {
   "url": "https://winewhore.yelp.com/",
@@ -23608,13 +22924,16 @@
  },
  "dizzyluv25.yelp.com": {
   "url": "https://dizzyluv25.yelp.com/",
-  "http_status": 410,
-  "title": "Page Gone (410)",
+  "http_status": 429,
+  "title": "Too Many Requests",
   "redirect": "",
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-30 23:18:28 UTC"
+  "last_checked": "2026-12-31 22:01:28 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "databoy.yelp.com": {
   "url": "https://databoy.yelp.com/",
@@ -23637,7 +22956,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-30 23:18:28 UTC"
+  "last_checked": "2026-12-31 22:01:28 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "apitest.yelp.com": {
   "url": "https://apitest.yelp.com/",
@@ -23647,7 +22969,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-30 23:18:28 UTC"
+  "last_checked": "2026-12-31 22:01:28 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "staging.iutnb.yelp.com": {
   "url": "http://staging.iutnb.yelp.com/",
@@ -23657,7 +22982,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-30 23:18:28 UTC"
+  "last_checked": "2026-12-31 22:01:28 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "cim-api-qa.afaceri.yelp.com": {
   "url": "http://cim-api-qa.afaceri.yelp.com/",
@@ -23667,7 +22995,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-30 23:18:28 UTC"
+  "last_checked": "2026-12-31 22:01:28 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "pretty.yelp.com": {
   "url": "https://pretty.yelp.com/",
@@ -23684,13 +23015,16 @@
  },
  "downloaddigitaldm7.yelp.com": {
   "url": "https://downloaddigitaldm7.yelp.com/",
-  "http_status": 410,
-  "title": "Page Gone (410)",
+  "http_status": 429,
+  "title": "Too Many Requests",
   "redirect": "",
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-30 23:18:28 UTC"
+  "last_checked": "2026-12-31 22:01:28 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "hastycogitation.yelp.com": {
   "url": "https://hastycogitation.yelp.com/",
@@ -23713,7 +23047,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-30 23:18:28 UTC"
+  "last_checked": "2026-12-31 22:01:28 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "gcom-product-find-qa.gridpp.yelp.com": {
   "url": "http://gcom-product-find-qa.gridpp.yelp.com/",
@@ -23723,7 +23060,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-30 23:18:28 UTC"
+  "last_checked": "2026-12-31 22:01:28 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "gws-rds-external-readonly-uat.zmml.yelp.com": {
   "url": "http://gws-rds-external-readonly-uat.zmml.yelp.com/",
@@ -23733,7 +23073,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-30 23:18:28 UTC"
+  "last_checked": "2026-12-31 22:01:28 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "gws-api-sandbox.exseed.yelp.com": {
   "url": "http://gws-api-sandbox.exseed.yelp.com/",
@@ -23743,7 +23086,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-30 23:18:28 UTC"
+  "last_checked": "2026-12-31 22:01:28 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "cim-dev.yelp.com": {
   "url": "https://cim-dev.yelp.com/",
@@ -23753,7 +23099,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-30 23:18:28 UTC"
+  "last_checked": "2026-12-31 22:01:28 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "testtest.yelp.com": {
   "url": "https://testtest.yelp.com/",
@@ -23802,7 +23151,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-30 23:18:28 UTC"
+  "last_checked": "2026-12-31 22:01:28 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "vegitarian.yelp.com": {
   "url": "https://vegitarian.yelp.com/",
@@ -23838,7 +23190,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-30 23:18:28 UTC"
+  "last_checked": "2026-12-31 22:01:28 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "payroll.yelp.com": {
   "url": "https://payroll.yelp.com/",
@@ -23861,7 +23216,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-30 23:18:28 UTC"
+  "last_checked": "2026-12-31 22:01:28 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "cim-dev.zdv.yelp.com": {
   "url": "http://cim-dev.zdv.yelp.com/",
@@ -23871,17 +23229,23 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-30 23:18:28 UTC"
+  "last_checked": "2026-12-31 22:01:28 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "dangitsbethany.yelp.com": {
   "url": "https://dangitsbethany.yelp.com/",
-  "http_status": 410,
-  "title": "Page Gone (410)",
+  "http_status": 429,
+  "title": "Too Many Requests",
   "redirect": "",
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-30 23:18:28 UTC"
+  "last_checked": "2026-12-31 22:01:28 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "gac-rds-external-readonly-preprodw.aa2.yelp.com": {
   "url": "http://gac-rds-external-readonly-preprodw.aa2.yelp.com/",
@@ -23891,7 +23255,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-30 23:18:28 UTC"
+  "last_checked": "2026-12-31 22:01:28 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "rebeccadeva.yelp.com": {
   "url": "https://rebeccadeva.yelp.com/",
@@ -23914,17 +23281,23 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-30 23:18:28 UTC"
+  "last_checked": "2026-12-31 22:01:28 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "qaweb2.yelp.com": {
   "url": "https://qaweb2.yelp.com/",
-  "http_status": 410,
-  "title": "Page Gone (410)",
+  "http_status": 429,
+  "title": "Too Many Requests",
   "redirect": "",
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-30 23:18:28 UTC"
+  "last_checked": "2026-12-31 22:01:28 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "knowledgemanagement.iutnb.yelp.com": {
   "url": "http://knowledgemanagement.iutnb.yelp.com/",
@@ -23934,7 +23307,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-30 23:18:28 UTC"
+  "last_checked": "2026-12-31 22:01:28 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "admin-6.iad1.yelp.com": {
   "url": "http://admin-6.iad1.yelp.com/",
@@ -23944,7 +23320,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-30 23:18:28 UTC"
+  "last_checked": "2026-12-31 22:01:28 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "test.ydyo.yelp.com": {
   "url": "http://test.ydyo.yelp.com/",
@@ -23954,7 +23333,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-30 23:18:28 UTC"
+  "last_checked": "2026-12-31 22:01:28 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "devos.yelp.com": {
   "url": "https://devos.yelp.com/",
@@ -23977,7 +23359,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-30 23:18:28 UTC"
+  "last_checked": "2026-12-31 22:01:28 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "omgitzme.yelp.com": {
   "url": "https://omgitzme.yelp.com/",
@@ -24026,7 +23411,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-30 23:18:28 UTC"
+  "last_checked": "2026-12-31 22:01:28 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "easydigitaldownloads.yelp.com": {
   "url": "https://easydigitaldownloads.yelp.com/",
@@ -24036,17 +23424,23 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-30 23:18:28 UTC"
+  "last_checked": "2026-12-31 22:01:28 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "ryanbnewman.yelp.com": {
   "url": "https://ryanbnewman.yelp.com/",
-  "http_status": 410,
-  "title": "Page Gone (410)",
+  "http_status": 429,
+  "title": "Too Many Requests",
   "redirect": "",
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-30 23:18:28 UTC"
+  "last_checked": "2026-12-31 22:01:28 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "thenewbs.yelp.com": {
   "url": "https://thenewbs.yelp.com/",
@@ -24089,13 +23483,16 @@
  },
  "srv19.yelp.com": {
   "url": "https://srv19.yelp.com/",
-  "http_status": 410,
-  "title": "Page Gone (410)",
+  "http_status": 429,
+  "title": "Too Many Requests",
   "redirect": "",
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-30 23:18:28 UTC"
+  "last_checked": "2026-12-31 22:01:28 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "janefischerassoc.yelp.com": {
   "url": "https://janefischerassoc.yelp.com/",
@@ -24144,7 +23541,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-30 23:18:28 UTC"
+  "last_checked": "2026-12-31 22:01:28 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "christag.yelp.com": {
   "url": "https://christag.yelp.com/",
@@ -33973,6 +33373,786 @@
   "catchall": false,
   "interesting": true,
   "last_checked": "2026-12-31 18:36:56 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "cim-dev.jura-gw1.yelp.com": {
+  "url": "http://cim-dev.jura-gw1.yelp.com/",
+  "http_status": 410,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-31 21:28:54 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "gcom-product-find-qa.iutnb.yelp.com": {
+  "url": "http://gcom-product-find-qa.iutnb.yelp.com/",
+  "http_status": 410,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-31 21:28:54 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "danieapp.gridpp.yelp.com": {
+  "url": "http://danieapp.gridpp.yelp.com/",
+  "http_status": 410,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-31 21:28:54 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "factoriadigital.yelp.com": {
+  "url": "https://factoriadigital.yelp.com/",
+  "http_status": 429,
+  "title": "Too Many Requests",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-31 21:28:54 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "ptest.yelp.com": {
+  "url": "https://ptest.yelp.com/",
+  "http_status": 410,
+  "title": "Page Gone (410)",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-31 21:28:54 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "pre-prod.gridpp.yelp.com": {
+  "url": "http://pre-prod.gridpp.yelp.com/",
+  "http_status": 410,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-31 21:28:54 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "vtalkcorporate.comrestaurants.yelp.com": {
+  "url": "http://vtalkcorporate.comrestaurants.yelp.com/",
+  "http_status": 410,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-31 21:28:54 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "staging.fhg2.yelp.com": {
+  "url": "http://staging.fhg2.yelp.com/",
+  "http_status": 410,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-31 21:28:54 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "vpn.zmml.yelp.com": {
+  "url": "http://vpn.zmml.yelp.com/",
+  "http_status": 410,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-31 21:28:54 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "jluvexpress.yelp.com": {
+  "url": "https://jluvexpress.yelp.com/",
+  "http_status": 429,
+  "title": "Too Many Requests",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-31 21:28:54 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "dev.zmml.yelp.com": {
+  "url": "http://dev.zmml.yelp.com/",
+  "http_status": 410,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-31 21:28:54 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "kaitestover.yelp.com": {
+  "url": "https://kaitestover.yelp.com/",
+  "http_status": 429,
+  "title": "Too Many Requests",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-31 21:28:54 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "notification-payments.yelp.com": {
+  "url": "https://notification-payments.yelp.com/",
+  "http_status": 410,
+  "title": "Page Gone (410)",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-31 21:28:54 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "devonhuynh.yelp.com": {
+  "url": "https://devonhuynh.yelp.com/",
+  "http_status": 429,
+  "title": "Too Many Requests",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-31 21:28:54 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "sarqah.yelp.com": {
+  "url": "https://sarqah.yelp.com/",
+  "http_status": 429,
+  "title": "Too Many Requests",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-31 21:28:54 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "www.beta.yelp.com": {
+  "url": "http://www.beta.yelp.com/",
+  "http_status": 410,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-31 21:28:54 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "devinisfake.yelp.com": {
+  "url": "https://devinisfake.yelp.com/",
+  "http_status": 410,
+  "title": "Page Gone (410)",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-31 21:28:54 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "hotnewcodecs.yelp.com": {
+  "url": "https://hotnewcodecs.yelp.com/",
+  "http_status": 429,
+  "title": "Too Many Requests",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-31 21:28:54 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "qavmgk.yelp.com": {
+  "url": "https://qavmgk.yelp.com/",
+  "http_status": 410,
+  "title": "Page Gone (410)",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-31 21:28:54 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "vendor-api.car-line.yelp.com": {
+  "url": "http://vendor-api.car-line.yelp.com/",
+  "http_status": 410,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-31 21:28:54 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "auth.fhg3.yelp.com": {
+  "url": "http://auth.fhg3.yelp.com/",
+  "http_status": 410,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-31 21:28:54 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "pre.kmf.yelp.com": {
+  "url": "http://pre.kmf.yelp.com/",
+  "http_status": 410,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-31 21:28:54 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "test.biz.yelp.com": {
+  "url": "https://test.biz.yelp.com/",
+  "http_status": 410,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-31 21:28:54 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "ks-inventory-api.zmc.yelp.com": {
+  "url": "http://ks-inventory-api.zmc.yelp.com/",
+  "http_status": 410,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-31 21:28:54 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "gcom-product-find-qa.ydyo.yelp.com": {
+  "url": "http://gcom-product-find-qa.ydyo.yelp.com/",
+  "http_status": 410,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-31 21:28:54 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "cpanel.zmc.yelp.com": {
+  "url": "http://cpanel.zmc.yelp.com/",
+  "http_status": 410,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-31 21:28:54 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "admin.kis.yelp.com": {
+  "url": "http://admin.kis.yelp.com/",
+  "http_status": 410,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-31 21:28:54 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "knowledgemanagement.afaceri.yelp.com": {
+  "url": "http://knowledgemanagement.afaceri.yelp.com/",
+  "http_status": 410,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-31 21:28:54 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "awsdashboard.fhg3.yelp.com": {
+  "url": "http://awsdashboard.fhg3.yelp.com/",
+  "http_status": 410,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-31 21:28:54 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "preview.ydyo.yelp.com": {
+  "url": "http://preview.ydyo.yelp.com/",
+  "http_status": 410,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-31 21:28:54 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "abuse-report.yelp.com": {
+  "url": "https://abuse-report.yelp.com/",
+  "http_status": 410,
+  "title": "Page Gone (410)",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-31 21:28:54 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "vpn.car-line.yelp.com": {
+  "url": "http://vpn.car-line.yelp.com/",
+  "http_status": 410,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-31 21:28:54 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "test333.yelp.com": {
+  "url": "https://test333.yelp.com/",
+  "http_status": 410,
+  "title": "Page Gone (410)",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-31 21:28:54 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "cuplogin.afaceri.yelp.com": {
+  "url": "http://cuplogin.afaceri.yelp.com/",
+  "http_status": 410,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-31 21:28:54 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "ks-inventory-apia.videocdn.yelp.com": {
+  "url": "http://ks-inventory-apia.videocdn.yelp.com/",
+  "http_status": 410,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-31 21:28:54 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "cdq-api.kis.yelp.com": {
+  "url": "http://cdq-api.kis.yelp.com/",
+  "http_status": 410,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-31 21:28:54 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "www.account.yelp.com": {
+  "url": "http://www.account.yelp.com/",
+  "http_status": 410,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-31 21:28:54 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "gws-api-sandbox.biz.yelp.com": {
+  "url": "https://gws-api-sandbox.biz.yelp.com/",
+  "http_status": 410,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-31 21:28:54 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "cim-dev.aa2.yelp.com": {
+  "url": "http://cim-dev.aa2.yelp.com/",
+  "http_status": 410,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-31 21:28:54 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "upload.graphql-mobile-api.yelp.com": {
+  "url": "http://upload.graphql-mobile-api.yelp.com/",
+  "http_status": 410,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-31 21:28:54 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "downloaddigitaldm.yelp.com": {
+  "url": "https://downloaddigitaldm.yelp.com/",
+  "http_status": 410,
+  "title": "Page Gone (410)",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-31 21:28:54 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "adviseauthor.combiz.yelp.com": {
+  "url": "http://adviseauthor.combiz.yelp.com/",
+  "http_status": 410,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-31 21:28:54 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "bollywoodnewsupdates.comofficialblog.yelp.com": {
+  "url": "http://bollywoodnewsupdates.comofficialblog.yelp.com/",
+  "http_status": 410,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-31 21:28:54 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "autodiscover.new.yelp.com": {
+  "url": "http://autodiscover.new.yelp.com/",
+  "http_status": 410,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-31 21:28:54 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "cpanel.zdv.yelp.com": {
+  "url": "http://cpanel.zdv.yelp.com/",
+  "http_status": 410,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-31 21:28:54 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "searchportal-dev.gridpp.yelp.com": {
+  "url": "http://searchportal-dev.gridpp.yelp.com/",
+  "http_status": 410,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-31 21:28:54 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "gcom-product-find-dev.iutnb.yelp.com": {
+  "url": "http://gcom-product-find-dev.iutnb.yelp.com/",
+  "http_status": 410,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-31 21:28:54 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "preprod.yelp.com": {
+  "url": "https://preprod.yelp.com/",
+  "http_status": 410,
+  "title": "Page Gone (410)",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-31 21:28:54 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "nstest.yelp.com": {
+  "url": "https://nstest.yelp.com/",
+  "http_status": 410,
+  "title": "Page Gone (410)",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-31 21:28:54 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "newhdcodecs.yelp.com": {
+  "url": "https://newhdcodecs.yelp.com/",
+  "http_status": 410,
+  "title": "Page Gone (410)",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-31 21:28:54 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "cim-data-quality-qa.m.yelp.com": {
+  "url": "https://cim-data-quality-qa.m.yelp.com/",
+  "http_status": 410,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-31 21:28:54 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "vendor-api.fhg3.yelp.com": {
+  "url": "http://vendor-api.fhg3.yelp.com/",
+  "http_status": 410,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-31 21:28:54 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "sv01.yelp.com": {
+  "url": "https://sv01.yelp.com/",
+  "http_status": 410,
+  "title": "Page Gone (410)",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-31 21:28:54 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "nginx-newest1.fhg2.yelp.com": {
+  "url": "http://nginx-newest1.fhg2.yelp.com/",
+  "http_status": 410,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-31 21:28:54 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "knowledgemanagementa.zmml.yelp.com": {
+  "url": "http://knowledgemanagementa.zmml.yelp.com/",
+  "http_status": 410,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-31 21:28:54 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "sigadmin.yelp.com": {
+  "url": "https://sigadmin.yelp.com/",
+  "http_status": 429,
+  "title": "Too Many Requests",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-31 21:28:54 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "nginx-newest.fhg2.yelp.com": {
+  "url": "http://nginx-newest.fhg2.yelp.com/",
+  "http_status": 410,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-31 21:28:54 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "ks-inventory-api.fef.yelp.com": {
+  "url": "http://ks-inventory-api.fef.yelp.com/",
+  "http_status": 410,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-31 21:28:54 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "ks-limits-api.ydyo.yelp.com": {
+  "url": "http://ks-limits-api.ydyo.yelp.com/",
+  "http_status": 410,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-31 21:28:54 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "ayust-14413.dev.yelp.com.yelp.com": {
+  "url": "http://ayust-14413.dev.yelp.com.yelp.com/",
+  "http_status": 410,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-31 21:28:54 UTC",
   "v42_audited": true,
   "v47_audited": true,
   "v50_audited": true
