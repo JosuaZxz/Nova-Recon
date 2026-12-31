@@ -3,8 +3,265 @@
  "_seeded": true,
  "_last_wayback_date": "2026-12-31",
  "_last_scope_hash": "7ad99c97415903b9",
- "_seed_offset": 13202,
- "_last_passive_ts": 1798700797,
+ "_seed_offset": 13404,
+ "_last_passive_ts": 1798727506,
+ "auth.elastic.co": {
+  "url": "https://auth.elastic.co/app/UserHome?iss=https%3A%2F%2Fauth.elastic.co&session_hint=AUTHENTICATED",
+  "http_status": 200,
+  "title": "",
+  "redirect": "https://auth.elastic.co/app/UserHome?iss=https%3A%2F%2Fauth.elastic.co&session_hint=AUTHENTICATED",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-31 14:33:11 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "github-stats-staging.app.elstc.co": {
+  "url": "https://github-stats-staging.app.elstc.co/",
+  "http_status": 200,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-31 14:33:11 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "container-registry-dev.elastic.dev": {
+  "url": "https://container-registry-dev.elastic.dev/",
+  "http_status": 200,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-31 14:33:11 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "oss-dependencies-dev.elastic.co": {
+  "url": "https://oss-dependencies-dev.elastic.co/",
+  "http_status": 200,
+  "title": "Third-party open-source dependencies",
+  "redirect": "",
+  "scripts": [
+   "https://www.elastic.co/elastic-footer.js",
+   "https://www.elastic.co/elastic-nav.js"
+  ],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-31 14:33:11 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "kibana-knowledge-base-artifacts.elastic.co": {
+  "url": "https://kibana-knowledge-base-artifacts.elastic.co/",
+  "http_status": 200,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-31 14:33:11 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "container-registry-test.elastic.co": {
+  "url": "https://container-registry-test.elastic.co/",
+  "http_status": 200,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-31 14:33:11 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "register-staging.elastic.co": {
+  "url": "https://register-staging.elastic.co/",
+  "http_status": 200,
+  "title": "Register | Elastic",
+  "redirect": "",
+  "scripts": [
+   "https://register-staging.elastic.co/register/js/nav-v5.js",
+   "https://register-staging.elastic.co/register/js/script.js"
+  ],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-31 14:33:11 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "license-staging.elastic.co": {
+  "url": "https://license-staging.elastic.co/",
+  "http_status": 200,
+  "title": "LicensingPortal",
+  "redirect": "",
+  "scripts": [
+   "https://license-staging.elastic.co/assets/application-c5bc3855cc9b611eb9d5d71e9af178375523b3bb97f007864de122bf56fb8d2a.js"
+  ],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-31 14:33:11 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "go-staging.elastic.co": {
+  "url": "https://go-staging.elastic.co/",
+  "http_status": 200,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-31 14:33:11 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "vector-staging.maps.elastic.co": {
+  "url": "https://vector-staging.maps.elastic.co/",
+  "http_status": 200,
+  "title": "EMS File Service",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-31 14:33:11 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "partner-charts.elastic.co": {
+  "url": "https://partner-charts.elastic.co/",
+  "http_status": 200,
+  "title": "Elastic - Deal Status",
+  "redirect": "",
+  "scripts": [
+   "https://partner-charts.elastic.co/prm-portal-charts-client.js"
+  ],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-31 14:33:11 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "container-registry-test-ui.elastic.co": {
+  "url": "https://container-registry-test-ui.elastic.co/",
+  "http_status": 200,
+  "title": "Docker @ Elastic",
+  "redirect": "",
+  "scripts": [
+   "https://www.elastic.co/elastic-nav.js"
+  ],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-31 14:33:11 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "otel.staging.demo.elastic.co": {
+  "url": "https://otel.staging.demo.elastic.co/cookie/index.html?goto=%2F",
+  "http_status": 200,
+  "title": "Elastic Demos",
+  "redirect": "https://otel.staging.demo.elastic.co/cookie/index.html?goto=%2F",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-31 14:33:11 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "docker-auth.ea-registry-dev.elastic.dev": {
+  "url": "https://docker-auth.ea-registry-dev.elastic.dev/github_auth",
+  "http_status": 200,
+  "title": "Docker Registry Authentication",
+  "redirect": "https://docker-auth.ea-registry-dev.elastic.dev/github_auth",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-31 14:33:11 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "docker-auth-dev.elastic.dev": {
+  "url": "https://docker-auth-dev.elastic.dev/github_auth",
+  "http_status": 200,
+  "title": "Docker Registry Authentication",
+  "redirect": "https://docker-auth-dev.elastic.dev/github_auth",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-31 14:33:11 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "docker-auth.ea-registry-production.elastic.co": {
+  "url": "https://docker-auth.ea-registry-production.elastic.co/github_auth",
+  "http_status": 200,
+  "title": "Docker Registry Authentication",
+  "redirect": "https://docker-auth.ea-registry-production.elastic.co/github_auth",
+  "scripts": [],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-31 14:33:11 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "relevance-workbench.staging.demo.elastic.co": {
+  "url": "https://relevance-workbench.staging.demo.elastic.co/",
+  "http_status": 200,
+  "title": "Elastic Relevance Workbench",
+  "redirect": "",
+  "scripts": [
+   "https://relevance-workbench.staging.demo.elastic.co/_next/static/chunks/main.js",
+   "https://relevance-workbench.staging.demo.elastic.co/_next/static/chunks/pages/_app.js",
+   "https://relevance-workbench.staging.demo.elastic.co/_next/static/chunks/pages/index.js",
+   "https://relevance-workbench.staging.demo.elastic.co/_next/static/chunks/react-refresh.js",
+   "https://relevance-workbench.staging.demo.elastic.co/_next/static/chunks/webpack.js",
+   "https://relevance-workbench.staging.demo.elastic.co/_next/static/development/_buildManifest.js",
+   "https://relevance-workbench.staging.demo.elastic.co/_next/static/development/_ssgManifest.js"
+  ],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-31 14:33:11 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "argocd-staging.protections.elastic.dev": {
+  "url": "https://argocd-staging.protections.elastic.dev/",
+  "http_status": 200,
+  "title": "Argo CD",
+  "redirect": "",
+  "scripts": [
+   "https://argocd-staging.protections.elastic.dev/extensions.js",
+   "https://argocd-staging.protections.elastic.dev/main.58f15c3863e9f7dd940a.js"
+  ],
+  "catchall": false,
+  "interesting": true,
+  "last_checked": "2026-12-31 14:33:11 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
  "docker-auth.elastic.co": {
   "url": "https://docker-auth.elastic.co/github_auth",
   "http_status": 200,
@@ -13,7 +270,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-31 10:10:20 UTC",
+  "last_checked": "2026-12-31 14:33:11 UTC",
   "v42_audited": true,
   "v47_audited": true,
   "v50_audited": true
@@ -31,7 +288,7 @@
   ],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-31 10:10:20 UTC",
+  "last_checked": "2026-12-31 14:33:11 UTC",
   "v42_audited": true,
   "v47_audited": true,
   "v50_audited": true
@@ -44,7 +301,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-31 10:10:20 UTC",
+  "last_checked": "2026-12-31 14:33:11 UTC",
   "v42_audited": true,
   "v47_audited": true,
   "v50_audited": true
@@ -65,7 +322,7 @@
   ],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-31 10:10:20 UTC",
+  "last_checked": "2026-12-31 14:33:11 UTC",
   "v42_audited": true,
   "v47_audited": true,
   "v50_audited": true
@@ -78,7 +335,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-31 10:10:20 UTC",
+  "last_checked": "2026-12-31 14:33:11 UTC",
   "v42_audited": true,
   "v47_audited": true,
   "v50_audited": true
@@ -91,7 +348,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-31 10:10:20 UTC",
+  "last_checked": "2026-12-31 14:33:11 UTC",
   "v42_audited": true,
   "v47_audited": true,
   "v50_audited": true
@@ -104,7 +361,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-31 10:10:20 UTC",
+  "last_checked": "2026-12-31 14:33:11 UTC",
   "v42_audited": true,
   "v47_audited": true,
   "v50_audited": true
@@ -117,7 +374,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-31 10:10:20 UTC",
+  "last_checked": "2026-12-31 14:33:11 UTC",
   "v42_audited": true,
   "v47_audited": true,
   "v50_audited": true
@@ -130,7 +387,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-31 10:10:20 UTC",
+  "last_checked": "2026-12-31 14:33:11 UTC",
   "v42_audited": true,
   "v47_audited": true,
   "v50_audited": true
@@ -143,7 +400,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-31 10:10:20 UTC",
+  "last_checked": "2026-12-31 14:33:11 UTC",
   "v42_audited": true,
   "v47_audited": true,
   "v50_audited": true
@@ -163,7 +420,7 @@
   ],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-31 10:10:20 UTC",
+  "last_checked": "2026-12-31 14:33:11 UTC",
   "v42_audited": true,
   "v47_audited": true,
   "v50_audited": true
@@ -176,7 +433,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-31 10:10:20 UTC",
+  "last_checked": "2026-12-31 14:33:11 UTC",
   "v42_audited": true,
   "v47_audited": true,
   "v50_audited": true
@@ -189,7 +446,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-31 10:10:20 UTC",
+  "last_checked": "2026-12-31 14:33:11 UTC",
   "v42_audited": true,
   "v47_audited": true,
   "v50_audited": true
@@ -202,7 +459,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-31 10:10:20 UTC",
+  "last_checked": "2026-12-31 14:33:11 UTC",
   "v42_audited": true,
   "v47_audited": true,
   "v50_audited": true
@@ -215,7 +472,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-31 10:10:20 UTC",
+  "last_checked": "2026-12-31 14:33:11 UTC",
   "v42_audited": true,
   "v47_audited": true,
   "v50_audited": true
@@ -228,7 +485,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-31 10:10:20 UTC",
+  "last_checked": "2026-12-31 14:33:11 UTC",
   "v42_audited": true,
   "v47_audited": true,
   "v50_audited": true
@@ -249,7 +506,7 @@
   ],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-31 10:10:20 UTC",
+  "last_checked": "2026-12-31 14:33:11 UTC",
   "v42_audited": true,
   "v47_audited": true,
   "v50_audited": true
@@ -262,7 +519,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-31 10:10:20 UTC",
+  "last_checked": "2026-12-31 14:33:11 UTC",
   "v42_audited": true,
   "v47_audited": true,
   "v50_audited": true
@@ -282,7 +539,7 @@
   ],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-31 10:10:20 UTC",
+  "last_checked": "2026-12-31 14:33:11 UTC",
   "v42_audited": true,
   "v47_audited": true,
   "v50_audited": true
@@ -295,7 +552,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-31 10:10:20 UTC",
+  "last_checked": "2026-12-31 14:33:11 UTC",
   "v42_audited": true,
   "v47_audited": true,
   "v50_audited": true
@@ -308,7 +565,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-31 10:10:20 UTC",
+  "last_checked": "2026-12-31 14:33:11 UTC",
   "v42_audited": true,
   "v47_audited": true,
   "v50_audited": true
@@ -323,7 +580,7 @@
   ],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-31 10:10:20 UTC",
+  "last_checked": "2026-12-31 14:33:11 UTC",
   "v42_audited": true,
   "v47_audited": true,
   "v50_audited": true
@@ -342,7 +599,7 @@
   ],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-31 10:10:20 UTC",
+  "last_checked": "2026-12-31 14:33:11 UTC",
   "v42_audited": true,
   "v47_audited": true,
   "v50_audited": true
@@ -361,7 +618,7 @@
   ],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-31 10:10:20 UTC",
+  "last_checked": "2026-12-31 14:33:11 UTC",
   "v42_audited": true,
   "v47_audited": true,
   "v50_audited": true
@@ -378,7 +635,7 @@
   ],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-31 10:10:20 UTC",
+  "last_checked": "2026-12-31 14:33:11 UTC",
   "v42_audited": true,
   "v47_audited": true,
   "v50_audited": true
@@ -393,7 +650,7 @@
   ],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-31 10:10:20 UTC",
+  "last_checked": "2026-12-31 14:33:11 UTC",
   "v42_audited": true,
   "v47_audited": true,
   "v50_audited": true
@@ -427,7 +684,7 @@
   ],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-31 10:10:20 UTC",
+  "last_checked": "2026-12-31 14:33:11 UTC",
   "v42_audited": true,
   "v47_audited": true,
   "v50_audited": true
@@ -442,7 +699,7 @@
   ],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-31 10:10:20 UTC",
+  "last_checked": "2026-12-31 14:33:11 UTC",
   "v42_audited": true,
   "v47_audited": true,
   "v50_audited": true
@@ -457,7 +714,7 @@
   ],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-31 10:10:20 UTC",
+  "last_checked": "2026-12-31 14:33:11 UTC",
   "v42_audited": true,
   "v47_audited": true,
   "v50_audited": true
@@ -470,7 +727,7 @@
   "scripts": [],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-31 10:10:20 UTC",
+  "last_checked": "2026-12-31 14:33:11 UTC",
   "v42_audited": true,
   "v47_audited": true,
   "v50_audited": true
@@ -504,7 +761,7 @@
   ],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2026-12-31 10:10:20 UTC",
+  "last_checked": "2026-12-31 14:33:11 UTC",
   "v42_audited": true,
   "v47_audited": true,
   "v50_audited": true
@@ -517,7 +774,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-31 10:10:20 UTC",
+  "last_checked": "2026-12-31 14:33:11 UTC",
   "v42_audited": true,
   "v47_audited": true,
   "v50_audited": true
@@ -530,7 +787,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-31 10:10:20 UTC",
+  "last_checked": "2026-12-31 14:33:11 UTC",
   "v42_audited": true,
   "v47_audited": true,
   "v50_audited": true
@@ -543,264 +800,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-31 10:10:20 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "auth.elastic.co": {
-  "url": "https://auth.elastic.co/app/UserHome?iss=https%3A%2F%2Fauth.elastic.co&session_hint=AUTHENTICATED",
-  "http_status": 200,
-  "title": "",
-  "redirect": "https://auth.elastic.co/app/UserHome?iss=https%3A%2F%2Fauth.elastic.co&session_hint=AUTHENTICATED",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-31 07:06:44 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "github-stats-staging.app.elstc.co": {
-  "url": "https://github-stats-staging.app.elstc.co/",
-  "http_status": 200,
-  "title": "",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-31 07:06:44 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "container-registry-dev.elastic.dev": {
-  "url": "https://container-registry-dev.elastic.dev/",
-  "http_status": 200,
-  "title": "",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-31 07:06:44 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "oss-dependencies-dev.elastic.co": {
-  "url": "https://oss-dependencies-dev.elastic.co/",
-  "http_status": 200,
-  "title": "Third-party open-source dependencies",
-  "redirect": "",
-  "scripts": [
-   "https://www.elastic.co/elastic-footer.js",
-   "https://www.elastic.co/elastic-nav.js"
-  ],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-31 07:06:44 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "kibana-knowledge-base-artifacts.elastic.co": {
-  "url": "https://kibana-knowledge-base-artifacts.elastic.co/",
-  "http_status": 200,
-  "title": "",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-31 07:06:44 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "container-registry-test.elastic.co": {
-  "url": "https://container-registry-test.elastic.co/",
-  "http_status": 200,
-  "title": "",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-31 07:06:44 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "register-staging.elastic.co": {
-  "url": "https://register-staging.elastic.co/",
-  "http_status": 200,
-  "title": "Register | Elastic",
-  "redirect": "",
-  "scripts": [
-   "https://register-staging.elastic.co/register/js/nav-v5.js",
-   "https://register-staging.elastic.co/register/js/script.js"
-  ],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-31 07:06:44 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "license-staging.elastic.co": {
-  "url": "https://license-staging.elastic.co/",
-  "http_status": 200,
-  "title": "LicensingPortal",
-  "redirect": "",
-  "scripts": [
-   "https://license-staging.elastic.co/assets/application-c5bc3855cc9b611eb9d5d71e9af178375523b3bb97f007864de122bf56fb8d2a.js"
-  ],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-31 07:06:44 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "go-staging.elastic.co": {
-  "url": "https://go-staging.elastic.co/",
-  "http_status": 200,
-  "title": "",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-31 07:06:44 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "vector-staging.maps.elastic.co": {
-  "url": "https://vector-staging.maps.elastic.co/",
-  "http_status": 200,
-  "title": "EMS File Service",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-31 07:06:44 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "partner-charts.elastic.co": {
-  "url": "https://partner-charts.elastic.co/",
-  "http_status": 200,
-  "title": "Elastic - Deal Status",
-  "redirect": "",
-  "scripts": [
-   "https://partner-charts.elastic.co/prm-portal-charts-client.js"
-  ],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-31 07:06:44 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "container-registry-test-ui.elastic.co": {
-  "url": "https://container-registry-test-ui.elastic.co/",
-  "http_status": 200,
-  "title": "Docker @ Elastic",
-  "redirect": "",
-  "scripts": [
-   "https://www.elastic.co/elastic-nav.js"
-  ],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-31 07:06:44 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "otel.staging.demo.elastic.co": {
-  "url": "https://otel.staging.demo.elastic.co/cookie/index.html?goto=%2F",
-  "http_status": 200,
-  "title": "Elastic Demos",
-  "redirect": "https://otel.staging.demo.elastic.co/cookie/index.html?goto=%2F",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-31 07:06:44 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "docker-auth.ea-registry-dev.elastic.dev": {
-  "url": "https://docker-auth.ea-registry-dev.elastic.dev/github_auth",
-  "http_status": 200,
-  "title": "Docker Registry Authentication",
-  "redirect": "https://docker-auth.ea-registry-dev.elastic.dev/github_auth",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-31 07:06:44 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "docker-auth-dev.elastic.dev": {
-  "url": "https://docker-auth-dev.elastic.dev/github_auth",
-  "http_status": 200,
-  "title": "Docker Registry Authentication",
-  "redirect": "https://docker-auth-dev.elastic.dev/github_auth",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-31 07:06:44 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "docker-auth.ea-registry-production.elastic.co": {
-  "url": "https://docker-auth.ea-registry-production.elastic.co/github_auth",
-  "http_status": 200,
-  "title": "Docker Registry Authentication",
-  "redirect": "https://docker-auth.ea-registry-production.elastic.co/github_auth",
-  "scripts": [],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-31 07:06:44 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "relevance-workbench.staging.demo.elastic.co": {
-  "url": "https://relevance-workbench.staging.demo.elastic.co/",
-  "http_status": 200,
-  "title": "Elastic Relevance Workbench",
-  "redirect": "",
-  "scripts": [
-   "https://relevance-workbench.staging.demo.elastic.co/_next/static/chunks/main.js",
-   "https://relevance-workbench.staging.demo.elastic.co/_next/static/chunks/pages/_app.js",
-   "https://relevance-workbench.staging.demo.elastic.co/_next/static/chunks/pages/index.js",
-   "https://relevance-workbench.staging.demo.elastic.co/_next/static/chunks/react-refresh.js",
-   "https://relevance-workbench.staging.demo.elastic.co/_next/static/chunks/webpack.js",
-   "https://relevance-workbench.staging.demo.elastic.co/_next/static/development/_buildManifest.js",
-   "https://relevance-workbench.staging.demo.elastic.co/_next/static/development/_ssgManifest.js"
-  ],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-31 07:06:44 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "argocd-staging.protections.elastic.dev": {
-  "url": "https://argocd-staging.protections.elastic.dev/",
-  "http_status": 200,
-  "title": "Argo CD",
-  "redirect": "",
-  "scripts": [
-   "https://argocd-staging.protections.elastic.dev/extensions.js",
-   "https://argocd-staging.protections.elastic.dev/main.58f15c3863e9f7dd940a.js"
-  ],
-  "catchall": false,
-  "interesting": true,
-  "last_checked": "2026-12-31 07:06:44 UTC",
+  "last_checked": "2026-12-31 14:33:11 UTC",
   "v42_audited": true,
   "v47_audited": true,
   "v50_audited": true
@@ -32195,7 +32195,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-31 07:06:44 UTC",
+  "last_checked": "2026-12-31 14:33:11 UTC",
   "v42_audited": true,
   "v47_audited": true,
   "v50_audited": true
@@ -32208,7 +32208,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-31 07:06:44 UTC",
+  "last_checked": "2026-12-31 14:33:11 UTC",
   "v42_audited": true,
   "v47_audited": true,
   "v50_audited": true
@@ -32221,7 +32221,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-31 07:06:44 UTC",
+  "last_checked": "2026-12-31 14:33:11 UTC",
   "v42_audited": true,
   "v47_audited": true,
   "v50_audited": true
@@ -32234,7 +32234,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-31 07:06:44 UTC",
+  "last_checked": "2026-12-31 14:33:11 UTC",
   "v42_audited": true,
   "v47_audited": true,
   "v50_audited": true
@@ -32247,7 +32247,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-31 07:06:44 UTC",
+  "last_checked": "2026-12-31 14:33:11 UTC",
   "v42_audited": true,
   "v47_audited": true,
   "v50_audited": true
@@ -32260,7 +32260,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-31 07:06:44 UTC",
+  "last_checked": "2026-12-31 14:33:11 UTC",
   "v42_audited": true,
   "v47_audited": true,
   "v50_audited": true
@@ -32273,7 +32273,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-31 07:06:44 UTC",
+  "last_checked": "2026-12-31 14:33:11 UTC",
   "v42_audited": true,
   "v47_audited": true,
   "v50_audited": true
@@ -32286,7 +32286,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2026-12-31 07:06:44 UTC",
+  "last_checked": "2026-12-31 14:33:11 UTC",
   "v42_audited": true,
   "v47_audited": true,
   "v50_audited": true
