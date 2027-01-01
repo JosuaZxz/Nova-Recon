@@ -1,4 +1,786 @@
 {
+ "https://copp-qa-alias.33157a668e.capitalonegslbex.com/static/js/main.HASH.chunk.js": {
+  "last_url": "https://copp-qa-alias.33157a668e.capitalonegslbex.com/static/js/main.05590408.chunk.js",
+  "sha256": "e794b467ca1cc9578d70",
+  "routes": [
+   "/admin/:tenantId/saas-users",
+   "/admin/:tenantId/saas-users/edit/:userId",
+   "/admin/:tenantId/saas-users/invitations",
+   "/admin/:tenantId/saas-users/new",
+   "/admin/banner",
+   "/admin/dashboards",
+   "/admin/faqs",
+   "/admin/faqs/:frequentlyAskedQuestionId/edit",
+   "/admin/faqs/new",
+   "/admin/frequency-types",
+   "/admin/frequency-types/:frequencyTypeCode/edit",
+   "/admin/frequency-types/new",
+   "/admin/partners",
+   "/admin/partners/:accessTypeCode/:partnerCode/edit",
+   "/admin/partners/new",
+   "/admin/report-alerts",
+   "/admin/report-categories",
+   "/admin/report-categories/:reportCategoryCode/edit",
+   "/admin/report-categories/new",
+   "/admin/users",
+   "/admin/users/:userId/edit",
+   "/admin/users/new",
+   "/api/activity/track/dashboard-fail/:dashboardId",
+   "/api/activity/track/dashboard-view/:dashboardId",
+   "/api/admin/categories",
+   "/api/admin/partners",
+   "/api/admin/partners/:partnerCode",
+   "/api/banner",
+   "/api/banner/:bannerId/disable",
+   "/api/banner/:bannerId/edit",
+   "/api/categories",
+   "/api/categories/:accessTypeCode/:partnerCode",
+   "/api/categories/:reportCategoryCode",
+   "/api/contact-us",
+   "/api/dashboards",
+   "/api/dashboards/:accessTypeCode/:partnerCode",
+   "/api/dashboards/:accessTypeCode/:partnerCode/:dashboardId",
+   "/api/dashboards/:dashboardId",
+   "/api/dashboards/content-types/:accessTypeCode/:partnerCode",
+   "/api/dashboards/partners",
+   "/api/datasets/:catalogId",
+   "/api/environment-context",
+   "/api/external-users",
+   "/api/faqs",
+   "/api/faqs/:frequentlyAskedQuestionId",
+   "/api/form/disputes",
+   "/api/form/disputes/:recordId",
+   "/api/form/disputes/history",
+   "/api/form/user-invoices",
+   "/api/form/user-invoices/:recordId",
+   "/api/frequency-types",
+   "/api/frequency-types/:frequencyTypeCode",
+   "/api/login/redirect",
+   "/api/logo/:partnerCode",
+   "/api/logout",
+   "/api/marketing/latest/:partnerCode",
+   "/api/marketing/partners",
+   "/api/marketing/upload/:partnerCode",
+   "/api/oauth2/authorization/copp",
+   "/api/partners",
+   "/api/partners/:accessTypeCode/:partnerCode",
+   "/api/quicksight/:dashboardId",
+   "/api/reasons",
+   "/api/report-monitors",
+   "/api/report-monitors/:reportMonitorId",
+   "/api/reports/:accessTypeCode/:partnerCode/:reportCategoryCode",
+   "/api/reports/:reportId",
+   "/api/reports/download",
+   "/api/reports/view/:reportId",
+   "/api/saas/role",
+   "/api/saas/tenant",
+   "/api/saas/user/:tenantId",
+   "/api/saas/user/:tenantId/:userId/email/:email",
+   "/api/saas/user/:tenantId/:userId/role/:email",
+   "/api/saas/user/:tenantId/all",
+   "/api/saas/user/:tenantId/invitations",
+   "/api/saas/user/:tenantId/invitations/:invitationId/email/:email",
+   "/api/saas/user/tenantId/:tenantId/invite",
+   "/api/saas/user/updateSelf",
+   "/api/snowflake/activity-logs/popular-dashboards/:accessTypeCode/:partnerCode",
+   "/api/user",
+   "/api/user/authenticated",
+   "/api/users",
+   "/api/users/:userId",
+   "/api/validate-recaptcha",
+   "/oauth2/oidc/logout"
+  ],
+  "graphql_ops": [],
+  "updated": "2027-01-01 08:11:14 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://copp-qa-alias.33157a668e.capitalonegslbex.com/static/js/2.HASH.chunk.js": {
+  "last_url": "https://copp-qa-alias.33157a668e.capitalonegslbex.com/static/js/2.3ef7ad02.chunk.js",
+  "sha256": "30ace3ea0e8f61c3a304",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2027-01-01 08:11:13 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://developer.capitalone.com/caliperx2/caliperx2.js": {
+  "last_url": "https://developer.capitalone.com/caliperx2/caliperx2.js",
+  "sha256": "768f09b3f411edeaee1c",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2027-01-01 08:11:11 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://manageexpenses-qa.capitalone.com/app/unsupported_browser/bowser.js": {
+  "last_url": "https://manageexpenses-qa.capitalone.com/app/unsupported_browser/bowser.js",
+  "sha256": "fe6717a893c5217ddb08",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2027-01-01 08:11:11 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://slingshot-uat.aws-cof-qa-drr-system.capitalonegslbex.com/assets/index-oPZ-h3Dx.js": {
+  "last_url": "https://slingshot-uat.aws-cof-qa-drr-system.capitalonegslbex.com/assets/index-oPZ-h3Dx.js",
+  "sha256": "b830ddecfe37f83bfb27",
+  "routes": [
+   "/api/chatbot",
+   "/oauth/revoke",
+   "/oauth/token",
+   "/private/2214997/c1s-platform-bff/graphql",
+   "/v2/logout"
+  ],
+  "graphql_ops": [],
+  "updated": "2027-01-01 08:11:09 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://mozart-ui-qa.aws-cof-qa-bluetarp.capitalonegslbex.com/ext/acq-assets/cof_common.js": {
+  "last_url": "https://mozart-ui-qa.aws-cof-qa-bluetarp.capitalonegslbex.com/ext/acq-assets/cof_common.js?single",
+  "sha256": "3c7fea7d728fdc61af49",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2027-01-01 08:11:08 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://badger-qa.capitalone.com/main-HASH.js": {
+  "last_url": "https://badger-qa.capitalone.com/main-GYGN3VXK.js",
+  "sha256": "4d4e3b8d60a47732779e",
+  "routes": [
+   "/api/associates/existingLicensePlates",
+   "/api/associates/licensePlate1States",
+   "/api/associates/licensePlate2States"
+  ],
+  "graphql_ops": [],
+  "updated": "2027-01-01 08:11:07 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true,
+  "v28_swept": true
+ },
+ "https://badger-qa.capitalone.com/chunk-HASH.js": {
+  "last_url": "https://badger-qa.capitalone.com/chunk-3VQRZMBN.js",
+  "sha256": "a0c379c98be0fc02c8c9",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2027-01-01 08:11:06 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://airkey-qa.capitalone.com/assets/index-BL_m3vdZ.js": {
+  "last_url": "https://airkey-qa.capitalone.com/assets/index-BL_m3vdZ.js",
+  "sha256": "36d53393a6e4bb4a737b",
+  "routes": [
+   "/v1/metrics",
+   "/v1/traces"
+  ],
+  "graphql_ops": [],
+  "updated": "2027-01-01 08:11:06 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true,
+  "v28_swept": true
+ },
+ "https://coaf-lienholder-mfe-qa.capitalone.com/registerSW.js": {
+  "last_url": "https://coaf-lienholder-mfe-qa.capitalone.com/registerSW.js",
+  "sha256": "9742073ef7fc795e7673",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2027-01-01 08:11:05 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://coaf-lienholder-mfe-qa.capitalone.com/lienholder-mfe.js": {
+  "last_url": "https://coaf-lienholder-mfe-qa.capitalone.com/lienholder-mfe.js",
+  "sha256": "639403d4f559d33a5ad4",
+  "routes": [
+   "/private/5032386/"
+  ],
+  "graphql_ops": [],
+  "updated": "2027-01-01 08:11:05 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true,
+  "v28_swept": true
+ },
+ "https://fs-vehicle-and-loan-mfe.aws-fs1-qa.capitalonegslbex.com/vehicle-and-loan-mfe.js": {
+  "last_url": "https://fs-vehicle-and-loan-mfe.aws-fs1-qa.capitalonegslbex.com/vehicle-and-loan-mfe.js",
+  "sha256": "94d97736b29cca5f083b",
+  "routes": [
+   "/private/5010986",
+   "/private/5010986/"
+  ],
+  "graphql_ops": [],
+  "updated": "2027-01-01 08:11:04 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true,
+  "v28_swept": true
+ },
+ "https://creditkeeper-qa.capitalone.com/js/snowplow.js": {
+  "last_url": "https://creditkeeper-qa.capitalone.com/js/snowplow.js",
+  "sha256": "0ddca2ff2c7b3b776c77",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2027-01-01 08:11:03 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://creditkeeper-qa.capitalone.com/js/main.HASH.js": {
+  "last_url": "https://creditkeeper-qa.capitalone.com/js/main.0b20ed5cae0b2bc89941.js",
+  "sha256": "2d9b830789089fd7f8e3",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2027-01-01 08:11:03 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://creditkeeper-qa.capitalone.com/js/new-relic.js": {
+  "last_url": "https://creditkeeper-qa.capitalone.com/js/new-relic.js",
+  "sha256": "f85b8f3e88165f016c84",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2027-01-01 08:11:01 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://creditkeeper-qa.capitalone.com/js/potomac.js": {
+  "last_url": "https://creditkeeper-qa.capitalone.com/js/potomac.js",
+  "sha256": "8511dffda2a2585b82ce",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2027-01-01 08:11:01 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://creditkeeper-qa.capitalone.com/js/code-beacon.js": {
+  "last_url": "https://creditkeeper-qa.capitalone.com/js/code-beacon.js",
+  "sha256": "ab6fa4d54de9b88c37bd",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2027-01-01 08:11:01 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://creditkeeper-qa.capitalone.com/assets/enterprise/ck/cof/ot/c1.js": {
+  "last_url": "https://creditkeeper-qa.capitalone.com/assets/enterprise/ck/cof/ot/c1.js",
+  "sha256": "3fd7fbc0a860834bbf7f",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2027-01-01 08:10:59 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://integrations-manageexpenses.capitalone.com/main.HASH.js": {
+  "last_url": "https://integrations-manageexpenses.capitalone.com/main.9d6ee88f371ebf48.js",
+  "sha256": "ef3ce8702161a9532ad9",
+  "routes": [
+   "/api/auth/",
+   "/auth/cluster_domain/",
+   "/auth/login/",
+   "/auth/login_with_refresh_token/",
+   "/auth/redirect",
+   "/auth/refresh/"
+  ],
+  "graphql_ops": [],
+  "updated": "2027-01-01 08:10:55 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://integrations-manageexpenses.capitalone.com/runtime.HASH.js": {
+  "last_url": "https://integrations-manageexpenses.capitalone.com/runtime.cee9fba49fe48aa5.js",
+  "sha256": "634f8a513dde8f667285",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2027-01-01 08:10:53 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://cashflow-qa.capitalone.com/static/js-modules/banno/banno-plugin-framework-bridge.js": {
+  "last_url": "https://cashflow-qa.capitalone.com/static/js-modules/banno/banno-plugin-framework-bridge.js",
+  "sha256": "be1b95eff8cbe1346c70",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2027-01-01 08:10:53 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://cashflow-qa.capitalone.com/assets/index-BA21OeMs.js": {
+  "last_url": "https://cashflow-qa.capitalone.com/assets/index-BA21OeMs.js",
+  "sha256": "47c31c1bdac102e08897",
+  "routes": [
+   "/api/early_access_features",
+   "/api/product_tours",
+   "/api/surveys",
+   "/api/v2/{param}",
+   "/api/web_experiments"
+  ],
+  "graphql_ops": [],
+  "updated": "2027-01-01 08:10:53 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true,
+  "v28_swept": true
+ },
+ "https://cashflow-qa.capitalone.com/config.js": {
+  "last_url": "https://cashflow-qa.capitalone.com/config.js",
+  "sha256": "4dd025763c44615839e7",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2027-01-01 08:10:51 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://vesper-travel.capitalone.com/js/pt-travel-wallet-module.HASH.js": {
+  "last_url": "https://vesper-travel.capitalone.com/js/pt-travel-wallet-module.eddd3a7c8960113dfcc4.js",
+  "sha256": "3fa6a0440d9bd638790b",
+  "routes": [
+   "/api/v0"
+  ],
+  "graphql_ops": [],
+  "updated": "2027-01-01 08:10:21 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://vesper-travel.capitalone.com/js/pt-premier-collection-module.HASH.js": {
+  "last_url": "https://vesper-travel.capitalone.com/js/pt-premier-collection-module.c5d7913f2cd0e1d756b7.js",
+  "sha256": "41feae8920e0814ee79b",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2027-01-01 08:10:20 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://vesper-travel.capitalone.com/js/pt-terms-module.HASH.js": {
+  "last_url": "https://vesper-travel.capitalone.com/js/pt-terms-module.0fa09b13a88c994e5a4b.js",
+  "sha256": "ec3cfb7d3d4d859e8628",
+  "routes": [
+   "/api/v0"
+  ],
+  "graphql_ops": [],
+  "updated": "2027-01-01 08:10:20 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://vesper-travel.capitalone.com/js/pt-experiences-module.HASH.js": {
+  "last_url": "https://vesper-travel.capitalone.com/js/pt-experiences-module.9195fe1d397e93efb5af.js",
+  "sha256": "db5f1a4129ec75614d01",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2027-01-01 08:10:19 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://vesper-travel.capitalone.com/js/pt-flights-module.HASH.js": {
+  "last_url": "https://vesper-travel.capitalone.com/js/pt-flights-module.7e362352766896ae2046.js",
+  "sha256": "9ad0902b8e4a45ac9921",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2027-01-01 08:10:19 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://vesper-travel.capitalone.com/js/pt-hotels-module.HASH.js": {
+  "last_url": "https://vesper-travel.capitalone.com/js/pt-hotels-module.d234f6972d478a82a988.js",
+  "sha256": "b2a72a0dcd36b2864386",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2027-01-01 08:10:19 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://vesper-travel.capitalone.com/js/pt-packages-module.HASH.js": {
+  "last_url": "https://vesper-travel.capitalone.com/js/pt-packages-module.0deed49214e85878c5aa.js",
+  "sha256": "f992e4390e335f91a0b0",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2027-01-01 08:10:19 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://vesper-travel.capitalone.com/js/pt-exchange-module.HASH.js": {
+  "last_url": "https://vesper-travel.capitalone.com/js/pt-exchange-module.4703c0e89b85c2eb6535.js",
+  "sha256": "edad5f936395cfb08239",
+  "routes": [
+   "/api/v0"
+  ],
+  "graphql_ops": [],
+  "updated": "2027-01-01 08:10:17 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://vesper-travel.capitalone.com/js/pt-cars-module.HASH.js": {
+  "last_url": "https://vesper-travel.capitalone.com/js/pt-cars-module.6888c198884b4d010c6c.js",
+  "sha256": "e78656b9ad4024f5fdae",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2027-01-01 08:10:15 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://vesper-travel.capitalone.com/js/pt-customer-profile-module.HASH.js": {
+  "last_url": "https://vesper-travel.capitalone.com/js/pt-customer-profile-module.6d4f14eb4b6eaf610289.js",
+  "sha256": "9474bf11d444f9c7027c",
+  "routes": [
+   "/api/v0"
+  ],
+  "graphql_ops": [],
+  "updated": "2027-01-01 08:10:15 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://vesper-travel.capitalone.com/js/pt-agent-auth-module.HASH.js": {
+  "last_url": "https://vesper-travel.capitalone.com/js/pt-agent-auth-module.ec736277e66678f594b5.js",
+  "sha256": "32d9b485373829c7a8a7",
+  "routes": [
+   "/api/v0"
+  ],
+  "graphql_ops": [],
+  "updated": "2027-01-01 08:10:13 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://vesper-travel.capitalone.com/js/pt-auth-module.HASH.js": {
+  "last_url": "https://vesper-travel.capitalone.com/js/pt-auth-module.feff2c810840c1083e33.js",
+  "sha256": "ae15a308c215f709e83f",
+  "routes": [
+   "/api/v0"
+  ],
+  "graphql_ops": [],
+  "updated": "2027-01-01 08:10:13 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://onetms-qa.capitalone.com/ot/ot.js": {
+  "last_url": "https://onetms-qa.capitalone.com/ot/ot.js",
+  "sha256": "e058d18c8b8cb0374fb5",
+  "routes": [
+   "/private/4117180/ev"
+  ],
+  "graphql_ops": [],
+  "updated": "2027-01-01 08:09:55 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true,
+  "v28_swept": true
+ },
+ "https://coaf-offers-mfe-qa.capitalone.com/offers-mfe.js": {
+  "last_url": "https://coaf-offers-mfe-qa.capitalone.com/offers-mfe.js",
+  "sha256": "7fb2ffcf80fe5680cc89",
+  "routes": [
+   "/private/5032386/"
+  ],
+  "graphql_ops": [],
+  "updated": "2027-01-01 08:09:54 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true,
+  "v28_swept": true
+ },
+ "https://travel-qa.capitalone.com/js/pt-travel-wallet-module.HASH.js": {
+  "last_url": "https://travel-qa.capitalone.com/js/pt-travel-wallet-module.3186717c1769e55d4611.js",
+  "sha256": "8fe94c381e9d64926aa9",
+  "routes": [
+   "/api/v0"
+  ],
+  "graphql_ops": [],
+  "updated": "2027-01-01 08:09:48 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://travel-qa.capitalone.com/js/pt-packages-module.HASH.js": {
+  "last_url": "https://travel-qa.capitalone.com/js/pt-packages-module.d84b44885d0bb16ebb1d.js",
+  "sha256": "f4b37b2a86f6816bba87",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2027-01-01 08:09:47 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://travel-qa.capitalone.com/js/pt-premier-collection-module.HASH.js": {
+  "last_url": "https://travel-qa.capitalone.com/js/pt-premier-collection-module.6dcadb99b0c42a974852.js",
+  "sha256": "83ad637d68466878b544",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2027-01-01 08:09:47 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://travel-qa.capitalone.com/js/pt-terms-module.HASH.js": {
+  "last_url": "https://travel-qa.capitalone.com/js/pt-terms-module.944a65ca13774c6ad643.js",
+  "sha256": "6f1567d3a335d941b12b",
+  "routes": [
+   "/api/v0"
+  ],
+  "graphql_ops": [],
+  "updated": "2027-01-01 08:09:47 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://travel-qa.capitalone.com/js/pt-experiences-module.HASH.js": {
+  "last_url": "https://travel-qa.capitalone.com/js/pt-experiences-module.ead49f9e7b3b643c3605.js",
+  "sha256": "53f929c669622616936c",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2027-01-01 08:09:46 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://travel-qa.capitalone.com/js/pt-flights-module.HASH.js": {
+  "last_url": "https://travel-qa.capitalone.com/js/pt-flights-module.5a40cfc98807785a963e.js",
+  "sha256": "cec8b08a7f62a82b491b",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2027-01-01 08:09:46 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://travel-qa.capitalone.com/js/pt-hotels-module.HASH.js": {
+  "last_url": "https://travel-qa.capitalone.com/js/pt-hotels-module.fba1ffc4144bace3388a.js",
+  "sha256": "ff4e1ace328a4d2e7a03",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2027-01-01 08:09:46 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://travel-qa.capitalone.com/js/pt-exchange-module.HASH.js": {
+  "last_url": "https://travel-qa.capitalone.com/js/pt-exchange-module.ae78d9c0d403ca1bd77c.js",
+  "sha256": "add11f91982eb76a2ea5",
+  "routes": [
+   "/api/v0"
+  ],
+  "graphql_ops": [],
+  "updated": "2027-01-01 08:09:45 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://travel-qa.capitalone.com/js/pt-cars-module.HASH.js": {
+  "last_url": "https://travel-qa.capitalone.com/js/pt-cars-module.08804b57e928eaa62287.js",
+  "sha256": "5c3a8c67bd1a9a9d64f9",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2027-01-01 08:09:42 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://travel-qa.capitalone.com/js/pt-customer-profile-module.HASH.js": {
+  "last_url": "https://travel-qa.capitalone.com/js/pt-customer-profile-module.5d6b14ebd9a0a19692c2.js",
+  "sha256": "2c3d5425945f354ff58f",
+  "routes": [
+   "/api/v0"
+  ],
+  "graphql_ops": [],
+  "updated": "2027-01-01 08:09:42 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://travel-qa.capitalone.com/js/pt-auth-module.HASH.js": {
+  "last_url": "https://travel-qa.capitalone.com/js/pt-auth-module.0d051e31f8e3e7cb4ddd.js",
+  "sha256": "3000eb179005ff04800b",
+  "routes": [
+   "/api/v0"
+  ],
+  "graphql_ops": [],
+  "updated": "2027-01-01 08:09:40 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true,
+  "v28_swept": true
+ },
+ "https://travel-qa.capitalone.com/js/pt-agent-auth-module.HASH.js": {
+  "last_url": "https://travel-qa.capitalone.com/js/pt-agent-auth-module.645b9e7b008f7f9b9ca1.js",
+  "sha256": "92592b957f6a9ba83182",
+  "routes": [
+   "/api/v0"
+  ],
+  "graphql_ops": [],
+  "updated": "2027-01-01 08:09:39 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true,
+  "v28_swept": true
+ },
+ "https://travel-qa.capitalone.com/js/main.HASH.js": {
+  "last_url": "https://travel-qa.capitalone.com/js/main.72ba04e9a3dca1b769ce.js",
+  "sha256": "a2b9866c7f112a270323",
+  "routes": [
+   "/api/v0",
+   "/api/v2"
+  ],
+  "graphql_ops": [],
+  "updated": "2027-01-01 08:09:37 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true,
+  "v28_swept": true
+ },
+ "https://vesper-qa.capitalone.com/js/pt-flights-module.HASH.js": {
+  "last_url": "https://vesper-qa.capitalone.com/js/pt-flights-module.53714531ed472801fb07.js",
+  "sha256": "903ae85ade7f2ebf6506",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2027-01-01 08:09:27 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://vesper-qa.capitalone.com/js/pt-hotels-module.HASH.js": {
+  "last_url": "https://vesper-qa.capitalone.com/js/pt-hotels-module.c0538a7f535c47dacd73.js",
+  "sha256": "c78fd82f595f28f2ea03",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2027-01-01 08:09:27 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://vesper-qa.capitalone.com/js/pt-premier-collection-module.HASH.js": {
+  "last_url": "https://vesper-qa.capitalone.com/js/pt-premier-collection-module.a3e1129b276a016149c5.js",
+  "sha256": "6633aba4f94003cabfaa",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2027-01-01 08:09:27 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://vesper-qa.capitalone.com/js/pt-experiences-module.HASH.js": {
+  "last_url": "https://vesper-qa.capitalone.com/js/pt-experiences-module.201821cdb5958f26530c.js",
+  "sha256": "9d6ce42a6f439afcf1b4",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2027-01-01 08:09:26 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://vesper-qa.capitalone.com/js/pt-exchange-module.HASH.js": {
+  "last_url": "https://vesper-qa.capitalone.com/js/pt-exchange-module.dde572efc2ee2fd7bf91.js",
+  "sha256": "0e477adc0f7cc04c9fb2",
+  "routes": [
+   "/api/v0"
+  ],
+  "graphql_ops": [],
+  "updated": "2027-01-01 08:09:23 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true,
+  "v28_swept": true
+ },
+ "https://vesper-qa.capitalone.com/js/pt-customer-profile-module.HASH.js": {
+  "last_url": "https://vesper-qa.capitalone.com/js/pt-customer-profile-module.9affd6d7c8e65bcf648a.js",
+  "sha256": "e72c19c00d12c1ef91f6",
+  "routes": [
+   "/api/v0"
+  ],
+  "graphql_ops": [],
+  "updated": "2027-01-01 08:09:15 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true,
+  "v28_swept": true
+ },
+ "https://vesper-qa.capitalone.com/js/pt-cars-module.HASH.js": {
+  "last_url": "https://vesper-qa.capitalone.com/js/pt-cars-module.0e8647a6463958a90e03.js",
+  "sha256": "6a8109fe95e7b7dbe128",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2027-01-01 08:09:13 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://vesper-qa.capitalone.com/js/pt-auth-module.HASH.js": {
+  "last_url": "https://vesper-qa.capitalone.com/js/pt-auth-module.fad21121e3ab85ae4824.js",
+  "sha256": "fcca6fb3c571c8b2f66c",
+  "routes": [
+   "/api/v0"
+  ],
+  "graphql_ops": [],
+  "updated": "2027-01-01 08:09:06 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true,
+  "v28_swept": true
+ },
+ "https://enrollaccountusers.83481acd37.capitalonegslbex.com/main.HASH.js": {
+  "last_url": "https://enrollaccountusers.83481acd37.capitalonegslbex.com/main.cac2e1a854cb5385.js",
+  "sha256": "af9465e0c2d00af1197d",
+  "routes": [
+   "/api/config",
+   "/api/features"
+  ],
+  "graphql_ops": [],
+  "updated": "2027-01-01 07:18:48 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true,
+  "v28_swept": true
+ },
+ "https://enrollaccountusers.83481acd37.capitalonegslbex.com/runtime.HASH.js": {
+  "last_url": "https://enrollaccountusers.83481acd37.capitalonegslbex.com/runtime.6ea6800939e5b80a.js",
+  "sha256": "39a25c73270b0a92f002",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2027-01-01 07:18:47 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://enrollaccountusers.83481acd37.capitalonegslbex.com/scripts.HASH.js": {
+  "last_url": "https://enrollaccountusers.83481acd37.capitalonegslbex.com/scripts.fa102cf4a6e09ac1.js",
+  "sha256": "2535e04150bf89d66a21",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2027-01-01 07:18:47 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
  "https://mozart-ui-prod.aws-cof-prd-bluetarp.capitalonegslbex.com/ext/acq-assets/cof_common.js": {
   "last_url": "https://mozart-ui-prod.aws-cof-prd-bluetarp.capitalonegslbex.com/ext/acq-assets/cof_common.js?single",
   "sha256": "5ecfb8e1348c5cabbcb2",
@@ -147,7 +929,8 @@
   "updated": "2027-01-01 07:17:46 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
-  "v50_js_audited": true
+  "v50_js_audited": true,
+  "v28_swept": true
  },
  "https://vesper-travel.capitalone.com/js/739.HASH.js": {
   "last_url": "https://vesper-travel.capitalone.com/js/739.1e840eff228fad59a36e.js",
@@ -159,7 +942,8 @@
   "updated": "2027-01-01 07:17:44 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
-  "v50_js_audited": true
+  "v50_js_audited": true,
+  "v28_swept": true
  },
  "https://brextravel-qa.capitalone.com/js/pt-experiences-module.HASH.js": {
   "last_url": "https://brextravel-qa.capitalone.com/js/pt-experiences-module.17f4d7c0d4e656aac51f.js",
@@ -170,226 +954,6 @@
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
- },
- "https://creditkeeper-qa.capitalone.com/js/new-relic.js": {
-  "last_url": "https://creditkeeper-qa.capitalone.com/js/new-relic.js",
-  "sha256": "f85b8f3e88165f016c84",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2027-01-01 07:17:22 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v50_js_audited": true
- },
- "https://creditkeeper-qa.capitalone.com/js/potomac.js": {
-  "last_url": "https://creditkeeper-qa.capitalone.com/js/potomac.js",
-  "sha256": "8511dffda2a2585b82ce",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2027-01-01 07:17:22 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v50_js_audited": true
- },
- "https://creditkeeper-qa.capitalone.com/js/snowplow.js": {
-  "last_url": "https://creditkeeper-qa.capitalone.com/js/snowplow.js",
-  "sha256": "0ddca2ff2c7b3b776c77",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2027-01-01 07:17:22 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v50_js_audited": true
- },
- "https://creditkeeper-qa.capitalone.com/js/main.HASH.js": {
-  "last_url": "https://creditkeeper-qa.capitalone.com/js/main.0b20ed5cae0b2bc89941.js",
-  "sha256": "2d9b830789089fd7f8e3",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2027-01-01 07:17:21 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v50_js_audited": true
- },
- "https://creditkeeper-qa.capitalone.com/assets/enterprise/ck/cof/ot/c1.js": {
-  "last_url": "https://creditkeeper-qa.capitalone.com/assets/enterprise/ck/cof/ot/c1.js",
-  "sha256": "43565b968788e0d6c837",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2027-01-01 07:17:19 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v50_js_audited": true
- },
- "https://creditkeeper-qa.capitalone.com/js/code-beacon.js": {
-  "last_url": "https://creditkeeper-qa.capitalone.com/js/code-beacon.js",
-  "sha256": "ab6fa4d54de9b88c37bd",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2027-01-01 07:17:19 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v50_js_audited": true
- },
- "https://integrations-manageexpenses.capitalone.com/runtime.HASH.js": {
-  "last_url": "https://integrations-manageexpenses.capitalone.com/runtime.cee9fba49fe48aa5.js",
-  "sha256": "634f8a513dde8f667285",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2027-01-01 07:17:18 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v50_js_audited": true
- },
- "https://integrations-manageexpenses.capitalone.com/main.HASH.js": {
-  "last_url": "https://integrations-manageexpenses.capitalone.com/main.9d6ee88f371ebf48.js",
-  "sha256": "34b2f15b72a96eadd9b9",
-  "routes": [
-   "/api/auth/",
-   "/auth/cluster_domain/",
-   "/auth/login/",
-   "/auth/login_with_refresh_token/",
-   "/auth/redirect",
-   "/auth/refresh/"
-  ],
-  "graphql_ops": [],
-  "updated": "2027-01-01 07:17:16 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v50_js_audited": true,
-  "v28_swept": true
- },
- "https://mozart-ui-qa.aws-cof-qa-bluetarp.capitalonegslbex.com/ext/acq-assets/cof_common.js": {
-  "last_url": "https://mozart-ui-qa.aws-cof-qa-bluetarp.capitalonegslbex.com/ext/acq-assets/cof_common.js?single",
-  "sha256": "5ecfb8e1348c5cabbcb2",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2027-01-01 07:17:14 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v50_js_audited": true
- },
- "https://cashflow-qa.capitalone.com/config.js": {
-  "last_url": "https://cashflow-qa.capitalone.com/config.js",
-  "sha256": "4dd025763c44615839e7",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2027-01-01 07:17:13 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v50_js_audited": true
- },
- "https://cashflow-qa.capitalone.com/static/js-modules/banno/banno-plugin-framework-bridge.js": {
-  "last_url": "https://cashflow-qa.capitalone.com/static/js-modules/banno/banno-plugin-framework-bridge.js",
-  "sha256": "be1b95eff8cbe1346c70",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2027-01-01 07:17:13 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v50_js_audited": true
- },
- "https://cashflow-qa.capitalone.com/assets/index-BA21OeMs.js": {
-  "last_url": "https://cashflow-qa.capitalone.com/assets/index-BA21OeMs.js",
-  "sha256": "47c31c1bdac102e08897",
-  "routes": [
-   "/api/early_access_features",
-   "/api/product_tours",
-   "/api/surveys",
-   "/api/v2/{param}",
-   "/api/web_experiments"
-  ],
-  "graphql_ops": [],
-  "updated": "2027-01-01 07:17:11 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v50_js_audited": true,
-  "v28_swept": true
- },
- "https://coaf-lienholder-mfe-qa.capitalone.com/registerSW.js": {
-  "last_url": "https://coaf-lienholder-mfe-qa.capitalone.com/registerSW.js",
-  "sha256": "9742073ef7fc795e7673",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2027-01-01 07:17:09 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v50_js_audited": true
- },
- "https://coaf-lienholder-mfe-qa.capitalone.com/lienholder-mfe.js": {
-  "last_url": "https://coaf-lienholder-mfe-qa.capitalone.com/lienholder-mfe.js",
-  "sha256": "639403d4f559d33a5ad4",
-  "routes": [
-   "/private/5032386/"
-  ],
-  "graphql_ops": [],
-  "updated": "2027-01-01 07:17:08 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v50_js_audited": true,
-  "v28_swept": true
- },
- "https://airkey-qa.capitalone.com/assets/index-BL_m3vdZ.js": {
-  "last_url": "https://airkey-qa.capitalone.com/assets/index-BL_m3vdZ.js",
-  "sha256": "36d53393a6e4bb4a737b",
-  "routes": [
-   "/v1/metrics",
-   "/v1/traces"
-  ],
-  "graphql_ops": [],
-  "updated": "2027-01-01 07:17:05 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v50_js_audited": true,
-  "v28_swept": true
- },
- "https://fs-vehicle-and-loan-mfe.aws-fs1-qa.capitalonegslbex.com/vehicle-and-loan-mfe.js": {
-  "last_url": "https://fs-vehicle-and-loan-mfe.aws-fs1-qa.capitalonegslbex.com/vehicle-and-loan-mfe.js",
-  "sha256": "94d97736b29cca5f083b",
-  "routes": [
-   "/private/5010986",
-   "/private/5010986/"
-  ],
-  "graphql_ops": [],
-  "updated": "2027-01-01 07:17:03 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v50_js_audited": true,
-  "v28_swept": true
- },
- "https://enrollaccountusers.83481acd37.capitalonegslbex.com/runtime.HASH.js": {
-  "last_url": "https://enrollaccountusers.83481acd37.capitalonegslbex.com/runtime.6ea6800939e5b80a.js",
-  "sha256": "39a25c73270b0a92f002",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2027-01-01 07:18:47 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v50_js_audited": true
- },
- "https://enrollaccountusers.83481acd37.capitalonegslbex.com/scripts.HASH.js": {
-  "last_url": "https://enrollaccountusers.83481acd37.capitalonegslbex.com/scripts.fa102cf4a6e09ac1.js",
-  "sha256": "2535e04150bf89d66a21",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2027-01-01 07:18:47 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v50_js_audited": true
- },
- "https://enrollaccountusers.83481acd37.capitalonegslbex.com/main.HASH.js": {
-  "last_url": "https://enrollaccountusers.83481acd37.capitalonegslbex.com/main.cac2e1a854cb5385.js",
-  "sha256": "af9465e0c2d00af1197d",
-  "routes": [
-   "/api/config",
-   "/api/features"
-  ],
-  "graphql_ops": [],
-  "updated": "2027-01-01 07:18:48 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v50_js_audited": true,
-  "v28_swept": true
  },
  "https://travel-qa.capitalone.com/js/841.HASH.js": {
   "last_url": "https://travel-qa.capitalone.com/js/841.ef5788c8503c73f43df3.js",
@@ -416,7 +980,8 @@
   "updated": "2027-01-01 07:16:56 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
-  "v50_js_audited": true
+  "v50_js_audited": true,
+  "v28_swept": true
  },
  "https://travel-qa.capitalone.com/js/739.HASH.js": {
   "last_url": "https://travel-qa.capitalone.com/js/739.d4c9fba872b257d453cc.js",
@@ -428,7 +993,8 @@
   "updated": "2027-01-01 07:16:53 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
-  "v50_js_audited": true
+  "v50_js_audited": true,
+  "v28_swept": true
  },
  "https://travel-qa.capitalone.com/js/692.HASH.js": {
   "last_url": "https://travel-qa.capitalone.com/js/692.05b95b9a0229383486e3.js",
@@ -483,7 +1049,8 @@
   "updated": "2027-01-01 07:16:17 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
-  "v50_js_audited": true
+  "v50_js_audited": true,
+  "v28_swept": true
  },
  "https://coaf-creditpull-mfe-qa.capitalone.com/assets/http.worker-B_q9TbYL.js": {
   "last_url": "https://coaf-creditpull-mfe-qa.capitalone.com/assets/http.worker-B_q9TbYL.js",
@@ -1048,16 +1615,6 @@
   "v48_js_audited": true,
   "v50_js_audited": true
  },
- "https://developer.capitalone.com/caliperx2/caliperx2.js": {
-  "last_url": "https://developer.capitalone.com/caliperx2/caliperx2.js",
-  "sha256": "768f09b3f411edeaee1c",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2027-01-01 06:03:27 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v50_js_audited": true
- },
  "https://dining-qaportal.capitalone.com/newRelicEnv.js": {
   "last_url": "https://dining-qaportal.capitalone.com/newRelicEnv.js",
   "sha256": "a28741243029f9f925a9",
@@ -1510,7 +2067,8 @@
   "updated": "2027-01-01 06:02:58 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
-  "v50_js_audited": true
+  "v50_js_audited": true,
+  "v28_swept": true
  },
  "https://provato-qa.capitalone.com/assets/index-CgM2K7Uw.js": {
   "last_url": "https://provato-qa.capitalone.com/assets/index-CgM2K7Uw.js",
@@ -1890,7 +2448,8 @@
   "updated": "2027-01-01 06:01:48 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
-  "v50_js_audited": true
+  "v50_js_audited": true,
+  "v28_swept": true
  },
  "https://brextravel-qa.capitalone.com/js/pt-travel-wallet-module.HASH.js": {
   "last_url": "https://brextravel-qa.capitalone.com/js/pt-travel-wallet-module.6136d47d115eec0d0790.js",
@@ -1902,7 +2461,8 @@
   "updated": "2027-01-01 06:01:48 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
-  "v50_js_audited": true
+  "v50_js_audited": true,
+  "v28_swept": true
  },
  "https://brextravel-qa.capitalone.com/js/pt-customer-profile-module.HASH.js": {
   "last_url": "https://brextravel-qa.capitalone.com/js/pt-customer-profile-module.446287c2ef86a68d1589.js",
@@ -1914,7 +2474,8 @@
   "updated": "2027-01-01 06:01:46 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
-  "v50_js_audited": true
+  "v50_js_audited": true,
+  "v28_swept": true
  },
  "https://brextravel-qa.capitalone.com/js/pt-auth-module.HASH.js": {
   "last_url": "https://brextravel-qa.capitalone.com/js/pt-auth-module.e34f17d3572cf3bc3294.js",
@@ -1926,7 +2487,8 @@
   "updated": "2027-01-01 06:01:45 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
-  "v50_js_audited": true
+  "v50_js_audited": true,
+  "v28_swept": true
  },
  "https://brextravel-qa.capitalone.com/js/pt-agent-auth-module.HASH.js": {
   "last_url": "https://brextravel-qa.capitalone.com/js/pt-agent-auth-module.58a6ee724eefc8cbc920.js",
@@ -1938,7 +2500,8 @@
   "updated": "2027-01-01 06:01:44 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
-  "v50_js_audited": true
+  "v50_js_audited": true,
+  "v28_swept": true
  },
  "https://businesstravel-qa.capitalone.com/js/pt-travel-wallet-module.HASH.js": {
   "last_url": "https://businesstravel-qa.capitalone.com/js/pt-travel-wallet-module.5a93001773446d7196f1.js",
@@ -1950,7 +2513,8 @@
   "updated": "2027-01-01 06:01:36 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
-  "v50_js_audited": true
+  "v50_js_audited": true,
+  "v28_swept": true
  },
  "https://businesstravel-qa.capitalone.com/js/pt-packages-module.HASH.js": {
   "last_url": "https://businesstravel-qa.capitalone.com/js/pt-packages-module.a17de7727d49d83de5cd.js",
@@ -1982,7 +2546,8 @@
   "updated": "2027-01-01 06:01:35 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
-  "v50_js_audited": true
+  "v50_js_audited": true,
+  "v28_swept": true
  },
  "https://businesstravel-qa.capitalone.com/js/pt-experiences-module.HASH.js": {
   "last_url": "https://businesstravel-qa.capitalone.com/js/pt-experiences-module.b5c051dbd7396735ad6e.js",
@@ -2004,7 +2569,8 @@
   "updated": "2027-01-01 06:01:33 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
-  "v50_js_audited": true
+  "v50_js_audited": true,
+  "v28_swept": true
  },
  "https://developer.capitalone.com/ui-shell/assets/theme-init.js": {
   "last_url": "https://developer.capitalone.com/ui-shell/assets/theme-init.js",
@@ -2049,7 +2615,8 @@
   "updated": "2027-01-01 06:01:16 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
-  "v50_js_audited": true
+  "v50_js_audited": true,
+  "v28_swept": true
  },
  "https://vesper-qa.capitalone.com/js/pt-terms-module.HASH.js": {
   "last_url": "https://vesper-qa.capitalone.com/js/pt-terms-module.91c7637490423155cf36.js",
@@ -2061,7 +2628,8 @@
   "updated": "2027-01-01 06:01:14 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
-  "v50_js_audited": true
+  "v50_js_audited": true,
+  "v28_swept": true
  },
  "https://vesper-qa.capitalone.com/js/pt-packages-module.HASH.js": {
   "last_url": "https://vesper-qa.capitalone.com/js/pt-packages-module.73339822109f4dd7f524.js",
@@ -2161,7 +2729,8 @@
   "updated": "2027-01-01 03:18:24 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
-  "v50_js_audited": true
+  "v50_js_audited": true,
+  "v28_swept": true
  },
  "https://vesper-qa.capitalone.com/js/535.HASH.js": {
   "last_url": "https://vesper-qa.capitalone.com/js/535.ca4758ffd065eed4cb4e.js",
@@ -2355,7 +2924,8 @@
   "updated": "2027-01-01 03:18:14 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
-  "v50_js_audited": true
+  "v50_js_audited": true,
+  "v28_swept": true
  },
  "https://vesper-qa.capitalone.com/1798738107048/environment/vesper/env.js": {
   "last_url": "https://vesper-qa.capitalone.com/1798738107048/environment/vesper/env.js",
@@ -2952,7 +3522,8 @@
   "updated": "2027-01-01 03:17:31 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
-  "v50_js_audited": true
+  "v50_js_audited": true,
+  "v28_swept": true
  },
  "https://businesstravel-qa.capitalone.com/js/168.HASH.js": {
   "last_url": "https://businesstravel-qa.capitalone.com/js/168.7b63f6253aa164ae2bc5.js",
@@ -2978,7 +3549,8 @@
   "updated": "2027-01-01 03:17:28 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
-  "v50_js_audited": true
+  "v50_js_audited": true,
+  "v28_swept": true
  },
  "https://businesstravel-qa.capitalone.com/js/841.HASH.js": {
   "last_url": "https://businesstravel-qa.capitalone.com/js/841.eaf05fe3c45c4382ee78.js",
@@ -3172,7 +3744,8 @@
   "updated": "2027-01-01 03:17:18 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
-  "v50_js_audited": true
+  "v50_js_audited": true,
+  "v28_swept": true
  },
  "https://businesstravel-qa.capitalone.com/js/runtime.HASH.js": {
   "last_url": "https://businesstravel-qa.capitalone.com/js/runtime.ed9ebac19b041f52da52.js",
@@ -3479,564 +4052,5 @@
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
- },
- "https://provato-qa.5bd3302a2f.capitalonegslbex.com/assets/index-CgM2K7Uw.js": {
-  "last_url": "https://provato-qa.5bd3302a2f.capitalonegslbex.com/assets/index-CgM2K7Uw.js",
-  "sha256": "206b310fd566b04e2de8",
-  "routes": [
-   "/private/8482904/assisted-verification-links"
-  ],
-  "graphql_ops": [],
-  "updated": "2027-01-01 00:18:17 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v50_js_audited": true,
-  "v28_swept": true
- },
- "https://inventory-analytics-ui-qa.capitalone.com/inventory-analytics-ui-0.1.bundle.js": {
-  "last_url": "https://inventory-analytics-ui-qa.capitalone.com/inventory-analytics-ui-0.1.bundle.js",
-  "sha256": "7393ce10fb12efd5c601",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2027-01-01 00:18:17 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v50_js_audited": true
- },
- "https://autorefi-ext-preprod.capitalone.com/host-app-ui.js": {
-  "last_url": "https://autorefi-ext-preprod.capitalone.com/host-app-ui.js",
-  "sha256": "5534e1187054f68d4a4b",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2027-01-01 00:18:17 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v50_js_audited": true
- },
- "https://hosts-qa-travel.capitalone.com/next/assets/index-DX28JLgN.js": {
-  "last_url": "https://hosts-qa-travel.capitalone.com/next/assets/index-DX28JLgN.js",
-  "sha256": "21f3e44a70dca1bb0449",
-  "routes": [
-   "/api/host/{param}",
-   "/api/{param}",
-   "/v1/accounts:delete",
-   "/v1/accounts:lookup",
-   "/v1/accounts:resetPassword",
-   "/v1/accounts:sendVerificationCode",
-   "/v1/accounts:signInWithCustomToken",
-   "/v1/accounts:signInWithEmailLink",
-   "/v1/accounts:signInWithIdp",
-   "/v1/accounts:signInWithPassword",
-   "/v1/accounts:signInWithPhoneNumber",
-   "/v1/accounts:signUp",
-   "/v1/accounts:update",
-   "/v1/projects",
-   "/v1/recaptchaParams",
-   "/v1/token",
-   "/v2/accounts/mfaEnrollment:finalize",
-   "/v2/accounts/mfaEnrollment:start",
-   "/v2/accounts/mfaSignIn:finalize",
-   "/v2/accounts/mfaSignIn:start",
-   "/v2/accounts:revokeToken",
-   "/v2/passwordPolicy",
-   "/v2/recaptchaConfig"
-  ],
-  "graphql_ops": [],
-  "updated": "2027-01-01 00:18:15 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v50_js_audited": true,
-  "v28_swept": true
- },
- "https://autorefi-ext-preprod.capitalone.com/refi/shape-scripts/cof_common.js": {
-  "last_url": "https://autorefi-ext-preprod.capitalone.com/refi/shape-scripts/cof_common.js",
-  "sha256": "0afa46ee629ba0ec216a",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2027-01-01 00:18:15 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v50_js_audited": true
- },
- "https://hosts-qa-travel.capitalone.com/next/theme-init.js": {
-  "last_url": "https://hosts-qa-travel.capitalone.com/next/theme-init.js",
-  "sha256": "2976b1ca6b6943b6ae79",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2027-01-01 00:18:13 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v50_js_audited": true
- },
- "https://slingshot-uat.capitalone.com/assets/index-oPZ-h3Dx.js": {
-  "last_url": "https://slingshot-uat.capitalone.com/assets/index-oPZ-h3Dx.js",
-  "sha256": "b830ddecfe37f83bfb27",
-  "routes": [
-   "/api/chatbot",
-   "/oauth/revoke",
-   "/oauth/token",
-   "/private/2214997/c1s-platform-bff/graphql",
-   "/v2/logout"
-  ],
-  "graphql_ops": [],
-  "updated": "2027-01-01 00:18:13 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v50_js_audited": true,
-  "v28_swept": true
- },
- "https://consent.aws-coreservices-qa.capitalonegslbex.com/1.0.229/runtime.HASH.js": {
-  "last_url": "https://consent.aws-coreservices-qa.capitalonegslbex.com/1.0.229/runtime.fd715f8ff2d1e988.js",
-  "sha256": "03b5546f4b42e7a890be",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2027-01-01 00:18:11 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v50_js_audited": true
- },
- "https://consent.aws-coreservices-qa.capitalonegslbex.com/1.0.229/main.HASH.js": {
-  "last_url": "https://consent.aws-coreservices-qa.capitalonegslbex.com/1.0.229/main.cd463863e22da7d9.js",
-  "sha256": "837cb50165a77f75f93d",
-  "routes": [
-   "/oauth2/consent/metadata",
-   "/oauth2/consent/submit",
-   "/oauth2/consent/success",
-   "/oauth2/consent/userdata",
-   "/oauth2/identity/consumer/logout"
-  ],
-  "graphql_ops": [],
-  "updated": "2027-01-01 00:18:11 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v50_js_audited": true,
-  "v28_swept": true
- },
- "https://slingshot.aws-cof-qa-drr-system.capitalonegslbex.com/assets/index-DVfuf1WE.js": {
-  "last_url": "https://slingshot.aws-cof-qa-drr-system.capitalonegslbex.com/assets/index-DVfuf1WE.js",
-  "sha256": "3a1cc72f798af750d188",
-  "routes": [
-   "/api/chatbot",
-   "/oauth/revoke",
-   "/oauth/token",
-   "/private/2214997/c1s-platform-bff/graphql",
-   "/v2/logout"
-  ],
-  "graphql_ops": [],
-  "updated": "2027-01-01 00:18:11 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v50_js_audited": true,
-  "v28_swept": true
- },
- "https://manageexpenses.capitalone.com/app/unsupported_browser/bowser.js": {
-  "last_url": "https://manageexpenses.capitalone.com/app/unsupported_browser/bowser.js",
-  "sha256": "fe6717a893c5217ddb08",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2027-01-01 00:18:09 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v50_js_audited": true
- },
- "https://williams-sonoma.capitalone.com/_next/static/chunks/26wf46rmuonhv.js": {
-  "last_url": "https://williams-sonoma.capitalone.com/_next/static/chunks/26wf46rmuonhv.js",
-  "sha256": "b8f28c4211550aaca35a",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2027-01-01 00:17:53 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v50_js_audited": true
- },
- "https://unionplus.capitalone.com/_next/static/VYXg9fls-SraV3xc13l9g/_clientMiddlewareManifest.js": {
-  "last_url": "https://unionplus.capitalone.com/_next/static/VYXg9fls-SraV3xc13l9g/_clientMiddlewareManifest.js",
-  "sha256": "5483e3295dc35dfe29ea",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2027-01-01 00:17:53 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v50_js_audited": true
- },
- "https://williams-sonoma.capitalone.com/_next/static/chunks/0h1cvo58jrg2l.js": {
-  "last_url": "https://williams-sonoma.capitalone.com/_next/static/chunks/0h1cvo58jrg2l.js",
-  "sha256": "8f4007d6b82025f79e66",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2027-01-01 00:17:52 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v50_js_audited": true
- },
- "https://williams-sonoma.capitalone.com/_next/static/chunks/11xy1n1mwowi4.js": {
-  "last_url": "https://williams-sonoma.capitalone.com/_next/static/chunks/11xy1n1mwowi4.js",
-  "sha256": "db3d0ac64d94e888f51c",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2027-01-01 00:17:52 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v50_js_audited": true
- },
- "https://williams-sonoma.capitalone.com/_next/static/chunks/1lqb92e3vlxin.js": {
-  "last_url": "https://williams-sonoma.capitalone.com/_next/static/chunks/1lqb92e3vlxin.js",
-  "sha256": "753e5d907eb3f02987ac",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2027-01-01 00:17:52 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v50_js_audited": true
- },
- "https://basspro.capitalone.com/_next/static/chunks/2a9_4892-s9b4.js": {
-  "last_url": "https://basspro.capitalone.com/_next/static/chunks/2a9_4892-s9b4.js",
-  "sha256": "f1e3285586172b51558f",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2027-01-01 00:17:51 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v50_js_audited": true
- },
- "https://basspro.capitalone.com/_next/static/chunks/3bc0g_fkyuz10.js": {
-  "last_url": "https://basspro.capitalone.com/_next/static/chunks/3bc0g_fkyuz10.js",
-  "sha256": "011cf07e9d01724c2b93",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2027-01-01 00:17:51 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v50_js_audited": true
- },
- "https://basspro.capitalone.com/_next/static/chunks/turbopack-2c3mg3r-05n1w.js": {
-  "last_url": "https://basspro.capitalone.com/_next/static/chunks/turbopack-2c3mg3r-05n1w.js",
-  "sha256": "b5f9b5199b99ab6c141f",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2027-01-01 00:17:51 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v50_js_audited": true
- },
- "https://williams-sonoma.capitalone.com/_next/static/VYXg9fls-SraV3xc13l9g/_buildManifest.js": {
-  "last_url": "https://williams-sonoma.capitalone.com/_next/static/VYXg9fls-SraV3xc13l9g/_buildManifest.js",
-  "sha256": "f5b10c22381a0c39cfa6",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2027-01-01 00:17:51 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v50_js_audited": true
- },
- "https://williams-sonoma.capitalone.com/_next/static/VYXg9fls-SraV3xc13l9g/_clientMiddlewareManifest.js": {
-  "last_url": "https://williams-sonoma.capitalone.com/_next/static/VYXg9fls-SraV3xc13l9g/_clientMiddlewareManifest.js",
-  "sha256": "5483e3295dc35dfe29ea",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2027-01-01 00:17:51 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v50_js_audited": true
- },
- "https://williams-sonoma.capitalone.com/_next/static/VYXg9fls-SraV3xc13l9g/_ssgManifest.js": {
-  "last_url": "https://williams-sonoma.capitalone.com/_next/static/VYXg9fls-SraV3xc13l9g/_ssgManifest.js",
-  "sha256": "cb925a80040ef4fe8b09",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2027-01-01 00:17:51 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v50_js_audited": true
- },
- "https://basspro.capitalone.com/_next/static/chunks/0h1cvo58jrg2l.js": {
-  "last_url": "https://basspro.capitalone.com/_next/static/chunks/0h1cvo58jrg2l.js",
-  "sha256": "8f4007d6b82025f79e66",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2027-01-01 00:17:50 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v50_js_audited": true
- },
- "https://basspro.capitalone.com/_next/static/chunks/11xy1n1mwowi4.js": {
-  "last_url": "https://basspro.capitalone.com/_next/static/chunks/11xy1n1mwowi4.js",
-  "sha256": "db3d0ac64d94e888f51c",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2027-01-01 00:17:50 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v50_js_audited": true
- },
- "https://basspro.capitalone.com/_next/static/chunks/1lqb92e3vlxin.js": {
-  "last_url": "https://basspro.capitalone.com/_next/static/chunks/1lqb92e3vlxin.js",
-  "sha256": "753e5d907eb3f02987ac",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2027-01-01 00:17:50 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v50_js_audited": true
- },
- "https://basspro.capitalone.com/_next/static/chunks/26wf46rmuonhv.js": {
-  "last_url": "https://basspro.capitalone.com/_next/static/chunks/26wf46rmuonhv.js",
-  "sha256": "b8f28c4211550aaca35a",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2027-01-01 00:17:50 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v50_js_audited": true
- },
- "https://fs-personal-mfe.capitalone.com/personal-mfe.js": {
-  "last_url": "https://fs-personal-mfe.capitalone.com/personal-mfe.js",
-  "sha256": "4f49bf028cbf7f65b2f3",
-  "routes": [
-   "/private/2245043/refi-user-entry-bff/search-customer-offer",
-   "/private/5010986",
-   "/private/5010986/"
-  ],
-  "graphql_ops": [],
-  "updated": "2027-01-01 00:17:49 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v50_js_audited": true,
-  "v28_swept": true
- },
- "https://basspro.capitalone.com/_next/static/VYXg9fls-SraV3xc13l9g/_buildManifest.js": {
-  "last_url": "https://basspro.capitalone.com/_next/static/VYXg9fls-SraV3xc13l9g/_buildManifest.js",
-  "sha256": "f5b10c22381a0c39cfa6",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2027-01-01 00:17:49 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v50_js_audited": true
- },
- "https://basspro.capitalone.com/_next/static/VYXg9fls-SraV3xc13l9g/_clientMiddlewareManifest.js": {
-  "last_url": "https://basspro.capitalone.com/_next/static/VYXg9fls-SraV3xc13l9g/_clientMiddlewareManifest.js",
-  "sha256": "5483e3295dc35dfe29ea",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2027-01-01 00:17:49 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v50_js_audited": true
- },
- "https://basspro.capitalone.com/_next/static/VYXg9fls-SraV3xc13l9g/_ssgManifest.js": {
-  "last_url": "https://basspro.capitalone.com/_next/static/VYXg9fls-SraV3xc13l9g/_ssgManifest.js",
-  "sha256": "cb925a80040ef4fe8b09",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2027-01-01 00:17:49 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v50_js_audited": true
- },
- "https://businesstravel-qa.capitalone.com/1798661959634/environment/capone-corporate/env.js": {
-  "last_url": "https://businesstravel-qa.capitalone.com/1798661959634/environment/capone-corporate/env.js",
-  "sha256": "86ad6f9f9baf0fad9b2e",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2027-01-01 00:17:19 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v50_js_audited": true
- },
- "https://creditkeeper-staging.capitalone.ca/js/snowplow.js": {
-  "last_url": "https://creditkeeper-staging.capitalone.ca/js/snowplow.js",
-  "sha256": "20bab8091c11aa236613",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-31 22:26:19 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v50_js_audited": true
- },
- "https://creditkeeper-staging.capitalone.ca/js/main.HASH.js": {
-  "last_url": "https://creditkeeper-staging.capitalone.ca/js/main.422118d49e2e0ca7f8ca.js",
-  "sha256": "4d35c166db4ca0770b23",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-31 22:26:19 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v50_js_audited": true
- },
- "https://manageexpenses-qa.capitalone.com/app/unsupported_browser/bowser.js": {
-  "last_url": "https://manageexpenses-qa.capitalone.com/app/unsupported_browser/bowser.js",
-  "sha256": "fe6717a893c5217ddb08",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-31 22:26:19 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v50_js_audited": true
- },
- "https://creditkeeper-staging.capitalone.ca/js/new-relic.js": {
-  "last_url": "https://creditkeeper-staging.capitalone.ca/js/new-relic.js",
-  "sha256": "4421a1ddee113942bb59",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-31 22:26:17 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v50_js_audited": true
- },
- "https://creditkeeper-staging.capitalone.ca/js/potomac.js": {
-  "last_url": "https://creditkeeper-staging.capitalone.ca/js/potomac.js",
-  "sha256": "8511dffda2a2585b82ce",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-31 22:26:17 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v50_js_audited": true
- },
- "https://creditkeeper-staging.capitalone.ca/js/code-beacon.js": {
-  "last_url": "https://creditkeeper-staging.capitalone.ca/js/code-beacon.js",
-  "sha256": "ab6fa4d54de9b88c37bd",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-31 22:26:17 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v50_js_audited": true
- },
- "https://bfp.capitalone.com/browserFingerPrintv1.min.js": {
-  "last_url": "https://bfp.capitalone.com/browserFingerPrintv1.min.js",
-  "sha256": "559d96c9ff8af5055471",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-31 22:26:17 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v50_js_audited": true
- },
- "https://copp-qa-alias.33157a668e.capitalonegslbex.com/static/js/main.HASH.chunk.js": {
-  "last_url": "https://copp-qa-alias.33157a668e.capitalonegslbex.com/static/js/main.05590408.chunk.js",
-  "sha256": "e794b467ca1cc9578d70",
-  "routes": [
-   "/admin/:tenantId/saas-users",
-   "/admin/:tenantId/saas-users/edit/:userId",
-   "/admin/:tenantId/saas-users/invitations",
-   "/admin/:tenantId/saas-users/new",
-   "/admin/banner",
-   "/admin/dashboards",
-   "/admin/faqs",
-   "/admin/faqs/:frequentlyAskedQuestionId/edit",
-   "/admin/faqs/new",
-   "/admin/frequency-types",
-   "/admin/frequency-types/:frequencyTypeCode/edit",
-   "/admin/frequency-types/new",
-   "/admin/partners",
-   "/admin/partners/:accessTypeCode/:partnerCode/edit",
-   "/admin/partners/new",
-   "/admin/report-alerts",
-   "/admin/report-categories",
-   "/admin/report-categories/:reportCategoryCode/edit",
-   "/admin/report-categories/new",
-   "/admin/users",
-   "/admin/users/:userId/edit",
-   "/admin/users/new",
-   "/api/activity/track/dashboard-fail/:dashboardId",
-   "/api/activity/track/dashboard-view/:dashboardId",
-   "/api/admin/categories",
-   "/api/admin/partners",
-   "/api/admin/partners/:partnerCode",
-   "/api/banner",
-   "/api/banner/:bannerId/disable",
-   "/api/banner/:bannerId/edit",
-   "/api/categories",
-   "/api/categories/:accessTypeCode/:partnerCode",
-   "/api/categories/:reportCategoryCode",
-   "/api/contact-us",
-   "/api/dashboards",
-   "/api/dashboards/:accessTypeCode/:partnerCode",
-   "/api/dashboards/:accessTypeCode/:partnerCode/:dashboardId",
-   "/api/dashboards/:dashboardId",
-   "/api/dashboards/content-types/:accessTypeCode/:partnerCode",
-   "/api/dashboards/partners",
-   "/api/datasets/:catalogId",
-   "/api/environment-context",
-   "/api/external-users",
-   "/api/faqs",
-   "/api/faqs/:frequentlyAskedQuestionId",
-   "/api/form/disputes",
-   "/api/form/disputes/:recordId",
-   "/api/form/disputes/history",
-   "/api/form/user-invoices",
-   "/api/form/user-invoices/:recordId",
-   "/api/frequency-types",
-   "/api/frequency-types/:frequencyTypeCode",
-   "/api/login/redirect",
-   "/api/logo/:partnerCode",
-   "/api/logout",
-   "/api/marketing/latest/:partnerCode",
-   "/api/marketing/partners",
-   "/api/marketing/upload/:partnerCode",
-   "/api/oauth2/authorization/copp",
-   "/api/partners",
-   "/api/partners/:accessTypeCode/:partnerCode",
-   "/api/quicksight/:dashboardId",
-   "/api/reasons",
-   "/api/report-monitors",
-   "/api/report-monitors/:reportMonitorId",
-   "/api/reports/:accessTypeCode/:partnerCode/:reportCategoryCode",
-   "/api/reports/:reportId",
-   "/api/reports/download",
-   "/api/reports/view/:reportId",
-   "/api/saas/role",
-   "/api/saas/tenant",
-   "/api/saas/user/:tenantId",
-   "/api/saas/user/:tenantId/:userId/email/:email",
-   "/api/saas/user/:tenantId/:userId/role/:email",
-   "/api/saas/user/:tenantId/all",
-   "/api/saas/user/:tenantId/invitations",
-   "/api/saas/user/:tenantId/invitations/:invitationId/email/:email",
-   "/api/saas/user/tenantId/:tenantId/invite",
-   "/api/saas/user/updateSelf",
-   "/api/snowflake/activity-logs/popular-dashboards/:accessTypeCode/:partnerCode",
-   "/api/user",
-   "/api/user/authenticated",
-   "/api/users",
-   "/api/users/:userId",
-   "/api/validate-recaptcha",
-   "/oauth2/oidc/logout"
-  ],
-  "graphql_ops": [],
-  "updated": "2026-12-31 22:26:16 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v50_js_audited": true,
-  "v28_swept": true
- },
- "https://copp-qa-alias.33157a668e.capitalonegslbex.com/static/js/2.HASH.chunk.js": {
-  "last_url": "https://copp-qa-alias.33157a668e.capitalonegslbex.com/static/js/2.3ef7ad02.chunk.js",
-  "sha256": "a6c7dc07004459b9910e",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-31 22:26:14 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v50_js_audited": true
- },
- "https://slingshot-uat.aws-cof-qa-drr-system.capitalonegslbex.com/assets/index-oPZ-h3Dx.js": {
-  "last_url": "https://slingshot-uat.aws-cof-qa-drr-system.capitalonegslbex.com/assets/index-oPZ-h3Dx.js",
-  "sha256": "b830ddecfe37f83bfb27",
-  "routes": [
-   "/api/chatbot",
-   "/oauth/revoke",
-   "/oauth/token",
-   "/private/2214997/c1s-platform-bff/graphql",
-   "/v2/logout"
-  ],
-  "graphql_ops": [],
-  "updated": "2026-12-31 22:26:11 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v50_js_audited": true,
-  "v28_swept": true
  }
 }
