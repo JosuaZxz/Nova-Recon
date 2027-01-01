@@ -9014,23 +9014,31 @@
  },
  "eshops.mercadolivre.com.br": {
   "url": "https://eshops.mercadolivre.com.br/",
-  "http_status": 403,
-  "title": "",
-  "redirect": "",
+  "http_status": 301,
+  "title": "301 Moved Permanently",
+  "redirect": "https://www.mercadolivre.com.br/minha-pagina/resumo",
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2027-01-01 17:07:15 UTC"
+  "last_checked": "2027-01-01 17:41:13 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "local.mercadopago.com.pe": {
   "url": "https://local.mercadopago.com.pe/",
-  "http_status": 403,
-  "title": "",
+  "http_status": 404,
+  "title": "MercadoLibre Argentina - Parece que esta página no existe",
   "redirect": "",
-  "scripts": [],
+  "scripts": [
+   "http://error.mercadolibre.com/ErrorCounterFromNginx.js"
+  ],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2027-01-01 17:07:15 UTC"
+  "last_checked": "2027-01-01 17:41:13 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "docs04.mercadopago.com.pe": {
   "url": "https://docs04.mercadopago.com.pe/",
@@ -9099,13 +9107,16 @@
  },
  "bulk-attributes.mercadolivre.com.br": {
   "url": "https://bulk-attributes.mercadolivre.com.br/",
-  "http_status": 403,
-  "title": "",
-  "redirect": "",
+  "http_status": 301,
+  "title": "301 Moved Permanently",
+  "redirect": "https://www.mercadolivre.com.br/anuncios/editor-massivo?filters=ACTIVE_WITH_INCOMPLETE_TECHNICAL_SPECIFICATION",
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2027-01-01 17:07:15 UTC"
+  "last_checked": "2027-01-01 17:41:13 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "wms.mercadolibre.com.mx": {
   "url": "https://wms.mercadolibre.com.mx/",
@@ -9148,13 +9159,18 @@
  },
  "analytics.mercadopago.com.br": {
   "url": "https://analytics.mercadopago.com.br/",
-  "http_status": 403,
-  "title": "",
+  "http_status": 404,
+  "title": "MercadoLibre Argentina - Parece que esta página no existe",
   "redirect": "",
-  "scripts": [],
+  "scripts": [
+   "http://error.mercadolibre.com/ErrorCounterFromNginx.js"
+  ],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2027-01-01 17:07:15 UTC"
+  "last_checked": "2027-01-01 17:41:13 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "video-vod-clips.mms.mlstatic.com": {
   "url": "https://video-vod-clips.mms.mlstatic.com/",
@@ -9184,23 +9200,31 @@
  },
  "core.mercadopago.com.pe": {
   "url": "https://core.mercadopago.com.pe/",
-  "http_status": 403,
-  "title": "",
+  "http_status": 404,
+  "title": "MercadoLibre Argentina - Parece que esta página no existe",
   "redirect": "",
-  "scripts": [],
+  "scripts": [
+   "http://error.mercadolibre.com/ErrorCounterFromNginx.js"
+  ],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2027-01-01 17:07:15 UTC"
+  "last_checked": "2027-01-01 17:41:13 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "vehiculos.mercadolibre.com.pe": {
   "url": "https://vehiculos.mercadolibre.com.pe/",
-  "http_status": 403,
+  "http_status": 302,
   "title": "",
-  "redirect": "",
+  "redirect": "https://www.mercadolibre.com.pe/gz/account-verification?go=https%3A%2F%2Fvehiculos.mercadolibre.com.pe%2F&tid=66b3f901-39d7-4cb6-b375-9964fe7dca12",
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2027-01-01 17:07:15 UTC"
+  "last_checked": "2027-01-01 17:41:13 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "desarrolladores.mercadopago.com": {
   "url": "https://desarrolladores.mercadopago.com/",
@@ -9243,33 +9267,46 @@
  },
  "brandprotection.mercadolivre.com.br": {
   "url": "https://brandprotection.mercadolivre.com.br/",
-  "http_status": 403,
+  "http_status": 302,
   "title": "",
-  "redirect": "",
+  "redirect": "https://pppi.mercadolibre.com",
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2027-01-01 17:07:15 UTC"
+  "last_checked": "2027-01-01 17:41:13 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "syi-log.mercadolibre.com": {
   "url": "https://syi-log.mercadolibre.com/",
-  "http_status": 403,
-  "title": "",
+  "http_status": 404,
+  "title": "MercadoLibre Argentina - Parece que esta página no existe",
   "redirect": "",
-  "scripts": [],
+  "scripts": [
+   "http://error.mercadolibre.com/ErrorCounterFromNginx.js"
+  ],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2027-01-01 17:07:15 UTC"
+  "last_checked": "2027-01-01 17:41:13 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "people.mercadopago.com.pe": {
   "url": "https://people.mercadopago.com.pe/",
-  "http_status": 403,
-  "title": "",
+  "http_status": 404,
+  "title": "MercadoLibre Argentina - Parece que esta página no existe",
   "redirect": "",
-  "scripts": [],
+  "scripts": [
+   "http://error.mercadolibre.com/ErrorCounterFromNginx.js"
+  ],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2027-01-01 17:07:15 UTC"
+  "last_checked": "2027-01-01 17:41:13 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "vendedores.mercadolibre.com.uy": {
   "url": "https://vendedores.mercadolibre.com.uy/",
@@ -9304,63 +9341,83 @@
  },
  "omega-bio.mercadopago.com.br": {
   "url": "https://omega-bio.mercadopago.com.br/",
-  "http_status": 403,
-  "title": "",
+  "http_status": 404,
+  "title": "MercadoLibre Argentina - Parece que esta página no existe",
   "redirect": "",
-  "scripts": [],
+  "scripts": [
+   "http://error.mercadolibre.com/ErrorCounterFromNginx.js"
+  ],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2027-01-01 17:07:15 UTC"
+  "last_checked": "2027-01-01 17:41:13 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "electronica.mercadolibre.com.uy": {
   "url": "https://electronica.mercadolibre.com.uy/",
-  "http_status": 403,
-  "title": "",
-  "redirect": "",
+  "http_status": 301,
+  "title": "301 Moved Permanently",
+  "redirect": "https://www.mercadolibre.com.uy/c/electronica-audio-y-video",
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2027-01-01 17:07:15 UTC"
+  "last_checked": "2027-01-01 17:41:13 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "kraken-frm.mercadolibre.com.mx": {
   "url": "https://kraken-frm.mercadolibre.com.mx/",
-  "http_status": 403,
+  "http_status": 302,
   "title": "",
-  "redirect": "",
+  "redirect": "https://www.mercadolibre.com/jms/mlm/lgz/login?platform_id=ML&go=https%3A%2F%2Fkraken-frm.mercadolibre.com.mx%2F&loginType=explicit&client_id=6280072776285528",
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2027-01-01 17:07:15 UTC"
+  "last_checked": "2027-01-01 17:41:13 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "shipping-frontend.mercadolibre.com.uy": {
   "url": "https://shipping-frontend.mercadolibre.com.uy/",
-  "http_status": 403,
-  "title": "",
-  "redirect": "",
+  "http_status": 301,
+  "title": "301 Moved Permanently",
+  "redirect": "https://envios.mercadolibre.com.uy",
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2027-01-01 17:07:15 UTC"
+  "last_checked": "2027-01-01 17:41:13 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "wap.mercadolibre.com.ar": {
   "url": "https://wap.mercadolibre.com.ar/",
-  "http_status": 403,
-  "title": "403 Forbidden",
-  "redirect": "",
+  "http_status": 301,
+  "title": "301 Moved Permanently",
+  "redirect": "http://www.mercadolibre.com.ar/",
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2027-01-01 17:07:15 UTC"
+  "last_checked": "2027-01-01 17:41:13 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "herc.mercadolibre.com.ar": {
   "url": "https://herc.mercadolibre.com.ar/",
-  "http_status": 403,
+  "http_status": 302,
   "title": "",
-  "redirect": "",
+  "redirect": "https://www.mercadolibre.com.ar/gz/account-verification?go=https%3A%2F%2Fherc.mercadolibre.com.ar%2F&tid=0cc7a6ff-c7c7-496c-b7ba-a1410af857aa",
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2027-01-01 17:07:15 UTC"
+  "last_checked": "2027-01-01 17:41:13 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "biolibre.cl": {
   "url": "https://biolibre.cl/",
@@ -9372,7 +9429,10 @@
   ],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2027-01-01 17:06:11 UTC"
+  "last_checked": "2027-01-01 17:41:13 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "point.mercadopago.com": {
   "url": "https://point.mercadopago.com/",
@@ -9382,7 +9442,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2027-01-01 17:06:11 UTC"
+  "last_checked": "2027-01-01 17:41:13 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "mlm-s2-p.mlstatic.com": {
   "url": "https://mlm-s2-p.mlstatic.com/",
@@ -9392,7 +9455,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2027-01-01 17:06:11 UTC"
+  "last_checked": "2027-01-01 17:41:13 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "mlb-s2-p.mlstatic.com": {
   "url": "https://mlb-s2-p.mlstatic.com/",
@@ -9402,7 +9468,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2027-01-01 17:06:11 UTC"
+  "last_checked": "2027-01-01 17:41:13 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "play.mercadolivre.com.br": {
   "url": "https://play.mercadolivre.com.br/",
@@ -9428,11 +9497,14 @@
   "url": "https://apparel-frontend.mercadolibre.com.co/",
   "http_status": 302,
   "title": "",
-  "redirect": "https://www.mercadolibre.com.co/gz/account-verification?go=https%3A%2F%2Fapparel-frontend.mercadolibre.com.co%2F&tid=79b454a1-f004-4fe9-b3b1-4caebdaa5ee6",
+  "redirect": "https://www.mercadolibre.com.co/gz/account-verification?go=https%3A%2F%2Fapparel-frontend.mercadolibre.com.co%2F&tid=8715731e-d7e5-4fc7-b698-a068f5f57436",
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2027-01-01 17:06:11 UTC"
+  "last_checked": "2027-01-01 17:41:13 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "clicktocall.mercadopago.com.co": {
   "url": "https://clicktocall.mercadopago.com.co/",
@@ -9442,7 +9514,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2027-01-01 17:06:11 UTC"
+  "last_checked": "2027-01-01 17:41:13 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "alpha.mercadolibre.com.ar": {
   "url": "https://alpha.mercadolibre.com.ar/",
@@ -9461,11 +9536,14 @@
   "url": "https://buyingflow.mercadolibre.com.co/",
   "http_status": 302,
   "title": "",
-  "redirect": "https://www.mercadolibre.com.co/gz/account-verification?go=https%3A%2F%2Fbuyingflow.mercadolibre.com.co%2F&tid=b4a237e0-6a54-4e57-bd2a-091d1c3048d1",
+  "redirect": "https://www.mercadolibre.com.co/gz/account-verification?go=https%3A%2F%2Fbuyingflow.mercadolibre.com.co%2F&tid=5bdfeaf8-134f-486a-bc3b-dc00c02f6ebf",
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2027-01-01 17:06:11 UTC"
+  "last_checked": "2027-01-01 17:41:13 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "feedback.mercadolivre.com.br": {
   "url": "https://feedback.mercadolivre.com.br/",
@@ -9475,7 +9553,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2027-01-01 17:06:11 UTC"
+  "last_checked": "2027-01-01 17:41:13 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "inmuebles-home.mercadolibre.com.ar": {
   "url": "https://inmuebles-home.mercadolibre.com.ar/",
@@ -9485,7 +9566,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2027-01-01 17:06:11 UTC"
+  "last_checked": "2027-01-01 17:41:13 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "l.mercadopago.com.pe": {
   "url": "https://l.mercadopago.com.pe/",
@@ -9497,7 +9581,10 @@
   ],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2027-01-01 17:06:11 UTC"
+  "last_checked": "2027-01-01 17:41:13 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "webmailo.mercadopago.com.pe": {
   "url": "https://webmailo.mercadopago.com.pe/",
@@ -9509,7 +9596,10 @@
   ],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2027-01-01 17:06:11 UTC"
+  "last_checked": "2027-01-01 17:41:13 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "registration.mercadopago.com.br": {
   "url": "https://registration.mercadopago.com.br/",
@@ -9519,7 +9609,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2027-01-01 17:06:11 UTC"
+  "last_checked": "2027-01-01 17:41:13 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "modoblack.mercadolivre.com.br": {
   "url": "https://modoblack.mercadolivre.com.br/",
@@ -9571,7 +9664,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2027-01-01 17:06:11 UTC"
+  "last_checked": "2027-01-01 17:41:13 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "ideas.mercadolibre.com": {
   "url": "https://ideas.mercadolibre.com/",
@@ -9581,7 +9677,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2027-01-01 17:06:11 UTC"
+  "last_checked": "2027-01-01 17:41:13 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "matt.mercadopago.com.ar": {
   "url": "https://matt.mercadopago.com.ar/",
@@ -9591,7 +9690,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2027-01-01 17:06:11 UTC"
+  "last_checked": "2027-01-01 17:41:13 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "slovarie.mercadopago.com.pe": {
   "url": "https://slovarie.mercadopago.com.pe/",
@@ -9603,7 +9705,10 @@
   ],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2027-01-01 17:06:11 UTC"
+  "last_checked": "2027-01-01 17:41:13 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "playstation-2.mercadolibre.com.mx": {
   "url": "https://playstation-2.mercadolibre.com.mx/",
@@ -9613,27 +9718,36 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2027-01-01 17:06:11 UTC"
+  "last_checked": "2027-01-01 17:41:13 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "libros.mercadolibre.com.co": {
   "url": "https://libros.mercadolibre.com.co/",
   "http_status": 302,
   "title": "",
-  "redirect": "https://www.mercadolibre.com.co/gz/account-verification?go=https%3A%2F%2Flibros.mercadolibre.com.co%2F&tid=69cad284-bcd2-433d-afd9-63b02ac4f05c",
+  "redirect": "https://www.mercadolibre.com.co/gz/account-verification?go=https%3A%2F%2Flibros.mercadolibre.com.co%2F&tid=848ac7a5-f76b-4f37-9cc8-5bf7ee4c77c2",
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2027-01-01 17:06:11 UTC"
+  "last_checked": "2027-01-01 17:41:13 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "domssl.mercadolibre.com.uy": {
   "url": "https://domssl.mercadolibre.com.uy/",
   "http_status": 302,
   "title": "",
-  "redirect": "https://www.mercadolibre.com.uy/gz/account-verification?go=https%3A%2F%2Fdomssl.mercadolibre.com.uy%2F&tid=4c1b479b-83bd-4a5e-981f-45e6ad47bbd9",
+  "redirect": "https://www.mercadolibre.com.uy/gz/account-verification?go=https%3A%2F%2Fdomssl.mercadolibre.com.uy%2F&tid=d2309996-4eeb-4a41-8451-2667a9bfda6b",
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2027-01-01 17:06:11 UTC"
+  "last_checked": "2027-01-01 17:41:13 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "public.wiki.adminml.com": {
   "url": "https://public.wiki.adminml.com/",
@@ -9658,7 +9772,10 @@
   ],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2027-01-01 17:06:11 UTC"
+  "last_checked": "2027-01-01 17:41:13 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "www.mercadolibre.com.uy": {
   "url": "https://www.mercadolibre.com.uy/gz/account-verification?go=https%3A%2F%2Fwww.mercadolibre.com.uy%2F&tid=f8157657-3ece-4189-bab7-933d94bc641a",
@@ -9689,21 +9806,27 @@
   "url": "https://inmuebles.mercadolibre.com.co/",
   "http_status": 302,
   "title": "",
-  "redirect": "https://www.mercadolibre.com.co/gz/account-verification?go=https%3A%2F%2Finmuebles.mercadolibre.com.co%2F&tid=179d788f-c312-45b4-a14c-472e73479f85",
+  "redirect": "https://www.mercadolibre.com.co/gz/account-verification?go=https%3A%2F%2Finmuebles.mercadolibre.com.co%2F&tid=354aa48e-1f54-4c2e-b271-a7e6a1583f92",
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2027-01-01 17:06:11 UTC"
+  "last_checked": "2027-01-01 17:41:13 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "addresses.mercadolivre.com.br": {
   "url": "https://addresses.mercadolivre.com.br/",
   "http_status": 302,
   "title": "",
-  "redirect": "https://www.mercadolivre.com.br/gz/account-verification?go=https%3A%2F%2Faddresses.mercadolivre.com.br%2F&tid=30969c39-d68a-4367-bb16-a0e79eb86322",
+  "redirect": "https://www.mercadolivre.com.br/gz/account-verification?go=https%3A%2F%2Faddresses.mercadolivre.com.br%2F&tid=30acd710-6b81-49fa-873e-dfcc7c582adf",
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2027-01-01 17:06:11 UTC"
+  "last_checked": "2027-01-01 17:41:13 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "static.mlstatic.com": {
   "url": "https://static.mlstatic.com/",
@@ -9713,7 +9836,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2027-01-01 17:06:11 UTC"
+  "last_checked": "2027-01-01 17:41:13 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "biolibre.ar": {
   "url": "https://biolibre.ar/",
@@ -9725,27 +9851,36 @@
   ],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2027-01-01 17:06:11 UTC"
+  "last_checked": "2027-01-01 17:41:13 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "certificaciones.mercadolibre.com.mx": {
   "url": "https://certificaciones.mercadolibre.com.mx/",
   "http_status": 302,
   "title": "",
-  "redirect": "https://www.mercadolibre.com.mx/gz/account-verification?go=https%3A%2F%2Fcertificaciones.mercadolibre.com.mx%2F&tid=e6cc6d0e-eeb4-4f09-8136-5e622da20e87",
+  "redirect": "https://www.mercadolibre.com.mx/gz/account-verification?go=https%3A%2F%2Fcertificaciones.mercadolibre.com.mx%2F&tid=37778044-7ab5-46ab-acd2-2c8a4bed9f2b",
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2027-01-01 17:06:11 UTC"
+  "last_checked": "2027-01-01 17:41:13 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "sell-syi.mercadolivre.com.br": {
   "url": "https://sell-syi.mercadolivre.com.br/",
   "http_status": 302,
   "title": "",
-  "redirect": "https://www.mercadolivre.com.br/gz/account-verification?go=https%3A%2F%2Fsell-syi.mercadolivre.com.br%2F&tid=a41a5c1e-3c7c-4375-90ed-e85ac6d79e3c",
+  "redirect": "https://www.mercadolivre.com.br/gz/account-verification?go=https%3A%2F%2Fsell-syi.mercadolivre.com.br%2F&tid=f581a22f-8491-46e1-88bc-50b186a6277d",
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2027-01-01 17:06:11 UTC"
+  "last_checked": "2027-01-01 17:41:13 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "assets.mercadolibre.com": {
   "url": "https://assets.mercadolibre.com/",
@@ -9768,7 +9903,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2027-01-01 17:06:11 UTC"
+  "last_checked": "2027-01-01 17:41:13 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "notebooks.mercadolibre.com.ar": {
   "url": "https://notebooks.mercadolibre.com.ar/",
@@ -9778,7 +9916,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2027-01-01 17:06:11 UTC"
+  "last_checked": "2027-01-01 17:41:13 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "vehiculos.mercadolibre.com.ar": {
   "url": "https://vehiculos.mercadolibre.com.ar/",
@@ -9823,7 +9964,10 @@
   ],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2027-01-01 17:06:11 UTC"
+  "last_checked": "2027-01-01 17:41:13 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "consultoras.mercadolibre.com.mx": {
   "url": "https://consultoras.mercadolibre.com.mx/",
@@ -9833,7 +9977,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2027-01-01 17:06:11 UTC"
+  "last_checked": "2027-01-01 17:41:13 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "biolivre.com.br": {
   "url": "https://biolivre.com.br/",
@@ -9845,7 +9992,10 @@
   ],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2027-01-01 17:06:11 UTC"
+  "last_checked": "2027-01-01 17:41:13 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "aa.mercadopago.com.co": {
   "url": "https://aa.mercadopago.com.co/",
@@ -9857,7 +10007,10 @@
   ],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2027-01-01 17:06:11 UTC"
+  "last_checked": "2027-01-01 17:41:13 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "sse-server-1.realtime-prod.mercadolivre.com.br": {
   "url": "https://sse-server-1.realtime-prod.mercadolivre.com.br/",
@@ -9867,7 +10020,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2027-01-01 17:06:11 UTC"
+  "last_checked": "2027-01-01 17:41:13 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "docs02.mercadopago.com.uy": {
   "url": "https://docs02.mercadopago.com.uy/",
@@ -9890,7 +10046,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2027-01-01 17:06:11 UTC"
+  "last_checked": "2027-01-01 17:41:13 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "files.mercadopago.com.pe": {
   "url": "https://files.mercadopago.com.pe/",
@@ -9902,7 +10061,10 @@
   ],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2027-01-01 17:06:11 UTC"
+  "last_checked": "2027-01-01 17:41:13 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "roc.mlstatic.com": {
   "url": "https://roc.mlstatic.com/",
@@ -9921,11 +10083,14 @@
   "url": "https://certificacoes.mercadolivre.com.br/",
   "http_status": 302,
   "title": "",
-  "redirect": "https://www.mercadolivre.com.br/gz/account-verification?go=https%3A%2F%2Fcertificacoes.mercadolivre.com.br%2F&tid=f7de9005-a793-46a9-b04c-2d442c998690",
+  "redirect": "https://www.mercadolivre.com.br/gz/account-verification?go=https%3A%2F%2Fcertificacoes.mercadolivre.com.br%2F&tid=ccfd2d54-fd57-4e08-8e4e-078ba7b282bd",
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2027-01-01 17:06:11 UTC"
+  "last_checked": "2027-01-01 17:41:13 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "blogs.mercadopago.com.pe": {
   "url": "https://blogs.mercadopago.com.pe/",
@@ -9937,7 +10102,10 @@
   ],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2027-01-01 17:06:11 UTC"
+  "last_checked": "2027-01-01 17:41:13 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "symposiumw.mercadopago.com.pe": {
   "url": "https://symposiumw.mercadopago.com.pe/",
@@ -9949,7 +10117,10 @@
   ],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2027-01-01 17:06:11 UTC"
+  "last_checked": "2027-01-01 17:41:13 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "homepage3.mercadopago.com.pe": {
   "url": "https://homepage3.mercadopago.com.pe/",
@@ -9961,7 +10132,10 @@
   ],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2027-01-01 17:06:11 UTC"
+  "last_checked": "2027-01-01 17:41:13 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "optout.mercadolivre.com.br": {
   "url": "https://optout.mercadolivre.com.br/",
@@ -9971,7 +10145,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2027-01-01 17:06:11 UTC"
+  "last_checked": "2027-01-01 17:41:13 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "celulares.mercadolivre.com.br": {
   "url": "https://celulares.mercadolivre.com.br/",
@@ -9981,7 +10158,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2027-01-01 17:06:11 UTC"
+  "last_checked": "2027-01-01 17:41:13 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "system7lab.mercadopago.com.pe": {
   "url": "https://system7lab.mercadopago.com.pe/",
@@ -9993,7 +10173,10 @@
   ],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2027-01-01 17:06:11 UTC"
+  "last_checked": "2027-01-01 17:41:13 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "cx-contact-button.mercadopago.com.br": {
   "url": "https://cx-contact-button.mercadopago.com.br/",
@@ -10005,7 +10188,10 @@
   ],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2027-01-01 17:06:11 UTC"
+  "last_checked": "2027-01-01 17:41:13 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "docs08.mercadopago.com.uy": {
   "url": "https://docs08.mercadopago.com.uy/",
@@ -10024,11 +10210,14 @@
   "url": "https://mapa.mercadolibre.cl/",
   "http_status": 302,
   "title": "",
-  "redirect": "https://www.mercadolibre.cl/gz/account-verification?go=https%3A%2F%2Fmapa.mercadolibre.cl%2F&tid=771e51a8-39cd-4ce0-a3ff-9ab86f023a77",
+  "redirect": "https://www.mercadolibre.cl/gz/account-verification?go=https%3A%2F%2Fmapa.mercadolibre.cl%2F&tid=23699fd4-c1f0-4465-be12-3f1adb70501c",
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2027-01-01 17:06:11 UTC"
+  "last_checked": "2027-01-01 17:41:13 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "facility-config.mercadolivre.com.br": {
   "url": "https://facility-config.mercadolivre.com.br/",
@@ -10091,7 +10280,10 @@
   ],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2027-01-01 17:06:11 UTC"
+  "last_checked": "2027-01-01 17:41:13 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "registration.mercadopago.com.uy": {
   "url": "https://registration.mercadopago.com.uy/",
@@ -10350,5 +10542,2087 @@
   "catchall": false,
   "interesting": false,
   "last_checked": "2027-01-01 17:06:11 UTC"
+ },
+ "mpy-s2-p.mlstatic.com": {
+  "url": "https://mpy-s2-p.mlstatic.com/",
+  "http_status": 302,
+  "title": "",
+  "redirect": "http://http2.mlstatic.com/resources/frontend/statics/img-not-available/1.1.0/R.gif",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC"
+ },
+ "reputacion.mercadolibre.cl": {
+  "url": "https://reputacion.mercadolibre.cl/",
+  "http_status": 301,
+  "title": "301 Moved Permanently",
+  "redirect": "https://www.mercadolibre.cl/reputacion",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC"
+ },
+ "publicidad.mercadolibre.com.uy": {
+  "url": "https://publicidad.mercadolibre.com.uy/",
+  "http_status": 301,
+  "title": "301 Moved Permanently",
+  "redirect": "https://ads.mercadolibre.com.uy/productAds",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC"
+ },
+ "docs03.mercadopago.com.uy": {
+  "url": "https://docs03.mercadopago.com.uy/",
+  "http_status": 403,
+  "title": "Error! - Mercado Pago",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "pmstrk.mercadopago.com.pe": {
+  "url": "https://pmstrk.mercadopago.com.pe/",
+  "http_status": 301,
+  "title": "301 Moved Permanently",
+  "redirect": "https://mercadopago.com.pe",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC"
+ },
+ "imovel.mercadolivre.com.br": {
+  "url": "https://imovel.mercadolivre.com.br/",
+  "http_status": 302,
+  "title": "302 Found",
+  "redirect": "https://www.mercadolivre.com.br/imoveis/",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC"
+ },
+ "envios.mercadolibre.com.uy": {
+  "url": "https://envios.mercadolibre.com.uy/",
+  "http_status": 301,
+  "title": "301 Moved Permanently",
+  "redirect": "https://vendedores.mercadolibre.com.uy/nota/como-enviar-tus-ventas-usando-las-agencias-de-mercado-libre",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC"
+ },
+ "org.mercadopago.com.co": {
+  "url": "https://org.mercadopago.com.co/",
+  "http_status": 404,
+  "title": "MercadoLibre Argentina - Parece que esta página no existe",
+  "redirect": "",
+  "scripts": [
+   "http://error.mercadolibre.com/ErrorCounterFromNginx.js"
+  ],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC"
+ },
+ "bimg3.mlstatic.com": {
+  "url": "https://bimg3.mlstatic.com/",
+  "http_status": 503,
+  "title": "Service Unavailable",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC"
+ },
+ "ropa.mercadolibre.com.uy": {
+  "url": "https://ropa.mercadolibre.com.uy/",
+  "http_status": 302,
+  "title": "",
+  "redirect": "https://www.mercadolibre.com.uy/gz/account-verification?go=https%3A%2F%2Fropa.mercadolibre.com.uy%2F&tid=9499ab0d-0b96-4a73-9dc8-fc4346001d02",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC"
+ },
+ "deportes.mercadolibre.com.co": {
+  "url": "https://deportes.mercadolibre.com.co/",
+  "http_status": 301,
+  "title": "301 Moved Permanently",
+  "redirect": "https://www.mercadolibre.com.co/c/deportes-y-fitness",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC"
+ },
+ "docs03.mercadopago.com.br": {
+  "url": "https://docs03.mercadopago.com.br/",
+  "http_status": 403,
+  "title": "Error! - Mercado Pago",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "docs06.mercadopago.com.pe": {
+  "url": "https://docs06.mercadopago.com.pe/",
+  "http_status": 403,
+  "title": "Error! - Mercado Pago",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "registration.mercadopago.com.ar": {
+  "url": "https://registration.mercadopago.com.ar/",
+  "http_status": 301,
+  "title": "301 Moved Permanently",
+  "redirect": "https://www.mercadopago.com.ar/",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC"
+ },
+ "productos.mercadolibre.com.pe": {
+  "url": "https://productos.mercadolibre.com.pe/",
+  "http_status": 302,
+  "title": "",
+  "redirect": "https://www.mercadolibre.com.pe/gz/account-verification?go=https%3A%2F%2Fproductos.mercadolibre.com.pe%2F&tid=5bd73a6b-ccc1-4e80-b70d-4ef3cdc1b903",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC"
+ },
+ "distribuidores.mercadopago.com.ar": {
+  "url": "https://distribuidores.mercadopago.com.ar/",
+  "http_status": 301,
+  "title": "301 Moved Permanently",
+  "redirect": "https://www.mercadopago.com.ar/resellers",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC"
+ },
+ "mpago.la": {
+  "url": "https://mpago.la/",
+  "http_status": 404,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC"
+ },
+ "www7b.mercadopago.com.pe": {
+  "url": "https://www7b.mercadopago.com.pe/",
+  "http_status": 404,
+  "title": "MercadoLibre Argentina - Parece que esta página no existe",
+  "redirect": "",
+  "scripts": [
+   "http://error.mercadolibre.com/ErrorCounterFromNginx.js"
+  ],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC"
+ },
+ "musica.mercadolibre.cl": {
+  "url": "https://musica.mercadolibre.cl/",
+  "http_status": 302,
+  "title": "",
+  "redirect": "https://www.mercadolibre.cl/gz/account-verification?go=https%3A%2F%2Fmusica.mercadolibre.cl%2F&tid=b98616f2-8f6c-4950-b5c4-4881c4f0bfd7",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC"
+ },
+ "ads-dmp-services.mercadolibre.com.mx": {
+  "url": "https://ads-dmp-services.mercadolibre.com.mx/",
+  "http_status": 404,
+  "title": "404 Not Found",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC"
+ },
+ "seller-questions-server.realtime-prod.mercadolivre.com.br": {
+  "url": "https://seller-questions-server.realtime-prod.mercadolivre.com.br/",
+  "http_status": 404,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC"
+ },
+ "www.mercadolivre.com": {
+  "url": "https://www.mercadolivre.com/",
+  "http_status": 301,
+  "title": "301 Moved Permanently",
+  "redirect": "https://www.mercadolivre.com.br/",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC"
+ },
+ "televisores.mercadolibre.com.mx": {
+  "url": "https://televisores.mercadolibre.com.mx/",
+  "http_status": 301,
+  "title": "301 Moved Permanently",
+  "redirect": "https://www.mercadolibre.com.mx/c/electronica-audio-y-video",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC"
+ },
+ "moto.mercadolibre.com.mx": {
+  "url": "https://moto.mercadolibre.com.mx/",
+  "http_status": 302,
+  "title": "302 Found",
+  "redirect": "https://www.mercadolibre.com.mx/vehiculos",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC"
+ },
+ "ofertas.mercadopago.com": {
+  "url": "https://ofertas.mercadopago.com/",
+  "http_status": 302,
+  "title": "302 Found",
+  "redirect": "https://www.mercadopago.com.ar/",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC"
+ },
+ "auto.mercadolibre.cl": {
+  "url": "https://auto.mercadolibre.cl/",
+  "http_status": 302,
+  "title": "302 Found",
+  "redirect": "https://www.mercadolibre.cl/vehiculos",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC"
+ },
+ "mla-d2-p.mlstatic.com": {
+  "url": "https://mla-d2-p.mlstatic.com/",
+  "http_status": 404,
+  "title": "Not Found",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC"
+ },
+ "forums.mercadopago.com.pe": {
+  "url": "https://forums.mercadopago.com.pe/",
+  "http_status": 404,
+  "title": "MercadoLibre Argentina - Parece que esta página no existe",
+  "redirect": "",
+  "scripts": [
+   "http://error.mercadolibre.com/ErrorCounterFromNginx.js"
+  ],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC"
+ },
+ "resell.mercadolivre.com.br": {
+  "url": "https://resell.mercadolivre.com.br/",
+  "http_status": 301,
+  "title": "301 Moved Permanently",
+  "redirect": "https://www.mercadolivre.com.br/anuncie/omni",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC"
+ },
+ "matt.mercadolibre.com": {
+  "url": "https://matt.mercadolibre.com/",
+  "http_status": 404,
+  "title": "404 Not Found",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC"
+ },
+ "url2445.mercadopago.com": {
+  "url": "http://url2445.mercadopago.com/",
+  "http_status": 404,
+  "title": "404 Not Found",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC"
+ },
+ "acciones-comerciales.mercadolivre.com.br": {
+  "url": "https://acciones-comerciales.mercadolivre.com.br/",
+  "http_status": 302,
+  "title": "",
+  "redirect": "https://www.mercadolivre.com.br/gz/account-verification?go=https%3A%2F%2Facciones-comerciales.mercadolivre.com.br%2F&tid=27436048-6169-49f4-b60c-64d1d484294b",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC"
+ },
+ "wms.mercadolibre.com": {
+  "url": "https://wms.mercadolibre.com/",
+  "http_status": 301,
+  "title": "301 Moved Permanently",
+  "redirect": "https://wms.adminml.com",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC"
+ },
+ "kraken-frm.mercadolibre.com.ar": {
+  "url": "https://kraken-frm.mercadolibre.com.ar/",
+  "http_status": 302,
+  "title": "",
+  "redirect": "https://www.mercadolibre.com/jms/mla/lgz/login?platform_id=ML&go=https%3A%2F%2Fkraken-frm.mercadolibre.com.ar%2F&loginType=explicit&client_id=6280072776285528",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC"
+ },
+ "cx-contents-search.mercadolivre.com.br": {
+  "url": "https://cx-contents-search.mercadolivre.com.br/",
+  "http_status": 200,
+  "title": "",
+  "redirect": "",
+  "scripts": [
+   "https://http2.mlstatic.com/frontend-assets/cookies-consent-banner-builder/1.3.0/cookie-consent-banner-opt-out/script.js",
+   "https://http2.mlstatic.com/frontend-assets/cx-contents-search-frontend/commons.a469a2a5.js",
+   "https://http2.mlstatic.com/frontend-assets/cx-contents-search-frontend/framework.250f1528.js",
+   "https://http2.mlstatic.com/frontend-assets/cx-contents-search-frontend/index.f180cf4b.js",
+   "https://http2.mlstatic.com/frontend-assets/ml-web-navigation/widgets/7.60.0/categories.js",
+   "https://http2.mlstatic.com/frontend-assets/ml-web-navigation/widgets/7.60.0/modal-iframe.js",
+   "https://http2.mlstatic.com/frontend-assets/ml-web-navigation/widgets/7.60.0/searchbox.js",
+   "https://http2.mlstatic.com/frontend-assets/ml-web-navigation/widgets/7.60.0/snackbar.js",
+   "https://http2.mlstatic.com/storage/melidata-js-sdk/js/3/0.7.20/melidata.min.js",
+   "https://www.mercadolivre.com.br/v3/security.js"
+  ],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "www.mercadolibre.com.hn": {
+  "url": "https://www.mercadolibre.com.hn/gz/account-verification?go=https%3A%2F%2Fwww.mercadolibre.com.hn%2F&tid=11a90085-fc5f-41de-95ba-00995dbf770d",
+  "http_status": 200,
+  "title": "Mercado Libre",
+  "redirect": "https://www.mercadolibre.com.hn/gz/account-verification?go=https%3A%2F%2Fwww.mercadolibre.com.hn%2F&tid=11a90085-fc5f-41de-95ba-00995dbf770d",
+  "scripts": [
+   "https://http2.mlstatic.com/frontend-assets/cookies-consent-banner-builder/1.3.0/cookie-consent-banner-opt-out/script.js",
+   "https://http2.mlstatic.com/frontend-assets/suspicious-traffic-frontend/commons.1c445c11.js",
+   "https://http2.mlstatic.com/frontend-assets/suspicious-traffic-frontend/framework.f4cae63c.js",
+   "https://http2.mlstatic.com/frontend-assets/suspicious-traffic-frontend/gz-account-verification-index.2f2e6a4f.js",
+   "https://http2.mlstatic.com/frontend-assets/web-monitoring/1.7.3-rc-1/agent.min.js",
+   "https://http2.mlstatic.com/storage/melidata-js-sdk/js/3/0.7.20/melidata.min.js",
+   "https://www.mercadolibre.com.hn/gz/@nordic/client-events/dist/iife/init.js",
+   "https://www.mercadolibre.com.hn/gz/@nordic/layout-view/dist/iife/trusted-types.js",
+   "https://www.mercadolibre.com.hn/gz/@nordic/page-lifecycle/dist/iife/started.js",
+   "https://www.mercadolibre.com.hn/gz/nordic-attribution/dist/matt.js",
+   "https://www.mercadolibre.com.hn/v3/security.js"
+  ],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "mclics-on.mercadolibre.com.uy": {
+  "url": "https://mclics-on.mercadolibre.com.uy/",
+  "http_status": 302,
+  "title": "",
+  "redirect": "https://www.mercadolibre.com.uy/gz/account-verification?go=https%3A%2F%2Fmclics-on.mercadolibre.com.uy%2F&tid=8dcd81cd-9217-4eea-b025-d302f66509c8",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC"
+ },
+ "checkout-cart-recovery.mercadolivre.com.br": {
+  "url": "https://checkout-cart-recovery.mercadolivre.com.br/",
+  "http_status": 301,
+  "title": "301 Moved Permanently",
+  "redirect": "https://www.mercadolivre.com.br/",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC"
+ },
+ "cx-contact-button.mercadolibre.com.ar": {
+  "url": "https://cx-contact-button.mercadolibre.com.ar/",
+  "http_status": 302,
+  "title": "",
+  "redirect": "https://www.mercadolibre.com.ar/gz/account-verification?go=https%3A%2F%2Fcx-contact-button.mercadolibre.com.ar%2F&tid=6d60aeb0-8b8a-4e57-9157-84140b8fd3a2",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC"
+ },
+ "labs.mercadopago.com.br": {
+  "url": "https://labs.mercadopago.com.br/",
+  "http_status": 301,
+  "title": "301 Moved Permanently",
+  "redirect": "https://www.mercadopago.com.br/",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC"
+ },
+ "k3e.mercadopago.com.pe": {
+  "url": "https://k3e.mercadopago.com.pe/",
+  "http_status": 404,
+  "title": "MercadoLibre Argentina - Parece que esta página no existe",
+  "redirect": "",
+  "scripts": [
+   "http://error.mercadolibre.com/ErrorCounterFromNginx.js"
+  ],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC"
+ },
+ "inmobiliarias.mercadolibre.com.uy": {
+  "url": "https://inmobiliarias.mercadolibre.com.uy/",
+  "http_status": 302,
+  "title": "",
+  "redirect": "https://www.mercadolibre.com.uy/gz/account-verification?go=https%3A%2F%2Finmobiliarias.mercadolibre.com.uy%2F&tid=af8bb22a-3336-4ef6-836d-9afd38cb2391",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC"
+ },
+ "user.mercadopago.com.pe": {
+  "url": "https://user.mercadopago.com.pe/",
+  "http_status": 404,
+  "title": "MercadoLibre Argentina - Parece que esta página no existe",
+  "redirect": "",
+  "scripts": [
+   "http://error.mercadolibre.com/ErrorCounterFromNginx.js"
+  ],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC"
+ },
+ "emea-okta-cc-6-eo-17usc0.mercadopago.com.co": {
+  "url": "https://emea-okta-cc-6-eo-17usc0.mercadopago.com.co/",
+  "http_status": 404,
+  "title": "MercadoLibre Argentina - Parece que esta página no existe",
+  "redirect": "",
+  "scripts": [
+   "http://error.mercadolibre.com/ErrorCounterFromNginx.js"
+  ],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC"
+ },
+ "peliculas.mercadolibre.com.uy": {
+  "url": "https://peliculas.mercadolibre.com.uy/",
+  "http_status": 302,
+  "title": "",
+  "redirect": "https://www.mercadolibre.com.uy/gz/account-verification?go=https%3A%2F%2Fpeliculas.mercadolibre.com.uy%2F&tid=b71d588a-e0de-43f2-9a3d-919ccf57a65c",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC"
+ },
+ "envios.mercadolivre.com.br": {
+  "url": "https://envios.mercadolivre.com.br/",
+  "http_status": 301,
+  "title": "301 Moved Permanently",
+  "redirect": "https://vendedores.mercadolivre.com.br/nota/como-enviar-suas-vendas-nas-agencias-mercado-livre",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC"
+ },
+ "fazenda.mercadolivre.com.br": {
+  "url": "https://fazenda.mercadolivre.com.br/",
+  "http_status": 302,
+  "title": "302 Found",
+  "redirect": "https://www.mercadolivre.com.br/imoveis/",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC"
+ },
+ "melichat.mercadolivre.com.br": {
+  "url": "https://melichat.mercadolivre.com.br/",
+  "http_status": 403,
+  "title": "Error! - Mercado Livre",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "mercadoplay.com.uy": {
+  "url": "https://mercadoplay.com.uy/",
+  "http_status": 301,
+  "title": "",
+  "redirect": "https://mercadolibre.com",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC"
+ },
+ "prod-cxwidget.mercadopago.cl": {
+  "url": "https://prod-cxwidget.mercadopago.cl/",
+  "http_status": 404,
+  "title": "404 Not Found",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC"
+ },
+ "vender.mercadolivre.com.br": {
+  "url": "https://vender.mercadolivre.com.br/",
+  "http_status": 301,
+  "title": "301 Moved Permanently",
+  "redirect": "https://www.mercadolivre.com.br/anuncie/omni",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC"
+ },
+ "www.enviadinero.mercadopago.com": {
+  "url": "https://enviadinero.mercadopago.com/landing",
+  "http_status": 200,
+  "title": "Envía dinero a México. Seguro y con el mejor tipo de cambio",
+  "redirect": "https://enviadinero.mercadopago.com/landing",
+  "scripts": [
+   "https://enviadinero.mercadopago.com/@nordic/client-events/dist/iife/init.js",
+   "https://enviadinero.mercadopago.com/@nordic/layout-view/dist/iife/trusted-types.js",
+   "https://http2.mlstatic.com/frontend-assets/pog-landings/landingRemittancesDesktop.70344394.js",
+   "https://http2.mlstatic.com/frontend-assets/pog-landings/vendor.68e3bfd0.js",
+   "https://http2.mlstatic.com/frontend-assets/web-monitoring/1.7.3-rc-1/agent.min.js",
+   "https://http2.mlstatic.com/storage/melidata-js-sdk/js/3/0.7.20/melidata.min.js",
+   "https://http2.mlstatic.com/storage/mg-landing-tools/content-assets/landing_variant/43571/js.js",
+   "https://www.enviadinero.mercadopago.com/v3/security.js"
+  ],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "www.cl.mlstatic.com": {
+  "url": "http://www.cl.mlstatic.com/",
+  "http_status": 404,
+  "title": "MercadoLibre Argentina - Parece que esta página no existe",
+  "redirect": "",
+  "scripts": [
+   "http://error.mercadolibre.com/ErrorCounterFromNginx.js"
+  ],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC"
+ },
+ "buyingflow.mercadolivre.com.br": {
+  "url": "https://buyingflow.mercadolivre.com.br/",
+  "http_status": 302,
+  "title": "",
+  "redirect": "https://www.mercadolivre.com.br/gz/account-verification?go=https%3A%2F%2Fbuyingflow.mercadolivre.com.br%2F&tid=a5fd62f3-c193-4093-a65b-d37049b31a26",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC"
+ },
+ "industria-oficinas.mercadolibre.com.ar": {
+  "url": "https://industria-oficinas.mercadolibre.com.ar/",
+  "http_status": 302,
+  "title": "",
+  "redirect": "https://www.mercadolibre.com.ar/gz/account-verification?go=https%3A%2F%2Findustria-oficinas.mercadolibre.com.ar%2F&tid=0056c445-a278-4b59-9c98-e602c19a9c42",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC"
+ },
+ "registration-ve.mercadopago.com": {
+  "url": "https://registration-ve.mercadopago.com/",
+  "http_status": 301,
+  "title": "301 Moved Permanently",
+  "redirect": "https://registration.mercadopago.com.ve/",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC"
+ },
+ "img1.mlstatic.com": {
+  "url": "https://img1.mlstatic.com/",
+  "http_status": 404,
+  "title": "MercadoLibre Argentina - Parece que esta página no existe",
+  "redirect": "",
+  "scripts": [
+   "http://error.mercadolibre.com/ErrorCounterFromNginx.js"
+  ],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC"
+ },
+ "referral.mercadolibre.com.co": {
+  "url": "https://referral.mercadolibre.com.co/",
+  "http_status": 302,
+  "title": "",
+  "redirect": "https://www.mercadolibre.com.co/gz/account-verification?go=https%3A%2F%2Freferral.mercadolibre.com.co%2F&tid=7f0c69d2-3247-497f-bf06-b51c8d6c911d",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC"
+ },
+ "adsearch.mercadolivre.com.br": {
+  "url": "https://adsearch.mercadolivre.com.br/",
+  "http_status": 302,
+  "title": "",
+  "redirect": "https://www.mercadolivre.com.br/gz/account-verification?go=https%3A%2F%2Fadsearch.mercadolivre.com.br%2F&tid=b8e37db1-395d-4115-a7c0-48dbae7c913f",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC"
+ },
+ "ofertas.mercadolibre.com.pe": {
+  "url": "https://ofertas.mercadolibre.com.pe/",
+  "http_status": 302,
+  "title": "",
+  "redirect": "https://www.mercadolibre.com.pe/gz/account-verification?go=https%3A%2F%2Fofertas.mercadolibre.com.pe%2F&tid=5692f0f6-fd32-4127-b2b6-7f883d6fcae9",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC"
+ },
+ "inmueble.mercadolibre.com.ar": {
+  "url": "https://inmueble.mercadolibre.com.ar/",
+  "http_status": 302,
+  "title": "302 Found",
+  "redirect": "https://www.mercadolibre.com.ar/inmuebles/",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC"
+ },
+ "dbm.mercadolibre.com.pe": {
+  "url": "https://dbm.mercadolibre.com.pe/",
+  "http_status": 403,
+  "title": "Error! - Mercado Libre",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "cf1.mercadopago.com.pe": {
+  "url": "https://cf1.mercadopago.com.pe/",
+  "http_status": 404,
+  "title": "MercadoLibre Argentina - Parece que esta página no existe",
+  "redirect": "",
+  "scripts": [
+   "http://error.mercadolibre.com/ErrorCounterFromNginx.js"
+  ],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC"
+ },
+ "h3.mercadopago.com.pe": {
+  "url": "https://h3.mercadopago.com.pe/",
+  "http_status": 404,
+  "title": "MercadoLibre Argentina - Parece que esta página no existe",
+  "redirect": "",
+  "scripts": [
+   "http://error.mercadolibre.com/ErrorCounterFromNginx.js"
+  ],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC"
+ },
+ "pupa.mercadopago.com.pe": {
+  "url": "https://pupa.mercadopago.com.pe/",
+  "http_status": 404,
+  "title": "MercadoLibre Argentina - Parece que esta página no existe",
+  "redirect": "",
+  "scripts": [
+   "http://error.mercadolibre.com/ErrorCounterFromNginx.js"
+  ],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC"
+ },
+ "homes-frontend.mercadolibre.com.mx": {
+  "url": "https://homes-frontend.mercadolibre.com.mx/",
+  "http_status": 302,
+  "title": "",
+  "redirect": "https://www.mercadolibre.com.mx/gz/account-verification?go=https%3A%2F%2Fhomes-frontend.mercadolibre.com.mx%2F&tid=0a412ac3-e92c-4fd9-9883-874a31cdd88e",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC"
+ },
+ "dod.mercadolibre.com.pe": {
+  "url": "https://dod.mercadolibre.com.pe/",
+  "http_status": 302,
+  "title": "",
+  "redirect": "https://www.mercadolibre.com.pe/gz/account-verification?go=https%3A%2F%2Fdod.mercadolibre.com.pe%2F&tid=3833f62a-fe5d-48c1-87d8-62189ec416bc",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC"
+ },
+ "construcao-manutencao.mercadolivre.com.br": {
+  "url": "https://construcao-manutencao.mercadolivre.com.br/",
+  "http_status": 302,
+  "title": "302 Found",
+  "redirect": "https://www.mercadolivre.com.br/servico/",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC"
+ },
+ "tms.mercadolibre.cl": {
+  "url": "https://tms.mercadolibre.cl/",
+  "http_status": 403,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "articulo.mercadolibre.cl": {
+  "url": "https://articulo.mercadolibre.cl/",
+  "http_status": 301,
+  "title": "301 Moved Permanently",
+  "redirect": "http://www.mercadolibre.cl/",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC"
+ },
+ "msv-s2-p.mlstatic.com": {
+  "url": "https://msv-s2-p.mlstatic.com/",
+  "http_status": 302,
+  "title": "",
+  "redirect": "http://http2.mlstatic.com/resources/frontend/statics/img-not-available/1.1.0/R.gif",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC"
+ },
+ "2fa-identity-validation.mercadopago.com.mx": {
+  "url": "https://2fa-identity-validation.mercadopago.com.mx/",
+  "http_status": 404,
+  "title": "MercadoLibre Argentina - Parece que esta página no existe",
+  "redirect": "",
+  "scripts": [
+   "http://error.mercadolibre.com/ErrorCounterFromNginx.js"
+  ],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC"
+ },
+ "meliplay.com.uy": {
+  "url": "https://meliplay.com.uy/",
+  "http_status": 301,
+  "title": "",
+  "redirect": "https://play.mercadolibre.com.uy",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC"
+ },
+ "a.mercadopago.com.co": {
+  "url": "https://a.mercadopago.com.co/",
+  "http_status": 404,
+  "title": "MercadoLibre Argentina - Parece que esta página no existe",
+  "redirect": "",
+  "scripts": [
+   "http://error.mercadolibre.com/ErrorCounterFromNginx.js"
+  ],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC"
+ },
+ "servicio.mercadolibre.com.co": {
+  "url": "https://servicio.mercadolibre.com.co/",
+  "http_status": 302,
+  "title": "302 Found",
+  "redirect": "https://www.mercadolibre.com.co/servicios/",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC"
+ },
+ "placements.mercadolivre.com.br": {
+  "url": "https://placements.mercadolivre.com.br/",
+  "http_status": 403,
+  "title": "Error! - Mercado Livre",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "mail.mercadopago.com.pe": {
+  "url": "https://mail.mercadopago.com.pe/",
+  "http_status": 404,
+  "title": "MercadoLibre Argentina - Parece que esta página no existe",
+  "redirect": "",
+  "scripts": [
+   "http://error.mercadolibre.com/ErrorCounterFromNginx.js"
+  ],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC"
+ },
+ "ui.mlstatic.com": {
+  "url": "https://ui.mlstatic.com/",
+  "http_status": 200,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "meliplay.com.pe": {
+  "url": "https://meliplay.com.pe/",
+  "http_status": 301,
+  "title": "",
+  "redirect": "https://play.mercadolibre.com.pe",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC"
+ },
+ "mlv-s1-p.mlstatic.com": {
+  "url": "https://mlv-s1-p.mlstatic.com/",
+  "http_status": 302,
+  "title": "",
+  "redirect": "http://http2.mlstatic.com/resources/frontend/statics/img-not-available/1.1.0/R.gif",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC"
+ },
+ "prod-cxwidget.mercadopago.com.uy": {
+  "url": "https://prod-cxwidget.mercadopago.com.uy/",
+  "http_status": 404,
+  "title": "404 Not Found",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC"
+ },
+ "tumoto.com": {
+  "url": "https://tumoto.com/",
+  "http_status": 200,
+  "title": "TuMoto",
+  "redirect": "",
+  "scripts": [
+   "https://http2.mlstatic.com/frontend-assets/classifieds-landings/homes-index.b0619639.js",
+   "https://http2.mlstatic.com/frontend-assets/classifieds-landings/vendor.nordic.page.92b8bf66.js",
+   "https://http2.mlstatic.com/frontend-assets/web-monitoring/1.7.3-rc-1/agent.min.js",
+   "https://tumoto.com/@nordic/client-events/dist/iife/init.js",
+   "https://tumoto.com/@nordic/layout-view/dist/iife/trusted-types.js"
+  ],
+  "catchall": true,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "vci.mercadopago.com.pe": {
+  "url": "https://vci.mercadopago.com.pe/",
+  "http_status": 404,
+  "title": "MercadoLibre Argentina - Parece que esta página no existe",
+  "redirect": "",
+  "scripts": [
+   "http://error.mercadolibre.com/ErrorCounterFromNginx.js"
+  ],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC"
+ },
+ "vendedores.mercadolibre.com.pe": {
+  "url": "https://vendedores.mercadolibre.com.pe/",
+  "http_status": 200,
+  "title": "Vender en Mercado Libre",
+  "redirect": "",
+  "scripts": [
+   "https://http2.mlstatic.com/frontend-assets/cookies-consent-banner-builder/1.3.0/cookie-consent-banner-opt-out/script.js",
+   "https://http2.mlstatic.com/frontend-assets/landing-seller-fe/commons.03e4ae0d.js",
+   "https://http2.mlstatic.com/frontend-assets/landing-seller-fe/framework.250f1528.js",
+   "https://http2.mlstatic.com/frontend-assets/landing-seller-fe/index.e1f8afab.js",
+   "https://http2.mlstatic.com/frontend-assets/seller-web-navigation/widgets/1.41.0-rc.2/header-sellers-tracking.js",
+   "https://http2.mlstatic.com/frontend-assets/seller-web-navigation/widgets/1.41.0/language-selector.js",
+   "https://http2.mlstatic.com/frontend-assets/seller-web-navigation/widgets/1.41.0/snackbar.js",
+   "https://http2.mlstatic.com/frontend-assets/web-monitoring/1.7.3-rc-1/agent.min.js",
+   "https://http2.mlstatic.com/storage/melidata-js-sdk/js/3/0.7.20/melidata.min.js",
+   "https://vendedores.mercadolibre.com.pe/@nordic/client-events/dist/iife/init.js",
+   "https://vendedores.mercadolibre.com.pe/@nordic/image/dist/iife/blur.js",
+   "https://vendedores.mercadolibre.com.pe/@nordic/image/dist/iife/fallback.js",
+   "https://vendedores.mercadolibre.com.pe/@nordic/image/dist/iife/handler.js",
+   "https://vendedores.mercadolibre.com.pe/@nordic/layout-view/dist/iife/trusted-types.js",
+   "https://vendedores.mercadolibre.com.pe/@nordic/page-lifecycle/dist/iife/started.js",
+   "https://vendedores.mercadolibre.com.pe/@nordic/streaming-context/dist/iife/runtime.js",
+   "https://www.mercadolibre.com.pe/v3/security.js"
+  ],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "alliance.mercadolibre.com.uy": {
+  "url": "https://alliance.mercadolibre.com.uy/",
+  "http_status": 301,
+  "title": "301 Moved Permanently",
+  "redirect": "https://www.mercadolibre.com.uy/alliance",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC"
+ },
+ "mads-off.mercadolibre.com.uy": {
+  "url": "https://mads-off.mercadolibre.com.uy/",
+  "http_status": 302,
+  "title": "",
+  "redirect": "https://www.mercadolibre.com.uy/gz/account-verification?go=https%3A%2F%2Fmads-off.mercadolibre.com.uy%2F&tid=36d8a40b-c7ec-451c-8c6b-fe4cc636ff6b",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC"
+ },
+ "webmail.mercadopago.com.pe": {
+  "url": "https://webmail.mercadopago.com.pe/",
+  "http_status": 404,
+  "title": "MercadoLibre Argentina - Parece que esta página no existe",
+  "redirect": "",
+  "scripts": [
+   "http://error.mercadolibre.com/ErrorCounterFromNginx.js"
+  ],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC"
+ },
+ "electronica.mercadolibre.cl": {
+  "url": "https://electronica.mercadolibre.cl/",
+  "http_status": 301,
+  "title": "301 Moved Permanently",
+  "redirect": "https://www.mercadolibre.cl/c/electronica-audio-y-video",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC"
+ },
+ "tetris.mercadolibre.com.ar": {
+  "url": "https://tetris.mercadolibre.com.ar/",
+  "http_status": 404,
+  "title": "404 Not Found",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC"
+ },
+ "juegos-juguetes.mercadolibre.com.ar": {
+  "url": "https://juegos-juguetes.mercadolibre.com.ar/",
+  "http_status": 301,
+  "title": "301 Moved Permanently",
+  "redirect": "https://www.mercadolibre.com.ar/c/juegos-y-juguetes",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC"
+ },
+ "omega.mercadopago.com": {
+  "url": "https://omega.mercadopago.com/",
+  "http_status": 403,
+  "title": "Error! - Mercado Libre",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "radios.mercadopago.com.pe": {
+  "url": "https://radios.mercadopago.com.pe/",
+  "http_status": 404,
+  "title": "MercadoLibre Argentina - Parece que esta página no existe",
+  "redirect": "",
+  "scripts": [
+   "http://error.mercadolibre.com/ErrorCounterFromNginx.js"
+  ],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC"
+ },
+ "tucarro.com": {
+  "url": "https://tucarro.com/",
+  "http_status": 200,
+  "title": "TuCarro",
+  "redirect": "",
+  "scripts": [
+   "https://http2.mlstatic.com/frontend-assets/classifieds-landings/homes-index.b0619639.js",
+   "https://http2.mlstatic.com/frontend-assets/classifieds-landings/vendor.nordic.page.92b8bf66.js",
+   "https://http2.mlstatic.com/frontend-assets/web-monitoring/1.7.3-rc-1/agent.min.js",
+   "https://tucarro.com/@nordic/client-events/dist/iife/init.js",
+   "https://tucarro.com/@nordic/layout-view/dist/iife/trusted-types.js"
+  ],
+  "catchall": true,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "club.mercadopago.com.pe": {
+  "url": "https://club.mercadopago.com.pe/",
+  "http_status": 404,
+  "title": "MercadoLibre Argentina - Parece que esta página no existe",
+  "redirect": "",
+  "scripts": [
+   "http://error.mercadolibre.com/ErrorCounterFromNginx.js"
+  ],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC"
+ },
+ "fos-oot.mercadolibre.com.mx": {
+  "url": "https://fos-oot.mercadolibre.com.mx/",
+  "http_status": 403,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "cx-hub.mercadolibre.com.ar": {
+  "url": "https://cx-hub.mercadolibre.com.ar/",
+  "http_status": 400,
+  "title": "",
+  "redirect": "",
+  "scripts": [
+   "https://http2.mlstatic.com/frontend-assets/cookies-consent-banner-builder/1.3.0/cookie-consent-banner-opt-out/script.js",
+   "https://http2.mlstatic.com/frontend-assets/cx-contact-hub-fe/error.6a161f78.js",
+   "https://http2.mlstatic.com/frontend-assets/ml-web-navigation/widgets/7.60.0/categories.js",
+   "https://http2.mlstatic.com/frontend-assets/ml-web-navigation/widgets/7.60.0/modal-iframe.js",
+   "https://http2.mlstatic.com/frontend-assets/ml-web-navigation/widgets/7.60.0/searchbox.js",
+   "https://http2.mlstatic.com/frontend-assets/ml-web-navigation/widgets/7.60.0/snackbar.js",
+   "https://www.mercadolibre.com.ar/v3/security.js"
+  ],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC"
+ },
+ "kunden.mercadopago.com.pe": {
+  "url": "https://kunden.mercadopago.com.pe/",
+  "http_status": 404,
+  "title": "MercadoLibre Argentina - Parece que esta página no existe",
+  "redirect": "",
+  "scripts": [
+   "http://error.mercadolibre.com/ErrorCounterFromNginx.js"
+  ],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC"
+ },
+ "shipping-frontend.mercadolibre.com.pe": {
+  "url": "https://shipping-frontend.mercadolibre.com.pe/",
+  "http_status": 301,
+  "title": "301 Moved Permanently",
+  "redirect": "https://envios.mercadolibre.com.pe",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC"
+ },
+ "biolibre.mx": {
+  "url": "https://biolibre.mx/",
+  "http_status": 404,
+  "title": "MercadoLibre Argentina - Parece que esta página no existe",
+  "redirect": "",
+  "scripts": [
+   "http://error.mercadolibre.com/ErrorCounterFromNginx.js"
+  ],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC"
+ },
+ "ropa.mercadolibre.com.mx": {
+  "url": "https://ropa.mercadolibre.com.mx/",
+  "http_status": 301,
+  "title": "301 Moved Permanently",
+  "redirect": "https://www.mercadolibre.com.mx/c/ropa-bolsas-y-calzado",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC"
+ },
+ "safeframe.mercadopago.com.pe": {
+  "url": "https://safeframe.mercadopago.com.pe/",
+  "http_status": 404,
+  "title": "MercadoLibre Argentina - Parece que esta página no existe",
+  "redirect": "",
+  "scripts": [
+   "http://error.mercadolibre.com/ErrorCounterFromNginx.js"
+  ],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC"
+ },
+ "mercadobackoffice.com": {
+  "url": "https://mercadobackoffice.com/",
+  "http_status": 301,
+  "title": "",
+  "redirect": "https://mercadolibre.com",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC"
+ },
+ "optout.mercadolibre.cl": {
+  "url": "https://optout.mercadolibre.cl/",
+  "http_status": 503,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC"
+ },
+ "micuenta.mercadolibre.com.mx": {
+  "url": "https://micuenta.mercadolibre.com.mx/",
+  "http_status": 302,
+  "title": "",
+  "redirect": "https://www.mercadolibre.com.mx/gz/account-verification?go=https%3A%2F%2Fmicuenta.mercadolibre.com.mx%2F&tid=cdce2769-9136-4aad-92d6-2882c1facfb8",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC"
+ },
+ "link.mercadopago.com.pe": {
+  "url": "https://link.mercadopago.com.pe/",
+  "http_status": 403,
+  "title": "Error! - Mercado Pago",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "dynamic.mercadopago.com.pe": {
+  "url": "https://dynamic.mercadopago.com.pe/",
+  "http_status": 404,
+  "title": "MercadoLibre Argentina - Parece que esta página no existe",
+  "redirect": "",
+  "scripts": [
+   "http://error.mercadolibre.com/ErrorCounterFromNginx.js"
+  ],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC"
+ },
+ "apartamento.mercadolibre.com.uy": {
+  "url": "https://apartamento.mercadolibre.com.uy/",
+  "http_status": 302,
+  "title": "302 Found",
+  "redirect": "https://www.mercadolibre.com.uy/inmuebles",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC"
+ },
+ "telefonos.mercadolibre.com.co": {
+  "url": "https://telefonos.mercadolibre.com.co/",
+  "http_status": 301,
+  "title": "301 Moved Permanently",
+  "redirect": "https://www.mercadolibre.com.co/c/celulares-y-telefonos",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC"
+ },
+ "ena.mercadopago.com.co": {
+  "url": "https://ena.mercadopago.com.co/",
+  "http_status": 404,
+  "title": "MercadoLibre Argentina - Parece que esta página no existe",
+  "redirect": "",
+  "scripts": [
+   "http://error.mercadolibre.com/ErrorCounterFromNginx.js"
+  ],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC"
+ },
+ "matt.mercadopago.com.co": {
+  "url": "https://matt.mercadopago.com.co/",
+  "http_status": 404,
+  "title": "404 Not Found",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC"
+ },
+ "extranetm.mercadopago.com.pe": {
+  "url": "https://extranetm.mercadopago.com.pe/",
+  "http_status": 404,
+  "title": "MercadoLibre Argentina - Parece que esta página no existe",
+  "redirect": "",
+  "scripts": [
+   "http://error.mercadolibre.com/ErrorCounterFromNginx.js"
+  ],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC"
+ },
+ "m.mercadolibre.com.pe": {
+  "url": "https://m.mercadolibre.com.pe/",
+  "http_status": 302,
+  "title": "",
+  "redirect": "https://www.mercadolibre.com.pe/gz/account-verification?go=https%3A%2F%2Fm.mercadolibre.com.pe%2F&tid=2dbc9e1a-51c5-4e76-be07-b759b90e9f98",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC"
+ },
+ "dod.mercadolivre.com.br": {
+  "url": "https://dod.mercadolivre.com.br/",
+  "http_status": 302,
+  "title": "",
+  "redirect": "https://www.mercadolivre.com.br/gz/account-verification?go=https%3A%2F%2Fdod.mercadolivre.com.br%2F&tid=a4df6551-31ff-4808-88dc-61b6733acbc7",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC"
+ },
+ "m.mercadolibre.com.uy": {
+  "url": "https://m.mercadolibre.com.uy/",
+  "http_status": 302,
+  "title": "",
+  "redirect": "https://www.mercadolibre.com.uy/gz/account-verification?go=https%3A%2F%2Fm.mercadolibre.com.uy%2F&tid=e8ae21ce-9597-4231-9fd6-0c443401fc78",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC"
+ },
+ "sustentabilidadmercadolibre.com": {
+  "url": "https://sustentabilidadmercadolibre.com/",
+  "http_status": 200,
+  "title": "Sustentabilidad Mercado Libre",
+  "redirect": "",
+  "scripts": [
+   "https://sustentabilidadmercadolibre.com/_next/static/chunks/118-009873353bc21d22.js",
+   "https://sustentabilidadmercadolibre.com/_next/static/chunks/291-d7c6f4bcd02359b8.js",
+   "https://sustentabilidadmercadolibre.com/_next/static/chunks/29107295-a2d0c8e72019a3ed.js",
+   "https://sustentabilidadmercadolibre.com/_next/static/chunks/582-351c25137e2e1158.js",
+   "https://sustentabilidadmercadolibre.com/_next/static/chunks/585-d8bd9da9bfa18ac9.js",
+   "https://sustentabilidadmercadolibre.com/_next/static/chunks/624-47af5f3798467483.js",
+   "https://sustentabilidadmercadolibre.com/_next/static/chunks/710-bb38bcae66bcd378.js",
+   "https://sustentabilidadmercadolibre.com/_next/static/chunks/891-68e92441758158fb.js",
+   "https://sustentabilidadmercadolibre.com/_next/static/chunks/993-463db2369a2d2bd7.js",
+   "https://sustentabilidadmercadolibre.com/_next/static/chunks/framework-0f8b31729833af61.js",
+   "https://sustentabilidadmercadolibre.com/_next/static/chunks/main-b464266f2bf1e93e.js",
+   "https://sustentabilidadmercadolibre.com/_next/static/chunks/pages/_app-b86aa65a5645089e.js",
+   "https://sustentabilidadmercadolibre.com/_next/static/chunks/pages/index-05e3d0d7ae6cfb93.js",
+   "https://sustentabilidadmercadolibre.com/_next/static/chunks/webpack-378e68e29c265886.js",
+   "https://sustentabilidadmercadolibre.com/_next/static/nz2rAffzlPLlKbXtauMd4/_buildManifest.js",
+   "https://sustentabilidadmercadolibre.com/_next/static/nz2rAffzlPLlKbXtauMd4/_middlewareManifest.js",
+   "https://sustentabilidadmercadolibre.com/_next/static/nz2rAffzlPLlKbXtauMd4/_ssgManifest.js"
+  ],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "mercadoplay.pe": {
+  "url": "https://mercadoplay.pe/",
+  "http_status": 301,
+  "title": "",
+  "redirect": "https://mercadolibre.com",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC"
+ },
+ "biolibre.co": {
+  "url": "https://biolibre.co/",
+  "http_status": 404,
+  "title": "MercadoLibre Argentina - Parece que esta página no existe",
+  "redirect": "",
+  "scripts": [
+   "http://error.mercadolibre.com/ErrorCounterFromNginx.js"
+  ],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC"
+ },
+ "camioneta.mercadolibre.cl": {
+  "url": "https://camioneta.mercadolibre.cl/",
+  "http_status": 302,
+  "title": "302 Found",
+  "redirect": "https://www.mercadolibre.cl/vehiculos",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC"
+ },
+ "lcd.mercadolibre.com.ar": {
+  "url": "https://lcd.mercadolibre.com.ar/",
+  "http_status": 301,
+  "title": "301 Moved Permanently",
+  "redirect": "https://www.mercadolibre.com.ar/c/electronica-audio-y-video",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC"
+ },
+ "ww.mercadopago.com.co": {
+  "url": "https://ww.mercadopago.com.co/",
+  "http_status": 404,
+  "title": "MercadoLibre Argentina - Parece que esta página no existe",
+  "redirect": "",
+  "scripts": [
+   "http://error.mercadolibre.com/ErrorCounterFromNginx.js"
+  ],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC"
+ },
+ "engc.mercadopago.com.pe": {
+  "url": "https://engc.mercadopago.com.pe/",
+  "http_status": 404,
+  "title": "MercadoLibre Argentina - Parece que esta página no existe",
+  "redirect": "",
+  "scripts": [
+   "http://error.mercadolibre.com/ErrorCounterFromNginx.js"
+  ],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC"
+ },
+ "mssevents.mercadopago.com.mx": {
+  "url": "https://mssevents.mercadopago.com.mx/",
+  "http_status": 404,
+  "title": "404 Not Found",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC"
+ },
+ "assets.mercadopago.com": {
+  "url": "https://assets.mercadopago.com/",
+  "http_status": 403,
+  "title": "403 Forbidden",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "cartao.mercadolivre.com.br": {
+  "url": "https://cartao.mercadolivre.com.br/",
+  "http_status": 301,
+  "title": "301 Moved Permanently",
+  "redirect": "https://www.mercadolivre.com.br/cartao-credito",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC"
+ },
+ "hogar.mercadolibre.com.pe": {
+  "url": "https://hogar.mercadolibre.com.pe/",
+  "http_status": 301,
+  "title": "301 Moved Permanently",
+  "redirect": "https://www.mercadolibre.com.pe/c/hogar-muebles-y-jardin",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC"
+ },
+ "moto.mercadolibre.com.uy": {
+  "url": "https://moto.mercadolibre.com.uy/",
+  "http_status": 302,
+  "title": "302 Found",
+  "redirect": "https://www.mercadolibre.com.uy/vehiculos",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC"
+ },
+ "mercadoclics.mercadolibre.com.uy": {
+  "url": "https://mercadoclics.mercadolibre.com.uy/",
+  "http_status": 302,
+  "title": "302 Found",
+  "redirect": "https://publicidad.mercadolibre.com.uy/",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC"
+ },
+ "www.global-selling.mercadolibre.com": {
+  "url": "http://www.global-selling.mercadolibre.com/",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "s3.mercadopago.com.co": {
+  "url": "https://s3.mercadopago.com.co/",
+  "http_status": 404,
+  "title": "MercadoLibre Argentina - Parece que esta página no existe",
+  "redirect": "",
+  "scripts": [
+   "http://error.mercadolibre.com/ErrorCounterFromNginx.js"
+  ],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC"
+ },
+ "www5d.mercadopago.com.pe": {
+  "url": "https://www5d.mercadopago.com.pe/",
+  "http_status": 404,
+  "title": "MercadoLibre Argentina - Parece que esta página no existe",
+  "redirect": "",
+  "scripts": [
+   "http://error.mercadolibre.com/ErrorCounterFromNginx.js"
+  ],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC"
+ },
+ "pmstrk.mercadolibre.com": {
+  "url": "https://pmstrk.mercadolibre.com/",
+  "http_status": 301,
+  "title": "301 Moved Permanently",
+  "redirect": "https://mercadolibre.com",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC"
+ },
+ "bimg2.mlstatic.com": {
+  "url": "https://bimg2.mlstatic.com/",
+  "http_status": 503,
+  "title": "Service Unavailable",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC"
+ },
+ "departamento.mercadolibre.com.ar": {
+  "url": "https://departamento.mercadolibre.com.ar/",
+  "http_status": 302,
+  "title": "302 Found",
+  "redirect": "https://www.mercadolibre.com.ar/inmuebles/",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC"
+ },
+ "www.mercadolibre.com.py": {
+  "url": "https://www.mercadolibre.com.py/gz/account-verification?go=https%3A%2F%2Fwww.mercadolibre.com.py%2F&tid=c235437f-87f4-4193-a634-5bd83165d669",
+  "http_status": 200,
+  "title": "Mercado Libre",
+  "redirect": "https://www.mercadolibre.com.py/gz/account-verification?go=https%3A%2F%2Fwww.mercadolibre.com.py%2F&tid=c235437f-87f4-4193-a634-5bd83165d669",
+  "scripts": [
+   "https://http2.mlstatic.com/frontend-assets/cookies-consent-banner-builder/1.3.0/cookie-consent-banner-opt-out/script.js",
+   "https://http2.mlstatic.com/frontend-assets/suspicious-traffic-frontend/commons.1c445c11.js",
+   "https://http2.mlstatic.com/frontend-assets/suspicious-traffic-frontend/framework.f4cae63c.js",
+   "https://http2.mlstatic.com/frontend-assets/suspicious-traffic-frontend/gz-account-verification-index.2f2e6a4f.js",
+   "https://http2.mlstatic.com/frontend-assets/web-monitoring/1.7.3-rc-1/agent.min.js",
+   "https://http2.mlstatic.com/storage/melidata-js-sdk/js/3/0.7.20/melidata.min.js",
+   "https://www.mercadolibre.com.py/gz/@nordic/client-events/dist/iife/init.js",
+   "https://www.mercadolibre.com.py/gz/@nordic/layout-view/dist/iife/trusted-types.js",
+   "https://www.mercadolibre.com.py/gz/@nordic/page-lifecycle/dist/iife/started.js",
+   "https://www.mercadolibre.com.py/gz/nordic-attribution/dist/matt.js",
+   "https://www.mercadolibre.com.py/v3/security.js"
+  ],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "envios-lms.mercadolibre.com.co": {
+  "url": "https://envios-lms.mercadolibre.com.co/",
+  "http_status": 403,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "originh2.mlstatic.com": {
+  "url": "https://originh2.mlstatic.com/",
+  "http_status": 403,
+  "title": "403 Forbidden",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "cx-hub.mercadolibre.cl": {
+  "url": "https://cx-hub.mercadolibre.cl/",
+  "http_status": 400,
+  "title": "",
+  "redirect": "",
+  "scripts": [
+   "https://http2.mlstatic.com/frontend-assets/cookies-consent-banner-builder/1.3.0/cookie-consent-banner-opt-out/script.js",
+   "https://http2.mlstatic.com/frontend-assets/cx-contact-hub-fe/error.6a161f78.js",
+   "https://http2.mlstatic.com/frontend-assets/ml-web-navigation/widgets/7.60.0/categories.js",
+   "https://http2.mlstatic.com/frontend-assets/ml-web-navigation/widgets/7.60.0/modal-iframe.js",
+   "https://http2.mlstatic.com/frontend-assets/ml-web-navigation/widgets/7.60.0/searchbox.js",
+   "https://http2.mlstatic.com/frontend-assets/ml-web-navigation/widgets/7.60.0/snackbar.js",
+   "https://http2.mlstatic.com/frontend-assets/snoopy-generation-web/latest/snoopy-matt.js",
+   "https://www.mercadolibre.cl/v3/security.js"
+  ],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC"
+ },
+ "arte-antiguedades.mercadolibre.com.uy": {
+  "url": "https://arte-antiguedades.mercadolibre.com.uy/",
+  "http_status": 302,
+  "title": "",
+  "redirect": "https://www.mercadolibre.com.uy/gz/account-verification?go=https%3A%2F%2Farte-antiguedades.mercadolibre.com.uy%2F&tid=c8d36622-44f2-41b8-a075-4c84ddb7a67a",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC"
+ },
+ "okta-cc-6-eo-17usc0.mercadopago.com.co": {
+  "url": "https://okta-cc-6-eo-17usc0.mercadopago.com.co/",
+  "http_status": 404,
+  "title": "MercadoLibre Argentina - Parece que esta página no existe",
+  "redirect": "",
+  "scripts": [
+   "http://error.mercadolibre.com/ErrorCounterFromNginx.js"
+  ],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC"
+ },
+ "analytics.mercadopago.com": {
+  "url": "https://analytics.mercadopago.com/",
+  "http_status": 404,
+  "title": "MercadoLibre Argentina - Parece que esta página no existe",
+  "redirect": "",
+  "scripts": [
+   "http://error.mercadolibre.com/ErrorCounterFromNginx.js"
+  ],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC"
+ },
+ "pppi.mercadolibre.com": {
+  "url": "https://pppi.mercadolibre.com/",
+  "http_status": 200,
+  "title": "BPP v2",
+  "redirect": "",
+  "scripts": [
+   "https://pppi.mercadolibre.com/env-config.js",
+   "https://pppi.mercadolibre.com/static/js/main.32d8f1a5.js"
+  ],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "rtc.adminml.com": {
+  "url": "https://rtc.adminml.com/",
+  "http_status": 302,
+  "title": "",
+  "redirect": "https://accounts.google.com/o/oauth2/v2/auth?client_id=773539637596-8j1usm812jehhj7hrfrec5npkih1egt0.apps.googleusercontent.com&response_type=code&scope=openid+email&redirect_uri=https://iap.googleapi",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC"
+ },
+ "melibooking.adminml.com": {
+  "url": "https://melibooking.adminml.com/",
+  "http_status": 302,
+  "title": "",
+  "redirect": "https://accounts.google.com/o/oauth2/v2/auth?client_id=773539637596-8j1usm812jehhj7hrfrec5npkih1egt0.apps.googleusercontent.com&response_type=code&scope=openid+email&redirect_uri=https://iap.googleapi",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC"
+ },
+ "links.r.mercadolivre.com.br": {
+  "url": "http://links.r.mercadolivre.com.br/",
+  "http_status": 404,
+  "title": "404 Not Found",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC"
+ },
+ "investor.mercadolibre.com": {
+  "url": "https://investor.mercadolibre.com/",
+  "http_status": 200,
+  "title": "Mercado Libre | Investor Relations",
+  "redirect": "",
+  "scripts": [
+   "https://http2.mlstatic.com/frontend-assets/cookies-consent-banner-builder/1.3.0/cookie-disclaimer/script.js",
+   "https://http2.mlstatic.com/frontend-assets/ml-landing-frontend/commons.809bae43.js",
+   "https://http2.mlstatic.com/frontend-assets/ml-landing-frontend/framework.00da688d.js",
+   "https://http2.mlstatic.com/frontend-assets/ml-landing-frontend/index.1edde8cf.js",
+   "https://http2.mlstatic.com/frontend-assets/web-monitoring/1.7.3-rc-1/agent.min.js",
+   "https://http2.mlstatic.com/storage/melidata-js-sdk/js/3/0.7.20/melidata.min.js",
+   "https://investor.mercadolibre.com/@nordic/client-events/dist/iife/init.js",
+   "https://investor.mercadolibre.com/@nordic/layout-view/dist/iife/trusted-types.js",
+   "https://www.mercadolibre.com/v3/security.js"
+  ],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "listado.mercadolibre.com.pe": {
+  "url": "https://listado.mercadolibre.com.pe/",
+  "http_status": 302,
+  "title": "",
+  "redirect": "https://www.mercadolibre.com.pe/gz/account-verification?go=https%3A%2F%2Flistado.mercadolibre.com.pe%2F&tid=99ba109d-c3a8-41fb-9b15-d939c972a4cf",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC"
+ },
+ "messages-hub-realestates.mercadopago.com.br": {
+  "url": "https://messages-hub-realestates.mercadopago.com.br/",
+  "http_status": 403,
+  "title": "Error! - Mercado Pago",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "wildcard.realtime-prod.mercadolibre.com.mx": {
+  "url": "https://wildcard.realtime-prod.mercadolibre.com.mx/",
+  "http_status": 404,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC"
+ },
+ "appstore.mercadolibre.com.ar": {
+  "url": "https://appstore.mercadolibre.com.ar/",
+  "http_status": 301,
+  "title": "301 Moved Permanently",
+  "redirect": "https://centrodepartners.mercadolibre.com.ar",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC"
+ },
+ "links.r.mercadopago.com.br": {
+  "url": "http://links.r.mercadopago.com.br/",
+  "http_status": 404,
+  "title": "404 Not Found",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC"
+ },
+ "www.mercadolibre.com.bo": {
+  "url": "https://www.mercadolibre.com.bo/gz/account-verification?go=https%3A%2F%2Fwww.mercadolibre.com.bo%2F&tid=afdbf683-62d2-4f09-b2bc-0ccb083396f2",
+  "http_status": 200,
+  "title": "Mercado Libre",
+  "redirect": "https://www.mercadolibre.com.bo/gz/account-verification?go=https%3A%2F%2Fwww.mercadolibre.com.bo%2F&tid=afdbf683-62d2-4f09-b2bc-0ccb083396f2",
+  "scripts": [
+   "https://http2.mlstatic.com/frontend-assets/cookies-consent-banner-builder/1.3.0/cookie-consent-banner-opt-out/script.js",
+   "https://http2.mlstatic.com/frontend-assets/suspicious-traffic-frontend/commons.1c445c11.js",
+   "https://http2.mlstatic.com/frontend-assets/suspicious-traffic-frontend/framework.f4cae63c.js",
+   "https://http2.mlstatic.com/frontend-assets/suspicious-traffic-frontend/gz-account-verification-index.2f2e6a4f.js",
+   "https://http2.mlstatic.com/frontend-assets/web-monitoring/1.7.3-rc-1/agent.min.js",
+   "https://http2.mlstatic.com/storage/melidata-js-sdk/js/3/0.7.20/melidata.min.js",
+   "https://www.mercadolibre.com.bo/gz/@nordic/client-events/dist/iife/init.js",
+   "https://www.mercadolibre.com.bo/gz/@nordic/layout-view/dist/iife/trusted-types.js",
+   "https://www.mercadolibre.com.bo/gz/@nordic/page-lifecycle/dist/iife/started.js",
+   "https://www.mercadolibre.com.bo/gz/nordic-attribution/dist/matt.js",
+   "https://www.mercadolibre.com.bo/v3/security.js"
+  ],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "relojes.mercadolibre.com.mx": {
+  "url": "https://relojes.mercadolibre.com.mx/",
+  "http_status": 301,
+  "title": "301 Moved Permanently",
+  "redirect": "https://www.mercadolibre.com.mx/c/joyas-y-relojes",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC"
+ },
+ "celulares.mercadolibre.com.co": {
+  "url": "https://celulares.mercadolibre.com.co/",
+  "http_status": 301,
+  "title": "301 Moved Permanently",
+  "redirect": "https://www.mercadolibre.com.co/c/celulares-y-telefonos",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC"
+ },
+ "mensajes.mercadolibre.com.uy": {
+  "url": "https://mensajes.mercadolibre.com.uy/",
+  "http_status": 504,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC"
+ },
+ "dllusingssl-1bd.mercadopago.com.co": {
+  "url": "https://dllusingssl-1bd.mercadopago.com.co/",
+  "http_status": 404,
+  "title": "MercadoLibre Argentina - Parece que esta página no existe",
+  "redirect": "",
+  "scripts": [
+   "http://error.mercadolibre.com/ErrorCounterFromNginx.js"
+  ],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC"
+ },
+ "labs.mercadopago.com.uy": {
+  "url": "https://labs.mercadopago.com.uy/",
+  "http_status": 301,
+  "title": "301 Moved Permanently",
+  "redirect": "https://www.mercadopago.com.uy/",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC"
+ },
+ "acp.mercadopago.com.pe": {
+  "url": "https://acp.mercadopago.com.pe/",
+  "http_status": 404,
+  "title": "MercadoLibre Argentina - Parece que esta página no existe",
+  "redirect": "",
+  "scripts": [
+   "http://error.mercadolibre.com/ErrorCounterFromNginx.js"
+  ],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC"
+ },
+ "vehiculo.mercadolibre.com.uy": {
+  "url": "https://vehiculo.mercadolibre.com.uy/",
+  "http_status": 302,
+  "title": "302 Found",
+  "redirect": "https://www.mercadolibre.com.uy/vehiculos",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC"
+ },
+ "cn.mercadopago.com.pe": {
+  "url": "https://cn.mercadopago.com.pe/",
+  "http_status": 404,
+  "title": "MercadoLibre Argentina - Parece que esta página no existe",
+  "redirect": "",
+  "scripts": [
+   "http://error.mercadolibre.com/ErrorCounterFromNginx.js"
+  ],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC"
+ },
+ "www.mercadopago.com.br": {
+  "url": "https://www.mercadopago.com.br/",
+  "http_status": 200,
+  "title": "Mercado Pago Brasil | Conta Digital",
+  "redirect": "",
+  "scripts": [
+   "https://http2.mlstatic.com/frontend-assets/cookies-consent-banner-builder/1.3.0/cookie-consent-banner-opt-out/script.js",
+   "https://http2.mlstatic.com/frontend-assets/pog-landings/___landing.desktop.b27b7034.js",
+   "https://http2.mlstatic.com/frontend-assets/pog-landings/vendor.nordic.page.32bc4065.js",
+   "https://http2.mlstatic.com/frontend-assets/web-monitoring/1.7.3-rc-1/agent.min.js",
+   "https://http2.mlstatic.com/storage/melidata-js-sdk/js/3/0.7.20/melidata.min.js",
+   "https://www.mercadopago.com.br/@nordic/client-events/dist/iife/init.js",
+   "https://www.mercadopago.com.br/@nordic/layout-view/dist/iife/trusted-types.js",
+   "https://www.mercadopago.com.br/v3/security.js"
+  ],
+  "catchall": true,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "camioneta.mercadolibre.com.mx": {
+  "url": "https://camioneta.mercadolibre.com.mx/",
+  "http_status": 302,
+  "title": "302 Found",
+  "redirect": "https://www.mercadolibre.com.mx/vehiculos",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC"
+ },
+ "mercadoplay.uy": {
+  "url": "https://mercadoplay.uy/",
+  "http_status": 301,
+  "title": "",
+  "redirect": "https://mercadolibre.com",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC"
+ },
+ "tienda-online.mercadolibre.com.mx": {
+  "url": "https://tienda-online.mercadolibre.com.mx/",
+  "http_status": 302,
+  "title": "",
+  "redirect": "https://www.mercadolibre.com.mx/gz/account-verification?go=https%3A%2F%2Ftienda-online.mercadolibre.com.mx%2F&tid=33ed6696-0f2d-4343-a2fd-d80c04cb54bf",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC"
+ },
+ "ipod.mercadolibre.cl": {
+  "url": "https://ipod.mercadolibre.cl/",
+  "http_status": 302,
+  "title": "",
+  "redirect": "https://www.mercadolibre.cl/gz/account-verification?go=https%3A%2F%2Fipod.mercadolibre.cl%2F&tid=bceb2c8e-d531-45e9-9214-88ae542e20c2",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC"
+ },
+ "registration.mercadopago.com.mx": {
+  "url": "https://registration.mercadopago.com.mx/",
+  "http_status": 301,
+  "title": "301 Moved Permanently",
+  "redirect": "https://www.mercadopago.com.mx/",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC"
+ },
+ "tucarro.com.co": {
+  "url": "https://www.tucarro.com.co/",
+  "http_status": 302,
+  "title": "",
+  "redirect": "https://www.mercadolibre.com.co/gz/account-verification?go=https%3A%2F%2Fwww.tucarro.com.co%2Fh%2Fhome%2Findex&tid=35bf693c-22af-4c8e-a4d6-187dd6a74769",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC"
+ },
+ "optout.mercadopago.com.ar": {
+  "url": "https://optout.mercadopago.com.ar/",
+  "http_status": 503,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC"
+ },
+ "mercadoplay.co": {
+  "url": "https://mercadoplay.co/",
+  "http_status": 301,
+  "title": "",
+  "redirect": "https://mercadolibre.com",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC"
+ },
+ "url9739.mercadopago.com.br": {
+  "url": "http://url9739.mercadopago.com.br/",
+  "http_status": 404,
+  "title": "404 Not Found",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC"
+ },
+ "clicktocall.mercadolibre.com.uy": {
+  "url": "https://clicktocall.mercadolibre.com.uy/",
+  "http_status": 504,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC"
+ },
+ "www.mercadolibre.com.sv": {
+  "url": "https://www.mercadolibre.com.sv/gz/account-verification?go=https%3A%2F%2Fwww.mercadolibre.com.sv%2F&tid=1cc9e734-1070-463c-9c7c-13578d887b05",
+  "http_status": 200,
+  "title": "Mercado Libre",
+  "redirect": "https://www.mercadolibre.com.sv/gz/account-verification?go=https%3A%2F%2Fwww.mercadolibre.com.sv%2F&tid=1cc9e734-1070-463c-9c7c-13578d887b05",
+  "scripts": [
+   "https://http2.mlstatic.com/frontend-assets/cookies-consent-banner-builder/1.3.0/cookie-consent-banner-opt-out/script.js",
+   "https://http2.mlstatic.com/frontend-assets/suspicious-traffic-frontend/commons.1c445c11.js",
+   "https://http2.mlstatic.com/frontend-assets/suspicious-traffic-frontend/framework.f4cae63c.js",
+   "https://http2.mlstatic.com/frontend-assets/suspicious-traffic-frontend/gz-account-verification-index.2f2e6a4f.js",
+   "https://http2.mlstatic.com/frontend-assets/web-monitoring/1.7.3-rc-1/agent.min.js",
+   "https://http2.mlstatic.com/storage/melidata-js-sdk/js/3/0.7.20/melidata.min.js",
+   "https://www.mercadolibre.com.sv/gz/@nordic/client-events/dist/iife/init.js",
+   "https://www.mercadolibre.com.sv/gz/@nordic/layout-view/dist/iife/trusted-types.js",
+   "https://www.mercadolibre.com.sv/gz/@nordic/page-lifecycle/dist/iife/started.js",
+   "https://www.mercadolibre.com.sv/gz/nordic-attribution/dist/matt.js",
+   "https://www.mercadolibre.com.sv/v3/security.js"
+  ],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "www.mercadolibre.com.gt": {
+  "url": "https://www.mercadolibre.com.gt/gz/account-verification?go=https%3A%2F%2Fwww.mercadolibre.com.gt%2F&tid=0363e1fd-713d-4e86-b481-0dd591397351",
+  "http_status": 200,
+  "title": "Mercado Libre",
+  "redirect": "https://www.mercadolibre.com.gt/gz/account-verification?go=https%3A%2F%2Fwww.mercadolibre.com.gt%2F&tid=0363e1fd-713d-4e86-b481-0dd591397351",
+  "scripts": [
+   "https://http2.mlstatic.com/frontend-assets/cookies-consent-banner-builder/1.3.0/cookie-consent-banner-opt-out/script.js",
+   "https://http2.mlstatic.com/frontend-assets/suspicious-traffic-frontend/commons.1c445c11.js",
+   "https://http2.mlstatic.com/frontend-assets/suspicious-traffic-frontend/framework.f4cae63c.js",
+   "https://http2.mlstatic.com/frontend-assets/suspicious-traffic-frontend/gz-account-verification-index.2f2e6a4f.js",
+   "https://http2.mlstatic.com/frontend-assets/web-monitoring/1.7.3-rc-1/agent.min.js",
+   "https://http2.mlstatic.com/storage/melidata-js-sdk/js/3/0.7.20/melidata.min.js",
+   "https://www.mercadolibre.com.gt/gz/@nordic/client-events/dist/iife/init.js",
+   "https://www.mercadolibre.com.gt/gz/@nordic/layout-view/dist/iife/trusted-types.js",
+   "https://www.mercadolibre.com.gt/gz/@nordic/page-lifecycle/dist/iife/started.js",
+   "https://www.mercadolibre.com.gt/gz/nordic-attribution/dist/matt.js",
+   "https://www.mercadolibre.com.gt/v3/security.js"
+  ],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "yuda.mercadopago.com.co": {
+  "url": "https://yuda.mercadopago.com.co/",
+  "http_status": 404,
+  "title": "MercadoLibre Argentina - Parece que esta página no existe",
+  "redirect": "",
+  "scripts": [
+   "http://error.mercadolibre.com/ErrorCounterFromNginx.js"
+  ],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC"
+ },
+ "www.mercadolibre.com.pa": {
+  "url": "https://www.mercadolibre.com.pa/gz/account-verification?go=https%3A%2F%2Fwww.mercadolibre.com.pa%2F&tid=1a1fdb17-9346-4ce2-ae57-ec22e308dc3f",
+  "http_status": 200,
+  "title": "Mercado Libre",
+  "redirect": "https://www.mercadolibre.com.pa/gz/account-verification?go=https%3A%2F%2Fwww.mercadolibre.com.pa%2F&tid=1a1fdb17-9346-4ce2-ae57-ec22e308dc3f",
+  "scripts": [
+   "https://http2.mlstatic.com/frontend-assets/cookies-consent-banner-builder/1.3.0/cookie-consent-banner-opt-out/script.js",
+   "https://http2.mlstatic.com/frontend-assets/suspicious-traffic-frontend/commons.1c445c11.js",
+   "https://http2.mlstatic.com/frontend-assets/suspicious-traffic-frontend/framework.f4cae63c.js",
+   "https://http2.mlstatic.com/frontend-assets/suspicious-traffic-frontend/gz-account-verification-index.2f2e6a4f.js",
+   "https://http2.mlstatic.com/frontend-assets/web-monitoring/1.7.3-rc-1/agent.min.js",
+   "https://http2.mlstatic.com/storage/melidata-js-sdk/js/3/0.7.20/melidata.min.js",
+   "https://www.mercadolibre.com.pa/gz/@nordic/client-events/dist/iife/init.js",
+   "https://www.mercadolibre.com.pa/gz/@nordic/layout-view/dist/iife/trusted-types.js",
+   "https://www.mercadolibre.com.pa/gz/@nordic/page-lifecycle/dist/iife/started.js",
+   "https://www.mercadolibre.com.pa/gz/nordic-attribution/dist/matt.js",
+   "https://www.mercadolibre.com.pa/v3/security.js"
+  ],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-01 17:40:11 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  }
 }
