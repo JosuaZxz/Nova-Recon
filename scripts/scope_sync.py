@@ -73,88 +73,20 @@ SHARED_HOSTING_SUFFIXES = (
     "chromewebstore.google.com",
 )
 
-# Skip saturated tier-1 mega-corporations and strict Zero-Trust defense targets.
-OVERSATURATED_HANDLES = {
-    "adobe",
-    "airbnb",
-    "alibaba",
-    "amazon",
-    "amazonwebservices",
-    "anduril_industries",
-    "apple",
-    "att",
-    "binance",
-    "blend-labs",  # HackerOne program forbids automated scanning
-    "bookingcom",
-    "bytedance",
-    "cisco",
-    "cloudflare",
-    "coinbase",
-    "dell",
-    "deptofdefense",
-    "discord",
-    "dropbox",
-    "ebay",
-    "epicgames",
-    "facebook",
-    "fastly",
-    "GeneralMotors",
-    "github",
-    "gitlab",
-    "goldmansachs",
-    "google",
-    "grab",
-    "hilton",
-    "ibm",
-    "indeed",
-    "intel",
-    "kong",
-    "linkedin",
-    "marriott",
-    "mercadolibre",
-    "meta",
-    "microsoft",
-    "netflix",
-    "nintendo",
-    "nvidia",
-    "openai",
-    "oracle",
-    "paypal",
-    "pinterest",
-    "playstation",
-    "reddit",
-    "riot",
-    "robinhood",
-    "robinhood_markets",
-    "salesforce",
-    "samsung",
-    "shopify",
-    "slack",
-    "snapchat",
-    "sony",
-    "spotify",
-    "starbucks",
-    "stripchat",
-    "stripe",
-    "t-mobile",
-    "tesla",
-    "tiktok",
-    "trip_com",
-    "twitch",
-    "twitter",
-    "uber",
-    "valve",
-    "verily_life_sciences",
-    "verizon",
-    "visa",
-    "walmart",
-    "wellsfargo",
-    "wellsfargo-bbp",
-    "wordpress",
-    "x",
-    "yahoo",
-    "zoom",
+# Strictly exclude only programs that explicitly forbid automated scanning or carry non-bounty defense restrictions.
+# All open paid HackerOne programs (including PayPal, Shopify, Cloudflare, GitHub, GitLab, Coinbase, Stripe, etc.)
+# are eligible and synced automatically.
+POLICY_BLOCKED_HANDLES = {
+    "anduril_industries",  # Defense Zero-Trust restrictions
+    "blend-labs",  # HackerOne policy explicitly forbids automated scanning
+    "deptofdefense",  # US DoD non-bounty / defense rules
 }
+OVERSATURATED_HANDLES = POLICY_BLOCKED_HANDLES
+
+_ITEM_NO_AUTO_RE = re.compile(
+    r"(manual review only|no automated scans?\b|no automated scanning\b|automated scanning is (?:not allowed|prohibited|forbidden))",
+    re.IGNORECASE,
+)
 
 SLUG_CLEAN_RE = re.compile(r"[^a-z0-9_-]+")
 HOST_TOKEN_RE = re.compile(r"(\*\.[a-z0-9][a-z0-9.-]+\.[a-z]{2,63}|[a-z0-9][a-z0-9.-]+\.[a-z]{2,63})", re.IGNORECASE)
@@ -443,6 +375,11 @@ def _parse_hackerone(data: list[dict]) -> list[dict]:
             instr = str(item.get("instruction") or "").lower()
             if "vpn required" in instr or "only accessible via vpn" in instr:
                 continue
+            if _ITEM_NO_AUTO_RE.search(instr) and "checkout" not in instr and "payment flow" not in instr:
+                ex = _extract_clean_host(ident, allow_wildcard=True, reject_subpath=True)
+                if ex:
+                    excludes.add(ex)
+                continue
             if atype == "WILDCARD" or ident.startswith("*."):
                 clean = _extract_clean_host(ident, allow_wildcard=True)
                 if clean and clean.startswith("*."):
@@ -638,7 +575,7 @@ def _parse_intigriti(data: list[dict]) -> list[dict]:
 
 def sync_paid_scopes(
     targets_dir: Path,
-    limit: int = 240,
+    limit: int = 350,
     include_intigriti: bool = False,
     preserve_focus: list[str] | None = None,
     platforms: tuple[str, ...] = ("hackerone",),
@@ -749,8 +686,8 @@ def sync_paid_scopes(
             focus_list.append(slug)
 
     focus_lines = [
-        "# Active Paid HackerOne Bug Bounty Focus List (NOVA v5.2)",
-        "# Filtered strictly for HackerOne offers_bounties=true scopes and official !exclude rules.",
+        "# Active Paid HackerOne Bug Bounty Focus List (NOVA v5.3)",
+        "# Includes all open paid HackerOne scopes (offers_bounties=true) with strict policy/!exclude guards.",
         "",
         *focus_list[:limit],
     ]
@@ -760,7 +697,7 @@ def sync_paid_scopes(
 
 def main() -> None:
     ap = argparse.ArgumentParser(description="Sync paid HackerOne bug bounty scopes into targets/")
-    ap.add_argument("--limit", type=int, default=240, help="Target count for _focus.txt (default: 240)")
+    ap.add_argument("--limit", type=int, default=350, help="Target count for _focus.txt (default: 350)")
     ap.add_argument("--platforms", default="hackerone", help="Comma-separated platforms (default: hackerone)")
     ap.add_argument("--include-intigriti", action="store_true", help="Include public Intigriti programs without TAC")
     args = ap.parse_args()

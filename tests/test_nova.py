@@ -2610,7 +2610,7 @@ class TestNovaV22(unittest.TestCase):
                 nova._record_hot_surface("mid_admin", new_hosts=["admin-api.mid.org"], new_routes=["/api/v1/users/{id}"])
                 digest = nova.build_hot_surface_digest(day)
 
-            self.assertIn("NOVA v5.2 LIVE HOT-SURFACE DIGEST", digest)
+            self.assertIn("NOVA v5.3 LIVE HOT-SURFACE DIGEST", digest)
             self.assertIn("NEW-SCOPE: *.zeta.io", digest)
             rows = [ln for ln in digest.splitlines() if ln.startswith("- ")]
             self.assertEqual(len(rows), 3)
@@ -3458,7 +3458,7 @@ class TestNovaV22(unittest.TestCase):
             self.assertEqual(len(gen_msgs), 0)
             self.assertEqual(len(data_msgs), 1)
             msg = data_msgs[0][1]
-            self.assertIn("NOVA v5.2 NEW-SCOPE FLASH", msg)
+            self.assertIn("NOVA v5.3 NEW-SCOPE FLASH", msg)
             self.assertIn("403 WAF-BLOCKED", msg)
             self.assertIn("200 LIVE", msg)
             self.assertEqual((sdir / "_last_new_scope_ts.txt").read_text(encoding="utf-8").strip(), "1797344668")
@@ -4146,15 +4146,49 @@ class TestNovaV22(unittest.TestCase):
                 },
             },
             {
-                "handle": "google",
-                "name": "Google",
-                "url": "https://hackerone.com/google",
+                "handle": "paypal",
+                "name": "PayPal",
+                "url": "https://hackerone.com/paypal",
                 "submission_state": "open",
                 "offers_bounties": True,
                 "targets": {
                     "in_scope": [
                         {
-                            "asset_identifier": "https://github.com/google/chrome",
+                            "asset_identifier": "*.paypal.com",
+                            "asset_type": "URL",
+                            "eligible_for_submission": True,
+                            "eligible_for_bounty": True,
+                            "max_severity": "critical",
+                        },
+                        {
+                            "asset_identifier": "manual.paypal.com",
+                            "asset_type": "URL",
+                            "eligible_for_submission": True,
+                            "eligible_for_bounty": True,
+                            "max_severity": "high",
+                            "instruction": "Manual review only - No Automated Scans.",
+                        },
+                        {
+                            "asset_identifier": "https://github.com/paypal/paypal-checkout-components",
+                            "asset_type": "SOURCE_CODE",
+                            "eligible_for_submission": True,
+                            "eligible_for_bounty": True,
+                            "max_severity": "high",
+                        },
+                    ],
+                    "out_of_scope": [],
+                },
+            },
+            {
+                "handle": "blend-labs",
+                "name": "Blend Labs",
+                "url": "https://hackerone.com/blend-labs",
+                "submission_state": "open",
+                "offers_bounties": True,
+                "targets": {
+                    "in_scope": [
+                        {
+                            "asset_identifier": "https://github.com/blendlabs/blocked-repo",
                             "asset_type": "SOURCE_CODE",
                             "eligible_for_submission": True,
                             "eligible_for_bounty": True,
@@ -4167,9 +4201,19 @@ class TestNovaV22(unittest.TestCase):
         ]
 
         manifest = scope_sync._extract_hackerone_source_repos(sample_feed, now_ts=1798000000)
-        self.assertEqual([r["repo"] for r in manifest["repos"]], ["acme-sec/core-api"])
+        self.assertEqual(
+            [r["repo"] for r in manifest["repos"]],
+            ["acme-sec/core-api", "paypal/paypal-checkout-components"],
+        )
         self.assertEqual(manifest["repos"][0]["program"], "acme_sec")
         self.assertEqual([o["org"] for o in manifest["orgs"]], ["acme-labs"])
+
+        parsed_web = scope_sync._parse_hackerone(sample_feed)
+        by_slug = {p["slug"]: p for p in parsed_web}
+        self.assertIn("paypal", by_slug)
+        self.assertIn("*.paypal.com", by_slug["paypal"]["wildcards"])
+        self.assertIn("manual.paypal.com", by_slug["paypal"]["excludes"])
+        self.assertNotIn("blend-labs", by_slug)
 
         with tempfile.TemporaryDirectory() as tmp:
             tdir = Path(tmp) / "targets"
@@ -4179,7 +4223,7 @@ class TestNovaV22(unittest.TestCase):
             with patch.object(scope_sync.requests, "get", return_value=resp):
                 scope_sync.sync_paid_scopes(tdir, limit=10, platforms=("hackerone",))
             saved_manifest = json.loads((tdir / "_source_repos.json").read_text(encoding="utf-8"))
-            self.assertEqual(len(saved_manifest["repos"]), 1)
+            self.assertEqual(len(saved_manifest["repos"]), 2)
             self.assertEqual(len(saved_manifest["orgs"]), 1)
 
     def test_whitebox_audit_detects_commit_secret_and_security_diff_with_cursor_dedupe(self):
@@ -4406,6 +4450,156 @@ class TestNovaV22(unittest.TestCase):
             draft = ai_brief.validate_and_draft_report(dict(cand))
             self.assertIsNotNone(draft)
             self.assertEqual(draft["confidence_score"], 92)
+
+    def test_h1_intel_enriches_triage_blocks_closed_programs_and_renders_report_check(self):
+        import h1_intel
+
+        h1_intel.clear_caches()
+
+        def fake_h1_post(url, headers=None, json=None, timeout=10):
+            q = (json or {}).get("query") or ""
+            r = MagicMock()
+            r.status_code = 200
+            if 'team(handle: "pausedprog")' in q:
+                r.json.return_value = {
+                    "data": {
+                        "team": {
+                            "handle": "pausedprog",
+                            "name": "Paused Program",
+                            "submission_state": "paused",
+                            "offers_bounties": True,
+                            "policy": "## Out of Scope\n- Anything on staging",
+                        }
+                    }
+                }
+                return r
+            if 'team(handle: "paypal")' in q:
+                r.json.return_value = {
+                    "data": {
+                        "team": {
+                            "handle": "paypal",
+                            "name": "PayPal",
+                            "submission_state": "open",
+                            "offers_bounties": True,
+                            "policy": "# Welcome\n## Out of Scope\n- Marketing pages\n- Rate limiting without impact\n## Rewards\n$500+",
+                        }
+                    }
+                }
+                return r
+            if "CompleteHacktivityReportIndex" in q:
+                r.json.return_value = {
+                    "data": {
+                        "search": {
+                            "nodes": [
+                                {
+                                    "severity_rating": "high",
+                                    "total_awarded_amount": 3500,
+                                    "cwe": "CWE-200",
+                                    "report": {
+                                        "_id": "999001",
+                                        "title": "Unauthenticated internal billing export on api.paypal.com",
+                                        "url": "https://hackerone.com/reports/999001",
+                                    },
+                                }
+                            ]
+                        }
+                    }
+                }
+                return r
+            r.status_code = 404
+            r.json.return_value = {}
+            return r
+
+        closed_cand = {
+            "program": "pausedprog",
+            "type": "exposure",
+            "url": "https://api.paused.test/.env",
+            "host": "api.paused.test",
+            "severity_hint": "critical",
+            "confidence": "strong",
+            "evidence": ".env exposed",
+            "response_evidence": "HTTP/1.1 200\n\nDB_PASSWORD=real",
+        }
+        open_cand = {
+            "program": "paypal",
+            "type": "unauth-api",
+            "url": "https://api.paypal.com/v1/internal/accounts",
+            "host": "api.paypal.com",
+            "severity_hint": "high",
+            "confidence": "strong",
+            "evidence": "Unauthenticated JSON PII leak",
+            "request_evidence": "GET /v1/internal/accounts HTTP/1.1\nHost: api.paypal.com",
+            "response_evidence": 'HTTP/1.1 200\n\n{"users":[{"email":"alice@paypal.com","iban":"DE893704"}]}',
+        }
+        pass1_ok = {
+            "public_by_design_check": "private off-chain customer records",
+            "proven_without_speculation": True,
+            "verdict": "VALID",
+            "confidence_score": 94,
+            "rejection_reason": "",
+            "title": "Unauthenticated Internal Account Data Exposure",
+            "severity": "high",
+            "summary": "Exposed internal account data.",
+            "technical_analysis": "Confirmed live HTTP 200 JSON.",
+            "steps_to_reproduce": ["1. GET /v1/internal/accounts"],
+            "impact": "Customer PII disclosure.",
+            "remediation": "Require OAuth auth.",
+        }
+        pass2_ok = {
+            "is_public_by_design": False,
+            "relies_on_unproven_speculation": False,
+            "accept_for_bounty": True,
+            "triager_confidence": 93,
+            "na_reason": "",
+        }
+        captured_prompts = []
+
+        def fake_llm(prompt, **kwargs):
+            captured_prompts.append(prompt)
+            return pass1_ok if len(captured_prompts) == 1 else pass2_ok
+
+        with (
+            patch.object(h1_intel.requests, "post", side_effect=fake_h1_post),
+            patch.dict("os.environ", {"NVIDIA_API_KEY": "nv-test-key"}),
+            patch("ai_brief._query_llm_providers", side_effect=fake_llm),
+        ):
+            self.assertIsNone(ai_brief.validate_and_draft_report(closed_cand))
+            self.assertIn("not open for paid bounties", closed_cand.get("_rejection_reason", ""))
+            self.assertEqual(len(captured_prompts), 0)
+
+            draft = ai_brief.validate_and_draft_report(open_cand)
+            self.assertIsNotNone(draft)
+            self.assertEqual(len(captured_prompts), 2)
+            self.assertIn("Marketing pages", captured_prompts[0])
+            self.assertIn("7-QUESTION TRIAGE GATE", captured_prompts[1])
+            self.assertIn("https://hackerone.com/reports/999001", captured_prompts[1])
+
+            md = ai_brief.render_markdown_report(open_cand, draft)
+            self.assertIn("## HackerOne Live Pre-Submit Check", md)
+            self.assertIn("https://hackerone.com/reports/999001", md)
+            self.assertIn("Marketing pages", md)
+
+    def test_hot_surface_digest_includes_whitebox_security_commits(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            tdir, fdir = root / "targets", root / "findings"
+            tdir.mkdir()
+            fdir.mkdir()
+            day = "2027-01-01"
+
+            with (
+                patch.object(nova, "TARGETS_DIR", tdir),
+                patch.object(nova, "FINDINGS_DIR", fdir),
+                patch.object(nova, "today_str", return_value=day),
+            ):
+                nova._record_hot_surface("aaa_plain", new_hosts=["static1.aaa.org"])
+                nova._record_hot_surface("paypal", new_commits=["paypal/checkout@a1b2c3d4 (src/auth.ts)"])
+                digest = nova.build_hot_surface_digest(day)
+
+            self.assertIn("NOVA v5.3 LIVE HOT-SURFACE DIGEST", digest)
+            self.assertIn("commits: paypal/checkout@a1b2c3d4 (src/auth.ts)", digest)
+            rows = [ln for ln in digest.splitlines() if ln.startswith("- ")]
+            self.assertTrue(rows[0].startswith("- paypal ->"))
 
 
 if __name__ == "__main__":

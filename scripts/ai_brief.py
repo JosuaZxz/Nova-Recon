@@ -9,6 +9,7 @@ import re
 from urllib.parse import urlparse
 import requests
 
+from h1_intel import fetch_h1_triage_context
 from js_intel import is_public_client_key
 
 
@@ -661,10 +662,11 @@ def ai_classify_json_response(url: str, body_excerpt: str) -> tuple[bool, str]:
 
 
 def _adversarial_skeptic_check(finding: dict, draft: dict) -> tuple[bool, str]:
-    """Run an adversarial HackerOne Senior Triager second pass against high-FP categories."""
+    """Run an adversarial HackerOne Senior Triager second pass (7-Question Gate) against high-FP categories."""
     ftype = finding.get("type", "")
     is_code_review = ftype in ("code-audit", "code-secret")
     min_conf = 88 if ftype == "code-audit" else 85
+    h1_ctx = finding.get("h1_context") or {}
     skeptic_ctx = {
         "type": ftype,
         "url": finding.get("url", ""),
@@ -675,13 +677,29 @@ def _adversarial_skeptic_check(finding: dict, draft: dict) -> tuple[bool, str]:
         "response_evidence": (finding.get("response_evidence") or "")[:2400 if is_code_review else 1400],
         "proposed_title": draft.get("title", ""),
         "proposed_impact": draft.get("impact", ""),
+        "h1_policy_exclusions": str(h1_ctx.get("out_of_scope_excerpt") or "")[:900],
+        "h1_related_disclosures": [
+            {"title": d.get("title", ""), "severity": d.get("severity", ""), "url": d.get("url", "")}
+            for d in (h1_ctx.get("related_disclosures") or [])[:5]
+        ],
     }
+    seven_q_gate = (
+        "APPLY THE 7-QUESTION TRIAGE GATE (fail ANY question -> accept_for_bounty=false):\n"
+        "Q1 (Concrete Proof): Does the raw evidence show a concrete, reproducible security flaw right now?\n"
+        "Q2 (Policy Acceptance): Is this bug class/asset free from exclusions in h1_policy_exclusions?\n"
+        "Q3 (In-Scope Production Asset): Is the root cause an in-scope production asset/codebase rather than third-party SaaS or excluded dev/test?\n"
+        "Q4 (No Admin Prerequisite): Does it work without requiring privileged admin/insider access?\n"
+        "Q5 (Not Known/Duplicate): Is it distinct from documented intended behavior and not an obvious duplicate of h1_related_disclosures?\n"
+        "Q6 (Real Impact): Is the security impact concrete Medium/High/Critical rather than theoretical or informational?\n"
+        "Q7 (Clean Evidence): Does the evidence substantiate the claim without fabricated details?\n\n"
+    )
     if is_code_review:
         skeptic_prompt = (
             "You are a notoriously strict Senior HackerOne Application Security Triager reviewing a static commit code-audit submission.\n"
             "Your default stance is N/A or Informative unless the unified diff directly and unambiguously demonstrates a real security defect or live leaked credential.\n\n"
-            "REJECT (accept_for_bounty=false) if ANY of the following is true:\n"
-            "1. is_public_by_design=true: The finding is an intentional public config/key, test/fixture/example/documentation snippet, CLI/build helper, or non-security refactoring.\n"
+            + seven_q_gate
+            + "REJECT (accept_for_bounty=false) if ANY of the following is true:\n"
+            "1. is_public_by_design=true: The finding is an intentional public config/key, test/fixture/example/documentation snippet, CLI/build helper, excluded by h1_policy_exclusions, or non-security refactoring.\n"
             "2. relies_on_unproven_speculation=true: The issue depends on unseen callers, upstream middleware, or unshown sanitizers outside the diff that could already enforce validation/auth; OR it is merely a defensive hardening/best-practice suggestion without a concrete vulnerable code path clearly visible in the diff lines.\n\n"
             "Return ONLY valid JSON:\n"
             "{\n"
@@ -697,8 +715,9 @@ def _adversarial_skeptic_check(finding: dict, draft: dict) -> tuple[bool, str]:
         skeptic_prompt = (
             "You are a notoriously strict Senior HackerOne Security Triager reviewing a draft submission.\n"
             "Your default stance is N/A or Informative unless the raw HTTP/DNS response proves concrete, unauthenticated, non-public impact.\n\n"
-            "REJECT (accept_for_bounty=false) if EITHER is true:\n"
-            "1. is_public_by_design=true: The exposed data is intentionally public by design (e.g., non-custodial crypto/blockchain mirror-node or RPC on-chain balances/public keys/stakes, public crypto market tickers/assets, WordPress /wp-json/wp/v2/ author slugs without emails, OIDC/JWKS /.well-known/ discovery, pre-login auth discovery, health checks, anonymous telemetry/guest tokens, public client-side SDK/publishable keys, or CORS reflection on a public root/documentation stub or Authorization-header API where only CDN/WAF cookies such as __cf_bm/_cfuvid/AWSALB appear).\n"
+            + seven_q_gate
+            + "REJECT (accept_for_bounty=false) if EITHER is true:\n"
+            "1. is_public_by_design=true: The exposed data is intentionally public by design or explicitly excluded in h1_policy_exclusions (e.g., non-custodial crypto/blockchain mirror-node or RPC on-chain balances/public keys/stakes, public crypto market tickers/assets, WordPress /wp-json/wp/v2/ author slugs without emails, OIDC/JWKS /.well-known/ discovery, pre-login auth discovery, health checks, anonymous telemetry/guest tokens, public client-side SDK/publishable keys, or CORS reflection on a public root/documentation stub or Authorization-header API where only CDN/WAF cookies such as __cf_bm/_cfuvid/AWSALB appear).\n"
             "2. relies_on_unproven_speculation=true: The proposed impact claims account impersonation, auth bypass, or private data access when the actual response_evidence contains zero off-chain user PII, zero verified private credentials, and zero proven unauthorized action.\n\n"
             "Return ONLY valid JSON:\n"
             "{\n"
@@ -743,6 +762,21 @@ def validate_and_draft_report(finding: dict) -> dict | None:
         finding["_rejection_reason"] = reason
         return None
 
+    h1_ctx = None
+    try:
+        h1_ctx = fetch_h1_triage_context(finding)
+    except Exception:
+        h1_ctx = None
+    if isinstance(h1_ctx, dict):
+        finding["h1_context"] = h1_ctx
+        if h1_ctx.get("is_open_paid") is False:
+            finding["_rejection_reason"] = (
+                f"HackerOne program '{h1_ctx.get('handle', finding.get('program', ''))}' "
+                f"is not open for paid bounties (state={h1_ctx.get('submission_state')}, "
+                f"bounties={h1_ctx.get('offers_bounties')})"
+            )
+            return None
+
     if not _has_ai_credentials():
         if _eligible_for_fallback(finding):
             fb = _fallback_draft(finding)
@@ -768,6 +802,11 @@ def validate_and_draft_report(finding: dict) -> dict | None:
         "response_evidence": (finding.get("response_evidence") or "")[:3600 if is_code_audit else 1500],
         "added_routes": finding.get("added_routes", [])[:15],
         "added_ops": finding.get("added_ops", [])[:15],
+        "h1_policy_exclusions": str((h1_ctx or {}).get("out_of_scope_excerpt") or "")[:900],
+        "h1_related_disclosures": [
+            {"title": d.get("title", ""), "severity": d.get("severity", ""), "url": d.get("url", "")}
+            for d in ((h1_ctx or {}).get("related_disclosures") or [])[:5]
+        ],
     }
 
     if is_code_audit:
@@ -989,6 +1028,39 @@ def render_markdown_report(finding: dict, draft: dict) -> str:
                 "```",
             ]
         )
+
+    h1_ctx = finding.get("h1_context")
+    if isinstance(h1_ctx, dict):
+        lines.extend(
+            [
+                "",
+                "## HackerOne Live Pre-Submit Check",
+                f"- **Program Handle:** `{h1_ctx.get('handle', prog)}` "
+                f"(state=`{h1_ctx.get('submission_state', 'unknown')}`, "
+                f"offers_bounties=`{h1_ctx.get('offers_bounties')}`)",
+            ]
+        )
+        related = h1_ctx.get("related_disclosures") or []
+        if related:
+            lines.append("- **Related Disclosed Hacktivity Reports (cek potensi duplicate sebelum submit):**")
+            for rel in related[:5]:
+                b_str = f" (${rel['bounty']})" if rel.get("bounty") else ""
+                lines.append(
+                    f"  - [{rel.get('severity', '?').upper()}{b_str}] {rel.get('title', '')} - {rel.get('url', '')}"
+                )
+        else:
+            lines.append("- **Related Disclosed Hacktivity Reports:** Tidak ditemukan laporan publik serupa.")
+        exc_excerpt = str(h1_ctx.get("out_of_scope_excerpt") or "").strip()
+        if exc_excerpt:
+            lines.extend(
+                [
+                    "",
+                    "### Policy Exclusions Excerpt (Live HackerOne)",
+                    "```text",
+                    exc_excerpt[:700],
+                    "```",
+                ]
+            )
 
     lines.extend(
         [

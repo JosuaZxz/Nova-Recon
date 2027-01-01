@@ -1,4 +1,4 @@
-name: NOVA v5.2 - High-Severity HackerOne 6-Shard Recon, White-Box Commit Auditor & Reporting Pipeline
+name: NOVA v5.3 - Full Paid HackerOne 6-Shard Recon, White-Box Auditor & Live H1 Triage Pipeline
 
 on:
   schedule:
@@ -57,7 +57,7 @@ jobs:
 
       - name: Sync daftar target berkala (if stale > 4h)
         continue-on-error: true
-        run: python3 scripts/nova.py sync-scopes --limit 240 --if-stale-hours 4
+        run: python3 scripts/nova.py sync-scopes --limit 350 --if-stale-hours 4
 
       - name: Pick 6 balanced shards
         id: pick
@@ -74,7 +74,7 @@ jobs:
             --programs "$INPUT_PROGRAMS" \
             --github-output "$GITHUB_OUTPUT"
           {
-            echo "### NOVA v5.2 run #${{ github.run_number }} (High-Severity HackerOne 6-Shard + White-Box Auditor)"
+            echo "### NOVA v5.3 run #${{ github.run_number }} (Full Paid HackerOne 6-Shard + White-Box + Live H1 Triage)"
             echo "- Target per shard: **$PER_SHARD**"
           } >> "$GITHUB_STEP_SUMMARY"
 
@@ -241,7 +241,7 @@ jobs:
         run: |
           mkdir -p shard_out/state shard_out/findings
           touch /tmp/wb_start_marker
-          timeout 360s python3 scripts/nova.py whitebox --max-repos 40 --max-commits 3 --max-ai-reviews 25 --budget 300 || echo "[!] whitebox timeout/error"
+          timeout 360s python3 scripts/nova.py whitebox --max-repos 60 --max-commits 3 --max-ai-reviews 30 --budget 300 || echo "[!] whitebox timeout/error"
           shopt -s nullglob
           [ -f state/_whitebox_state.json ] && cp -f state/_whitebox_state.json shard_out/state/
           for sf in state/*.findings.txt; do

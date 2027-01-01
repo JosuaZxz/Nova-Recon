@@ -537,12 +537,13 @@ def run_whitebox_audit(
     targets_dir: Path,
     state_dir: Path,
     persist_fn,
-    max_repos: int = 35,
+    max_repos: int = 60,
     max_commits_per_repo: int = 3,
-    max_ai_reviews: int = 25,
+    max_ai_reviews: int = 30,
     budget_seconds: int = 300,
     now_ts: float | None = None,
     verify_live_secrets: bool = True,
+    record_commit_fn=None,
 ) -> dict:
     """
     Review newly pushed commits across paid HackerOne open-source repos and persist
@@ -632,6 +633,7 @@ def run_whitebox_audit(
                     break
 
         repo_candidates: list[dict] = []
+        notable_commits: list[str] = []
         for csha in to_inspect:
             if time.monotonic() > deadline or rate_guard["exhausted"]:
                 break
@@ -648,6 +650,9 @@ def run_whitebox_audit(
                 verify_live_secrets=verify_live_secrets,
             )
             repo_candidates.extend(sec_hits)
+            for ah in audit_hits:
+                fp = ah.get("file_path") or ""
+                notable_commits.append(f"{repo}@{csha[:8]} ({fp})")
             if audit_hits and ai_reviews_used < max_ai_reviews:
                 remaining_slots = max_ai_reviews - ai_reviews_used
                 chosen = audit_hits[:remaining_slots]
@@ -655,6 +660,11 @@ def run_whitebox_audit(
                 ai_reviews_used += len(chosen)
 
         repo_state[rk] = {"last_sha": head_sha, "last_checked": int(now)}
+        if notable_commits and record_commit_fn is not None:
+            try:
+                record_commit_fn(program, notable_commits[:5])
+            except Exception:
+                pass
         if repo_candidates:
             total_candidates += len(repo_candidates)
             saved = persist_fn(program, repo_candidates)

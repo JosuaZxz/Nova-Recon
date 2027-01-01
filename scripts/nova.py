@@ -3915,22 +3915,25 @@ def _record_hot_surface(
     program: str,
     new_hosts: list[str] | tuple[str, ...] = (),
     new_routes: list[str] | tuple[str, ...] = (),
+    new_commits: list[str] | tuple[str, ...] = (),
 ) -> None:
-    """Persist bounded daily high-signal new hosts and frontend routes for manual hunting."""
+    """Persist bounded daily high-signal new hosts, frontend routes, and security commits for manual hunting."""
     clean_hosts = [h.strip() for h in new_hosts if h and h.strip()][:10]
     clean_routes = [r.strip() for r in new_routes if r and r.strip()][:10]
-    if not program or (not clean_hosts and not clean_routes):
+    clean_commits = [c.strip() for c in new_commits if c and c.strip()][:6]
+    if not program or (not clean_hosts and not clean_routes and not clean_commits):
         return
     hs_dir = FINDINGS_DIR / today_str() / "_hot_surface"
     hs_dir.mkdir(parents=True, exist_ok=True)
     hs_file = hs_dir / f"{program}.json"
-    data = {"hosts": [], "routes": []}
+    data = {"hosts": [], "routes": [], "commits": []}
     if hs_file.exists():
         try:
             loaded = json.loads(hs_file.read_text(encoding="utf-8"))
             if isinstance(loaded, dict):
                 data["hosts"] = list(loaded.get("hosts") or [])
                 data["routes"] = list(loaded.get("routes") or [])
+                data["commits"] = list(loaded.get("commits") or [])
         except Exception:
             pass
     for h in clean_hosts:
@@ -3939,11 +3942,14 @@ def _record_hot_surface(
     for r in clean_routes:
         if r not in data["routes"] and len(data["routes"]) < 10:
             data["routes"].append(r)
+    for c in clean_commits:
+        if c not in data["commits"] and len(data["commits"]) < 6:
+            data["commits"].append(c)
     hs_file.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
 
 
 def build_hot_surface_digest(date: str | None = None) -> str:
-    """Build a compact daily signal-ranked digest of newly added scopes, interesting hosts, and frontend routes."""
+    """Build a compact daily signal-ranked digest of newly added scopes, interesting hosts, frontend routes, and commits."""
     day = date or today_str()
     hs_dir = FINDINGS_DIR / day / "_hot_surface"
     prog_entries: dict[str, dict[str, list[str]]] = {}
@@ -3958,8 +3964,9 @@ def build_hot_surface_digest(date: str | None = None) -> str:
                 continue
             hosts = [str(h).strip() for h in (item.get("hosts") or []) if str(h).strip()]
             routes = [str(r).strip() for r in (item.get("routes") or []) if str(r).strip()]
-            if hosts or routes:
-                prog_entries[p.stem] = {"hosts": hosts, "routes": routes}
+            commits = [str(c).strip() for c in (item.get("commits") or []) if str(c).strip()]
+            if hosts or routes or commits:
+                prog_entries[p.stem] = {"hosts": hosts, "routes": routes, "commits": commits}
 
     new_scopes_file = TARGETS_DIR / "_new_scopes.json"
     if new_scopes_file.exists():
@@ -3971,7 +3978,7 @@ def build_hot_surface_digest(date: str | None = None) -> str:
                 assets = [f"NEW-SCOPE: {str(a).strip()}" for a in (entry.get("assets") or [])[:5] if str(a).strip()]
                 if not assets:
                     continue
-                bucket = prog_entries.setdefault(slug, {"hosts": [], "routes": []})
+                bucket = prog_entries.setdefault(slug, {"hosts": [], "routes": [], "commits": []})
                 merged_hosts = list(dict.fromkeys(assets + bucket["hosts"]))
                 bucket["hosts"] = merged_hosts
         except Exception:
@@ -4000,6 +4007,7 @@ def build_hot_surface_digest(date: str | None = None) -> str:
                 score += 10
             else:
                 score += 2
+        score += len(entry.get("commits") or []) * 18
         return score
 
     ranked = sorted(
@@ -4011,19 +4019,22 @@ def build_hot_surface_digest(date: str | None = None) -> str:
     for prog, entry in ranked[:25]:
         hosts = entry["hosts"][:5]
         routes = entry["routes"][:5]
+        commits = (entry.get("commits") or [])[:3]
         parts = []
         if hosts:
             parts.append("hosts: " + ", ".join(hosts))
         if routes:
             parts.append("routes: " + ", ".join(routes))
+        if commits:
+            parts.append("commits: " + ", ".join(commits))
         if parts:
             rows.append(f"- {prog} -> " + " | ".join(parts))
     if not rows:
         return ""
     header = [
-        f"NOVA v5.2 LIVE HOT-SURFACE DIGEST ({day})",
+        f"NOVA v5.3 LIVE HOT-SURFACE DIGEST ({day})",
         "=" * 44,
-        "Scope baru & aset/route JS prioritas hari ini (diurutkan berdasarkan sinyal tertinggi):",
+        "Scope baru, commit sensitif & aset/route JS prioritas hari ini (diurutkan berdasarkan sinyal tertinggi):",
         "",
     ]
     return "\n".join(header + rows)
@@ -4084,7 +4095,7 @@ def build_new_scope_flash(date: str | None = None, last_alert_ts: int = 0) -> tu
         return "", max_ts
 
     lines = [
-        f"NOVA v5.2 NEW-SCOPE FLASH ({day})",
+        f"NOVA v5.3 NEW-SCOPE FLASH ({day})",
         "=" * 40,
         "Scope/aset paid HackerOne baru terdeteksi di run terbaru & langsung diprioritaskan:",
         "",
@@ -4124,7 +4135,7 @@ def build_briefing(date: str | None = None, include_ai: bool = True) -> str:
     """Build daily Markdown briefing of AI-validated findings."""
     findings = collect_findings(date)
     lines = [
-        f"NOVA v5.2 VALIDATED BRIEFING - {date or today_str()}",
+        f"NOVA v5.3 VALIDATED BRIEFING - {date or today_str()}",
         "=" * 48,
     ]
     if not findings:
@@ -4707,6 +4718,7 @@ def cmd_whitebox(args) -> None:
         max_commits_per_repo=args.max_commits,
         max_ai_reviews=args.max_ai_reviews,
         budget_seconds=args.budget,
+        record_commit_fn=lambda prog, items: _record_hot_surface(prog, new_commits=items),
     )
 
 
@@ -4720,7 +4732,12 @@ def sync_scopes_if_needed(
     """Refresh paid wildcard targets when uncached or older than stale_hours."""
     marker = state_dir / "_last_scope_sync.txt"
     source_manifest = targets_dir / "_source_repos.json"
-    if stale_hours > 0 and marker.exists() and source_manifest.exists():
+    focus_file = targets_dir / "_focus.txt"
+    focus_fresh_ver = False
+    if focus_file.exists():
+        first_line = (focus_file.read_text(encoding="utf-8", errors="ignore").splitlines() or [""])[0]
+        focus_fresh_ver = "NOVA v5.3" in first_line
+    if stale_hours > 0 and marker.exists() and source_manifest.exists() and focus_fresh_ver:
         try:
             last_ts = float(marker.read_text(encoding="utf-8", errors="ignore").strip() or "0")
             if (time.time() - last_ts) < stale_hours * 3600:
@@ -4778,7 +4795,7 @@ def main() -> None:
         print(f"[=] Synced {len(synced)} paid wildcard scopes.")
 
     s = sub.add_parser("sync-scopes", help="tarik otomatis scope wildcard berbayar resmi ke targets/")
-    s.add_argument("--limit", type=int, default=210)
+    s.add_argument("--limit", type=int, default=350)
     s.add_argument("--include-intigriti", action="store_true")
     s.add_argument("--if-stale-hours", type=float, default=0.0)
     s.set_defaults(func=_cmd_sync)
@@ -4816,9 +4833,9 @@ def main() -> None:
     s.set_defaults(func=cmd_pull_findings)
 
     s = sub.add_parser("whitebox", help="audit statis commit terbaru repo open-source HackerOne berbayar")
-    s.add_argument("--max-repos", type=int, default=40)
+    s.add_argument("--max-repos", type=int, default=60)
     s.add_argument("--max-commits", type=int, default=3)
-    s.add_argument("--max-ai-reviews", type=int, default=25)
+    s.add_argument("--max-ai-reviews", type=int, default=30)
     s.add_argument("--budget", type=int, default=300)
     s.set_defaults(func=cmd_whitebox)
 
