@@ -1,10 +1,13 @@
 {
  "https://supplier-portal.rentalcars.com/vendor.HASH.js": {
   "last_url": "https://supplier-portal.rentalcars.com/vendor.c3772efb4a3d65f0b363.js",
-  "sha256": "cbbb04d13eed19f870f8",
+  "sha256": "b99acbe9008819a90bb0",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-11-23 15:06:35 UTC"
+  "updated": "2027-01-01 05:39:54 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
  },
  "https://supplier-portal.rentalcars.com/app.HASH.js": {
   "last_url": "https://supplier-portal.rentalcars.com/app.947f1885f4c95d46aebf.js",
@@ -13,6 +16,85 @@
    "/api/supplier-link"
   ],
   "graphql_ops": [],
-  "updated": "2026-11-23 15:06:35 UTC"
+  "updated": "2027-01-01 05:39:54 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true,
+  "v28_swept": true
+ },
+ "https://partner.fareharbor.com/assets/index-3K-76go1.js": {
+  "last_url": "https://partner.fareharbor.com/assets/index-3K-76go1.js",
+  "sha256": "6b6bdd1f8d7c1ee0000a",
+  "routes": [
+   "/api/auth/oidc/authenticate",
+   "/auth/session/login/",
+   "/v1/grids/items/",
+   "/v1/grids/items/{param}",
+   "/v1/inventory/item-keyword/assign-ai-keywords/",
+   "/v1/inventory/keyword-group/",
+   "/v1/inventory/keyword-group/{param}",
+   "/v1/inventory/keyword/",
+   "/v1/inventory/keyword/autocomplete/",
+   "/v1/inventory/keyword/bulk-delete/",
+   "/v1/inventory/keyword/{param}",
+   "/v1/reports/admin/affiliates/{param}/direct/top-booked-items",
+   "/v1/reports/admin/affiliates/{param}/top-booked-items",
+   "/v1/reports/admin/marketplace/bookings/monthly/",
+   "/v1/reports/admin/marketplace/bookings/records/",
+   "/v1/reports/direct/top-booked-items/",
+   "/v1/reports/fareharbor/bookings/monthly/",
+   "/v1/reports/fareharbor/bookings/records/",
+   "/v1/reports/invoice-info/",
+   "/v1/reports/marketplace/bookings/monthly/",
+   "/v1/reports/top-booked-items/",
+   "/v2/admin/affiliate-companies/autocomplete/",
+   "/v2/admin/me/company/",
+   "/v2/items/count/"
+  ],
+  "graphql_ops": [],
+  "updated": "2027-01-01 05:39:55 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://partner.fareharbor.com/assets/beacon-BSE7ndpn.js": {
+  "last_url": "https://partner.fareharbor.com/assets/beacon-BSE7ndpn.js",
+  "sha256": "3dcfeb48c7fe7f9f28e8",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2027-01-01 05:40:01 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://portal.airline.booking.com/env.js": {
+  "last_url": "https://portal.airline.booking.com/env.js",
+  "sha256": "6552fcec1d604bbd2873",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2027-01-01 05:38:36 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://partner.fareharbor.com/assets/en-US-CkIv7-xI.js": {
+  "last_url": "https://partner.fareharbor.com/assets/en-US-CkIv7-xI.js",
+  "sha256": "7a4b2f463f572b390526",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2027-01-01 05:40:08 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://partner.fareharbor.com/assets/browser-CgTUrs9U.js": {
+  "last_url": "https://partner.fareharbor.com/assets/browser-CgTUrs9U.js",
+  "sha256": "a2cfc68ad53610c7dca7",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2027-01-01 05:40:08 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
  }
 }

@@ -1,5 +1,5 @@
 {
- "updated_at": 1798772175,
+ "updated_at": 1798781774,
  "repos": [
   {
    "program": "arc-bbp",
@@ -96,6 +96,24 @@
    "repo": "circlefin/sui-cctp",
    "max_severity": "critical",
    "program_url": "https://hackerone.com/circle-bbp"
+  },
+  {
+   "program": "cloudflare",
+   "repo": "cloudflare/vinext",
+   "max_severity": "critical",
+   "program_url": "https://hackerone.com/cloudflare"
+  },
+  {
+   "program": "cloudflare",
+   "repo": "cloudflare/workerd",
+   "max_severity": "critical",
+   "program_url": "https://hackerone.com/cloudflare"
+  },
+  {
+   "program": "coinbase",
+   "repo": "coinbase/cb-mpc",
+   "max_severity": "critical",
+   "program_url": "https://hackerone.com/coinbase"
   },
   {
    "program": "discourse",
@@ -600,6 +618,12 @@
    "repo": "smartcontractkit/external-adapters-js",
    "max_severity": "high",
    "program_url": "https://hackerone.com/chainlink"
+  },
+  {
+   "program": "spotify",
+   "repo": "backstage/backstage",
+   "max_severity": "medium",
+   "program_url": "https://hackerone.com/spotify"
   }
  ],
  "orgs": [
@@ -608,6 +632,24 @@
    "org": "anthropics",
    "max_severity": "critical",
    "program_url": "https://hackerone.com/anthropic"
+  },
+  {
+   "program": "cloudflare",
+   "org": "cloudflare",
+   "max_severity": "critical",
+   "program_url": "https://hackerone.com/cloudflare"
+  },
+  {
+   "program": "coinbase",
+   "org": "base",
+   "max_severity": "critical",
+   "program_url": "https://hackerone.com/coinbase"
+  },
+  {
+   "program": "coinbase",
+   "org": "coinbase",
+   "max_severity": "critical",
+   "program_url": "https://hackerone.com/coinbase"
   },
   {
    "program": "deriv",
@@ -656,6 +698,12 @@
    "org": "binary-com",
    "max_severity": "medium",
    "program_url": "https://hackerone.com/deriv"
+  },
+  {
+   "program": "shopify",
+   "org": "Shopify",
+   "max_severity": "medium",
+   "program_url": "https://hackerone.com/shopify"
   }
  ]
 }
