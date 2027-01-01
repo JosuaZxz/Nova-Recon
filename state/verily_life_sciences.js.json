@@ -4,7 +4,7 @@
   "sha256": "60097dfad7858d533fd8",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2027-01-01 07:49:19 UTC",
+  "updated": "2027-01-01 11:39:32 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
@@ -14,7 +14,7 @@
   "sha256": "02897b95e11d3bbc0d18",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2027-01-01 07:49:20 UTC",
+  "updated": "2027-01-01 11:39:33 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
@@ -26,7 +26,7 @@
    "/api/ai/chat/v1/"
   ],
   "graphql_ops": [],
-  "updated": "2027-01-01 07:49:21 UTC",
+  "updated": "2027-01-01 11:39:34 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true,
@@ -34,7 +34,7 @@
  },
  "https://strapi.verily.com/admin/strapi-DfHMKcnc.js": {
   "last_url": "https://strapi.verily.com/admin/strapi-DfHMKcnc.js",
-  "sha256": "b38eefba0d08e0a2cc48",
+  "sha256": "7ff8c992ab8c4222d6b9",
   "routes": [
    "/admin/access-token",
    "/admin/ai-feature-config",
@@ -67,7 +67,7 @@
    "/auth/login"
   ],
   "graphql_ops": [],
-  "updated": "2027-01-01 07:49:23 UTC",
+  "updated": "2027-01-01 11:39:36 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
@@ -91,5 +91,90 @@
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
+ },
+ "https://files.verily.com/styles.HASH.js": {
+  "last_url": "https://files.verily.com/styles.61ff906756565cf7.js",
+  "sha256": "60097dfad7858d533fd8",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2027-01-01 11:39:01 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://files.verily.com/vendor.HASH.js": {
+  "last_url": "https://files.verily.com/vendor.62fa8ef2fbd75b45.js",
+  "sha256": "02897b95e11d3bbc0d18",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2027-01-01 11:39:02 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://files.verily.com/main.HASH.js": {
+  "last_url": "https://files.verily.com/main.e52f7d4e91bb7cc1.js",
+  "sha256": "d62f511279853ce7f754",
+  "routes": [
+   "/api/ai/chat/v1/"
+  ],
+  "graphql_ops": [],
+  "updated": "2027-01-01 11:39:04 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true,
+  "v28_swept": true
+ },
+ "https://kp.signalpath.com/js/runtime-HASH.js": {
+  "last_url": "https://kp.signalpath.com/js/runtime-1d0ea9ce1e41a304.js",
+  "sha256": "3baecbd326e00e9fcda8",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2027-01-01 11:39:06 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://kp.signalpath.com/js/main-HASH.js": {
+  "last_url": "https://kp.signalpath.com/js/main-1d0ea9ce1e41a304.js",
+  "sha256": "43470f19980458e1f862",
+  "routes": [
+   "/oauth/context",
+   "/oauth/oidc/context",
+   "/users/{param}",
+   "/users/{param}/profile"
+  ],
+  "graphql_ops": [],
+  "updated": "2027-01-01 11:39:08 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true,
+  "v28_swept": true
+ },
+ "https://app.signalpath.com/js/runtime-HASH.js": {
+  "last_url": "https://app.signalpath.com/js/runtime-1d0ea9ce1e41a304.js",
+  "sha256": "3baecbd326e00e9fcda8",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2027-01-01 11:39:10 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://app.signalpath.com/js/main-HASH.js": {
+  "last_url": "https://app.signalpath.com/js/main-1d0ea9ce1e41a304.js",
+  "sha256": "43470f19980458e1f862",
+  "routes": [
+   "/oauth/context",
+   "/oauth/oidc/context",
+   "/users/{param}",
+   "/users/{param}/profile"
+  ],
+  "graphql_ops": [],
+  "updated": "2027-01-01 11:39:12 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true,
+  "v28_swept": true
  }
 }
