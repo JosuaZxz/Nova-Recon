@@ -762,7 +762,7 @@
   "sha256": "ee0b7bb558a661337d27",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2027-01-02 16:05:34 UTC",
+  "updated": "2027-01-02 17:39:54 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
@@ -903,7 +903,7 @@
   "sha256": "90ba17398c5b7fc49b18",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-26 07:42:44 UTC",
+  "updated": "2027-01-02 17:39:52 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
@@ -913,7 +913,7 @@
   "sha256": "6bc3fbb8668c0e115582",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-26 07:42:44 UTC",
+  "updated": "2027-01-02 17:39:52 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
@@ -923,7 +923,7 @@
   "sha256": "b504aab7a65e31147e0a",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2026-12-26 07:42:44 UTC",
+  "updated": "2027-01-02 17:39:52 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
@@ -1253,7 +1253,7 @@
   "sha256": "fcd2f64c5cfd1ad504d1",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2027-01-02 16:05:34 UTC",
+  "updated": "2027-01-02 17:39:54 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
@@ -1263,7 +1263,7 @@
   "sha256": "58e1ddfa6fa009613d03",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2027-01-02 16:05:34 UTC",
+  "updated": "2027-01-02 17:39:54 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
@@ -1273,7 +1273,7 @@
   "sha256": "5a90fe3e0763d0e88964",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2027-01-02 16:05:35 UTC",
+  "updated": "2027-01-02 17:39:54 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
@@ -1283,14 +1283,14 @@
   "sha256": "41b91d994a83051b6526",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2027-01-02 16:05:35 UTC",
+  "updated": "2027-01-02 17:39:54 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
  },
  "https://cdn.coda.io/assets/external-cms.7813e133d23acf2d.entry.js": {
   "last_url": "https://cdn.coda.io/assets/external-cms.7813e133d23acf2d.entry.js",
-  "sha256": "fd55fc095d3f2df1146b",
+  "sha256": "fe7ed1e020c88944ee90",
   "routes": [
    "/api/account/submitContactSalesForm",
    "/api/agents/search",
@@ -1332,7 +1332,7 @@
    "/v1/mediator/initiate"
   ],
   "graphql_ops": [],
-  "updated": "2027-01-02 16:05:40 UTC",
+  "updated": "2027-01-02 17:39:50 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
@@ -1405,7 +1405,8 @@
   "updated": "2027-01-02 16:05:36 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
-  "v50_js_audited": true
+  "v50_js_audited": true,
+  "v28_swept": true
  },
  "https://settings.acme.superhuman.com/assets/index-ZQKyBNUQ.js": {
   "last_url": "https://settings.acme.superhuman.com/assets/index-ZQKyBNUQ.js",
@@ -1453,6 +1454,55 @@
   "routes": [],
   "graphql_ops": [],
   "updated": "2026-12-26 09:09:36 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://cdn.coda.io/assets/external-cms.17e9f8c1c15b5b07.entry.js": {
+  "last_url": "https://cdn.coda.io/assets/external-cms.17e9f8c1c15b5b07.entry.js",
+  "sha256": "7a0a988e6f0d4cba6496",
+  "routes": [
+   "/api/account/submitContactSalesForm",
+   "/api/agents/search",
+   "/api/agents/{param}/releases",
+   "/api/document",
+   "/api/document/{param}",
+   "/api/featuredPacks",
+   "/api/gallery/search/v2",
+   "/api/marketplace/{param}",
+   "/api/marketplace/{param}/ecosystemPackPlans",
+   "/api/marketplace/{param}/update",
+   "/api/mobileStarterDocs",
+   "/api/packs/certifiedAgents",
+   "/api/packs/prefetchSet",
+   "/api/packs/{param}/sourceCode",
+   "/api/resources/search",
+   "/auth/api/activate",
+   "/auth/api/confirmSupportRequest",
+   "/auth/api/enableEmailLogin",
+   "/auth/api/login",
+   "/auth/api/magicLinkLogin",
+   "/auth/api/mfa",
+   "/auth/api/mfa/{param}",
+   "/auth/api/mfa/{param}/activate",
+   "/auth/api/name",
+   "/auth/api/password",
+   "/auth/api/requestEmailVerification",
+   "/auth/api/resetPasswordBegin",
+   "/auth/api/resetPasswordConfirm",
+   "/auth/api/resetPasswordResolveToken",
+   "/auth/api/sendMagicLink",
+   "/auth/api/signup",
+   "/auth/api/ssoLogin",
+   "/auth/api/teamsHostedAuthSession",
+   "/auth/api/teamsSsoLogin",
+   "/auth/api/validateSignup",
+   "/auth/logout",
+   "/auth/zoom/onAuthorized",
+   "/v1/mediator/initiate"
+  ],
+  "graphql_ops": [],
+  "updated": "2027-01-02 17:39:54 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
