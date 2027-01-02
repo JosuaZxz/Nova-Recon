@@ -152,8 +152,15 @@ SECRET_PATTERNS = (
     ("Mailgun key", re.compile(r"\b(key-[a-f0-9]{32})\b")),
     ("OpenAI project key", re.compile(r"\b(sk-proj-[A-Za-z0-9_\-]{40,180})\b")),
     ("Anthropic API key", re.compile(r"\b(sk-ant-api03-[A-Za-z0-9_\-]{50,140})\b")),
+    ("OpenRouter API key", re.compile(r"\b(sk-or-v1-[a-f0-9]{64})\b")),
+    ("Perplexity API key", re.compile(r"\b(pplx-[A-Za-z0-9]{48})\b")),
+    ("xAI API key", re.compile(r"\b(xai-[A-Za-z0-9]{60,120})\b")),
+    ("LangSmith API key", re.compile(r"\b(lsv2_(?:pt|sk)_[a-f0-9]{32}_[a-f0-9]{10})\b")),
     ("Groq API key", re.compile(r"\b(gsk_[A-Za-z0-9]{40,80})\b")),
     ("HuggingFace token", re.compile(r"\b(hf_[A-Za-z0-9]{34,60})\b")),
+    ("Supabase PAT", re.compile(r"\b(sbp_[a-f0-9]{40})\b")),
+    ("Grafana Service Account token", re.compile(r"\b(glsa_[A-Za-z0-9]{32}_[a-f0-9]{8})\b")),
+    ("PyPI API token", re.compile(r"\b(pypi-AgEIcHlwaS5vcmc[A-Za-z0-9_\-]{50,180})\b")),
     ("Shopify private token", re.compile(r"\b(shp(?:at|ca|ss|pa)_[a-fA-F0-9]{32})\b")),
     ("Telegram Bot token", re.compile(r"\b([0-9]{8,10}:AA[A-Za-z0-9_\-]{33})\b")),
     ("NPM access token", re.compile(r"\b(npm_[A-Za-z0-9]{36})\b")),
@@ -443,7 +450,8 @@ def _has_real_entropy(token: str) -> bool:
     """Reject low-entropy or repeated dummy strings."""
     core = re.sub(
         r"^(AKIA|gh[pousr]_|github_pat_|glpat-|[sr]k_live_|xox[baprs]-|SG\.|re_|xkeysib-|"
-        r"key-|sk-proj-|sk-ant-api03-|gsk_|hf_|shp(?:at|ca|ss|pa)_|npm_|dp\.[a-z]{2}\.|lin_api_|"
+        r"key-|sk-proj-|sk-ant-api03-|sk-or-v1-|pplx-|xai-|lsv2_(?:pt|sk)_|gsk_|hf_|sbp_|glsa_|pypi-|"
+        r"shp(?:at|ca|ss|pa)_|npm_|dp\.[a-z]{2}\.|lin_api_|"
         r"hvs\.|dapi|pscale_tkn_|vcp_|dop_v1_|PMAK-|pat-(?:na1|eu1)-|ntn_|figd_|pat|ATATT3xFfGF0|sk\.|eyJ)",
         "",
         token,

@@ -142,6 +142,10 @@ ALT_WEB_PORTS = (
     (3000, "http"),
     (5601, "http"),
     (15672, "http"),
+    (5555, "http"),
+    (7860, "http"),
+    (6333, "http"),
+    (11434, "http"),
 )
 
 TG_TOKEN = os.environ.get("TELEGRAM_TOKEN", "").strip()
@@ -355,11 +359,18 @@ def http_get(
         )
         chunk = b""
         t0 = time.monotonic()
+        is_sse = "text/event-stream" in (r.headers.get("Content-Type") or "").lower()
+        read_chunk_sz = 256 if is_sse else 65536
         try:
-            for part in r.iter_content(chunk_size=65536):
+            for part in r.iter_content(chunk_size=read_chunk_sz):
                 chunk += part
+                if is_sse and (b"\n\n" in chunk or len(chunk) >= 1024):
+                    break
                 if len(chunk) >= max_bytes or (time.monotonic() - t0 > HTTP_TIMEOUT + 4):
                     break
+        except requests.exceptions.ReadTimeout:
+            if not chunk:
+                raise
         finally:
             try:
                 r.close()
@@ -1452,7 +1463,29 @@ EXPOSURE_CHECKS = [
     ("/.env", lambda b, h: _env_secret(b)),
     ("/.env.local", lambda b, h: _env_secret(b)),
     ("/.env.production", lambda b, h: _env_secret(b)),
+    ("/.env.staging", lambda b, h: _env_secret(b)),
     ("/.env.backup", lambda b, h: _env_secret(b)),
+    (
+        "/.npmrc",
+        lambda b, h: (
+            bool(re.search(r"_authToken\s*=\s*(?!\$\{)[A-Za-z0-9_\-\.]{16,}", b)),
+            "Exposed .npmrc with registry _authToken",
+        ),
+    ),
+    (
+        "/.docker/config.json",
+        lambda b, h: (
+            '"auths"' in b and bool(re.search(r'"auth"\s*:\s*"[A-Za-z0-9+/=]{16,}"', b)),
+            "Exposed Docker config.json with registry credentials",
+        ),
+    ),
+    (
+        "/.kube/config",
+        lambda b, h: (
+            "apiVersion:" in b and "clusters:" in b and ("client-certificate-data:" in b or "token:" in b),
+            "Exposed Kubernetes kubeconfig file",
+        ),
+    ),
     ("/.git/config", lambda b, h: ("[core]" in b or '[remote "origin"]' in b, "git config present")),
     ("/.git/HEAD", lambda b, h: (b.strip().startswith("ref: refs/"), "git HEAD: " + b.strip()[:40])),
     ("/actuator/env", lambda b, h: ("propertySources" in b, "Spring actuator env JSON")),
@@ -1516,7 +1549,7 @@ EXPOSURE_CHECKS = [
 
 HIGH_CLAIMABLE_SUFFIXES = (
     "s3.amazonaws.com", "s3-website", "s3-accelerate",
-    "azurewebsites.net", "cloudapp.azure.com", "blob.core.windows.net", "web.core.windows.net", "trafficmanager.net",
+    "azurewebsites.net", "blob.core.windows.net", "web.core.windows.net", "trafficmanager.net",
     "herokuapp.com", "herokussl.com", "github.io", "gitlab.io", "bitbucket.io",
     "netlify.app", "vercel.app", "pages.dev", "surge.sh", "fly.dev", "onrender.com",
     "firebaseapp.com", "web.app", "readthedocs.io", "tumblr.com",
@@ -2085,19 +2118,38 @@ SERVICE_PROBES = (
     ("/api/v1/dashboard/", "Apache Superset BI Dashboards API", ("superset", "bi", "analytics", "dashboard", "data"), lambda b: b.lstrip().startswith("{") and '"result"' in b and '"dashboard_title"' in b and '"count"' in b),
     ("/api/v1/namespaces", "Temporal Workflow Namespaces API", ("temporal", "workflow", "jobs", "queue"), lambda b: b.lstrip().startswith("{") and '"namespaces"' in b and '"namespaceInfo"' in b),
     ("/api/admin/settings", "Prefect Workflow Server Settings", ("prefect", "workflow", "etl", "data"), lambda b: b.lstrip().startswith("{") and ("PREFECT_API_DATABASE_CONNECTION_URL" in b or "PREFECT_HOME" in b)),
+    ("/api/v1/chatflows", "Flowise Unauthenticated Chatflows API", ("flowise", "chatflow", "agent", "llm", "ai", "rag", "bot"), lambda b: b.lstrip().startswith("[") and '"flowData"' in b and '"id"' in b and '"name"' in b),
+    ("/api/v1/flows/", "Langflow Unauthenticated Flows API", ("langflow", "flow", "agent", "llm", "ai", "rag"), lambda b: b.lstrip().startswith("[") and '"data"' in b and '"nodes"' in b and '"edges"' in b),
+    ("/v1/models", "vLLM Unauthenticated Inference API", ("vllm", "llm", "inference", "gpu", "ai", "ml", "model"), lambda b: b.lstrip().startswith("{") and '"object"' in b and '"vllm"' in b.lower() and '"data"' in b),
+    ("/model/info", "LiteLLM Unauthenticated Proxy Routing API", ("litellm", "llm", "proxy", "gateway", "ai", "openai"), lambda b: b.lstrip().startswith("{") and '"litellm_params"' in b and '"model_name"' in b),
+    ("/system_stats", "ComfyUI Unauthenticated Execution Node", ("comfyui", "comfy", "diffusion", "gpu", "image", "ai"), lambda b: b.lstrip().startswith("{") and '"comfyui_version"' in b and '"devices"' in b),
+    ("/api/config", "Open WebUI Unclaimed Admin Onboarding", ("open-webui", "openwebui", "webui", "ollama", "chat", "llm", "ai"), lambda b: b.lstrip().startswith("{") and bool(re.search(r'"onboarding"\s*:\s*true', b)) and ('"features"' in b or '"webui"' in b.lower())),
+    ("/rest/settings", "n8n Unclaimed Owner Setup Exposure", ("n8n", "workflow", "automation", "webhook", "agent"), lambda b: b.lstrip().startswith("{") and bool(re.search(r'"showSetupOnFirstLoad"\s*:\s*true', b)) and ('"versionCli"' in b or '"n8n"' in b.lower())),
+    ("/console/api/setup", "Dify Unclaimed Admin Setup Exposure", ("dify", "llm", "agent", "workflow", "ai"), lambda b: b.lstrip().startswith("{") and bool(re.search(r'"step"\s*:\s*"not_started"', b))),
+    ("/sse", "Exposed Unauthenticated MCP SSE Endpoint", ("mcp", "agent", "llm", "tool", "ai", "assistant"), lambda b: "event: endpoint" in b and "data:" in b and "/" in b),
+    ("/api/workers", "Celery Flower Unauthenticated Workers API", ("flower", "celery", "worker", "queue", "task", "jobs"), lambda b: b.lstrip().startswith("{") and ('"active_queues"' in b or ('"registered"' in b and '"broker"' in b))),
+    ("/api/clusters", "Kafka UI Unauthenticated Clusters API", ("kafka", "broker", "topic", "stream", "queue", "event"), lambda b: b.lstrip().startswith("[") and '"bootstrapServers"' in b and '"brokerCount"' in b),
+    ("/indexes", "Meilisearch Unauthenticated Indexes API", ("meilisearch", "meili", "search", "index"), lambda b: b.lstrip().startswith("{") and '"results"' in b and '"uid"' in b and '"primaryKey"' in b),
+    ("/api/v2/alerts", "Alertmanager Unauthenticated Alerts API", ("alertmanager", "alert", "prometheus", "monitor", "obs"), lambda b: b.lstrip().startswith("[") and '"fingerprint"' in b and '"receivers"' in b and '"labels"' in b),
+    ("/loki/api/v1/labels", "Grafana Loki Unauthenticated Log Labels API", ("loki", "logs", "logging", "grafana", "obs", "monitor"), lambda b: b.lstrip().startswith("{") and '"status"' in b and '"success"' in b and bool(re.search(r'"data"\s*:\s*\[\s*"[^"]+"', b))),
+    ("/v1/jobs", "HashiCorp Nomad Unauthenticated Jobs API", ("nomad", "cluster", "scheduler", "infra", "ops"), lambda b: b.lstrip().startswith("[") and '"JobSummary"' in b and '"Namespace"' in b and '"Status"' in b),
 )
-_INFRA_HOST_MARKERS = ("ops", "admin", "internal", "monitor", "metrics", "infra", "ci", "data", "ml", "staging", "dev")
+_INFRA_HOST_MARKERS = ("ops", "admin", "internal", "monitor", "metrics", "infra", "ci", "data", "ml", "ai", "llm", "agent", "mcp", "kafka", "flow", "logs", "staging", "dev")
 _TOP_INFRA_PATHS = ("/_cat/indices?v", "/api/v1/targets", "/api/datasources", "/v2/_catalog", "/api/status", "/api/overview")
 _ALT_PORT_SERVICE_HINTS = {
-    3000: "grafana",
+    3000: "grafana flowise",
+    5555: "flower celery",
     5601: "kibana",
-    8000: "internal metrics",
-    8080: "jenkins actuator swagger",
+    6333: "qdrant vector",
+    7860: "langflow ai",
+    8000: "internal metrics vllm",
+    8080: "jenkins actuator swagger kafka",
     8443: "actuator swagger api",
     8888: "jupyter",
     9000: "portainer",
-    9090: "prometheus",
+    9090: "prometheus alertmanager",
     9200: "elasticsearch",
+    11434: "ollama llm",
     15672: "rabbitmq",
 }
 
@@ -2211,12 +2263,18 @@ def check_exposed_services(
         ]
 
     context_l = f"{host} {title} {html_body[:1500]}".lower()
-    selected: list[tuple] = []
+    scored_selected: list[tuple[int, int, tuple]] = []
     seen_probes: set[tuple[str, str]] = set()
-    for probe in SERVICE_PROBES:
-        if any(h in context_l for h in probe[2]):
-            selected.append(probe)
+    for idx, probe in enumerate(SERVICE_PROBES):
+        hints = probe[2]
+        matched_hints = [h for h in hints if h in context_l]
+        if matched_hints:
+            # Prioritize exact primary-product hint matches (hints[0]) over broad generic hints ("ai", "llm", "data").
+            score = (10 if hints[0] in matched_hints else 0) + len(matched_hints) * 2
+            scored_selected.append((score, idx, probe))
             seen_probes.add((probe[0], probe[1]))
+    scored_selected.sort(key=lambda item: (-item[0], item[1]))
+    selected: list[tuple] = [item[2] for item in scored_selected]
 
     if interesting and any(m in host.lower() for m in _INFRA_HOST_MARKERS):
         for probe in SERVICE_PROBES:
@@ -2225,13 +2283,15 @@ def check_exposed_services(
                 selected.append(probe)
                 seen_probes.add(key)
 
-    for path, svc_name, _, validator in selected[:5]:
+    for path, svc_name, _, validator in selected[:8]:
         target_url = base_url.rstrip("/") + path
         r, _ = http_get(target_url, max_bytes=25_000)
         if r is None or r.status_code != 200:
             continue
         ct = r.headers.get("Content-Type", "").lower()
         body = getattr(r, "_nova_body", b"").decode("utf-8", "ignore")
+        if path == "/sse" and "text/event-stream" not in ct:
+            continue
         if "html" in ct or body.lstrip()[:1] == "<" or not validator(body):
             continue
 
@@ -4032,7 +4092,7 @@ def build_hot_surface_digest(date: str | None = None) -> str:
     if not rows:
         return ""
     header = [
-        f"NOVA v5.3 LIVE HOT-SURFACE DIGEST ({day})",
+        f"NOVA v5.4 LIVE HOT-SURFACE DIGEST ({day})",
         "=" * 44,
         "Scope baru, commit sensitif & aset/route JS prioritas hari ini (diurutkan berdasarkan sinyal tertinggi):",
         "",
@@ -4095,7 +4155,7 @@ def build_new_scope_flash(date: str | None = None, last_alert_ts: int = 0) -> tu
         return "", max_ts
 
     lines = [
-        f"NOVA v5.3 NEW-SCOPE FLASH ({day})",
+        f"NOVA v5.4 NEW-SCOPE FLASH ({day})",
         "=" * 40,
         "Scope/aset paid HackerOne baru terdeteksi di run terbaru & langsung diprioritaskan:",
         "",
@@ -4135,7 +4195,7 @@ def build_briefing(date: str | None = None, include_ai: bool = True) -> str:
     """Build daily Markdown briefing of AI-validated findings."""
     findings = collect_findings(date)
     lines = [
-        f"NOVA v5.3 VALIDATED BRIEFING - {date or today_str()}",
+        f"NOVA v5.4 VALIDATED BRIEFING - {date or today_str()}",
         "=" * 48,
     ]
     if not findings:
@@ -4736,7 +4796,7 @@ def sync_scopes_if_needed(
     focus_fresh_ver = False
     if focus_file.exists():
         first_line = (focus_file.read_text(encoding="utf-8", errors="ignore").splitlines() or [""])[0]
-        focus_fresh_ver = "NOVA v5.3" in first_line
+        focus_fresh_ver = "NOVA v5.4" in first_line
     if stale_hours > 0 and marker.exists() and source_manifest.exists() and focus_fresh_ver:
         try:
             last_ts = float(marker.read_text(encoding="utf-8", errors="ignore").strip() or "0")

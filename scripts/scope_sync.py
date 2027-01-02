@@ -79,6 +79,7 @@ SHARED_HOSTING_SUFFIXES = (
 POLICY_BLOCKED_HANDLES = {
     "anduril_industries",  # Defense Zero-Trust restrictions
     "blend-labs",  # HackerOne policy explicitly forbids automated scanning
+    "bookingcom",  # HackerOne policy lists automated scanning under Prohibited Actions
     "deptofdefense",  # US DoD non-bounty / defense rules
 }
 OVERSATURATED_HANDLES = POLICY_BLOCKED_HANDLES
@@ -686,7 +687,7 @@ def sync_paid_scopes(
             focus_list.append(slug)
 
     focus_lines = [
-        "# Active Paid HackerOne Bug Bounty Focus List (NOVA v5.3)",
+        "# Active Paid HackerOne Bug Bounty Focus List (NOVA v5.4)",
         "# Includes all open paid HackerOne scopes (offers_bounties=true) with strict policy/!exclude guards.",
         "",
         *focus_list[:limit],

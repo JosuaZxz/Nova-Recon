@@ -1,4 +1,4 @@
-name: NOVA v5.3 - Full Paid HackerOne 6-Shard Recon, White-Box Auditor & Live H1 Triage Pipeline
+name: NOVA v5.4 - Full Paid HackerOne Recon, 2026 AI/Infra Exposure, White-Box & Live H1 Triage
 
 on:
   schedule:
@@ -74,7 +74,7 @@ jobs:
             --programs "$INPUT_PROGRAMS" \
             --github-output "$GITHUB_OUTPUT"
           {
-            echo "### NOVA v5.3 run #${{ github.run_number }} (Full Paid HackerOne 6-Shard + White-Box + Live H1 Triage)"
+            echo "### NOVA v5.4 run #${{ github.run_number }} (Full Paid HackerOne + 2026 AI/Infra Exposures + White-Box + Live H1 Triage)"
             echo "- Target per shard: **$PER_SHARD**"
           } >> "$GITHUB_STEP_SUMMARY"
 

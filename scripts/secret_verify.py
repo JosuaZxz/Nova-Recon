@@ -229,6 +229,34 @@ def verify_credential_status(
                 return "revoked", "Airtable HTTP 401 Unauthorized"
             return "unverified", ""
 
+        # OpenRouter API Key
+        if val.startswith("sk-or-v1-") or "openrouter" in name_l:
+            r = requests.get(
+                "https://openrouter.ai/api/v1/auth/key",
+                headers={"Authorization": f"Bearer {val}"},
+                timeout=timeout,
+            )
+            if r.status_code == 200:
+                label = str(((r.json() or {}).get("data") or {}).get("label") or "key")[:40]
+                return "active", f"OpenRouter GET /api/v1/auth/key 200 (label={label})"
+            if r.status_code in (401, 403):
+                return "revoked", f"OpenRouter HTTP {r.status_code}"
+            return "unverified", ""
+
+        # Supabase Management PAT
+        if val.startswith("sbp_") or ("supabase pat" in name_l):
+            r = requests.get(
+                "https://api.supabase.com/v1/projects",
+                headers={"Authorization": f"Bearer {val}"},
+                timeout=timeout,
+            )
+            if r.status_code == 200:
+                cnt = len(r.json()) if isinstance(r.json(), list) else 0
+                return "active", f"Supabase Management GET /v1/projects 200 (projects={cnt})"
+            if r.status_code == 401:
+                return "revoked", "Supabase Management HTTP 401 Unauthorized"
+            return "unverified", ""
+
         # Supabase service_role JWT
         if "supabase" in name_l and val.startswith("eyJ") and val.count(".") == 2:
             seg = val.split(".")[1]

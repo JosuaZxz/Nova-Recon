@@ -2610,7 +2610,7 @@ class TestNovaV22(unittest.TestCase):
                 nova._record_hot_surface("mid_admin", new_hosts=["admin-api.mid.org"], new_routes=["/api/v1/users/{id}"])
                 digest = nova.build_hot_surface_digest(day)
 
-            self.assertIn("NOVA v5.3 LIVE HOT-SURFACE DIGEST", digest)
+            self.assertIn("NOVA v5.4 LIVE HOT-SURFACE DIGEST", digest)
             self.assertIn("NEW-SCOPE: *.zeta.io", digest)
             rows = [ln for ln in digest.splitlines() if ln.startswith("- ")]
             self.assertEqual(len(rows), 3)
@@ -3458,7 +3458,7 @@ class TestNovaV22(unittest.TestCase):
             self.assertEqual(len(gen_msgs), 0)
             self.assertEqual(len(data_msgs), 1)
             msg = data_msgs[0][1]
-            self.assertIn("NOVA v5.3 NEW-SCOPE FLASH", msg)
+            self.assertIn("NOVA v5.4 NEW-SCOPE FLASH", msg)
             self.assertIn("403 WAF-BLOCKED", msg)
             self.assertIn("200 LIVE", msg)
             self.assertEqual((sdir / "_last_new_scope_ts.txt").read_text(encoding="utf-8").strip(), "1797344668")
@@ -4596,10 +4596,155 @@ class TestNovaV22(unittest.TestCase):
                 nova._record_hot_surface("paypal", new_commits=["paypal/checkout@a1b2c3d4 (src/auth.ts)"])
                 digest = nova.build_hot_surface_digest(day)
 
-            self.assertIn("NOVA v5.3 LIVE HOT-SURFACE DIGEST", digest)
+            self.assertIn("NOVA v5.4 LIVE HOT-SURFACE DIGEST", digest)
             self.assertIn("commits: paypal/checkout@a1b2c3d4 (src/auth.ts)", digest)
             rows = [ln for ln in digest.splitlines() if ln.startswith("- ")]
             self.assertTrue(rows[0].startswith("- paypal ->"))
+
+    def test_v54_ai_and_modern_infra_service_and_config_exposures(self):
+        cases = [
+            (
+                "https://flowise.demo.org",
+                "flowise.demo.org",
+                "Flowise",
+                "/api/v1/chatflows",
+                "application/json",
+                '[{"id":"cf-1","name":"Internal HR Bot","flowData":"{\\"nodes\\":[]}"}]',
+                "Flowise",
+            ),
+            (
+                "https://litellm.demo.org",
+                "litellm.demo.org",
+                "LiteLLM Proxy",
+                "/model/info",
+                "application/json",
+                '{"data":[{"model_name":"gpt-4o-internal","litellm_params":{"model":"openai/gpt-4o"}}]}',
+                "LiteLLM",
+            ),
+            (
+                "https://n8n.demo.org",
+                "n8n.demo.org",
+                "n8n Workflow",
+                "/rest/settings",
+                "application/json",
+                '{"data":{"versionCli":"1.85.0","userManagement":{"showSetupOnFirstLoad":true}}}',
+                "n8n",
+            ),
+            (
+                "https://mcp.demo.org",
+                "mcp.demo.org",
+                "MCP Agent Server",
+                "/sse",
+                "text/event-stream",
+                "event: endpoint\ndata: /messages?session_id=abc123\n\n",
+                "MCP SSE",
+            ),
+            (
+                "https://flower.demo.org",
+                "flower.demo.org",
+                "Celery Flower",
+                "/api/workers",
+                "application/json",
+                '{"celery@worker-1":{"active_queues":[{"name":"payments"}],"broker":{"hostname":"10.0.1.5"}}}',
+                "Celery Flower",
+            ),
+            (
+                "https://kafka.demo.org",
+                "kafka.demo.org",
+                "Kafka UI",
+                "/api/clusters",
+                "application/json",
+                '[{"name":"prod-cluster","bootstrapServers":"10.0.2.10:9092","brokerCount":3}]',
+                "Kafka UI",
+            ),
+        ]
+        for base_url, host, title, match_path, ct, payload, expected in cases:
+            def _make_fake(mp=match_path, content_type=ct, body_txt=payload):
+                def _fake_http(url, **kwargs):
+                    r = MagicMock()
+                    if url.endswith(mp):
+                        r.status_code = 200
+                        r.headers = {"Content-Type": content_type}
+                        r._nova_body = body_txt.encode("utf-8")
+                        return r, None
+                    r.status_code = 404
+                    r.headers = {"Content-Type": "text/plain"}
+                    r._nova_body = b"not found"
+                    return r, None
+                return _fake_http
+
+            with patch.object(nova, "http_get", side_effect=_make_fake()):
+                hits = nova.check_exposed_services(base_url, host, title, "", is_catchall=False, interesting=True)
+            self.assertEqual(len(hits), 1, f"Expected detection for {expected}")
+            self.assertEqual(hits[0]["type"], "service-exposure")
+            self.assertIn(expected, hits[0]["evidence"])
+
+        # Already-configured Open WebUI (onboarding=false) must NOT false-positive.
+        def fake_configured_webui(url, **kwargs):
+            r = MagicMock()
+            r.status_code = 200 if url.endswith("/api/config") else 404
+            r.headers = {"Content-Type": "application/json"}
+            r._nova_body = b'{"status":true,"name":"Open WebUI","onboarding":false,"features":{"enable_signup":false}}'
+            return r, None
+
+        with patch.object(nova, "http_get", side_effect=fake_configured_webui):
+            self.assertEqual(
+                nova.check_exposed_services("https://webui.demo.org", "webui.demo.org", "Open WebUI", "", False, True),
+                [],
+            )
+
+        # Static /.npmrc exposure with real _authToken must trigger exposure check.
+        def fake_npmrc(url, **kwargs):
+            r = MagicMock()
+            if url.endswith("/.npmrc"):
+                r.status_code = 200
+                r.headers = {"Content-Type": "text/plain"}
+                r._nova_body = b"//registry.npmjs.org/:_authToken=npm_aBcDeFgHiJkLmNoPqRsTuVwXyZ1234567890\n"
+                return r, None
+            r.status_code = 404
+            r.headers = {"Content-Type": "text/plain"}
+            r._nova_body = b"not found"
+            return r, None
+
+        with patch.object(nova, "http_get", side_effect=fake_npmrc):
+            exp_hits = nova.check_exposures("https://build.demo.org", catchall=False)
+        self.assertEqual(len(exp_hits), 1)
+        self.assertIn(".npmrc", exp_hits[0]["evidence"])
+
+    def test_v54_modern_ai_secret_patterns_and_azure_cloudapp_bookingcom_filters(self):
+        import scope_sync
+        import secret_verify
+
+        # bookingcom is excluded under POLICY_BLOCKED_HANDLES.
+        self.assertIn("bookingcom", scope_sync.POLICY_BLOCKED_HANDLES)
+
+        # Unverifiable *.cloudapp.azure.com NXDOMAIN must NOT trigger takeover alerts.
+        policy = scope_guard.ProgramPolicy(program="demo", includes=["*.demo.org"])
+
+        def fake_dns_azure(host, resolver_url=""):
+            if host == "mecm.demo.org":
+                return ["mecm.westeurope.cloudapp.azure.com"], []
+            return [], []
+
+        with patch.object(nova, "dns_lookup", side_effect=fake_dns_azure):
+            self.assertIsNone(nova.check_takeover("mecm.demo.org", policy))
+
+        # Modern 2026 AI & DevOps secret patterns + read-only OpenRouter verification.
+        or_key = "sk-or-v1-" + "9f2a4c6e8b1d3f5a7c9e0b2d4f6a8c1e3b5d7f9a0c2e4b6d8f1a3c5e7b9d0f2a"
+        js_bundle = f'const cfg = {{ routerKey: "{or_key}" }};'
+        fake_resp = MagicMock()
+        fake_resp.status_code = 200
+        fake_resp.json.return_value = {"data": {"label": "prod-gateway"}}
+        with patch.object(secret_verify.requests, "get", return_value=fake_resp):
+            hits = js_intel.scan_js_secrets(js_bundle, "https://app.demo.org/main.js", verify_live=True)
+        self.assertEqual(len(hits), 1)
+        self.assertIn("OpenRouter API key", hits[0]["evidence"])
+        self.assertEqual(hits[0]["confidence"], "verified-live")
+
+        glsa_tok = "glsa_K9mP4xR7vN2qW8zB5cT1yH6jL3fD0sA9_e7c4b9a2"
+        hits_glsa = js_intel.scan_js_secrets(f'const g = "{glsa_tok}";', "https://obs.demo.org/app.js", verify_live=False)
+        self.assertEqual(len(hits_glsa), 1)
+        self.assertIn("Grafana Service Account", hits_glsa[0]["evidence"])
 
 
 if __name__ == "__main__":
