@@ -262,7 +262,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2027-01-01 11:34:03 UTC",
+  "last_checked": "2027-01-02 16:14:28 UTC",
   "v42_audited": true,
   "v47_audited": true,
   "v50_audited": true
@@ -13875,16 +13875,6 @@
   "interesting": false,
   "last_checked": "2027-01-01 16:58:29 UTC"
  },
- "minerva.robinhood.com": {
-  "url": "https://minerva.robinhood.com/",
-  "http_status": 200,
-  "title": "",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2027-01-02 15:40:36 UTC"
- },
  "app.saytechnologies.com": {
   "url": "https://app.saytechnologies.com/",
   "http_status": 200,
@@ -13929,27 +13919,6 @@
   "interesting": false,
   "last_checked": "2027-01-01 16:58:29 UTC"
  },
- "gift.robinhood.com": {
-  "url": "https://gift.robinhood.com/",
-  "http_status": 200,
-  "title": "Join Robinhood with my referral link. Limitations apply.",
-  "redirect": "",
-  "scripts": [
-   "https://cdn.robinhood.com/assets/generated_assets/join/_next/static/chunks/5399-abb404cbc25480c46f61.js",
-   "https://cdn.robinhood.com/assets/generated_assets/join/_next/static/chunks/main-cececf886acb78c294e4.js",
-   "https://cdn.robinhood.com/assets/generated_assets/join/_next/static/chunks/pages/_app-1fa0e059ca4f714b7a3f.js",
-   "https://cdn.robinhood.com/assets/generated_assets/join/_next/static/chunks/pages/index-f3dd4d7a91ece334b3ea.js",
-   "https://cdn.robinhood.com/assets/generated_assets/join/_next/static/chunks/webpack-fdad689d60eeb5327609.js",
-   "https://cdn.robinhood.com/assets/generated_assets/join/_next/static/hrXr_l_dDCTI4K_Ag8frX/_buildManifest.js",
-   "https://cdn.robinhood.com/assets/generated_assets/join/_next/static/hrXr_l_dDCTI4K_Ag8frX/_ssgManifest.js",
-   "https://cdn.robinhood.com/assets/generated_assets/webapp/vendor/user_centrics/3.90.0/bundle.js",
-   "https://gift.robinhood.com/_next/static/hrXr_l_dDCTI4K_Ag8frX/_buildManifest.js",
-   "https://gift.robinhood.com/_next/static/hrXr_l_dDCTI4K_Ag8frX/_ssgManifest.js"
-  ],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2027-01-02 15:40:36 UTC"
- },
  "issuer.saytechnologies.com": {
   "url": "https://issuer.saytechnologies.com/",
   "http_status": 200,
@@ -13961,16 +13930,6 @@
   "catchall": true,
   "interesting": false,
   "last_checked": "2027-01-01 16:58:29 UTC"
- },
- "status.robinhood.com": {
-  "url": "https://status.robinhood.com/",
-  "http_status": 200,
-  "title": "Robinhood Status",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2027-01-02 15:40:36 UTC"
  },
  "materials.saytechnologies.com": {
   "url": "https://materials.saytechnologies.com/",
@@ -14254,6 +14213,47 @@
   "v42_audited": true,
   "v47_audited": true,
   "v50_audited": true
+ },
+ "minerva.robinhood.com": {
+  "url": "https://minerva.robinhood.com/",
+  "http_status": 200,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-02 15:40:36 UTC"
+ },
+ "gift.robinhood.com": {
+  "url": "https://gift.robinhood.com/",
+  "http_status": 200,
+  "title": "Join Robinhood with my referral link. Limitations apply.",
+  "redirect": "",
+  "scripts": [
+   "https://cdn.robinhood.com/assets/generated_assets/join/_next/static/chunks/5399-abb404cbc25480c46f61.js",
+   "https://cdn.robinhood.com/assets/generated_assets/join/_next/static/chunks/main-cececf886acb78c294e4.js",
+   "https://cdn.robinhood.com/assets/generated_assets/join/_next/static/chunks/pages/_app-1fa0e059ca4f714b7a3f.js",
+   "https://cdn.robinhood.com/assets/generated_assets/join/_next/static/chunks/pages/index-f3dd4d7a91ece334b3ea.js",
+   "https://cdn.robinhood.com/assets/generated_assets/join/_next/static/chunks/webpack-fdad689d60eeb5327609.js",
+   "https://cdn.robinhood.com/assets/generated_assets/join/_next/static/hrXr_l_dDCTI4K_Ag8frX/_buildManifest.js",
+   "https://cdn.robinhood.com/assets/generated_assets/join/_next/static/hrXr_l_dDCTI4K_Ag8frX/_ssgManifest.js",
+   "https://cdn.robinhood.com/assets/generated_assets/webapp/vendor/user_centrics/3.90.0/bundle.js",
+   "https://gift.robinhood.com/_next/static/hrXr_l_dDCTI4K_Ag8frX/_buildManifest.js",
+   "https://gift.robinhood.com/_next/static/hrXr_l_dDCTI4K_Ag8frX/_ssgManifest.js"
+  ],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-02 15:40:36 UTC"
+ },
+ "status.robinhood.com": {
+  "url": "https://status.robinhood.com/",
+  "http_status": 200,
+  "title": "Robinhood Status",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-02 15:40:36 UTC"
  },
  "voices.robinhood.com": {
   "url": "http://voices.robinhood.com/",
@@ -18651,71 +18651,6 @@
   "interesting": false,
   "last_checked": "2027-01-01 11:34:03 UTC"
  },
- "artifactory.robinhood.com": {
-  "url": "http://artifactory.robinhood.com/",
-  "http_status": 403,
-  "title": "ERROR: The request could not be satisfied",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2027-01-02 15:40:36 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "jiariguojiyulecheng.blog.robinhood.com": {
-  "url": "http://jiariguojiyulecheng.blog.robinhood.com/",
-  "http_status": 403,
-  "title": "ERROR: The request could not be satisfied",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2027-01-02 15:40:36 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "ci1.nummus.robinhood.com": {
-  "url": "http://ci1.nummus.robinhood.com/",
-  "http_status": 403,
-  "title": "ERROR: The request could not be satisfied",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2027-01-02 15:40:36 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "retailm.robinhood.com": {
-  "url": "http://retailm.robinhood.com/",
-  "http_status": 403,
-  "title": "ERROR: The request could not be satisfied",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2027-01-02 15:40:36 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "mobile-rest.robinhood.com": {
-  "url": "http://mobile-rest.robinhood.com/",
-  "http_status": 403,
-  "title": "ERROR: The request could not be satisfied",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2027-01-02 15:40:36 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
  "signup.robinhood.com": {
   "url": "https://signup.robinhood.com/",
   "http_status": 301,
@@ -18725,172 +18660,6 @@
   "catchall": false,
   "interesting": false,
   "last_checked": "2027-01-01 11:34:03 UTC"
- },
- "yoursync.robinhood.com": {
-  "url": "http://yoursync.robinhood.com/",
-  "http_status": 403,
-  "title": "ERROR: The request could not be satisfied",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2027-01-02 15:40:36 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "lenovo.blog.robinhood.com": {
-  "url": "http://lenovo.blog.robinhood.com/",
-  "http_status": 403,
-  "title": "ERROR: The request could not be satisfied",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2027-01-02 15:40:36 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "adsl-71-151.robinhood.com": {
-  "url": "http://adsl-71-151.robinhood.com/",
-  "http_status": 403,
-  "title": "ERROR: The request could not be satisfied",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2027-01-02 15:40:36 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "hatch-k8s-proxy-analytics-1.hatch.rhinternal.net": {
-  "url": "https://hatch-k8s-proxy-analytics-1.hatch.rhinternal.net/",
-  "http_status": 403,
-  "title": "Access denied",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2027-01-02 15:40:36 UTC"
- },
- "pansie.artifactory.robinhood.com": {
-  "url": "http://pansie.artifactory.robinhood.com/",
-  "http_status": 403,
-  "title": "ERROR: The request could not be satisfied",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2027-01-02 15:40:36 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "cert.nummus.robinhood.com": {
-  "url": "http://cert.nummus.robinhood.com/",
-  "http_status": 403,
-  "title": "ERROR: The request could not be satisfied",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2027-01-02 15:40:36 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "wxd.email.robinhood.com": {
-  "url": "http://wxd.email.robinhood.com/",
-  "http_status": 403,
-  "title": "ERROR: The request could not be satisfied",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2027-01-02 15:40:36 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "amelia.robinhood.com": {
-  "url": "http://amelia.robinhood.com/",
-  "http_status": 403,
-  "title": "ERROR: The request could not be satisfied",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2027-01-02 15:40:36 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "s57-mos3a-include.robinhood.com": {
-  "url": "http://s57-mos3a-include.robinhood.com/",
-  "http_status": 403,
-  "title": "ERROR: The request could not be satisfied",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2027-01-02 15:40:36 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "2fshareg.robinhood.com": {
-  "url": "http://2fshareg.robinhood.com/",
-  "http_status": 403,
-  "title": "ERROR: The request could not be satisfied",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2027-01-02 15:40:36 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "basick.robinhood.com": {
-  "url": "http://basick.robinhood.com/",
-  "http_status": 403,
-  "title": "ERROR: The request could not be satisfied",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2027-01-02 15:40:36 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "draithlucian.artifactory.robinhood.com": {
-  "url": "http://draithlucian.artifactory.robinhood.com/",
-  "http_status": 403,
-  "title": "ERROR: The request could not be satisfied",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2027-01-02 15:40:36 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "traders.robinhood.com": {
-  "url": "http://traders.robinhood.com/",
-  "http_status": 403,
-  "title": "ERROR: The request could not be satisfied",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2027-01-02 15:40:36 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
  },
  "sequencer.mainnet.chain.robinhood.com": {
   "url": "https://sequencer.mainnet.chain.robinhood.com/",
@@ -18902,133 +18671,6 @@
   "interesting": false,
   "last_checked": "2027-01-01 11:34:03 UTC"
  },
- "akamai.robinhood.com": {
-  "url": "http://akamai.robinhood.com/",
-  "http_status": 403,
-  "title": "ERROR: The request could not be satisfied",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2027-01-02 15:40:36 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "ssg.robinhood.com": {
-  "url": "http://ssg.robinhood.com/",
-  "http_status": 403,
-  "title": "ERROR: The request could not be satisfied",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2027-01-02 15:40:36 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "regulated-documents.say.rocks": {
-  "url": "https://regulated-documents.say.rocks/",
-  "http_status": 403,
-  "title": "",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2027-01-02 15:40:36 UTC"
- },
- "help.robinhood.com": {
-  "url": "http://help.robinhood.com/",
-  "http_status": 403,
-  "title": "ERROR: The request could not be satisfied",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2027-01-02 15:40:36 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "integration.learn.robinhood.com": {
-  "url": "http://integration.learn.robinhood.com/",
-  "http_status": 403,
-  "title": "ERROR: The request could not be satisfied",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2027-01-02 15:40:36 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "status.r.robinhood.com": {
-  "url": "http://status.r.robinhood.com/",
-  "http_status": 403,
-  "title": "ERROR: The request could not be satisfied",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2027-01-02 15:40:36 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "consul.nummus.robinhood.com": {
-  "url": "http://consul.nummus.robinhood.com/",
-  "http_status": 403,
-  "title": "ERROR: The request could not be satisfied",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2027-01-02 15:40:36 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "mobile.robinhood.com": {
-  "url": "http://mobile.robinhood.com/",
-  "http_status": 403,
-  "title": "ERROR: The request could not be satisfied",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2027-01-02 15:40:36 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "kringle-cf.robinhood.com": {
-  "url": "http://kringle-cf.robinhood.com/",
-  "http_status": 403,
-  "title": "ERROR: The request could not be satisfied",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2027-01-02 15:40:36 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "b.nummus.robinhood.com": {
-  "url": "http://b.nummus.robinhood.com/",
-  "http_status": 403,
-  "title": "ERROR: The request could not be satisfied",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2027-01-02 15:40:36 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
  "download.robinhood.com": {
   "url": "https://download.robinhood.com/",
   "http_status": 301,
@@ -19038,127 +18680,6 @@
   "catchall": false,
   "interesting": false,
   "last_checked": "2027-01-01 11:34:03 UTC"
- },
- "assets.say.rocks": {
-  "url": "https://assets.say.rocks/",
-  "http_status": 403,
-  "title": "",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2027-01-02 15:40:36 UTC"
- },
- "info.nummus.robinhood.com": {
-  "url": "http://info.nummus.robinhood.com/",
-  "http_status": 403,
-  "title": "ERROR: The request could not be satisfied",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2027-01-02 15:40:36 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "bible7s.robinhood.com": {
-  "url": "http://bible7s.robinhood.com/",
-  "http_status": 403,
-  "title": "ERROR: The request could not be satisfied",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2027-01-02 15:40:36 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "images.crumbs.robinhood.com": {
-  "url": "http://images.crumbs.robinhood.com/",
-  "http_status": 403,
-  "title": "ERROR: The request could not be satisfied",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2027-01-02 15:40:36 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "dyn.robinhood.com": {
-  "url": "http://dyn.robinhood.com/",
-  "http_status": 403,
-  "title": "ERROR: The request could not be satisfied",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2027-01-02 15:40:36 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "mdmcollector.infra.robinhood.net": {
-  "url": "https://mdmcollector.infra.robinhood.net/",
-  "http_status": 403,
-  "title": "",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2027-01-02 15:40:36 UTC"
- },
- "gcp.images.robinhood.com": {
-  "url": "http://gcp.images.robinhood.com/",
-  "http_status": 403,
-  "title": "ERROR: The request could not be satisfied",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2027-01-02 15:40:36 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "pinnacle.robinhood.com": {
-  "url": "http://pinnacle.robinhood.com/",
-  "http_status": 403,
-  "title": "ERROR: The request could not be satisfied",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2027-01-02 15:40:36 UTC"
- },
- "email.nummus.robinhood.com": {
-  "url": "http://email.nummus.robinhood.com/",
-  "http_status": 403,
-  "title": "ERROR: The request could not be satisfied",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2027-01-02 15:40:36 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "ftp.nummus.robinhood.com": {
-  "url": "http://ftp.nummus.robinhood.com/",
-  "http_status": 403,
-  "title": "ERROR: The request could not be satisfied",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2027-01-02 15:40:36 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
  },
  "rpc.mainnet.chain.robinhood.com": {
   "url": "https://rpc.mainnet.chain.robinhood.com/",
@@ -19170,182 +18691,6 @@
   "interesting": false,
   "last_checked": "2027-01-01 11:34:03 UTC"
  },
- "gamescast.robinhood.com": {
-  "url": "http://gamescast.robinhood.com/",
-  "http_status": 403,
-  "title": "ERROR: The request could not be satisfied",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2027-01-02 15:40:36 UTC"
- },
- "foroc.robinhood.com": {
-  "url": "http://foroc.robinhood.com/",
-  "http_status": 403,
-  "title": "ERROR: The request could not be satisfied",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2027-01-02 15:40:36 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "shareholder-assets.saytechnologies.com": {
-  "url": "https://shareholder-assets.saytechnologies.com/",
-  "http_status": 403,
-  "title": "",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2027-01-02 15:40:36 UTC"
- },
- "tools.nummus.robinhood.com": {
-  "url": "http://tools.nummus.robinhood.com/",
-  "http_status": 403,
-  "title": "ERROR: The request could not be satisfied",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2027-01-02 15:40:36 UTC"
- },
- "it.join.robinhood.com": {
-  "url": "http://it.join.robinhood.com/",
-  "http_status": 403,
-  "title": "ERROR: The request could not be satisfied",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2027-01-02 15:40:36 UTC",
-  "v42_audited": true,
-  "v47_audited": true,
-  "v50_audited": true
- },
- "offbook.robinhood.com": {
-  "url": "http://offbook.robinhood.com/",
-  "http_status": 403,
-  "title": "ERROR: The request could not be satisfied",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2027-01-02 15:40:36 UTC"
- },
- "plusone.robinhood.com": {
-  "url": "http://plusone.robinhood.com/",
-  "http_status": 403,
-  "title": "ERROR: The request could not be satisfied",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2027-01-02 15:40:36 UTC"
- },
- "www7b.robinhood.com": {
-  "url": "http://www7b.robinhood.com/",
-  "http_status": 403,
-  "title": "ERROR: The request could not be satisfied",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2027-01-02 15:40:36 UTC"
- },
- "mindlove.robinhood.com": {
-  "url": "http://mindlove.robinhood.com/",
-  "http_status": 403,
-  "title": "ERROR: The request could not be satisfied",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2027-01-02 15:40:36 UTC"
- },
- "signin.nummus.robinhood.com": {
-  "url": "http://signin.nummus.robinhood.com/",
-  "http_status": 403,
-  "title": "ERROR: The request could not be satisfied",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2027-01-02 15:40:36 UTC"
- },
- "myk.robinhood.com": {
-  "url": "http://myk.robinhood.com/",
-  "http_status": 403,
-  "title": "ERROR: The request could not be satisfied",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2027-01-02 15:40:36 UTC"
- },
- "king.robinhood.com": {
-  "url": "http://king.robinhood.com/",
-  "http_status": 403,
-  "title": "ERROR: The request could not be satisfied",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2027-01-02 15:40:36 UTC"
- },
- "airflow2-pinnacle.robinhood.com": {
-  "url": "https://airflow2-pinnacle.robinhood.com/",
-  "http_status": 403,
-  "title": "Access denied",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2027-01-02 15:40:36 UTC"
- },
- "abirritant.artifactory.robinhood.com": {
-  "url": "http://abirritant.artifactory.robinhood.com/",
-  "http_status": 403,
-  "title": "ERROR: The request could not be satisfied",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2027-01-02 15:40:36 UTC"
- },
- "param.wwwcrypto.robinhood.com": {
-  "url": "http://param.wwwcrypto.robinhood.com/",
-  "http_status": 403,
-  "title": "ERROR: The request could not be satisfied",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2027-01-02 15:40:36 UTC"
- },
- "edge.aws-proxy.rhinternal.net": {
-  "url": "https://edge.aws-proxy.rhinternal.net/",
-  "http_status": 403,
-  "title": "Access denied",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2027-01-02 15:40:36 UTC"
- },
- "root.nummus.robinhood.com": {
-  "url": "http://root.nummus.robinhood.com/",
-  "http_status": 403,
-  "title": "ERROR: The request could not be satisfied",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2027-01-02 15:40:36 UTC"
- },
  "trading.robinhood.com": {
   "url": "https://trading.robinhood.com/",
   "http_status": 404,
@@ -19355,16 +18700,6 @@
   "catchall": false,
   "interesting": false,
   "last_checked": "2027-01-01 11:34:03 UTC"
- },
- "sleepe.robinhood.com": {
-  "url": "http://sleepe.robinhood.com/",
-  "http_status": 403,
-  "title": "ERROR: The request could not be satisfied",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2027-01-02 15:40:36 UTC"
  },
  "zdtbg.robinhood.com": {
   "url": "http://zdtbg.robinhood.com/",
@@ -21967,16 +21302,6 @@
   "v47_audited": true,
   "v50_audited": true
  },
- "crookedfriends9.robinhood.com": {
-  "url": "http://crookedfriends9.robinhood.com/",
-  "http_status": 403,
-  "title": "ERROR: The request could not be satisfied",
-  "redirect": "",
-  "scripts": [],
-  "catchall": false,
-  "interesting": false,
-  "last_checked": "2027-01-02 15:40:36 UTC"
- },
  "private.fp.robinhood.com": {
   "url": "http://private.fp.robinhood.com/",
   "http_status": 403,
@@ -21985,7 +21310,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2027-01-01 16:58:29 UTC"
+  "last_checked": "2027-01-02 16:14:58 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "bigcloud.robinhood.com": {
   "url": "http://bigcloud.robinhood.com/",
@@ -21995,7 +21323,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2027-01-01 16:58:29 UTC"
+  "last_checked": "2027-01-02 16:14:58 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "click.robinhood.com": {
   "url": "http://click.robinhood.com/",
@@ -22005,7 +21336,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2027-01-01 16:58:29 UTC"
+  "last_checked": "2027-01-02 16:14:58 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "about.robinhood.com": {
   "url": "https://about.robinhood.com/",
@@ -22025,7 +21359,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2027-01-01 16:58:29 UTC"
+  "last_checked": "2027-01-02 16:14:58 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "httpbin.nummus.robinhood.com": {
   "url": "http://httpbin.nummus.robinhood.com/",
@@ -22035,7 +21372,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2027-01-01 16:58:29 UTC"
+  "last_checked": "2027-01-02 16:14:58 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "expanded.robinhood.com": {
   "url": "http://expanded.robinhood.com/",
@@ -22045,7 +21385,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2027-01-01 16:58:29 UTC"
+  "last_checked": "2027-01-02 16:14:58 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "compliance-zn0qsimhvu5hox9l8vkepa.it.robinhood.net": {
   "url": "https://compliance-zn0qsimhvu5hox9l8vkepa.it.robinhood.net/",
@@ -22065,7 +21408,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2027-01-01 16:58:29 UTC"
+  "last_checked": "2027-01-02 16:14:58 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "au.robinhood.com": {
   "url": "http://au.robinhood.com/",
@@ -22075,7 +21421,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2027-01-01 16:58:29 UTC"
+  "last_checked": "2027-01-02 16:14:58 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "invvan.robinhood.com": {
   "url": "http://invvan.robinhood.com/",
@@ -22085,7 +21434,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2027-01-01 16:58:29 UTC"
+  "last_checked": "2027-01-02 16:14:58 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "whathappenedc.robinhood.com": {
   "url": "http://whathappenedc.robinhood.com/",
@@ -22095,7 +21447,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2027-01-01 16:58:29 UTC"
+  "last_checked": "2027-01-02 16:14:58 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "images.nummus.robinhood.com": {
   "url": "http://images.nummus.robinhood.com/",
@@ -22105,7 +21460,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2027-01-01 16:58:29 UTC"
+  "last_checked": "2027-01-02 16:14:58 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "rh.robinhood.com": {
   "url": "http://rh.robinhood.com/",
@@ -22115,7 +21473,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2027-01-01 16:58:29 UTC"
+  "last_checked": "2027-01-02 16:14:58 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "dreamjob.robinhood.com": {
   "url": "http://dreamjob.robinhood.com/",
@@ -22125,7 +21486,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2027-01-01 16:58:29 UTC"
+  "last_checked": "2027-01-02 16:14:58 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "conan.robinhood.com": {
   "url": "http://conan.robinhood.com/",
@@ -22135,7 +21499,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2027-01-01 16:58:29 UTC"
+  "last_checked": "2027-01-02 16:14:58 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "rtpprodjpmds.robinhood.com": {
   "url": "http://rtpprodjpmds.robinhood.com/",
@@ -22145,7 +21512,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2027-01-01 16:58:29 UTC"
+  "last_checked": "2027-01-02 16:14:58 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "sms.robinhood.com": {
   "url": "http://sms.robinhood.com/",
@@ -22155,7 +21525,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2027-01-01 16:58:29 UTC"
+  "last_checked": "2027-01-02 16:14:58 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "spf.nummus.robinhood.com": {
   "url": "http://spf.nummus.robinhood.com/",
@@ -22165,7 +21538,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2027-01-01 16:58:29 UTC"
+  "last_checked": "2027-01-02 16:14:58 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "2jt5qx9.robinhood.com": {
   "url": "http://2jt5qx9.robinhood.com/",
@@ -22175,7 +21551,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2027-01-01 16:58:29 UTC"
+  "last_checked": "2027-01-02 16:14:58 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "amdb.robinhood.com": {
   "url": "http://amdb.robinhood.com/",
@@ -22185,7 +21564,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2027-01-01 16:58:29 UTC"
+  "last_checked": "2027-01-02 16:14:58 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "regionem.robinhood.com": {
   "url": "http://regionem.robinhood.com/",
@@ -22195,7 +21577,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2027-01-01 16:58:29 UTC"
+  "last_checked": "2027-01-02 16:14:58 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "demo.robinhood.com": {
   "url": "http://demo.robinhood.com/",
@@ -22205,7 +21590,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2027-01-01 16:58:29 UTC"
+  "last_checked": "2027-01-02 16:14:58 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "investing.robinhood.com": {
   "url": "http://investing.robinhood.com/",
@@ -22215,7 +21603,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2027-01-01 16:58:29 UTC"
+  "last_checked": "2027-01-02 16:14:58 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "cname.robinhood.com": {
   "url": "http://cname.robinhood.com/",
@@ -22225,7 +21616,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2027-01-01 16:58:29 UTC"
+  "last_checked": "2027-01-02 16:14:58 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "www.crypto.robinhood.com": {
   "url": "http://www.crypto.robinhood.com/",
@@ -22235,7 +21629,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2027-01-01 16:58:29 UTC"
+  "last_checked": "2027-01-02 16:14:58 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "dns.nummus.robinhood.com": {
   "url": "http://dns.nummus.robinhood.com/",
@@ -22245,7 +21642,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2027-01-01 16:58:29 UTC"
+  "last_checked": "2027-01-02 16:14:58 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "pop.nummus.robinhood.com": {
   "url": "http://pop.nummus.robinhood.com/",
@@ -22255,7 +21655,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2027-01-01 16:58:29 UTC"
+  "last_checked": "2027-01-02 16:14:58 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "vanished.robinhood.com": {
   "url": "http://vanished.robinhood.com/",
@@ -22265,7 +21668,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2027-01-01 16:58:29 UTC"
+  "last_checked": "2027-01-02 16:14:58 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "optimal.robinhood.com": {
   "url": "http://optimal.robinhood.com/",
@@ -22275,7 +21681,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2027-01-01 16:58:29 UTC"
+  "last_checked": "2027-01-02 16:14:58 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "ww1.robinhood.com": {
   "url": "http://ww1.robinhood.com/",
@@ -22285,7 +21694,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2027-01-01 16:58:29 UTC"
+  "last_checked": "2027-01-02 16:14:58 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "vault.nummus.robinhood.com": {
   "url": "http://vault.nummus.robinhood.com/",
@@ -22295,7 +21707,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2027-01-01 16:58:29 UTC"
+  "last_checked": "2027-01-02 16:14:58 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "grammar.robinhood.com": {
   "url": "http://grammar.robinhood.com/",
@@ -22305,7 +21720,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2027-01-01 16:58:29 UTC"
+  "last_checked": "2027-01-02 16:14:58 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "mdl-q9.robinhood.com": {
   "url": "http://mdl-q9.robinhood.com/",
@@ -22315,7 +21733,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2027-01-01 16:58:29 UTC"
+  "last_checked": "2027-01-02 16:14:58 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "ssl.nummus.robinhood.com": {
   "url": "http://ssl.nummus.robinhood.com/",
@@ -22325,7 +21746,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2027-01-01 16:58:29 UTC"
+  "last_checked": "2027-01-02 16:14:58 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "info.robinhood.com": {
   "url": "http://info.robinhood.com/",
@@ -22335,7 +21759,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2027-01-01 16:58:29 UTC"
+  "last_checked": "2027-01-02 16:14:58 UTC"
  },
  "ks-vendingtransactions-mq4.robinhood.com": {
   "url": "http://ks-vendingtransactions-mq4.robinhood.com/",
@@ -22345,7 +21769,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2027-01-01 16:58:29 UTC"
+  "last_checked": "2027-01-02 16:14:58 UTC"
  },
  "cannolimg3.robinhood.com": {
   "url": "http://cannolimg3.robinhood.com/",
@@ -22355,7 +21779,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2027-01-01 16:58:29 UTC"
+  "last_checked": "2027-01-02 16:14:58 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "remote.robinhood.com": {
   "url": "http://remote.robinhood.com/",
@@ -22365,7 +21792,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2027-01-01 16:58:29 UTC"
+  "last_checked": "2027-01-02 16:14:58 UTC"
  },
  "mta-sts.robinhood.com": {
   "url": "http://mta-sts.robinhood.com/",
@@ -22375,7 +21802,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2027-01-01 16:58:29 UTC"
+  "last_checked": "2027-01-02 16:14:58 UTC"
  },
  "eddownload.robinhood.com": {
   "url": "http://eddownload.robinhood.com/",
@@ -22385,7 +21812,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2027-01-01 16:58:29 UTC"
+  "last_checked": "2027-01-02 16:14:58 UTC"
  },
  "poczta.robinhood.com": {
   "url": "http://poczta.robinhood.com/",
@@ -22395,7 +21822,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2027-01-01 16:58:29 UTC"
+  "last_checked": "2027-01-02 16:14:58 UTC"
  },
  "h3podcast.robinhood.com": {
   "url": "http://h3podcast.robinhood.com/",
@@ -22405,7 +21832,10 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2027-01-01 16:58:29 UTC"
+  "last_checked": "2027-01-02 16:14:58 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
  },
  "steelers.robinhood.com": {
   "url": "http://steelers.robinhood.com/",
@@ -22415,7 +21845,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2027-01-01 16:58:29 UTC"
+  "last_checked": "2027-01-02 16:14:58 UTC"
  },
  "evelynn.robinhood.com": {
   "url": "http://evelynn.robinhood.com/",
@@ -22425,7 +21855,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2027-01-01 16:58:29 UTC"
+  "last_checked": "2027-01-02 16:14:58 UTC"
  },
  "assets.saytechnologies.com": {
   "url": "https://assets.saytechnologies.com/",
@@ -22435,7 +21865,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2027-01-01 16:58:29 UTC"
+  "last_checked": "2027-01-02 16:14:58 UTC"
  },
  "537m.blog.robinhood.com": {
   "url": "http://537m.blog.robinhood.com/",
@@ -22445,7 +21875,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2027-01-01 16:58:29 UTC"
+  "last_checked": "2027-01-02 16:14:58 UTC"
  },
  "listsk.robinhood.com": {
   "url": "http://listsk.robinhood.com/",
@@ -22455,7 +21885,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2027-01-01 16:58:29 UTC"
+  "last_checked": "2027-01-02 16:14:58 UTC"
  },
  "dns1.robinhood.com": {
   "url": "http://dns1.robinhood.com/",
@@ -22465,7 +21895,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2027-01-01 16:58:29 UTC"
+  "last_checked": "2027-01-02 16:14:58 UTC"
  },
  "armchair.robinhood.com": {
   "url": "http://armchair.robinhood.com/",
@@ -22475,7 +21905,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2027-01-01 16:58:29 UTC"
+  "last_checked": "2027-01-02 16:14:58 UTC"
  },
  "tcp.robinhood.com": {
   "url": "http://tcp.robinhood.com/",
@@ -22485,7 +21915,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2027-01-01 16:58:29 UTC"
+  "last_checked": "2027-01-02 16:14:58 UTC"
  },
  "my.dora.robinhood.com": {
   "url": "http://my.dora.robinhood.com/",
@@ -22495,7 +21925,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2027-01-01 16:58:29 UTC"
+  "last_checked": "2027-01-02 16:14:58 UTC"
  },
  "forum.nummus.robinhood.com": {
   "url": "http://forum.nummus.robinhood.com/",
@@ -22505,7 +21935,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2027-01-01 16:58:29 UTC"
+  "last_checked": "2027-01-02 16:14:58 UTC"
  },
  "cdn.crumbs.robinhood.com": {
   "url": "http://cdn.crumbs.robinhood.com/",
@@ -22515,7 +21945,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2027-01-01 16:58:29 UTC"
+  "last_checked": "2027-01-02 16:14:58 UTC"
  },
  "wp.nummus.robinhood.com": {
   "url": "http://wp.nummus.robinhood.com/",
@@ -22525,7 +21955,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2027-01-01 16:58:29 UTC"
+  "last_checked": "2027-01-02 16:14:58 UTC"
  },
  "beast-public.robinhood.com": {
   "url": "https://beast-public.robinhood.com/",
@@ -22535,7 +21965,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2027-01-01 16:58:29 UTC"
+  "last_checked": "2027-01-02 16:14:58 UTC"
  },
  "knowles.robinhood.com": {
   "url": "http://knowles.robinhood.com/",
@@ -22545,7 +21975,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2027-01-01 16:58:29 UTC"
+  "last_checked": "2027-01-02 16:14:58 UTC"
  },
  "spark-jobhistory-ingestion-2.robinhood.com": {
   "url": "https://spark-jobhistory-ingestion-2.robinhood.com/",
@@ -22555,7 +21985,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2027-01-01 16:58:29 UTC"
+  "last_checked": "2027-01-02 16:14:58 UTC"
  },
  "hatch-k8s-proxy-analytics.hatch.rhinternal.net": {
   "url": "https://hatch-k8s-proxy-analytics.hatch.rhinternal.net/",
@@ -22565,7 +21995,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2027-01-01 16:58:29 UTC"
+  "last_checked": "2027-01-02 16:14:58 UTC"
  },
  "baijialeyuanlilaiyulecheng.nummus.robinhood.com": {
   "url": "http://baijialeyuanlilaiyulecheng.nummus.robinhood.com/",
@@ -22575,7 +22005,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2027-01-01 16:58:29 UTC"
+  "last_checked": "2027-01-02 16:14:58 UTC"
  },
  "sidestories.robinhood.com": {
   "url": "http://sidestories.robinhood.com/",
@@ -22585,7 +22015,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2027-01-01 16:58:29 UTC"
+  "last_checked": "2027-01-02 16:14:58 UTC"
  },
  "analytics-cdc-sparkhistory.robinhood.com": {
   "url": "https://analytics-cdc-sparkhistory.robinhood.com/",
@@ -22595,7 +22025,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2027-01-01 16:58:29 UTC"
+  "last_checked": "2027-01-02 16:14:58 UTC"
  },
  "rundown.robinhood.com": {
   "url": "http://rundown.robinhood.com/",
@@ -32025,5 +31455,680 @@
   "catchall": false,
   "interesting": false,
   "last_checked": "2027-01-02 08:09:23 UTC"
+ },
+ "artifactory.robinhood.com": {
+  "url": "http://artifactory.robinhood.com/",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-02 15:40:36 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "jiariguojiyulecheng.blog.robinhood.com": {
+  "url": "http://jiariguojiyulecheng.blog.robinhood.com/",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-02 15:40:36 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "ci1.nummus.robinhood.com": {
+  "url": "http://ci1.nummus.robinhood.com/",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-02 15:40:36 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "retailm.robinhood.com": {
+  "url": "http://retailm.robinhood.com/",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-02 15:40:36 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "mobile-rest.robinhood.com": {
+  "url": "http://mobile-rest.robinhood.com/",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-02 15:40:36 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "yoursync.robinhood.com": {
+  "url": "http://yoursync.robinhood.com/",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-02 15:40:36 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "lenovo.blog.robinhood.com": {
+  "url": "http://lenovo.blog.robinhood.com/",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-02 15:40:36 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "adsl-71-151.robinhood.com": {
+  "url": "http://adsl-71-151.robinhood.com/",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-02 15:40:36 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "hatch-k8s-proxy-analytics-1.hatch.rhinternal.net": {
+  "url": "https://hatch-k8s-proxy-analytics-1.hatch.rhinternal.net/",
+  "http_status": 403,
+  "title": "Access denied",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-02 15:40:36 UTC"
+ },
+ "pansie.artifactory.robinhood.com": {
+  "url": "http://pansie.artifactory.robinhood.com/",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-02 15:40:36 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "cert.nummus.robinhood.com": {
+  "url": "http://cert.nummus.robinhood.com/",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-02 15:40:36 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "wxd.email.robinhood.com": {
+  "url": "http://wxd.email.robinhood.com/",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-02 15:40:36 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "amelia.robinhood.com": {
+  "url": "http://amelia.robinhood.com/",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-02 15:40:36 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "s57-mos3a-include.robinhood.com": {
+  "url": "http://s57-mos3a-include.robinhood.com/",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-02 15:40:36 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "2fshareg.robinhood.com": {
+  "url": "http://2fshareg.robinhood.com/",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-02 15:40:36 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "basick.robinhood.com": {
+  "url": "http://basick.robinhood.com/",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-02 15:40:36 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "draithlucian.artifactory.robinhood.com": {
+  "url": "http://draithlucian.artifactory.robinhood.com/",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-02 15:40:36 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "traders.robinhood.com": {
+  "url": "http://traders.robinhood.com/",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-02 15:40:36 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "akamai.robinhood.com": {
+  "url": "http://akamai.robinhood.com/",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-02 15:40:36 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "ssg.robinhood.com": {
+  "url": "http://ssg.robinhood.com/",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-02 15:40:36 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "regulated-documents.say.rocks": {
+  "url": "https://regulated-documents.say.rocks/",
+  "http_status": 403,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-02 15:40:36 UTC"
+ },
+ "help.robinhood.com": {
+  "url": "http://help.robinhood.com/",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-02 15:40:36 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "integration.learn.robinhood.com": {
+  "url": "http://integration.learn.robinhood.com/",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-02 15:40:36 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "status.r.robinhood.com": {
+  "url": "http://status.r.robinhood.com/",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-02 15:40:36 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "consul.nummus.robinhood.com": {
+  "url": "http://consul.nummus.robinhood.com/",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-02 15:40:36 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "mobile.robinhood.com": {
+  "url": "http://mobile.robinhood.com/",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-02 15:40:36 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "kringle-cf.robinhood.com": {
+  "url": "http://kringle-cf.robinhood.com/",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-02 15:40:36 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "b.nummus.robinhood.com": {
+  "url": "http://b.nummus.robinhood.com/",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-02 15:40:36 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "assets.say.rocks": {
+  "url": "https://assets.say.rocks/",
+  "http_status": 403,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-02 15:40:36 UTC"
+ },
+ "info.nummus.robinhood.com": {
+  "url": "http://info.nummus.robinhood.com/",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-02 15:40:36 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "bible7s.robinhood.com": {
+  "url": "http://bible7s.robinhood.com/",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-02 15:40:36 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "images.crumbs.robinhood.com": {
+  "url": "http://images.crumbs.robinhood.com/",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-02 15:40:36 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "dyn.robinhood.com": {
+  "url": "http://dyn.robinhood.com/",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-02 15:40:36 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "mdmcollector.infra.robinhood.net": {
+  "url": "https://mdmcollector.infra.robinhood.net/",
+  "http_status": 403,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-02 15:40:36 UTC"
+ },
+ "gcp.images.robinhood.com": {
+  "url": "http://gcp.images.robinhood.com/",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-02 15:40:36 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "pinnacle.robinhood.com": {
+  "url": "http://pinnacle.robinhood.com/",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-02 15:40:36 UTC"
+ },
+ "email.nummus.robinhood.com": {
+  "url": "http://email.nummus.robinhood.com/",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-02 15:40:36 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "ftp.nummus.robinhood.com": {
+  "url": "http://ftp.nummus.robinhood.com/",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-02 15:40:36 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "gamescast.robinhood.com": {
+  "url": "http://gamescast.robinhood.com/",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-02 15:40:36 UTC"
+ },
+ "foroc.robinhood.com": {
+  "url": "http://foroc.robinhood.com/",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-02 15:40:36 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "shareholder-assets.saytechnologies.com": {
+  "url": "https://shareholder-assets.saytechnologies.com/",
+  "http_status": 403,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-02 15:40:36 UTC"
+ },
+ "tools.nummus.robinhood.com": {
+  "url": "http://tools.nummus.robinhood.com/",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-02 15:40:36 UTC"
+ },
+ "it.join.robinhood.com": {
+  "url": "http://it.join.robinhood.com/",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-02 15:40:36 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "offbook.robinhood.com": {
+  "url": "http://offbook.robinhood.com/",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-02 15:40:36 UTC"
+ },
+ "plusone.robinhood.com": {
+  "url": "http://plusone.robinhood.com/",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-02 15:40:36 UTC"
+ },
+ "www7b.robinhood.com": {
+  "url": "http://www7b.robinhood.com/",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-02 15:40:36 UTC"
+ },
+ "mindlove.robinhood.com": {
+  "url": "http://mindlove.robinhood.com/",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-02 15:40:36 UTC"
+ },
+ "signin.nummus.robinhood.com": {
+  "url": "http://signin.nummus.robinhood.com/",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-02 15:40:36 UTC"
+ },
+ "myk.robinhood.com": {
+  "url": "http://myk.robinhood.com/",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-02 15:40:36 UTC"
+ },
+ "king.robinhood.com": {
+  "url": "http://king.robinhood.com/",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-02 15:40:36 UTC"
+ },
+ "airflow2-pinnacle.robinhood.com": {
+  "url": "https://airflow2-pinnacle.robinhood.com/",
+  "http_status": 403,
+  "title": "Access denied",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-02 15:40:36 UTC"
+ },
+ "abirritant.artifactory.robinhood.com": {
+  "url": "http://abirritant.artifactory.robinhood.com/",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-02 15:40:36 UTC"
+ },
+ "param.wwwcrypto.robinhood.com": {
+  "url": "http://param.wwwcrypto.robinhood.com/",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-02 15:40:36 UTC"
+ },
+ "edge.aws-proxy.rhinternal.net": {
+  "url": "https://edge.aws-proxy.rhinternal.net/",
+  "http_status": 403,
+  "title": "Access denied",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-02 15:40:36 UTC"
+ },
+ "root.nummus.robinhood.com": {
+  "url": "http://root.nummus.robinhood.com/",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-02 15:40:36 UTC"
+ },
+ "sleepe.robinhood.com": {
+  "url": "http://sleepe.robinhood.com/",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-02 15:40:36 UTC"
+ },
+ "crookedfriends9.robinhood.com": {
+  "url": "http://crookedfriends9.robinhood.com/",
+  "http_status": 403,
+  "title": "ERROR: The request could not be satisfied",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-02 15:40:36 UTC"
  }
 }
