@@ -1,4 +1,951 @@
 {
+ "https://airkey-qa.capitalone.com/assets/index-BL_m3vdZ.js": {
+  "last_url": "https://airkey-qa.capitalone.com/assets/index-BL_m3vdZ.js",
+  "sha256": "36d53393a6e4bb4a737b",
+  "routes": [
+   "/v1/metrics",
+   "/v1/traces"
+  ],
+  "graphql_ops": [],
+  "updated": "2027-01-02 08:30:00 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true,
+  "v28_swept": true
+ },
+ "https://securedcards-qa.capitalone.com/static/js/main.HASH.js": {
+  "last_url": "https://securedcards-qa.capitalone.com/static/js/main.23c2bce0.js",
+  "sha256": "7e4a13f67abde8b97719",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2027-01-02 08:29:59 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://developerit.capitalone.com/assets/enterprise/js/cp_devex.js": {
+  "last_url": "https://developerit.capitalone.com/assets/enterprise/js/cp_devex.js",
+  "sha256": "b3d6e39d4a2a3b10d215",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2027-01-02 08:29:57 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://fs-vehicle-and-loan-mfe.aws-fs1-qa.capitalonegslbex.com/vehicle-and-loan-mfe.js": {
+  "last_url": "https://fs-vehicle-and-loan-mfe.aws-fs1-qa.capitalonegslbex.com/vehicle-and-loan-mfe.js",
+  "sha256": "94d97736b29cca5f083b",
+  "routes": [
+   "/private/5010986",
+   "/private/5010986/"
+  ],
+  "graphql_ops": [],
+  "updated": "2027-01-02 08:29:45 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true,
+  "v28_swept": true
+ },
+ "https://developerit.capitalone.com/ui-shell/assets/theme-init.js": {
+  "last_url": "https://developerit.capitalone.com/ui-shell/assets/theme-init.js",
+  "sha256": "fc7fb7d0d5f4f1e63a3a",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2027-01-02 08:29:45 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://manageexpenses-qa.capitalone.com/app/unsupported_browser/bowser.js": {
+  "last_url": "https://manageexpenses-qa.capitalone.com/app/unsupported_browser/bowser.js",
+  "sha256": "fe6717a893c5217ddb08",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2027-01-02 08:29:43 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://qa-copp.capitalone.com/static/js/main.HASH.chunk.js": {
+  "last_url": "https://qa-copp.capitalone.com/static/js/main.05590408.chunk.js",
+  "sha256": "e794b467ca1cc9578d70",
+  "routes": [
+   "/admin/:tenantId/saas-users",
+   "/admin/:tenantId/saas-users/edit/:userId",
+   "/admin/:tenantId/saas-users/invitations",
+   "/admin/:tenantId/saas-users/new",
+   "/admin/banner",
+   "/admin/dashboards",
+   "/admin/faqs",
+   "/admin/faqs/:frequentlyAskedQuestionId/edit",
+   "/admin/faqs/new",
+   "/admin/frequency-types",
+   "/admin/frequency-types/:frequencyTypeCode/edit",
+   "/admin/frequency-types/new",
+   "/admin/partners",
+   "/admin/partners/:accessTypeCode/:partnerCode/edit",
+   "/admin/partners/new",
+   "/admin/report-alerts",
+   "/admin/report-categories",
+   "/admin/report-categories/:reportCategoryCode/edit",
+   "/admin/report-categories/new",
+   "/admin/users",
+   "/admin/users/:userId/edit",
+   "/admin/users/new",
+   "/api/activity/track/dashboard-fail/:dashboardId",
+   "/api/activity/track/dashboard-view/:dashboardId",
+   "/api/admin/categories",
+   "/api/admin/partners",
+   "/api/admin/partners/:partnerCode",
+   "/api/banner",
+   "/api/banner/:bannerId/disable",
+   "/api/banner/:bannerId/edit",
+   "/api/categories",
+   "/api/categories/:accessTypeCode/:partnerCode",
+   "/api/categories/:reportCategoryCode",
+   "/api/contact-us",
+   "/api/dashboards",
+   "/api/dashboards/:accessTypeCode/:partnerCode",
+   "/api/dashboards/:accessTypeCode/:partnerCode/:dashboardId",
+   "/api/dashboards/:dashboardId",
+   "/api/dashboards/content-types/:accessTypeCode/:partnerCode",
+   "/api/dashboards/partners",
+   "/api/datasets/:catalogId",
+   "/api/environment-context",
+   "/api/external-users",
+   "/api/faqs",
+   "/api/faqs/:frequentlyAskedQuestionId",
+   "/api/form/disputes",
+   "/api/form/disputes/:recordId",
+   "/api/form/disputes/history",
+   "/api/form/user-invoices",
+   "/api/form/user-invoices/:recordId",
+   "/api/frequency-types",
+   "/api/frequency-types/:frequencyTypeCode",
+   "/api/login/redirect",
+   "/api/logo/:partnerCode",
+   "/api/logout",
+   "/api/marketing/latest/:partnerCode",
+   "/api/marketing/partners",
+   "/api/marketing/upload/:partnerCode",
+   "/api/oauth2/authorization/copp",
+   "/api/partners",
+   "/api/partners/:accessTypeCode/:partnerCode",
+   "/api/quicksight/:dashboardId",
+   "/api/reasons",
+   "/api/report-monitors",
+   "/api/report-monitors/:reportMonitorId",
+   "/api/reports/:accessTypeCode/:partnerCode/:reportCategoryCode",
+   "/api/reports/:reportId",
+   "/api/reports/download",
+   "/api/reports/view/:reportId",
+   "/api/saas/role",
+   "/api/saas/tenant",
+   "/api/saas/user/:tenantId",
+   "/api/saas/user/:tenantId/:userId/email/:email",
+   "/api/saas/user/:tenantId/:userId/role/:email",
+   "/api/saas/user/:tenantId/all",
+   "/api/saas/user/:tenantId/invitations",
+   "/api/saas/user/:tenantId/invitations/:invitationId/email/:email",
+   "/api/saas/user/tenantId/:tenantId/invite",
+   "/api/saas/user/updateSelf",
+   "/api/snowflake/activity-logs/popular-dashboards/:accessTypeCode/:partnerCode",
+   "/api/user",
+   "/api/user/authenticated",
+   "/api/users",
+   "/api/users/:userId",
+   "/api/validate-recaptcha",
+   "/oauth2/oidc/logout"
+  ],
+  "graphql_ops": [],
+  "updated": "2027-01-02 08:29:42 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true,
+  "v28_swept": true
+ },
+ "https://qa-copp.capitalone.com/static/js/2.HASH.chunk.js": {
+  "last_url": "https://qa-copp.capitalone.com/static/js/2.3ef7ad02.chunk.js",
+  "sha256": "86acf748d3397ba56d3d",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2027-01-02 08:29:40 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://developer.capitalone.com/caliperx2/caliperx2.js": {
+  "last_url": "https://developer.capitalone.com/caliperx2/caliperx2.js",
+  "sha256": "768f09b3f411edeaee1c",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2027-01-02 08:29:39 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://provato-qa.capitalone.com/assets/index-CgM2K7Uw.js": {
+  "last_url": "https://provato-qa.capitalone.com/assets/index-CgM2K7Uw.js",
+  "sha256": "206b310fd566b04e2de8",
+  "routes": [
+   "/private/8482904/assisted-verification-links"
+  ],
+  "graphql_ops": [],
+  "updated": "2027-01-02 08:29:39 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true,
+  "v28_swept": true
+ },
+ "https://slingshot-uat.aws-cof-qa-drr-system.capitalonegslbex.com/assets/index-oPZ-h3Dx.js": {
+  "last_url": "https://slingshot-uat.aws-cof-qa-drr-system.capitalonegslbex.com/assets/index-oPZ-h3Dx.js",
+  "sha256": "b830ddecfe37f83bfb27",
+  "routes": [
+   "/api/chatbot",
+   "/oauth/revoke",
+   "/oauth/token",
+   "/private/2214997/c1s-platform-bff/graphql",
+   "/v2/logout"
+  ],
+  "graphql_ops": [],
+  "updated": "2027-01-02 08:29:38 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true,
+  "v28_swept": true
+ },
+ "https://dn-funding-mfe-qa.capitalone.com/funding-mfe/dealernav-funding-mfe-app-component.js": {
+  "last_url": "https://dn-funding-mfe-qa.capitalone.com/funding-mfe/dealernav-funding-mfe-app-component.js",
+  "sha256": "64d0f8268cdef642b8cb",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2027-01-02 08:29:37 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://dn-funding-mfe-qa.aws-fs1-qa.capitalonegslbex.com/funding-mfe/dealernav-funding-mfe-app-component.js": {
+  "last_url": "https://dn-funding-mfe-qa.aws-fs1-qa.capitalonegslbex.com/funding-mfe/dealernav-funding-mfe-app-component.js",
+  "sha256": "64d0f8268cdef642b8cb",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2027-01-02 08:29:36 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://externalbrandportalsite.qa.capitalone.com/main.js": {
+  "last_url": "https://externalbrandportalsite.qa.capitalone.com/main.js",
+  "sha256": "12c923f9bce614f9615a",
+  "routes": [
+   "/api/cache/content",
+   "/api/cache/content/alert_banner",
+   "/api/cache/content/contact_us",
+   "/api/cache/content/error",
+   "/api/cache/content/footer",
+   "/api/cache/content/mega_navigation",
+   "/api/cache/content/session_time_out",
+   "/api/cache/download",
+   "/api/cache/pre_login/login",
+   "/api/email/contact_team_email",
+   "/api/login/health",
+   "/api/login/pwd_check",
+   "/api/login/session",
+   "/api/notification"
+  ],
+  "graphql_ops": [],
+  "updated": "2027-01-02 08:29:33 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://dining-qaportal.capitalone.com/static/js/main.HASH.js": {
+  "last_url": "https://dining-qaportal.capitalone.com/static/js/main.5e770efb.js",
+  "sha256": "6aad5bc859a84903fff9",
+  "routes": [],
+  "graphql_ops": [
+   "CancelReservation7R",
+   "CreateReservation7R",
+   "FindAvailability",
+   "GetAvailability",
+   "GetDateRangeAvailability",
+   "GetHomePage",
+   "GetMarket",
+   "GetReservation7R",
+   "GetSpecificVenueAvailability",
+   "GetUser",
+   "GetVenue",
+   "ListAccolades",
+   "ListAllergys",
+   "ListAtmospheres",
+   "ListAvailability",
+   "ListAvailabilityVenues",
+   "ListAwards",
+   "ListCategorys",
+   "ListCuisines",
+   "ListDiets",
+   "ListMarkets",
+   "ListNeighborhoods",
+   "ListPremierLocations",
+   "ListReservationsByUser7R",
+   "ListSeatingOptions",
+   "ListSpecialOccasions",
+   "ListTags",
+   "SearchVenues",
+   "UpdateReservation7R",
+   "UpdateUserProfile",
+   "VenuesByVenueSlug"
+  ],
+  "updated": "2027-01-02 08:29:32 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://dining-qaportal.capitalone.com/newRelicEnv.js": {
+  "last_url": "https://dining-qaportal.capitalone.com/newRelicEnv.js",
+  "sha256": "a28741243029f9f925a9",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2027-01-02 08:29:30 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://dining-qaportal.capitalone.com/newRelic.js": {
+  "last_url": "https://dining-qaportal.capitalone.com/newRelic.js",
+  "sha256": "083ac21383de2d4abef8",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2027-01-02 08:29:30 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://dining-qa.capitalone.com/static/js/main.HASH.js": {
+  "last_url": "https://dining-qa.capitalone.com/static/js/main.5e770efb.js",
+  "sha256": "6aad5bc859a84903fff9",
+  "routes": [],
+  "graphql_ops": [
+   "CancelReservation7R",
+   "CreateReservation7R",
+   "FindAvailability",
+   "GetAvailability",
+   "GetDateRangeAvailability",
+   "GetHomePage",
+   "GetMarket",
+   "GetReservation7R",
+   "GetSpecificVenueAvailability",
+   "GetUser",
+   "GetVenue",
+   "ListAccolades",
+   "ListAllergys",
+   "ListAtmospheres",
+   "ListAvailability",
+   "ListAvailabilityVenues",
+   "ListAwards",
+   "ListCategorys",
+   "ListCuisines",
+   "ListDiets",
+   "ListMarkets",
+   "ListNeighborhoods",
+   "ListPremierLocations",
+   "ListReservationsByUser7R",
+   "ListSeatingOptions",
+   "ListSpecialOccasions",
+   "ListTags",
+   "SearchVenues",
+   "UpdateReservation7R",
+   "UpdateUserProfile",
+   "VenuesByVenueSlug"
+  ],
+  "updated": "2027-01-02 08:29:30 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://enrollaccountusers.capitalone.com/main.HASH.js": {
+  "last_url": "https://enrollaccountusers.capitalone.com/main.cac2e1a854cb5385.js",
+  "sha256": "af9465e0c2d00af1197d",
+  "routes": [
+   "/api/config",
+   "/api/features"
+  ],
+  "graphql_ops": [],
+  "updated": "2027-01-02 08:29:29 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true,
+  "v28_swept": true
+ },
+ "https://enrollaccountusers.capitalone.com/runtime.HASH.js": {
+  "last_url": "https://enrollaccountusers.capitalone.com/runtime.6ea6800939e5b80a.js",
+  "sha256": "39a25c73270b0a92f002",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2027-01-02 08:29:29 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://enrollaccountusers.capitalone.com/scripts.HASH.js": {
+  "last_url": "https://enrollaccountusers.capitalone.com/scripts.fa102cf4a6e09ac1.js",
+  "sha256": "2535e04150bf89d66a21",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2027-01-02 08:29:29 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://dining-qa.capitalone.com/newRelic.js": {
+  "last_url": "https://dining-qa.capitalone.com/newRelic.js",
+  "sha256": "083ac21383de2d4abef8",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2027-01-02 08:29:29 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://dining-qa.capitalone.com/newRelicEnv.js": {
+  "last_url": "https://dining-qa.capitalone.com/newRelicEnv.js",
+  "sha256": "a28741243029f9f925a9",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2027-01-02 08:29:29 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://brextravel-qa.capitalone.com/js/pt-experiences-module.HASH.js": {
+  "last_url": "https://brextravel-qa.capitalone.com/js/pt-experiences-module.17f4d7c0d4e656aac51f.js",
+  "sha256": "31f2e554313fa4b2ff08",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2027-01-02 08:29:29 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://brextravel-qa.capitalone.com/js/pt-packages-module.HASH.js": {
+  "last_url": "https://brextravel-qa.capitalone.com/js/pt-packages-module.a17de7727d49d83de5cd.js",
+  "sha256": "9f0de35f839212723dd4",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2027-01-02 08:29:28 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://brextravel-qa.capitalone.com/js/pt-customer-profile-module.HASH.js": {
+  "last_url": "https://brextravel-qa.capitalone.com/js/pt-customer-profile-module.446287c2ef86a68d1589.js",
+  "sha256": "b8f5c5a216b6e29d4016",
+  "routes": [
+   "/api/v0"
+  ],
+  "graphql_ops": [],
+  "updated": "2027-01-02 08:29:28 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true,
+  "v28_swept": true
+ },
+ "https://brextravel-qa.capitalone.com/js/pt-vacation-rentals-module.HASH.js": {
+  "last_url": "https://brextravel-qa.capitalone.com/js/pt-vacation-rentals-module.bf0d5304685a6b5579cd.js",
+  "sha256": "984213bce02374906f81",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2027-01-02 08:29:28 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://brextravel-qa.capitalone.com/js/pt-premier-collection-module.HASH.js": {
+  "last_url": "https://brextravel-qa.capitalone.com/js/pt-premier-collection-module.9011edaece207997e322.js",
+  "sha256": "84790733b8c6586695a1",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2027-01-02 08:29:28 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://brextravel-qa.capitalone.com/js/pt-agent-auth-module.HASH.js": {
+  "last_url": "https://brextravel-qa.capitalone.com/js/pt-agent-auth-module.58a6ee724eefc8cbc920.js",
+  "sha256": "c553daff6cb832518a53",
+  "routes": [
+   "/api/v0"
+  ],
+  "graphql_ops": [],
+  "updated": "2027-01-02 08:29:28 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true,
+  "v28_swept": true
+ },
+ "https://brextravel-qa.capitalone.com/js/pt-travel-wallet-module.HASH.js": {
+  "last_url": "https://brextravel-qa.capitalone.com/js/pt-travel-wallet-module.6136d47d115eec0d0790.js",
+  "sha256": "99fa27d18e7f11dd77dc",
+  "routes": [
+   "/api/v0"
+  ],
+  "graphql_ops": [],
+  "updated": "2027-01-02 08:29:28 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true,
+  "v28_swept": true
+ },
+ "https://brextravel-qa.capitalone.com/js/pt-terms-module.HASH.js": {
+  "last_url": "https://brextravel-qa.capitalone.com/js/pt-terms-module.1aad060bbbdb17035aa1.js",
+  "sha256": "9254910eeb511bc243c9",
+  "routes": [
+   "/api/v0"
+  ],
+  "graphql_ops": [],
+  "updated": "2027-01-02 08:29:28 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true,
+  "v28_swept": true
+ },
+ "https://brextravel-qa.capitalone.com/js/pt-auth-module.HASH.js": {
+  "last_url": "https://brextravel-qa.capitalone.com/js/pt-auth-module.e34f17d3572cf3bc3294.js",
+  "sha256": "e1b55b6d50cb93bde55f",
+  "routes": [
+   "/api/v0"
+  ],
+  "graphql_ops": [],
+  "updated": "2027-01-02 08:29:28 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true,
+  "v28_swept": true
+ },
+ "https://brextravel-qa.capitalone.com/js/pt-trips-module.HASH.js": {
+  "last_url": "https://brextravel-qa.capitalone.com/js/pt-trips-module.a7ada9ae00ec110e7a87.js",
+  "sha256": "fc4c51a1f1b4908d4d7e",
+  "routes": [
+   "/api/v0",
+   "/api/v0/autocomplete/experiences",
+   "/api/v0/experiences/availability",
+   "/api/v1",
+   "/api/v2"
+  ],
+  "graphql_ops": [],
+  "updated": "2027-01-02 08:29:27 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true,
+  "v28_swept": true
+ },
+ "https://brextravel-qa.capitalone.com/js/pt-hotels-module.HASH.js": {
+  "last_url": "https://brextravel-qa.capitalone.com/js/pt-hotels-module.db66891c6efa85ba27e2.js",
+  "sha256": "37af7b4c81d0069deed3",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2027-01-02 08:29:27 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://brextravel-qa.capitalone.com/js/pt-cars-module.HASH.js": {
+  "last_url": "https://brextravel-qa.capitalone.com/js/pt-cars-module.602a00cedc914b0a836d.js",
+  "sha256": "f0a3a13203386cea629a",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2027-01-02 08:29:27 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://brextravel-qa.capitalone.com/js/pt-exchange-module.HASH.js": {
+  "last_url": "https://brextravel-qa.capitalone.com/js/pt-exchange-module.dd9d9e20049b75ed5b50.js",
+  "sha256": "7ed8b22da0309d61fe2b",
+  "routes": [
+   "/api/v0"
+  ],
+  "graphql_ops": [],
+  "updated": "2027-01-02 08:29:26 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true,
+  "v28_swept": true
+ },
+ "https://brextravel-qa.capitalone.com/js/pt-flights-module.HASH.js": {
+  "last_url": "https://brextravel-qa.capitalone.com/js/pt-flights-module.fd79f8abeaec60956784.js",
+  "sha256": "825dd657d48edc26f9ee",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2027-01-02 08:29:26 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://brextravel-qa.capitalone.com/js/main.HASH.js": {
+  "last_url": "https://brextravel-qa.capitalone.com/js/main.a9b0e210d306dcfcf8fb.js",
+  "sha256": "ad5cfad1e00e6796db23",
+  "routes": [
+   "/api/v0",
+   "/api/v2"
+  ],
+  "graphql_ops": [],
+  "updated": "2027-01-02 08:29:25 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true,
+  "v28_swept": true
+ },
+ "https://brextravel-qa.capitalone.com/js/692.HASH.js": {
+  "last_url": "https://brextravel-qa.capitalone.com/js/692.12ce8c2c96ea2016fc2a.js",
+  "sha256": "ca63139fa7a95d262cdc",
+  "routes": [
+   "/api/v0",
+   "/api/v1"
+  ],
+  "graphql_ops": [],
+  "updated": "2027-01-02 08:29:25 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true,
+  "v28_swept": true
+ },
+ "https://brextravel-qa.capitalone.com/js/739.HASH.js": {
+  "last_url": "https://brextravel-qa.capitalone.com/js/739.2fd74752c7b48f362b3c.js",
+  "sha256": "97c143b171c9aaef7b73",
+  "routes": [
+   "/api/v0"
+  ],
+  "graphql_ops": [],
+  "updated": "2027-01-02 08:29:25 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true,
+  "v28_swept": true
+ },
+ "https://brextravel-qa.capitalone.com/js/168.HASH.js": {
+  "last_url": "https://brextravel-qa.capitalone.com/js/168.7b63f6253aa164ae2bc5.js",
+  "sha256": "3169c2299408739825ca",
+  "routes": [
+   "/api/v0",
+   "/api/v1"
+  ],
+  "graphql_ops": [],
+  "updated": "2027-01-02 08:29:24 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true,
+  "v28_swept": true
+ },
+ "https://brextravel-qa.capitalone.com/js/811.HASH.js": {
+  "last_url": "https://brextravel-qa.capitalone.com/js/811.f1c25bf8a15157c1fb93.js",
+  "sha256": "962d83548def1b8add25",
+  "routes": [
+   "/api/v0"
+  ],
+  "graphql_ops": [],
+  "updated": "2027-01-02 08:29:24 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true,
+  "v28_swept": true
+ },
+ "https://brextravel-qa.capitalone.com/js/841.HASH.js": {
+  "last_url": "https://brextravel-qa.capitalone.com/js/841.82a526718455d85d6ed1.js",
+  "sha256": "f5d57cd0e2e598c52b40",
+  "routes": [
+   "/api/v0",
+   "/api/v1",
+   "/api/v2"
+  ],
+  "graphql_ops": [],
+  "updated": "2027-01-02 08:29:23 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true,
+  "v28_swept": true
+ },
+ "https://brextravel-qa.capitalone.com/js/535.HASH.js": {
+  "last_url": "https://brextravel-qa.capitalone.com/js/535.a777fcf3e7f4c5bdab6c.js",
+  "sha256": "ec73780b15db1967026b",
+  "routes": [
+   "/api/v0",
+   "/api/v0/users/lifestyleEligibility",
+   "/api/v1"
+  ],
+  "graphql_ops": [],
+  "updated": "2027-01-02 08:29:23 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true,
+  "v28_swept": true
+ },
+ "https://brextravel-qa.capitalone.com/js/843.HASH.js": {
+  "last_url": "https://brextravel-qa.capitalone.com/js/843.ef8b53fb02b50759bed7.js",
+  "sha256": "8bd6bf3a55a30a5a53de",
+  "routes": [
+   "/api/v0",
+   "/api/v1",
+   "/api/v2"
+  ],
+  "graphql_ops": [],
+  "updated": "2027-01-02 08:29:22 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true,
+  "v28_swept": true
+ },
+ "https://brextravel-qa.capitalone.com/js/976.HASH.js": {
+  "last_url": "https://brextravel-qa.capitalone.com/js/976.2adc16d21d646b47bc97.js",
+  "sha256": "7dff1e8d7307966e4b4a",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2027-01-02 08:29:21 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://brextravel-qa.capitalone.com/js/331.HASH.js": {
+  "last_url": "https://brextravel-qa.capitalone.com/js/331.4f1dc12d4e1254e619b1.js",
+  "sha256": "1b6bf46b4c86c776b135",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2027-01-02 08:29:21 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://brextravel-qa.capitalone.com/js/679.HASH.js": {
+  "last_url": "https://brextravel-qa.capitalone.com/js/679.798238f6cbfb6e41d746.js",
+  "sha256": "e82594d755285cfc6647",
+  "routes": [
+   "/users/list_by_business"
+  ],
+  "graphql_ops": [],
+  "updated": "2027-01-02 08:29:21 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true,
+  "v28_swept": true
+ },
+ "https://brextravel-qa.capitalone.com/js/358.HASH.js": {
+  "last_url": "https://brextravel-qa.capitalone.com/js/358.a3d1e3eb92d3ca502e11.js",
+  "sha256": "2f8468b74369c598e1a2",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2027-01-02 08:29:21 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://brextravel-qa.capitalone.com/js/308.HASH.js": {
+  "last_url": "https://brextravel-qa.capitalone.com/js/308.4c3af3a5ff04617891b8.js",
+  "sha256": "0a0454d144bba484c6ca",
+  "routes": [
+   "/api/v0",
+   "/api/v0/experiments/active",
+   "/api/v0/myTrip/accessToken",
+   "/api/v0/purchase/fulfill/poll",
+   "/api/v0/purchase/fulfill/schedule",
+   "/api/v0/purchase/quote/discard",
+   "/api/v0/purchase/quote/poll",
+   "/api/v0/purchase/quote/schedule",
+   "/api/v0/seats/seatMap",
+   "/api/v0/user/wallet",
+   "/api/v0/user/wallet/history",
+   "/api/v0/user/wallet/offers",
+   "/api/v1/purchase/fulfill/completeInteractiveAuth",
+   "/api/v1/purchase/fulfill/poll",
+   "/api/v1/purchase/fulfill/pollInteractiveAuth",
+   "/api/v1/purchase/fulfill/schedule",
+   "/api/v1/purchase/quote/breakdown",
+   "/api/v1/purchase/quote/discard",
+   "/api/v1/purchase/quote/poll",
+   "/api/v1/purchase/quote/schedule",
+   "/api/v1/purchase/quote/update",
+   "/api/v2/",
+   "/users/list"
+  ],
+  "graphql_ops": [],
+  "updated": "2027-01-02 08:29:21 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true,
+  "v28_swept": true
+ },
+ "https://brextravel-qa.capitalone.com/js/693.HASH.js": {
+  "last_url": "https://brextravel-qa.capitalone.com/js/693.5020e9afdca07b500070.js",
+  "sha256": "c1152b0641d058f23a9b",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2027-01-02 08:29:20 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://brextravel-qa.capitalone.com/js/980.HASH.js": {
+  "last_url": "https://brextravel-qa.capitalone.com/js/980.4f4b5bab19f0ef00ad61.js",
+  "sha256": "99f2ac384b8cad60e065",
+  "routes": [
+   "/api/v0",
+   "/api/v1",
+   "/api/v2",
+   "/users/list",
+   "/users/modalEligibility",
+   "/users/seenModal"
+  ],
+  "graphql_ops": [],
+  "updated": "2027-01-02 08:29:20 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true,
+  "v28_swept": true
+ },
+ "https://brextravel-qa.capitalone.com/js/608.HASH.js": {
+  "last_url": "https://brextravel-qa.capitalone.com/js/608.8a4cca591545395ec994.js",
+  "sha256": "e8f4870b926d4b936cc5",
+  "routes": [
+   "/admin/api/v0",
+   "/api/v0",
+   "/api/v0/experiments/active",
+   "/api/v0/experiments/business",
+   "/api/v0/experiments/cotb/active",
+   "/api/v0/users/",
+   "/auth/endsession/",
+   "/auth/invalidsession/",
+   "/auth/startsession/"
+  ],
+  "graphql_ops": [],
+  "updated": "2027-01-02 08:29:20 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true,
+  "v28_swept": true
+ },
+ "https://brextravel-qa.capitalone.com/js/halifax.HASH.js": {
+  "last_url": "https://brextravel-qa.capitalone.com/js/halifax.13b7477c2929f7f6510a.js",
+  "sha256": "0d860343062317b2775c",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2027-01-02 08:29:20 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://brextravel-qa.capitalone.com/js/vendor.HASH.js": {
+  "last_url": "https://brextravel-qa.capitalone.com/js/vendor.c8dbb28d9a0298017d6b.js",
+  "sha256": "0d97345bbe961397834c",
+  "routes": [
+   "/api/v2/"
+  ],
+  "graphql_ops": [],
+  "updated": "2027-01-02 08:29:18 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://brextravel-qa.capitalone.com/js/runtime.HASH.js": {
+  "last_url": "https://brextravel-qa.capitalone.com/js/runtime.2130adc528e644e4e382.js",
+  "sha256": "05fee5014d4bfef14a9a",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2027-01-02 08:29:16 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://brextravel-qa.capitalone.com/1798738002233/environment/brex/env.js": {
+  "last_url": "https://brextravel-qa.capitalone.com/1798738002233/environment/brex/env.js",
+  "sha256": "457cdf5a315425bdcc82",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2027-01-02 08:29:15 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://vesper-travel.capitalone.com/js/pt-travel-wallet-module.HASH.js": {
+  "last_url": "https://vesper-travel.capitalone.com/js/pt-travel-wallet-module.eddd3a7c8960113dfcc4.js",
+  "sha256": "3fa6a0440d9bd638790b",
+  "routes": [
+   "/api/v0"
+  ],
+  "graphql_ops": [],
+  "updated": "2027-01-02 08:28:55 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true,
+  "v28_swept": true
+ },
+ "https://vesper-travel.capitalone.com/js/pt-terms-module.HASH.js": {
+  "last_url": "https://vesper-travel.capitalone.com/js/pt-terms-module.0fa09b13a88c994e5a4b.js",
+  "sha256": "ec3cfb7d3d4d859e8628",
+  "routes": [
+   "/api/v0"
+  ],
+  "graphql_ops": [],
+  "updated": "2027-01-02 08:28:53 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true,
+  "v28_swept": true
+ },
+ "https://vesper-travel.capitalone.com/js/pt-premier-collection-module.HASH.js": {
+  "last_url": "https://vesper-travel.capitalone.com/js/pt-premier-collection-module.c5d7913f2cd0e1d756b7.js",
+  "sha256": "41feae8920e0814ee79b",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2027-01-02 08:28:52 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://vesper-travel.capitalone.com/js/pt-experiences-module.HASH.js": {
+  "last_url": "https://vesper-travel.capitalone.com/js/pt-experiences-module.9195fe1d397e93efb5af.js",
+  "sha256": "db5f1a4129ec75614d01",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2027-01-02 08:28:51 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://vesper-travel.capitalone.com/js/pt-flights-module.HASH.js": {
+  "last_url": "https://vesper-travel.capitalone.com/js/pt-flights-module.7e362352766896ae2046.js",
+  "sha256": "9ad0902b8e4a45ac9921",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2027-01-02 08:28:51 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://vesper-travel.capitalone.com/js/pt-hotels-module.HASH.js": {
+  "last_url": "https://vesper-travel.capitalone.com/js/pt-hotels-module.d234f6972d478a82a988.js",
+  "sha256": "b2a72a0dcd36b2864386",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2027-01-02 08:28:51 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://fs-personal-mfe.capitalone.com/personal-mfe.js": {
+  "last_url": "https://fs-personal-mfe.capitalone.com/personal-mfe.js",
+  "sha256": "4f49bf028cbf7f65b2f3",
+  "routes": [
+   "/private/2245043/refi-user-entry-bff/search-customer-offer",
+   "/private/5010986",
+   "/private/5010986/"
+  ],
+  "graphql_ops": [],
+  "updated": "2027-01-02 08:28:41 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true,
+  "v28_swept": true
+ },
  "https://coaf-cust-vfcn-mfe-qa.0bae284dd5.capitalonegslbex.com/DcYgHWy_.js": {
   "last_url": "https://coaf-cust-vfcn-mfe-qa.0bae284dd5.capitalonegslbex.com/DcYgHWy_.js",
   "sha256": "b26e73ad8e6860273c17",
@@ -204,7 +1151,8 @@
   "updated": "2027-01-02 07:41:37 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
-  "v50_js_audited": true
+  "v50_js_audited": true,
+  "v28_swept": true
  },
  "https://businesstravel-qa.capitalone.com/js/pt-trips-module.HASH.js": {
   "last_url": "https://businesstravel-qa.capitalone.com/js/pt-trips-module.f0ab8309f1c1b86b501c.js",
@@ -220,7 +1168,8 @@
   "updated": "2027-01-02 07:41:35 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
-  "v50_js_audited": true
+  "v50_js_audited": true,
+  "v28_swept": true
  },
  "https://businesstravel-qa.capitalone.com/js/pt-hotels-module.HASH.js": {
   "last_url": "https://businesstravel-qa.capitalone.com/js/pt-hotels-module.db66891c6efa85ba27e2.js",
@@ -619,7 +1568,8 @@
   "updated": "2027-01-02 07:41:17 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
-  "v50_js_audited": true
+  "v50_js_audited": true,
+  "v28_swept": true
  },
  "https://mozart-ui-prod.aws-cof-prd-bluetarp.capitalonegslbex.com/ext/acq-assets/cof_common.js": {
   "last_url": "https://mozart-ui-prod.aws-cof-prd-bluetarp.capitalonegslbex.com/ext/acq-assets/cof_common.js?single",
@@ -2816,16 +3766,6 @@
   "v48_js_audited": true,
   "v50_js_audited": true
  },
- "https://developer.capitalone.com/caliperx2/caliperx2.js": {
-  "last_url": "https://developer.capitalone.com/caliperx2/caliperx2.js",
-  "sha256": "768f09b3f411edeaee1c",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2027-01-02 00:47:51 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v50_js_audited": true
- },
  "https://badger-qa.capitalone.com/main-HASH.js": {
   "last_url": "https://badger-qa.capitalone.com/main-GYGN3VXK.js",
   "sha256": "4d4e3b8d60a47732779e",
@@ -3181,942 +4121,6 @@
   "routes": [],
   "graphql_ops": [],
   "updated": "2027-01-02 00:46:54 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v50_js_audited": true
- },
- "https://coaf-lienholder-mfe-qa.capitalone.com/assets/http.worker-B_q9TbYL.js": {
-  "last_url": "https://coaf-lienholder-mfe-qa.capitalone.com/assets/http.worker-B_q9TbYL.js",
-  "sha256": "e97d3d3cf047d15d426c",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2027-01-01 23:56:10 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v50_js_audited": true
- },
- "https://airkey-qa.capitalone.com/assets/index-BL_m3vdZ.js": {
-  "last_url": "https://airkey-qa.capitalone.com/assets/index-BL_m3vdZ.js",
-  "sha256": "36d53393a6e4bb4a737b",
-  "routes": [
-   "/v1/metrics",
-   "/v1/traces"
-  ],
-  "graphql_ops": [],
-  "updated": "2027-01-01 23:56:09 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v50_js_audited": true,
-  "v28_swept": true
- },
- "https://manageexpenses-qa.capitalone.com/app/unsupported_browser/bowser.js": {
-  "last_url": "https://manageexpenses-qa.capitalone.com/app/unsupported_browser/bowser.js",
-  "sha256": "fe6717a893c5217ddb08",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2027-01-01 23:56:07 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v50_js_audited": true
- },
- "https://coaf-lienholder-mfe-qa.capitalone.com/registerSW.js": {
-  "last_url": "https://coaf-lienholder-mfe-qa.capitalone.com/registerSW.js",
-  "sha256": "9742073ef7fc795e7673",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2027-01-01 23:56:07 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v50_js_audited": true
- },
- "https://coaf-lienholder-mfe-qa.capitalone.com/lienholder-mfe.js": {
-  "last_url": "https://coaf-lienholder-mfe-qa.capitalone.com/lienholder-mfe.js",
-  "sha256": "639403d4f559d33a5ad4",
-  "routes": [
-   "/private/5032386/"
-  ],
-  "graphql_ops": [],
-  "updated": "2027-01-01 23:56:07 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v50_js_audited": true,
-  "v28_swept": true
- },
- "https://fs-vehicle-and-loan-mfe.aws-fs1-qa.capitalonegslbex.com/vehicle-and-loan-mfe.js": {
-  "last_url": "https://fs-vehicle-and-loan-mfe.aws-fs1-qa.capitalonegslbex.com/vehicle-and-loan-mfe.js",
-  "sha256": "94d97736b29cca5f083b",
-  "routes": [
-   "/private/5010986",
-   "/private/5010986/"
-  ],
-  "graphql_ops": [],
-  "updated": "2027-01-01 23:56:07 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v50_js_audited": true,
-  "v28_swept": true
- },
- "https://slingshot-uat.aws-cof-qa-drr-system.capitalonegslbex.com/assets/index-oPZ-h3Dx.js": {
-  "last_url": "https://slingshot-uat.aws-cof-qa-drr-system.capitalonegslbex.com/assets/index-oPZ-h3Dx.js",
-  "sha256": "b830ddecfe37f83bfb27",
-  "routes": [
-   "/api/chatbot",
-   "/oauth/revoke",
-   "/oauth/token",
-   "/private/2214997/c1s-platform-bff/graphql",
-   "/v2/logout"
-  ],
-  "graphql_ops": [],
-  "updated": "2027-01-01 23:56:05 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v50_js_audited": true,
-  "v28_swept": true
- },
- "https://enrollaccountusers.capitalone.com/main.HASH.js": {
-  "last_url": "https://enrollaccountusers.capitalone.com/main.cac2e1a854cb5385.js",
-  "sha256": "af9465e0c2d00af1197d",
-  "routes": [
-   "/api/config",
-   "/api/features"
-  ],
-  "graphql_ops": [],
-  "updated": "2027-01-01 20:31:07 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v50_js_audited": true,
-  "v28_swept": true
- },
- "https://qa-copp.capitalone.com/static/js/main.HASH.chunk.js": {
-  "last_url": "https://qa-copp.capitalone.com/static/js/main.05590408.chunk.js",
-  "sha256": "e794b467ca1cc9578d70",
-  "routes": [
-   "/admin/:tenantId/saas-users",
-   "/admin/:tenantId/saas-users/edit/:userId",
-   "/admin/:tenantId/saas-users/invitations",
-   "/admin/:tenantId/saas-users/new",
-   "/admin/banner",
-   "/admin/dashboards",
-   "/admin/faqs",
-   "/admin/faqs/:frequentlyAskedQuestionId/edit",
-   "/admin/faqs/new",
-   "/admin/frequency-types",
-   "/admin/frequency-types/:frequencyTypeCode/edit",
-   "/admin/frequency-types/new",
-   "/admin/partners",
-   "/admin/partners/:accessTypeCode/:partnerCode/edit",
-   "/admin/partners/new",
-   "/admin/report-alerts",
-   "/admin/report-categories",
-   "/admin/report-categories/:reportCategoryCode/edit",
-   "/admin/report-categories/new",
-   "/admin/users",
-   "/admin/users/:userId/edit",
-   "/admin/users/new",
-   "/api/activity/track/dashboard-fail/:dashboardId",
-   "/api/activity/track/dashboard-view/:dashboardId",
-   "/api/admin/categories",
-   "/api/admin/partners",
-   "/api/admin/partners/:partnerCode",
-   "/api/banner",
-   "/api/banner/:bannerId/disable",
-   "/api/banner/:bannerId/edit",
-   "/api/categories",
-   "/api/categories/:accessTypeCode/:partnerCode",
-   "/api/categories/:reportCategoryCode",
-   "/api/contact-us",
-   "/api/dashboards",
-   "/api/dashboards/:accessTypeCode/:partnerCode",
-   "/api/dashboards/:accessTypeCode/:partnerCode/:dashboardId",
-   "/api/dashboards/:dashboardId",
-   "/api/dashboards/content-types/:accessTypeCode/:partnerCode",
-   "/api/dashboards/partners",
-   "/api/datasets/:catalogId",
-   "/api/environment-context",
-   "/api/external-users",
-   "/api/faqs",
-   "/api/faqs/:frequentlyAskedQuestionId",
-   "/api/form/disputes",
-   "/api/form/disputes/:recordId",
-   "/api/form/disputes/history",
-   "/api/form/user-invoices",
-   "/api/form/user-invoices/:recordId",
-   "/api/frequency-types",
-   "/api/frequency-types/:frequencyTypeCode",
-   "/api/login/redirect",
-   "/api/logo/:partnerCode",
-   "/api/logout",
-   "/api/marketing/latest/:partnerCode",
-   "/api/marketing/partners",
-   "/api/marketing/upload/:partnerCode",
-   "/api/oauth2/authorization/copp",
-   "/api/partners",
-   "/api/partners/:accessTypeCode/:partnerCode",
-   "/api/quicksight/:dashboardId",
-   "/api/reasons",
-   "/api/report-monitors",
-   "/api/report-monitors/:reportMonitorId",
-   "/api/reports/:accessTypeCode/:partnerCode/:reportCategoryCode",
-   "/api/reports/:reportId",
-   "/api/reports/download",
-   "/api/reports/view/:reportId",
-   "/api/saas/role",
-   "/api/saas/tenant",
-   "/api/saas/user/:tenantId",
-   "/api/saas/user/:tenantId/:userId/email/:email",
-   "/api/saas/user/:tenantId/:userId/role/:email",
-   "/api/saas/user/:tenantId/all",
-   "/api/saas/user/:tenantId/invitations",
-   "/api/saas/user/:tenantId/invitations/:invitationId/email/:email",
-   "/api/saas/user/tenantId/:tenantId/invite",
-   "/api/saas/user/updateSelf",
-   "/api/snowflake/activity-logs/popular-dashboards/:accessTypeCode/:partnerCode",
-   "/api/user",
-   "/api/user/authenticated",
-   "/api/users",
-   "/api/users/:userId",
-   "/api/validate-recaptcha",
-   "/oauth2/oidc/logout"
-  ],
-  "graphql_ops": [],
-  "updated": "2027-01-01 20:31:07 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v50_js_audited": true,
-  "v28_swept": true
- },
- "https://qa-copp.capitalone.com/static/js/2.HASH.chunk.js": {
-  "last_url": "https://qa-copp.capitalone.com/static/js/2.3ef7ad02.chunk.js",
-  "sha256": "bdc7e65646ad2db42314",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2027-01-01 20:31:07 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v50_js_audited": true
- },
- "https://enrollaccountusers.capitalone.com/runtime.HASH.js": {
-  "last_url": "https://enrollaccountusers.capitalone.com/runtime.6ea6800939e5b80a.js",
-  "sha256": "39a25c73270b0a92f002",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2027-01-01 20:31:07 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v50_js_audited": true
- },
- "https://enrollaccountusers.capitalone.com/scripts.HASH.js": {
-  "last_url": "https://enrollaccountusers.capitalone.com/scripts.fa102cf4a6e09ac1.js",
-  "sha256": "2535e04150bf89d66a21",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2027-01-01 20:31:07 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v50_js_audited": true
- },
- "https://dining-qaportal.capitalone.com/static/js/main.HASH.js": {
-  "last_url": "https://dining-qaportal.capitalone.com/static/js/main.5e770efb.js",
-  "sha256": "6aad5bc859a84903fff9",
-  "routes": [],
-  "graphql_ops": [
-   "CancelReservation7R",
-   "CreateReservation7R",
-   "FindAvailability",
-   "GetAvailability",
-   "GetDateRangeAvailability",
-   "GetHomePage",
-   "GetMarket",
-   "GetReservation7R",
-   "GetSpecificVenueAvailability",
-   "GetUser",
-   "GetVenue",
-   "ListAccolades",
-   "ListAllergys",
-   "ListAtmospheres",
-   "ListAvailability",
-   "ListAvailabilityVenues",
-   "ListAwards",
-   "ListCategorys",
-   "ListCuisines",
-   "ListDiets",
-   "ListMarkets",
-   "ListNeighborhoods",
-   "ListPremierLocations",
-   "ListReservationsByUser7R",
-   "ListSeatingOptions",
-   "ListSpecialOccasions",
-   "ListTags",
-   "SearchVenues",
-   "UpdateReservation7R",
-   "UpdateUserProfile",
-   "VenuesByVenueSlug"
-  ],
-  "updated": "2027-01-01 20:31:05 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v50_js_audited": true
- },
- "https://securedcards-qa.capitalone.com/static/js/main.HASH.js": {
-  "last_url": "https://securedcards-qa.capitalone.com/static/js/main.23c2bce0.js",
-  "sha256": "7e4a13f67abde8b97719",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2027-01-01 20:31:05 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v50_js_audited": true
- },
- "https://dining-qaportal.capitalone.com/newRelicEnv.js": {
-  "last_url": "https://dining-qaportal.capitalone.com/newRelicEnv.js",
-  "sha256": "a28741243029f9f925a9",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2027-01-01 20:31:04 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v50_js_audited": true
- },
- "https://dining-qaportal.capitalone.com/newRelic.js": {
-  "last_url": "https://dining-qaportal.capitalone.com/newRelic.js",
-  "sha256": "083ac21383de2d4abef8",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2027-01-01 20:31:04 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v50_js_audited": true
- },
- "https://dn-funding-mfe-qa.capitalone.com/funding-mfe/dealernav-funding-mfe-app-component.js": {
-  "last_url": "https://dn-funding-mfe-qa.capitalone.com/funding-mfe/dealernav-funding-mfe-app-component.js",
-  "sha256": "64d0f8268cdef642b8cb",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2027-01-01 20:31:04 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v50_js_audited": true
- },
- "https://developerit.capitalone.com/assets/enterprise/js/cp_devex.js": {
-  "last_url": "https://developerit.capitalone.com/assets/enterprise/js/cp_devex.js",
-  "sha256": "0d168eae0b95501a4d00",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2027-01-01 20:31:03 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v50_js_audited": true
- },
- "https://dining-qa.capitalone.com/static/js/main.HASH.js": {
-  "last_url": "https://dining-qa.capitalone.com/static/js/main.5e770efb.js",
-  "sha256": "6aad5bc859a84903fff9",
-  "routes": [],
-  "graphql_ops": [
-   "CancelReservation7R",
-   "CreateReservation7R",
-   "FindAvailability",
-   "GetAvailability",
-   "GetDateRangeAvailability",
-   "GetHomePage",
-   "GetMarket",
-   "GetReservation7R",
-   "GetSpecificVenueAvailability",
-   "GetUser",
-   "GetVenue",
-   "ListAccolades",
-   "ListAllergys",
-   "ListAtmospheres",
-   "ListAvailability",
-   "ListAvailabilityVenues",
-   "ListAwards",
-   "ListCategorys",
-   "ListCuisines",
-   "ListDiets",
-   "ListMarkets",
-   "ListNeighborhoods",
-   "ListPremierLocations",
-   "ListReservationsByUser7R",
-   "ListSeatingOptions",
-   "ListSpecialOccasions",
-   "ListTags",
-   "SearchVenues",
-   "UpdateReservation7R",
-   "UpdateUserProfile",
-   "VenuesByVenueSlug"
-  ],
-  "updated": "2027-01-01 20:30:56 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v50_js_audited": true
- },
- "https://developerit.capitalone.com/ui-shell/assets/theme-init.js": {
-  "last_url": "https://developerit.capitalone.com/ui-shell/assets/theme-init.js",
-  "sha256": "fc7fb7d0d5f4f1e63a3a",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2027-01-01 20:30:56 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v50_js_audited": true
- },
- "https://dining-qa.capitalone.com/newRelic.js": {
-  "last_url": "https://dining-qa.capitalone.com/newRelic.js",
-  "sha256": "083ac21383de2d4abef8",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2027-01-01 20:30:55 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v50_js_audited": true
- },
- "https://dining-qa.capitalone.com/newRelicEnv.js": {
-  "last_url": "https://dining-qa.capitalone.com/newRelicEnv.js",
-  "sha256": "a28741243029f9f925a9",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2027-01-01 20:30:55 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v50_js_audited": true
- },
- "https://brextravel-qa.capitalone.com/js/pt-experiences-module.HASH.js": {
-  "last_url": "https://brextravel-qa.capitalone.com/js/pt-experiences-module.17f4d7c0d4e656aac51f.js",
-  "sha256": "31f2e554313fa4b2ff08",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2027-01-01 20:30:54 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v50_js_audited": true
- },
- "https://dn-funding-mfe-qa.aws-fs1-qa.capitalonegslbex.com/funding-mfe/dealernav-funding-mfe-app-component.js": {
-  "last_url": "https://dn-funding-mfe-qa.aws-fs1-qa.capitalonegslbex.com/funding-mfe/dealernav-funding-mfe-app-component.js",
-  "sha256": "64d0f8268cdef642b8cb",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2027-01-01 20:30:54 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v50_js_audited": true
- },
- "https://provato-qa.capitalone.com/assets/index-CgM2K7Uw.js": {
-  "last_url": "https://provato-qa.capitalone.com/assets/index-CgM2K7Uw.js",
-  "sha256": "206b310fd566b04e2de8",
-  "routes": [
-   "/private/8482904/assisted-verification-links"
-  ],
-  "graphql_ops": [],
-  "updated": "2027-01-01 20:30:54 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v50_js_audited": true,
-  "v28_swept": true
- },
- "https://brextravel-qa.capitalone.com/js/pt-packages-module.HASH.js": {
-  "last_url": "https://brextravel-qa.capitalone.com/js/pt-packages-module.a17de7727d49d83de5cd.js",
-  "sha256": "9f0de35f839212723dd4",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2027-01-01 20:30:53 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v50_js_audited": true
- },
- "https://brextravel-qa.capitalone.com/js/pt-customer-profile-module.HASH.js": {
-  "last_url": "https://brextravel-qa.capitalone.com/js/pt-customer-profile-module.446287c2ef86a68d1589.js",
-  "sha256": "b8f5c5a216b6e29d4016",
-  "routes": [
-   "/api/v0"
-  ],
-  "graphql_ops": [],
-  "updated": "2027-01-01 20:30:53 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v50_js_audited": true,
-  "v28_swept": true
- },
- "https://brextravel-qa.capitalone.com/js/pt-vacation-rentals-module.HASH.js": {
-  "last_url": "https://brextravel-qa.capitalone.com/js/pt-vacation-rentals-module.bf0d5304685a6b5579cd.js",
-  "sha256": "984213bce02374906f81",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2027-01-01 20:30:53 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v50_js_audited": true
- },
- "https://brextravel-qa.capitalone.com/js/pt-premier-collection-module.HASH.js": {
-  "last_url": "https://brextravel-qa.capitalone.com/js/pt-premier-collection-module.9011edaece207997e322.js",
-  "sha256": "84790733b8c6586695a1",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2027-01-01 20:30:52 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v50_js_audited": true
- },
- "https://brextravel-qa.capitalone.com/js/pt-agent-auth-module.HASH.js": {
-  "last_url": "https://brextravel-qa.capitalone.com/js/pt-agent-auth-module.58a6ee724eefc8cbc920.js",
-  "sha256": "c553daff6cb832518a53",
-  "routes": [
-   "/api/v0"
-  ],
-  "graphql_ops": [],
-  "updated": "2027-01-01 20:30:52 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v50_js_audited": true,
-  "v28_swept": true
- },
- "https://brextravel-qa.capitalone.com/js/pt-travel-wallet-module.HASH.js": {
-  "last_url": "https://brextravel-qa.capitalone.com/js/pt-travel-wallet-module.6136d47d115eec0d0790.js",
-  "sha256": "99fa27d18e7f11dd77dc",
-  "routes": [
-   "/api/v0"
-  ],
-  "graphql_ops": [],
-  "updated": "2027-01-01 20:30:52 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v50_js_audited": true,
-  "v28_swept": true
- },
- "https://brextravel-qa.capitalone.com/js/pt-terms-module.HASH.js": {
-  "last_url": "https://brextravel-qa.capitalone.com/js/pt-terms-module.1aad060bbbdb17035aa1.js",
-  "sha256": "9254910eeb511bc243c9",
-  "routes": [
-   "/api/v0"
-  ],
-  "graphql_ops": [],
-  "updated": "2027-01-01 20:30:51 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v50_js_audited": true,
-  "v28_swept": true
- },
- "https://brextravel-qa.capitalone.com/js/pt-auth-module.HASH.js": {
-  "last_url": "https://brextravel-qa.capitalone.com/js/pt-auth-module.e34f17d3572cf3bc3294.js",
-  "sha256": "e1b55b6d50cb93bde55f",
-  "routes": [
-   "/api/v0"
-  ],
-  "graphql_ops": [],
-  "updated": "2027-01-01 20:30:51 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v50_js_audited": true,
-  "v28_swept": true
- },
- "https://brextravel-qa.capitalone.com/js/pt-trips-module.HASH.js": {
-  "last_url": "https://brextravel-qa.capitalone.com/js/pt-trips-module.a7ada9ae00ec110e7a87.js",
-  "sha256": "fc4c51a1f1b4908d4d7e",
-  "routes": [
-   "/api/v0",
-   "/api/v0/autocomplete/experiences",
-   "/api/v0/experiences/availability",
-   "/api/v1",
-   "/api/v2"
-  ],
-  "graphql_ops": [],
-  "updated": "2027-01-01 20:30:50 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v50_js_audited": true,
-  "v28_swept": true
- },
- "https://brextravel-qa.capitalone.com/js/pt-hotels-module.HASH.js": {
-  "last_url": "https://brextravel-qa.capitalone.com/js/pt-hotels-module.db66891c6efa85ba27e2.js",
-  "sha256": "37af7b4c81d0069deed3",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2027-01-01 20:30:50 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v50_js_audited": true
- },
- "https://brextravel-qa.capitalone.com/js/pt-exchange-module.HASH.js": {
-  "last_url": "https://brextravel-qa.capitalone.com/js/pt-exchange-module.dd9d9e20049b75ed5b50.js",
-  "sha256": "7ed8b22da0309d61fe2b",
-  "routes": [
-   "/api/v0"
-  ],
-  "graphql_ops": [],
-  "updated": "2027-01-01 20:30:50 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v50_js_audited": true,
-  "v28_swept": true
- },
- "https://brextravel-qa.capitalone.com/js/pt-flights-module.HASH.js": {
-  "last_url": "https://brextravel-qa.capitalone.com/js/pt-flights-module.fd79f8abeaec60956784.js",
-  "sha256": "825dd657d48edc26f9ee",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2027-01-01 20:30:50 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v50_js_audited": true
- },
- "https://brextravel-qa.capitalone.com/js/pt-cars-module.HASH.js": {
-  "last_url": "https://brextravel-qa.capitalone.com/js/pt-cars-module.602a00cedc914b0a836d.js",
-  "sha256": "f0a3a13203386cea629a",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2027-01-01 20:30:50 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v50_js_audited": true
- },
- "https://brextravel-qa.capitalone.com/js/main.HASH.js": {
-  "last_url": "https://brextravel-qa.capitalone.com/js/main.a9b0e210d306dcfcf8fb.js",
-  "sha256": "ad5cfad1e00e6796db23",
-  "routes": [
-   "/api/v0",
-   "/api/v2"
-  ],
-  "graphql_ops": [],
-  "updated": "2027-01-01 20:30:49 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v50_js_audited": true,
-  "v28_swept": true
- },
- "https://brextravel-qa.capitalone.com/js/692.HASH.js": {
-  "last_url": "https://brextravel-qa.capitalone.com/js/692.12ce8c2c96ea2016fc2a.js",
-  "sha256": "ca63139fa7a95d262cdc",
-  "routes": [
-   "/api/v0",
-   "/api/v1"
-  ],
-  "graphql_ops": [],
-  "updated": "2027-01-01 20:30:48 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v50_js_audited": true,
-  "v28_swept": true
- },
- "https://brextravel-qa.capitalone.com/js/168.HASH.js": {
-  "last_url": "https://brextravel-qa.capitalone.com/js/168.7b63f6253aa164ae2bc5.js",
-  "sha256": "3169c2299408739825ca",
-  "routes": [
-   "/api/v0",
-   "/api/v1"
-  ],
-  "graphql_ops": [],
-  "updated": "2027-01-01 20:30:48 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v50_js_audited": true,
-  "v28_swept": true
- },
- "https://brextravel-qa.capitalone.com/js/739.HASH.js": {
-  "last_url": "https://brextravel-qa.capitalone.com/js/739.2fd74752c7b48f362b3c.js",
-  "sha256": "97c143b171c9aaef7b73",
-  "routes": [
-   "/api/v0"
-  ],
-  "graphql_ops": [],
-  "updated": "2027-01-01 20:30:48 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v50_js_audited": true,
-  "v28_swept": true
- },
- "https://brextravel-qa.capitalone.com/js/811.HASH.js": {
-  "last_url": "https://brextravel-qa.capitalone.com/js/811.f1c25bf8a15157c1fb93.js",
-  "sha256": "962d83548def1b8add25",
-  "routes": [
-   "/api/v0"
-  ],
-  "graphql_ops": [],
-  "updated": "2027-01-01 20:30:47 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v50_js_audited": true,
-  "v28_swept": true
- },
- "https://brextravel-qa.capitalone.com/js/841.HASH.js": {
-  "last_url": "https://brextravel-qa.capitalone.com/js/841.82a526718455d85d6ed1.js",
-  "sha256": "f5d57cd0e2e598c52b40",
-  "routes": [
-   "/api/v0",
-   "/api/v1",
-   "/api/v2"
-  ],
-  "graphql_ops": [],
-  "updated": "2027-01-01 20:30:47 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v50_js_audited": true,
-  "v28_swept": true
- },
- "https://brextravel-qa.capitalone.com/js/535.HASH.js": {
-  "last_url": "https://brextravel-qa.capitalone.com/js/535.a777fcf3e7f4c5bdab6c.js",
-  "sha256": "ec73780b15db1967026b",
-  "routes": [
-   "/api/v0",
-   "/api/v0/users/lifestyleEligibility",
-   "/api/v1"
-  ],
-  "graphql_ops": [],
-  "updated": "2027-01-01 20:30:46 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v50_js_audited": true,
-  "v28_swept": true
- },
- "https://brextravel-qa.capitalone.com/js/843.HASH.js": {
-  "last_url": "https://brextravel-qa.capitalone.com/js/843.ef8b53fb02b50759bed7.js",
-  "sha256": "8bd6bf3a55a30a5a53de",
-  "routes": [
-   "/api/v0",
-   "/api/v1",
-   "/api/v2"
-  ],
-  "graphql_ops": [],
-  "updated": "2027-01-01 20:30:46 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v50_js_audited": true,
-  "v28_swept": true
- },
- "https://brextravel-qa.capitalone.com/js/976.HASH.js": {
-  "last_url": "https://brextravel-qa.capitalone.com/js/976.2adc16d21d646b47bc97.js",
-  "sha256": "7dff1e8d7307966e4b4a",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2027-01-01 20:30:45 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v50_js_audited": true
- },
- "https://brextravel-qa.capitalone.com/js/331.HASH.js": {
-  "last_url": "https://brextravel-qa.capitalone.com/js/331.4f1dc12d4e1254e619b1.js",
-  "sha256": "1b6bf46b4c86c776b135",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2027-01-01 20:30:45 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v50_js_audited": true
- },
- "https://brextravel-qa.capitalone.com/js/679.HASH.js": {
-  "last_url": "https://brextravel-qa.capitalone.com/js/679.798238f6cbfb6e41d746.js",
-  "sha256": "e82594d755285cfc6647",
-  "routes": [
-   "/users/list_by_business"
-  ],
-  "graphql_ops": [],
-  "updated": "2027-01-01 20:30:45 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v50_js_audited": true,
-  "v28_swept": true
- },
- "https://brextravel-qa.capitalone.com/js/693.HASH.js": {
-  "last_url": "https://brextravel-qa.capitalone.com/js/693.5020e9afdca07b500070.js",
-  "sha256": "c1152b0641d058f23a9b",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2027-01-01 20:30:44 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v50_js_audited": true
- },
- "https://brextravel-qa.capitalone.com/js/358.HASH.js": {
-  "last_url": "https://brextravel-qa.capitalone.com/js/358.a3d1e3eb92d3ca502e11.js",
-  "sha256": "2f8468b74369c598e1a2",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2027-01-01 20:30:44 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v50_js_audited": true
- },
- "https://brextravel-qa.capitalone.com/js/308.HASH.js": {
-  "last_url": "https://brextravel-qa.capitalone.com/js/308.4c3af3a5ff04617891b8.js",
-  "sha256": "0a0454d144bba484c6ca",
-  "routes": [
-   "/api/v0",
-   "/api/v0/experiments/active",
-   "/api/v0/myTrip/accessToken",
-   "/api/v0/purchase/fulfill/poll",
-   "/api/v0/purchase/fulfill/schedule",
-   "/api/v0/purchase/quote/discard",
-   "/api/v0/purchase/quote/poll",
-   "/api/v0/purchase/quote/schedule",
-   "/api/v0/seats/seatMap",
-   "/api/v0/user/wallet",
-   "/api/v0/user/wallet/history",
-   "/api/v0/user/wallet/offers",
-   "/api/v1/purchase/fulfill/completeInteractiveAuth",
-   "/api/v1/purchase/fulfill/poll",
-   "/api/v1/purchase/fulfill/pollInteractiveAuth",
-   "/api/v1/purchase/fulfill/schedule",
-   "/api/v1/purchase/quote/breakdown",
-   "/api/v1/purchase/quote/discard",
-   "/api/v1/purchase/quote/poll",
-   "/api/v1/purchase/quote/schedule",
-   "/api/v1/purchase/quote/update",
-   "/api/v2/",
-   "/users/list"
-  ],
-  "graphql_ops": [],
-  "updated": "2027-01-01 20:30:44 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v50_js_audited": true,
-  "v28_swept": true
- },
- "https://brextravel-qa.capitalone.com/js/980.HASH.js": {
-  "last_url": "https://brextravel-qa.capitalone.com/js/980.4f4b5bab19f0ef00ad61.js",
-  "sha256": "99f2ac384b8cad60e065",
-  "routes": [
-   "/api/v0",
-   "/api/v1",
-   "/api/v2",
-   "/users/list",
-   "/users/modalEligibility",
-   "/users/seenModal"
-  ],
-  "graphql_ops": [],
-  "updated": "2027-01-01 20:30:44 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v50_js_audited": true,
-  "v28_swept": true
- },
- "https://brextravel-qa.capitalone.com/js/608.HASH.js": {
-  "last_url": "https://brextravel-qa.capitalone.com/js/608.8a4cca591545395ec994.js",
-  "sha256": "e8f4870b926d4b936cc5",
-  "routes": [
-   "/admin/api/v0",
-   "/api/v0",
-   "/api/v0/experiments/active",
-   "/api/v0/experiments/business",
-   "/api/v0/experiments/cotb/active",
-   "/api/v0/users/",
-   "/auth/endsession/",
-   "/auth/invalidsession/",
-   "/auth/startsession/"
-  ],
-  "graphql_ops": [],
-  "updated": "2027-01-01 20:30:44 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v50_js_audited": true,
-  "v28_swept": true
- },
- "https://brextravel-qa.capitalone.com/js/halifax.HASH.js": {
-  "last_url": "https://brextravel-qa.capitalone.com/js/halifax.13b7477c2929f7f6510a.js",
-  "sha256": "cd2759a00c26ac1569a1",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2027-01-01 20:30:43 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v50_js_audited": true
- },
- "https://brextravel-qa.capitalone.com/js/vendor.HASH.js": {
-  "last_url": "https://brextravel-qa.capitalone.com/js/vendor.c8dbb28d9a0298017d6b.js",
-  "sha256": "61385725174eb1cd4ea2",
-  "routes": [
-   "/api/v2/"
-  ],
-  "graphql_ops": [],
-  "updated": "2027-01-01 20:30:41 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v50_js_audited": true,
-  "v28_swept": true
- },
- "https://brextravel-qa.capitalone.com/1798738002233/environment/brex/env.js": {
-  "last_url": "https://brextravel-qa.capitalone.com/1798738002233/environment/brex/env.js",
-  "sha256": "457cdf5a315425bdcc82",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2027-01-01 20:30:40 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v50_js_audited": true
- },
- "https://brextravel-qa.capitalone.com/js/runtime.HASH.js": {
-  "last_url": "https://brextravel-qa.capitalone.com/js/runtime.2130adc528e644e4e382.js",
-  "sha256": "05fee5014d4bfef14a9a",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2027-01-01 20:30:40 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v50_js_audited": true
- },
- "https://externalbrandportalsite.qa.capitalone.com/main.js": {
-  "last_url": "https://externalbrandportalsite.qa.capitalone.com/main.js",
-  "sha256": "12c923f9bce614f9615a",
-  "routes": [
-   "/api/cache/content",
-   "/api/cache/content/alert_banner",
-   "/api/cache/content/contact_us",
-   "/api/cache/content/error",
-   "/api/cache/content/footer",
-   "/api/cache/content/mega_navigation",
-   "/api/cache/content/session_time_out",
-   "/api/cache/download",
-   "/api/cache/pre_login/login",
-   "/api/email/contact_team_email",
-   "/api/login/health",
-   "/api/login/pwd_check",
-   "/api/login/session",
-   "/api/notification"
-  ],
-  "graphql_ops": [],
-  "updated": "2027-01-01 20:30:40 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v50_js_audited": true,
-  "v28_swept": true
- },
- "https://coaf-creditpull-mfe-qa.capitalone.com/assets/http.worker-B_q9TbYL.js": {
-  "last_url": "https://coaf-creditpull-mfe-qa.capitalone.com/assets/http.worker-B_q9TbYL.js",
-  "sha256": "759adde40c78fce160e9",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2027-01-01 18:03:22 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v50_js_audited": true
- },
- "https://applicationcenter.capitalone.com/bundle-HASH.js": {
-  "last_url": "https://applicationcenter.capitalone.com/bundle-dbf9eb.js?dbf9eb8e7cc87f934c7a",
-  "sha256": "c1dcd0b243c9915cc35b",
-  "routes": [
-   "/private/1289118/sdu",
-   "/private/1289118/sdu/stage-documents",
-   "/private/1289118/sdu/submit-documents"
-  ],
-  "graphql_ops": [],
-  "updated": "2027-01-01 18:02:22 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v50_js_audited": true,
-  "v28_swept": true
- },
- "https://carbuyinghub-ext.capitalone.com/digical-retail-hub.min.js": {
-  "last_url": "https://carbuyinghub-ext.capitalone.com/digical-retail-hub.min.js",
-  "sha256": "f67c291321bb41c65ac4",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2027-01-01 18:02:21 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true,
-  "v50_js_audited": true
- },
- "https://dealernavigator.aws-coaf.capitalonegslbex.com/dashboard/main-HASH.js": {
-  "last_url": "https://dealernavigator.aws-coaf.capitalonegslbex.com/dashboard/main-TLZJMVJX.js",
-  "sha256": "81e0fe0d667e679a57f8",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2027-01-01 18:02:20 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
