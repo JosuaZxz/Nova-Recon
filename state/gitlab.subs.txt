@@ -47,6 +47,8 @@
 15-6-stablec.release.gke.gitlab.net
 15-7-stable.gitlab.net
 15-7-stable.release.gke.gitlab.net
+15-7-stablec.release.gke.gitlab.net
+15-7-stablek.gitlab.net
 15-9-stable.release.gke.gitlab.net
 15-9-stablec.release.gke.gitlab.net
 15-9-stableu.gitlab.net
@@ -55,6 +57,7 @@
 157-90-17-33.gitlab.org
 1579xx.gitlab.net
 16-0-stable-security.release.gke.gitlab.net
+16-0-stable.gitlab.net
 16-0-stable.release.gke.gitlab.net
 16-0-stablec.release.gke.gitlab.net
 16-0-stableg.gitlab.net
@@ -86,10 +89,13 @@
 16-7-stable.release.gke.gitlab.net
 16-7-stables.gitlab.net
 16-8-stable-security.release.gke.gitlab.net
+16-8-stable.release.gke.gitlab.net
 16-8-stablec.release.gke.gitlab.net
+16-8-stableu.gitlab.net
 16-9-stable-security.release.gke.gitlab.net
 16-9-stable.release.gke.gitlab.net
 16-9-stablec.release.gke.gitlab.net
+16-9-stablew.gitlab.net
 16.gitlab.net
 162-fix-postgres-update-review.quality-dashboard.gitlap.com
 17-0-stable-security.release.gke.gitlab.net
@@ -1877,14 +1883,17 @@ addons-hello2.example.primary.secauto-live.sec.gitlab.net
 addtests.teleport.gitlab.net
 adietrich-test.gitlab.net
 adietrich-test.primary.secauto-dev.sec.gitlab.net
+adietrich-test.primary.secauto-live.sec.gitlab.net
 adietrich-testw.primary.secauto-dev.sec.gitlab.net
 adietrich-testy.primary.secauto-live.sec.gitlab.net
+adietrich.gitlab.net
 adietrich.primary.spamcheck-dev.sec.gitlab.net
 adm.gitlab.net
 admin.gitlab.net
 admin1.gitlab.net
 admina.hb1.example.primary.secauto-dev.sec.gitlab.net
 administrator.gs-production.gitlab.org
+admink.gitlab-services.gitlab.org
 admins.review.10k.testbed.gitlab.net
 admins7.gs-production.gitlab.org
 ads.gitlab.net
@@ -1952,6 +1961,7 @@ americaa.gitlab.net
 analytics-eventsdot.tenants.observability.gke.gitlab.net
 analytics.gitlab.net
 analyticse.gitlab.net
+ann.gitlab.net
 ap1.gs-production.gitlab.org
 apac.gitlab.net
 apache.gitlab.net
@@ -1979,6 +1989,7 @@ app.gitlap.com
 app6.atlas.5k.testbed.gitlab.net
 appe.gitlab-services.gitlab.org
 appi.50k.testbed.gitlab.net
+appm.atlas.5k.testbed.gitlab.net
 apps.example.primary.secauto-live.sec.gitlab.net
 apps.origin.gitlap.com
 appsa.gs-production.gitlab.org
@@ -1988,11 +1999,13 @@ apt-mirror.gprd.gke.gitlab.net
 apt-mirror.gstg.gke.gitlab.net
 apt.gitlab.net
 aptly.gitlab.com.gitlab.net
+aptly.gitlab.net
 aptlym.gitlab.net
 aquery.gitlab.net
 ar.ci1.gitlab.net
 ar.gitlab.net
 archive.gitlab.net
+archiveg.gitlab.net
 archives.gitlab.net
 archivesc.gitlab.net
 arewefastyet.gitlab.net
@@ -2000,6 +2013,7 @@ argocd.gitlab.net
 argocd.ops.gke.gitlab.net
 argocd.pre.gitlab.net
 argocd.pre.gke.gitlab.net
+argocd9.pre.gitlab.net
 art.gitlab.net
 artifact-registry-gke.svc.gitlab.net
 assessment.gitlab.net
@@ -2165,6 +2179,7 @@ build-runners.gitlab.org
 build-trigger-runner-manager.gitlab.net
 build.gitlab.net
 builderk.gitlab-services.gitlab.org
+buildg.gitlab.net
 builds.50k.testbed.gitlab.net
 butterbot.gitlab.net
 c.gitlab.net
@@ -2199,6 +2214,7 @@ catalog.gitlab.net
 catalog9.gitlab.net
 catalogo.gitlab.net
 cataloguec.gitlab.net
+cc-gateway-poc-9fittu.gitlab.net
 cc-gateway-poc-9fittum.gitlab.net
 cc.gitlab.net
 cdn-test.gitlab.net
@@ -2242,6 +2258,7 @@ chat.gitlab.net
 chats.api.gitlap.com
 check.gitlab.net
 checkmk.gitlap.com
+chef.gitlab.net
 chef.infrasec-dev.sec.gitlab.net
 chef12.gitlab.net
 chef2.gitlab.net
@@ -2269,6 +2286,7 @@ ci9.gs-production.gitlab.org
 cig.gitlab-services.gitlab.org
 cinc.gitlab.net
 cindy-pallares.gitlap.com
+cisco.gitlab.net
 ciscoy.gitlab.net
 citrix.gitlab.net
 clarify-chart-name-review.quality-dashboard.gitlap.com
@@ -2327,6 +2345,7 @@ compliance-group-review.quality-dashboard.gitlap.com
 computeg.10k.testbed.gitlab.net
 computei.5k.testbed.gitlab.net
 computeq.2k.testbed.gitlab.net
+conf.review.10k.testbed.gitlab.net
 conference.gitlab.net
 conferencei.gitlab.net
 config-tctl.teleport.gitlab.net
@@ -2357,6 +2376,7 @@ contributors.gitlab.org
 control.gitlab.net
 controli.gitlab.net
 controller.gitlab.net
+controllera.gitlab.net
 controllere.gitlab-services.gitlab.org
 controllerg.gs-production.gitlab.org
 controlpanel.gitlab.net
@@ -2435,6 +2455,7 @@ db-appk.atlas.5k.testbed.gitlab.net
 db-benchmarking-dashboards.gitlab.net
 db-benchmarking-dashboardsw.gitlab.net
 db-benchmarking.gitlab.net
+db-benchmarkingk.gitlab.net
 db-benchmarkingk.gke.gitlab.net
 db-roles.gitlab.net
 db-rolesw.gitlab.net
@@ -2623,6 +2644,7 @@ edge.gitlab.net
 ee.gitlab.net
 eetest.gitlap.com
 ehenley-omnibus-current.do.gitlap.com
+ektron.gitlab.net
 elastic.gs-production.gitlab.org
 elasticbeanstalk.gitlab.net
 elasticbeanstalkk.gitlab.net
@@ -2687,6 +2709,7 @@ example2.gitlab.net
 example2.primary.secauto-dev.sec.gitlab.net
 example2s.primary.secauto-dev.sec.gitlab.net
 examplelocal.primary.secauto-dev.sec.gitlab.net
+examples.gitlab.net
 examplesa.gitlab.net
 exampletomcat5.primary.secauto-dev.sec.gitlab.net
 exampleweb5.primary.secauto-live.sec.gitlab.net
@@ -2787,6 +2810,8 @@ frontpage.gitlab.net
 frontpageu.gitlab-services.gitlab.org
 fsantos.gitlab.net
 fsantosa.gitlab.net
+ftp.gitlab.net
+ftp1.gitlab.net
 ftpd.gitlab.net
 ftpde.50k.testbed.gitlab.net
 fulfillment-team-review.quality-dashboard.gitlap.com
@@ -2889,6 +2914,7 @@ github.gitlab.net
 gitlab-20b2cbb8.gitaly-echui-6c99447f.gitlab.net
 gitlab-20b2cbb8.gitaly-jliu-78084cdd.gitlab.net
 gitlab-20b2cbb8i.gitaly-echui-6c99447f.gitlab.net
+gitlab-20b2cbb8s.gitaly-jliu-78084cdd.gitlab.net
 gitlab-36dv2.us-east1.gitlab-staging-1.gke.gitlab.net
 gitlab-36dv2u.us-east1.gitlab-staging-1.gke.gitlab.net
 gitlab-860457d0.gitaly-echui-6c99447f.gitlab.net
@@ -3087,10 +3113,14 @@ gitlabm.a-test-version.release.gke.gitlab.net
 gitlabo.0-0-stable-security.release.gke.gitlab.net
 gitlabo.org.gitlab.org
 gitlabs.17-10-stable-security.release.gke.gitlab.net
+gitlabt.gitlab.net
+gitlabtest.gitlab.net
+gitlabtestm.gitlab.net
 gitlabu.15-10-stable.release.gke.gitlab.net
 gitlabw.dat-test.release.gke.gitlab.net
 gitlaby.16-9-stable-security.release.gke.gitlab.net
 gitlaby.dattang-test-env.release.gke.gitlab.net
+gitlainfo-triale.workops.gitlab.net
 gitregister-gstg.tenants.observability.gke.gitlab.net
 gitway-gprd.tenants.observability.gke.gitlab.net
 gitway-gstg.tenants.observability.gke.gitlab.net
@@ -3109,6 +3139,7 @@ gketest2.default.primary.secauto-dev.sec.gitlab.net
 gketest2i.default.primary.secauto-dev.sec.gitlab.net
 gketest3.default.primary.secauto-dev.sec.gitlab.net
 gketest3.gitlab.net
+gketest3i.gitlab.net
 gketestg.default.primary.secauto-dev.sec.gitlab.net
 gketestk.foo.temp8.secauto-dev.sec.gitlab.net
 gl-env-390e1211.gitaly-echui-6c99447f.gitlab.net
@@ -3131,6 +3162,7 @@ global-hub-dashboard.svc.gitlab.net
 global.gitlab.net
 global.gitlap.com
 gmail.gitlab.net
+gmail5.gitlab.net
 go-svc-template-eks.svc.gitlab.net
 go.events.gitlab.net
 go.gitlab.net
@@ -3194,6 +3226,7 @@ gstg-gitlab-36dv2.gitlab.net
 gstg-gitlab-36dv2.gke.gitlab.net
 gstg-gitlab-36dv2w.gitlab.net
 gstg-gitlab-gke.us-east1.gitlab-staging-1.gke.gitlab.net
+gstg-us-east1-b.gitlab.net
 gstg-us-east1-b.us-east1-b.gitlab-staging-1.gke.gitlab.net
 gstg-us-east1-bk.gke.gitlab.net
 gstg-us-east1-c.gitlab.net
@@ -3251,6 +3284,7 @@ h1.secauto-live.sec.gitlab.net
 h1bot.primary.secauto-dev.sec.gitlab.net
 h1bot.primary.secauto-live.sec.gitlab.net
 h2.gitlab.net
+handbook.gitlab.net
 hb01.default.temp2.secauto-dev.sec.gitlab.net
 hb01o.default.temp2.secauto-dev.sec.gitlab.net
 hb02.default.temp2.secauto-dev.sec.gitlab.net
@@ -3265,6 +3299,7 @@ hb1q.default.temp1.secauto-dev.sec.gitlab.net
 hb2.default.temp1.secauto-dev.sec.gitlab.net
 hb2g.default.temp1.secauto-dev.sec.gitlab.net
 hba1.example.primary.secauto-dev.sec.gitlab.net
+hba1o.example.primary.secauto-dev.sec.gitlab.net
 hbt1.default.temp1.secauto-dev.sec.gitlab.net
 hbt1.default.temp2.secauto-dev.sec.gitlab.net
 hbt1y.default.temp2.secauto-dev.sec.gitlab.net
@@ -3304,11 +3339,13 @@ hellok.foo.temp5.secauto-dev.sec.gitlab.net
 hellou.default.primary.secauto-live.sec.gitlab.net
 hellou.service2.temp1.secauto-dev.sec.gitlab.net
 hellow.service1.temp1.secauto-dev.sec.gitlab.net
+helloworld-go.gitlab.net
 helloworld-go.spamcheck.primary.spamcheck-dev.sec.gitlab.net
 helloworld.gitlab.net
 helloworldm.gitlab.net
 help.gitlab.net
 helpdesk.gitlab.net
+helpdeska.gitlab.net
 helpg.gitlab-services.gitlab.org
 hera.gitlab.net
 hermes.gitlab.net
@@ -3352,6 +3389,7 @@ images1.gitlab.net
 imail.gitlab.net
 imander-test.primary.secauto-dev.sec.gitlab.net
 imander.gitlab.net
+imap.gitlab.net
 imap3d.gitlab.net
 imaps.gitlab.net
 img.gitlab.net
@@ -3375,6 +3413,7 @@ inspector2a.primary.spamcheck-dev.sec.gitlab.net
 inspectorg.primary.spamcheck-dev.sec.gitlab.net
 int.gprd.gitlab.net
 int.gstg.gitlab.net
+int.ops.gitlab.net
 integration.gitlab.net
 inter.gitlab.net
 internal.gitlab.net
@@ -3411,6 +3450,7 @@ jayjoshua-test02.do.gitlap.com
 jayo-omnibus-prime.do.gitlap.com
 jayo-omnibus-primew.do.gitlap.com
 jboss.gitlab.net
+jboss2.gitlab.net
 jburnett.gitlab.net
 jburnett0z.gitlab.net
 jdasmarinas-esearch.do.gitlap.com
@@ -3592,6 +3632,7 @@ kasy.42-2-stable-security.release.gke.gitlab.net
 katrinleinweber-gl-2020-04-28.do.gitlap.com
 katrinleinweber-gl-2020-04-285.do.gitlap.com
 kb.gitlab.net
+kb1o45.gitlab.net
 kerberos.gitlap.com
 kerberos9.gitlap.com
 kevenhughes-omni1.do.gitlap.com
@@ -3610,17 +3651,20 @@ kibanaq.infrasec-live.sec.gitlab.net
 klaxon.gitlab.net
 klaxon.primary.secauto-dev.sec.gitlab.net
 klaxon.primary.secauto-live.sec.gitlab.net
+klaxona.primary.secauto-live.sec.gitlab.net
 knative.gitlab.net
 korea.gitlab.net
 kr.gitlab.net
 kubecost.gitlab.net
 kubecostm.gitlab.net
 kubecostpoc.gitlab.net
+kubectl.gitlab.net
 kubernetes.gitlab.net
 kunden.gitlab.net
 l.gitlab.net
 l.gitlap.com
 laboratorio.gitlab.net
+laboratory.gitlab.net
 labs.gitlab.net
 lan.gitlab.net
 las.gitlab.net
@@ -3706,6 +3750,7 @@ machine.gitlab.net
 macos-canary.gitlab.net
 macos-shared.gitlab.net
 magento.gitlab.net
+mail.gitlab.net
 mail.gitlap.com
 mail01.gitlab.net
 mail1.gitlab.net
@@ -3728,6 +3773,7 @@ march.gitlab.net
 marin.gitlap.com
 marin9.gitlap.com
 marketo-tools.gitlap.com
+marketplace.gitlab.net
 mars.gitlab.net
 master.gitlab.net
 matija-cupic.gitlap.com
@@ -3838,6 +3884,7 @@ minio.test-env.release.gke.gitlab.net
 minioi.ggillies-test-secrets.release.gke.gitlab.net
 minioi.ggillies-test.release.gke.gitlab.net
 miniok.17-0-stable-security.release.gke.gitlab.net
+miniok.17-1-stable-security.release.gke.gitlab.net
 miniom.dat-test.release.gke.gitlab.net
 minios.test-env.release.gke.gitlab.net
 mirror-project-list-review.quality-dashboard.gitlap.com
@@ -3868,6 +3915,7 @@ more-values.teleport.gitlab.net
 movil.gitlab.net
 mrs-by-state-review.quality-dashboard.gitlap.com
 mrs-per-milestone-review.quality-dashboard.gitlap.com
+mrtg.gitlab.net
 msoid.gitlab.net
 mssql.gitlab.net
 multi-combo-line-charts-review.quality-dashboard.gitlap.com
@@ -3919,6 +3967,7 @@ netherlands.gitlab.net
 netmail.gitlab.net
 netscaler.gitlab.net
 network-scanner.gitlap.com
+network.gitlab.net
 networks.gitlab.net
 new-import-group-review.quality-dashboard.gitlap.com
 new-milestones-review.quality-dashboard.gitlap.com
@@ -3939,6 +3988,7 @@ nl-importer.gitlap.com
 node.gitlab.net
 nominatorbot.gitlab.net
 nonprod-log.gitlab.net
+nonprod-logm.gitlab.net
 nonprod.gitlab.net
 northstar-console-dev.corpsec.gitlab.net
 northstar-dev.corpsec.gitlab.net
@@ -3951,6 +4001,7 @@ nyc1.do.gitlab-runners.gitlab.net
 observability-gateway.ops.gke.gitlab.net
 observability-slack-bot.ops.gke.gitlab.net
 oca.gitlab.net
+oca.ops.gitlab.net
 old.gitlab.net
 omamori.sec.gitlab.net
 omamori.trust-safety-dev.sec.gitlab.net
@@ -4107,6 +4158,7 @@ poczta.gitlab.net
 podsecurityy.teleport.gitlab.net
 policy-framework-preview.gitlab.net
 policy-platform-gke.svc.gitlab.net
+pop.gitlab.net
 portal.gitlab.net
 portal.staging.gitlab.net
 portfolio.gitlab.net
@@ -4119,6 +4171,7 @@ ppp.gitlab.org
 ppp.gitlap.com
 prdsub.gitlab.net
 pre-2.gitlab.net
+pre-gitlab-gke.gitlab.net
 pre-gitlab-gke.us-east1.gitlab-pre.gke.gitlab.net
 pre-gl-gke-2.us-east1.gitlab-pre.gke.gitlab.net
 pre-gl-gke-2m.us-east1.gitlab-pre.gke.gitlab.net
@@ -4132,9 +4185,11 @@ pre.gke.gitlab.net
 preferences.gitlab.net
 prep.gitlab.net
 prep.theseus.gitlab.net
+preprod.gitlab.net
 preview.gitlab.net
 prew.gke.gitlab.net
 primary.gitlab.net
+primary.secauto-dev.sec.gitlab.net
 primary.secauto-live.sec.gitlab.net
 primary.spamcheck-dev.sec.gitlab.net
 primary.spamcheck-live.sec.gitlab.net
@@ -4285,6 +4340,7 @@ redirect.gitlab.net
 redirector.gitlab.net
 redis-registry-cache-node-1.gitlab.net
 redis-registry-cache-node-2.gitlab.net
+redis-registry-cache.gitlab.net
 redis.gitlab.net
 redmine.gitlap.com
 redteam.gitlab.net
@@ -4501,6 +4557,7 @@ runner11.gitlap.com
 runner12.gitlap.com
 runner12u.gitlap.com
 runner17.gitlab.org
+runner2.gitlab.org
 runner2.gitlap.com
 runner2u.gitlap.com
 runner3.gitlab.org
@@ -4541,6 +4598,7 @@ sec.gitlab.net
 secauto-dev.gitlab.net
 secauto-dev.sec.gitlab.net
 secauto-live.gitlab.net
+secauto-live.sec.gitlab.net
 secauto.gitlab.net
 secrets-manager-gke.svc.gitlab.net
 secretstore2.gitlab.org
@@ -4579,6 +4637,7 @@ slackproxy.gitlab.net
 slackproxy.primary.secauto-dev.sec.gitlab.net
 slackproxy.primary.secauto-live.sec.gitlab.net
 snipeit.gitlab.net
+snipeite.gitlab.net
 snowplow-configurator.gitlab.net
 snowplow-configurator.product-analytics.gstg.gke.gitlab.net
 snowplow-configurator.product-analytics.pre.gke.gitlab.net
@@ -4841,6 +4900,7 @@ tourisme.gitlab.org
 trac.gitlab.net
 track.gitlab.net
 tracking.gitlab.net
+training.gitlab.net
 translate.gitlab.net
 travel.gitlab.net
 trendline-mrs-per-milestone-review.quality-dashboard.gitlap.com
@@ -4864,6 +4924,8 @@ turk.gitlab.net
 turkey.gitlab.net
 tutorials.gitlab.net
 tw.gitlab.net
+twitch.gitlab.net
+u.gitlab.net
 u.gitlap.com
 uat.gitlab.net
 ubuntu1204-2-omnibus.gitlap.com
@@ -4898,6 +4960,7 @@ upgradeo.teleport.gitlab.net
 upload.gitlab.net
 upload.gitlap.com
 uploads.gitlab.net
+us-central1.gitlab-ops.gke.gitlab.net
 us-east-1.gitlap.com
 us-east-2.gitlap.com
 us-east1-c.gce.gitlab-runners.gitlab.net
@@ -4920,6 +4983,7 @@ vault.gitlab.net
 vault.ops.gke.gitlab.net
 vault.pre.gitlab.net
 vault.pre.gke.gitlab.net
+vaults.pre.gitlab.net
 ventas.gitlab.net
 ver1.gitlab.org
 version-production.gitlab.net
@@ -4943,6 +5007,8 @@ vpn.gitlab.net
 vps.gitlab.net
 vps1.gitlab.net
 waiter.foo.temp5.secauto-dev.sec.gitlab.net
+waitera.foo.temp5.secauto-dev.sec.gitlab.net
+wap.gitlab.net
 web.gitlab.org
 web.gitlap.com
 web1.gitlab.net
@@ -4975,6 +5041,7 @@ wordpress.gitlab.net
 workops.gitlab.net
 wowza.gitlab.net
 wp.gitlab.net
+wsus.gitlab.net
 wuarchive.gitlab.org
 wuertz.gitlab.org
 ww1.events.gitlab.net
@@ -5019,6 +5086,7 @@ www.4456656-review-ar-keys-an-y1abvh.service-staging.gitlab.org
 www.4456656-review-ar-use-out-kmg1h9.service-staging.gitlab.org
 www.4456656-review-avatar-var-squukv.service-staging.gitlab.org
 www.4456656-review-banner-tem-4yt204.service-staging.gitlab.org
+www.4456656-review-beckalippe-52ty6j.service-staging.gitlab.org
 www.4456656-review-beckalippe-cdpikv.service-staging.gitlab.org
 www.4456656-review-beckalippe-cqzgip.service-staging.gitlab.org
 www.4456656-review-beckalippe-fnapp1.service-staging.gitlab.org
@@ -5084,6 +5152,7 @@ www.6491770-review-371021-add-95hgde.gs-staging.gitlab.org
 www.6491770-review-add-servic-c2w3qq.gs-staging.gitlab.org
 www.6491770-review-deploy-tes-tzvnce.gs-staging.gitlab.org
 www.6491770-review-exclude-re-u73ds6.gs-staging.gitlab.org
+www.6491770-review-michold-ad-3doe75.gs-staging.gitlab.org
 www.6491770-review-michold-co-jmzjqt.gs-staging.gitlab.org
 www.6491770-review-michold-fi-ddyk6f.gs-staging.gitlab.org
 www.6491770-review-michold-fi-suhswe.gs-staging.gitlab.org
@@ -5234,6 +5303,7 @@ www.test1.default.temp1.secauto-dev.sec.gitlab.net
 www.test2.default.primary.secauto-dev.sec.gitlab.net
 www.test2.default.primary.secauto-live.sec.gitlab.net
 www.test2.default.primary.spamcheck-dev.sec.gitlab.net
+www.test2.default.temp1.secauto-dev.sec.gitlab.net
 www.thanos-query.ops.gitlab.net
 www.vault-nonprod.gitlab.net
 www.vault.gitlab.net

@@ -1,9 +1,9 @@
 {
  "_last_passive_date": "2027-01-02",
- "_last_passive_ts": 1798877114,
+ "_last_passive_ts": 1798904137,
  "_last_scope_hash": "e7cccef57966e684",
  "_seeded": true,
- "_seed_offset": 7465,
+ "_seed_offset": 8551,
  "_last_wayback_date": "2027-01-02",
  "frame-api.coinbase.com": {
   "url": "https://frame-api.coinbase.com/",
@@ -13,7 +13,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2027-01-02 07:10:29 UTC",
+  "last_checked": "2027-01-02 15:37:32 UTC",
   "v42_audited": true,
   "v47_audited": true,
   "v50_audited": true
@@ -26,7 +26,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2027-01-02 07:10:29 UTC",
+  "last_checked": "2027-01-02 15:37:32 UTC",
   "v42_audited": true,
   "v47_audited": true,
   "v50_audited": true
@@ -39,7 +39,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2027-01-02 13:32:15 UTC",
+  "last_checked": "2027-01-02 15:37:32 UTC",
   "v42_audited": true,
   "v47_audited": true,
   "v50_audited": true
@@ -52,7 +52,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2027-01-02 07:10:29 UTC",
+  "last_checked": "2027-01-02 15:37:32 UTC",
   "v42_audited": true,
   "v47_audited": true,
   "v50_audited": true
@@ -65,7 +65,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2027-01-02 07:10:29 UTC",
+  "last_checked": "2027-01-02 15:37:32 UTC",
   "v42_audited": true,
   "v47_audited": true,
   "v50_audited": true
@@ -78,7 +78,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2027-01-02 07:10:29 UTC",
+  "last_checked": "2027-01-02 15:37:32 UTC",
   "v42_audited": true,
   "v47_audited": true,
   "v50_audited": true
@@ -91,7 +91,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2027-01-02 07:10:29 UTC",
+  "last_checked": "2027-01-02 15:37:32 UTC",
   "v42_audited": true,
   "v47_audited": true,
   "v50_audited": true
@@ -104,7 +104,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2027-01-02 08:06:35 UTC",
+  "last_checked": "2027-01-02 15:37:32 UTC",
   "v42_audited": true,
   "v47_audited": true,
   "v50_audited": true
@@ -117,20 +117,24 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2027-01-02 13:32:15 UTC",
+  "last_checked": "2027-01-02 15:37:32 UTC",
   "v42_audited": true,
   "v47_audited": true,
   "v50_audited": true
  },
  "login.coinbase.com": {
   "url": "https://login.coinbase.com/",
-  "http_status": 403,
-  "title": "Just a moment...",
+  "http_status": 200,
+  "title": "Coinbase",
   "redirect": "",
-  "scripts": [],
-  "catchall": false,
+  "scripts": [
+   "https://ark.coinbase.com/v2/api.js",
+   "https://login.coinbase.com/ct.js",
+   "https://login.coinbase.com/e_CDKrtQNK.js"
+  ],
+  "catchall": true,
   "interesting": true,
-  "last_checked": "2027-01-02 13:32:15 UTC",
+  "last_checked": "2027-01-02 15:37:32 UTC",
   "v42_audited": true,
   "v47_audited": true,
   "v50_audited": true
@@ -169,7 +173,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2027-01-02 13:32:15 UTC",
+  "last_checked": "2027-01-02 15:37:32 UTC",
   "v42_audited": true,
   "v47_audited": true,
   "v50_audited": true
@@ -208,7 +212,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2027-01-02 13:32:15 UTC",
+  "last_checked": "2027-01-02 15:37:32 UTC",
   "v42_audited": true,
   "v47_audited": true,
   "v50_audited": true
@@ -234,7 +238,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2027-01-02 13:32:15 UTC",
+  "last_checked": "2027-01-02 15:37:32 UTC",
   "v42_audited": true,
   "v47_audited": true,
   "v50_audited": true
@@ -273,7 +277,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2027-01-02 13:32:15 UTC",
+  "last_checked": "2027-01-02 15:37:32 UTC",
   "v42_audited": true,
   "v47_audited": true,
   "v50_audited": true
@@ -343,7 +347,7 @@
   ],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2027-01-02 13:32:15 UTC",
+  "last_checked": "2027-01-02 15:37:32 UTC",
   "v42_audited": true,
   "v47_audited": true,
   "v50_audited": true
@@ -356,7 +360,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2027-01-02 13:32:15 UTC",
+  "last_checked": "2027-01-02 15:37:32 UTC",
   "v42_audited": true,
   "v47_audited": true,
   "v50_audited": true
@@ -382,7 +386,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2027-01-02 13:32:15 UTC",
+  "last_checked": "2027-01-02 15:37:32 UTC",
   "v42_audited": true,
   "v47_audited": true,
   "v50_audited": true
@@ -421,7 +425,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2027-01-02 13:32:15 UTC",
+  "last_checked": "2027-01-02 15:37:32 UTC",
   "v42_audited": true,
   "v47_audited": true,
   "v50_audited": true
@@ -447,7 +451,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2027-01-02 13:32:15 UTC",
+  "last_checked": "2027-01-02 15:37:32 UTC",
   "v42_audited": true,
   "v47_audited": true,
   "v50_audited": true
@@ -460,7 +464,7 @@
   "scripts": [],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2027-01-02 13:32:15 UTC",
+  "last_checked": "2027-01-02 15:37:32 UTC",
   "v42_audited": true,
   "v47_audited": true,
   "v50_audited": true
@@ -473,7 +477,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2027-01-02 07:10:29 UTC",
+  "last_checked": "2027-01-02 15:37:32 UTC",
   "v42_audited": true,
   "v47_audited": true,
   "v50_audited": true
@@ -486,7 +490,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2027-01-02 07:10:29 UTC",
+  "last_checked": "2027-01-02 15:37:32 UTC",
   "v42_audited": true,
   "v47_audited": true,
   "v50_audited": true
@@ -499,7 +503,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2027-01-02 07:10:29 UTC",
+  "last_checked": "2027-01-02 15:37:32 UTC",
   "v42_audited": true,
   "v47_audited": true,
   "v50_audited": true
@@ -543,7 +547,7 @@
   ],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2027-01-02 13:32:15 UTC",
+  "last_checked": "2027-01-02 15:37:32 UTC",
   "v42_audited": true,
   "v47_audited": true,
   "v50_audited": true
@@ -556,7 +560,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2027-01-02 13:32:15 UTC",
+  "last_checked": "2027-01-02 15:37:32 UTC",
   "v42_audited": true,
   "v47_audited": true,
   "v50_audited": true
@@ -569,7 +573,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2027-01-02 07:10:29 UTC",
+  "last_checked": "2027-01-02 15:37:32 UTC",
   "v42_audited": true,
   "v47_audited": true,
   "v50_audited": true
@@ -595,7 +599,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2027-01-02 07:10:29 UTC",
+  "last_checked": "2027-01-02 15:37:32 UTC",
   "v42_audited": true,
   "v47_audited": true,
   "v50_audited": true
@@ -621,7 +625,7 @@
   ],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2027-01-02 07:10:29 UTC",
+  "last_checked": "2027-01-02 15:37:32 UTC",
   "v42_audited": true,
   "v47_audited": true,
   "v50_audited": true
@@ -634,7 +638,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2027-01-02 07:10:29 UTC",
+  "last_checked": "2027-01-02 15:37:32 UTC",
   "v42_audited": true,
   "v47_audited": true,
   "v50_audited": true
@@ -660,7 +664,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2027-01-02 13:32:15 UTC",
+  "last_checked": "2027-01-02 15:37:32 UTC",
   "v42_audited": true,
   "v47_audited": true,
   "v50_audited": true
@@ -686,7 +690,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2027-01-02 13:32:15 UTC",
+  "last_checked": "2027-01-02 15:37:32 UTC",
   "v42_audited": true,
   "v47_audited": true,
   "v50_audited": true
@@ -751,7 +755,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2027-01-02 07:10:29 UTC",
+  "last_checked": "2027-01-02 15:37:32 UTC",
   "v42_audited": true,
   "v47_audited": true,
   "v50_audited": true
@@ -764,7 +768,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2027-01-02 07:10:29 UTC",
+  "last_checked": "2027-01-02 15:37:32 UTC",
   "v42_audited": true,
   "v47_audited": true,
   "v50_audited": true
@@ -790,7 +794,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2027-01-02 13:32:15 UTC",
+  "last_checked": "2027-01-02 15:37:32 UTC",
   "v42_audited": true,
   "v47_audited": true,
   "v50_audited": true
@@ -816,7 +820,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2027-01-02 07:10:29 UTC",
+  "last_checked": "2027-01-02 15:37:32 UTC",
   "v42_audited": true,
   "v47_audited": true,
   "v50_audited": true
@@ -829,7 +833,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2027-01-02 07:10:29 UTC",
+  "last_checked": "2027-01-02 15:37:32 UTC",
   "v42_audited": true,
   "v47_audited": true,
   "v50_audited": true
@@ -868,7 +872,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2027-01-02 13:32:15 UTC",
+  "last_checked": "2027-01-02 15:37:32 UTC",
   "v42_audited": true,
   "v47_audited": true,
   "v50_audited": true
@@ -881,7 +885,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2027-01-02 07:10:29 UTC",
+  "last_checked": "2027-01-02 15:37:32 UTC",
   "v42_audited": true,
   "v47_audited": true,
   "v50_audited": true
@@ -907,7 +911,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2027-01-02 07:10:29 UTC",
+  "last_checked": "2027-01-02 15:37:32 UTC",
   "v42_audited": true,
   "v47_audited": true,
   "v50_audited": true
@@ -933,7 +937,7 @@
   "scripts": [],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2027-01-02 13:32:15 UTC",
+  "last_checked": "2027-01-02 15:37:32 UTC",
   "v42_audited": true,
   "v47_audited": true,
   "v50_audited": true
@@ -946,7 +950,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2027-01-02 13:32:15 UTC",
+  "last_checked": "2027-01-02 15:37:32 UTC",
   "v42_audited": true,
   "v47_audited": true,
   "v50_audited": true
@@ -959,7 +963,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2027-01-02 13:32:15 UTC",
+  "last_checked": "2027-01-02 15:37:32 UTC",
   "v42_audited": true,
   "v47_audited": true,
   "v50_audited": true
@@ -985,7 +989,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2027-01-02 13:32:15 UTC",
+  "last_checked": "2027-01-02 15:37:32 UTC",
   "v42_audited": true,
   "v47_audited": true,
   "v50_audited": true
@@ -1029,7 +1033,7 @@
   ],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2027-01-02 13:32:15 UTC",
+  "last_checked": "2027-01-02 15:37:32 UTC",
   "v42_audited": true,
   "v47_audited": true,
   "v50_audited": true
@@ -1055,7 +1059,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2027-01-02 13:32:15 UTC",
+  "last_checked": "2027-01-02 15:37:32 UTC",
   "v42_audited": true,
   "v47_audited": true,
   "v50_audited": true
@@ -1087,7 +1091,7 @@
   ],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2027-01-02 13:32:15 UTC",
+  "last_checked": "2027-01-02 15:37:32 UTC",
   "v42_audited": true,
   "v47_audited": true,
   "v50_audited": true
@@ -1117,7 +1121,7 @@
   ],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2027-01-02 13:32:15 UTC",
+  "last_checked": "2027-01-02 15:37:32 UTC",
   "v42_audited": true,
   "v47_audited": true,
   "v50_audited": true
@@ -1130,7 +1134,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2027-01-02 13:32:15 UTC",
+  "last_checked": "2027-01-02 15:37:32 UTC",
   "v42_audited": true,
   "v47_audited": true,
   "v50_audited": true
@@ -1252,7 +1256,7 @@
   ],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2027-01-02 13:32:15 UTC",
+  "last_checked": "2027-01-02 15:37:32 UTC",
   "v42_audited": true,
   "v47_audited": true,
   "v50_audited": true
@@ -1293,7 +1297,7 @@
   ],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2027-01-02 13:32:15 UTC",
+  "last_checked": "2027-01-02 15:37:32 UTC",
   "v42_audited": true,
   "v47_audited": true,
   "v50_audited": true
@@ -1309,7 +1313,7 @@
   ],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2027-01-02 13:32:15 UTC",
+  "last_checked": "2027-01-02 15:37:32 UTC",
   "v42_audited": true,
   "v47_audited": true,
   "v50_audited": true
@@ -1387,7 +1391,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2027-01-02 05:57:35 UTC",
+  "last_checked": "2027-01-02 15:37:32 UTC",
   "v42_audited": true,
   "v47_audited": true,
   "v50_audited": true
@@ -1400,7 +1404,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2027-01-02 13:32:15 UTC",
+  "last_checked": "2027-01-02 15:37:32 UTC",
   "v42_audited": true,
   "v47_audited": true,
   "v50_audited": true
@@ -1446,7 +1450,7 @@
   ],
   "catchall": true,
   "interesting": true,
-  "last_checked": "2027-01-02 13:32:15 UTC",
+  "last_checked": "2027-01-02 15:37:32 UTC",
   "v42_audited": true,
   "v47_audited": true,
   "v50_audited": true
@@ -1607,7 +1611,7 @@
   ],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2027-01-02 13:32:15 UTC",
+  "last_checked": "2027-01-02 15:37:32 UTC",
   "v42_audited": true,
   "v47_audited": true,
   "v50_audited": true
@@ -3604,6 +3608,84 @@
   "catchall": true,
   "interesting": false,
   "last_checked": "2027-01-02 13:31:02 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "sepolia-sequencer.base.org": {
+  "url": "https://sepolia-sequencer.base.org/",
+  "http_status": 405,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-02 15:37:32 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "support.base.org": {
+  "url": "https://support.base.org/",
+  "http_status": 404,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-02 15:37:32 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "card.coinbase.com": {
+  "url": "https://card.coinbase.com/",
+  "http_status": 301,
+  "title": "301 Moved Permanently",
+  "redirect": "https://www.coinbase.com/card",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-02 15:37:32 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "sepolia-reth-pruned-snapshots.base.org": {
+  "url": "https://sepolia-reth-pruned-snapshots.base.org/",
+  "http_status": 404,
+  "title": "Not Found",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-02 15:37:32 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "jpmorgan-callback.coinbase.com": {
+  "url": "https://jpmorgan-callback.coinbase.com/",
+  "http_status": 404,
+  "title": "",
+  "redirect": "",
+  "scripts": [],
+  "catchall": false,
+  "interesting": false,
+  "last_checked": "2027-01-02 15:37:32 UTC",
+  "v42_audited": true,
+  "v47_audited": true,
+  "v50_audited": true
+ },
+ "dma.prime.coinbase.com": {
+  "url": "https://dma.prime.coinbase.com/",
+  "http_status": 200,
+  "title": "Coinbase Prime DMA | Institutional Trading Platform",
+  "redirect": "",
+  "scripts": [],
+  "catchall": true,
+  "interesting": false,
+  "last_checked": "2027-01-02 15:35:38 UTC",
   "v42_audited": true,
   "v47_audited": true,
   "v50_audited": true
