@@ -1,4 +1,213 @@
 {
+ "https://console.gcp.qa.cld.elstc.co/admin/public/app.HASH.js": {
+  "last_url": "https://console.gcp.qa.cld.elstc.co/admin/public/app.c25adc54969a96735692.js",
+  "sha256": "a15a060eba0e4d19fe40",
+  "routes": [
+   "/api/console/api_server",
+   "/api/console/autocomplete_entities",
+   "/api/console/es_config",
+   "/api/console/proxy",
+   "/api/v1/admin/billing/organization/{organization_id}/trial",
+   "/api/v1/admin/cloud-connected/clusters",
+   "/api/v1/admin/cloud-connected/clusters/{id}",
+   "/api/v1/admin/configuration/monitoring/ignore-filters",
+   "/api/v1/admin/serverless/capabilities/{organization_id}",
+   "/api/v1/admin/serverless/projects/elasticsearch",
+   "/api/v1/admin/serverless/projects/elasticsearch/{id}",
+   "/api/v1/admin/serverless/projects/elasticsearch/{id}/_can-delete",
+   "/api/v1/admin/serverless/projects/elasticsearch/{id}/_reprocess",
+   "/api/v1/admin/serverless/projects/elasticsearch/{id}/_restore",
+   "/api/v1/admin/serverless/projects/elasticsearch/{id}/data-recovery/backups",
+   "/api/v1/admin/serverless/projects/elasticsearch/{id}/data-recovery/backups/{backupId}/sources",
+   "/api/v1/admin/serverless/projects/elasticsearch/{id}/data-recovery/recoveries",
+   "/api/v1/admin/serverless/projects/elasticsearch/{id}/data-recovery/recoveries/{recoveryId}",
+   "/api/v1/admin/serverless/projects/elasticsearch/{id}/data-recovery/rpo",
+   "/api/v1/admin/serverless/projects/elasticsearch/{id}/link-candidates",
+   "/api/v1/admin/serverless/projects/elasticsearch/{id}/roles",
+   "/api/v1/admin/serverless/projects/elasticsearch/{id}/status",
+   "/api/v1/admin/serverless/projects/observability",
+   "/api/v1/admin/serverless/projects/observability/{id}",
+   "/api/v1/admin/serverless/projects/observability/{id}/_can-delete",
+   "/api/v1/admin/serverless/projects/observability/{id}/_reprocess",
+   "/api/v1/admin/serverless/projects/observability/{id}/_restore",
+   "/api/v1/admin/serverless/projects/observability/{id}/data-recovery/backups",
+   "/api/v1/admin/serverless/projects/observability/{id}/data-recovery/backups/{backupId}/sources",
+   "/api/v1/admin/serverless/projects/observability/{id}/data-recovery/recoveries",
+   "/api/v1/admin/serverless/projects/observability/{id}/data-recovery/recoveries/{recoveryId}",
+   "/api/v1/admin/serverless/projects/observability/{id}/data-recovery/rpo",
+   "/api/v1/admin/serverless/projects/observability/{id}/link-candidates",
+   "/api/v1/admin/serverless/projects/observability/{id}/status",
+   "/api/v1/admin/serverless/projects/security",
+   "/api/v1/admin/serverless/projects/security/{id}",
+   "/api/v1/admin/serverless/projects/security/{id}/_can-delete",
+   "/api/v1/admin/serverless/projects/security/{id}/_reprocess",
+   "/api/v1/admin/serverless/projects/security/{id}/_restore",
+   "/api/v1/admin/serverless/projects/security/{id}/data-recovery/backups",
+   "/api/v1/admin/serverless/projects/security/{id}/data-recovery/backups/{backupId}/sources",
+   "/api/v1/admin/serverless/projects/security/{id}/data-recovery/recoveries",
+   "/api/v1/admin/serverless/projects/security/{id}/data-recovery/recoveries/{recoveryId}",
+   "/api/v1/admin/serverless/projects/security/{id}/data-recovery/rpo",
+   "/api/v1/admin/serverless/projects/security/{id}/link-candidates",
+   "/api/v1/admin/serverless/projects/security/{id}/roles",
+   "/api/v1/admin/serverless/projects/security/{id}/status",
+   "/api/v1/admin/serverless/projects/vectordb",
+   "/api/v1/admin/serverless/projects/vectordb/{id}",
+   "/api/v1/admin/serverless/projects/vectordb/{id}/_can-delete",
+   "/api/v1/admin/serverless/projects/vectordb/{id}/_reprocess",
+   "/api/v1/admin/serverless/projects/vectordb/{id}/_restore",
+   "/api/v1/admin/serverless/projects/vectordb/{id}/data-recovery/backups",
+   "/api/v1/admin/serverless/projects/vectordb/{id}/data-recovery/backups/{backupId}/sources",
+   "/api/v1/admin/serverless/projects/vectordb/{id}/data-recovery/recoveries",
+   "/api/v1/admin/serverless/projects/vectordb/{id}/data-recovery/recoveries/{recoveryId}",
+   "/api/v1/admin/serverless/projects/vectordb/{id}/data-recovery/rpo",
+   "/api/v1/admin/serverless/projects/vectordb/{id}/link-candidates",
+   "/api/v1/admin/serverless/projects/vectordb/{id}/roles",
+   "/api/v1/admin/serverless/projects/vectordb/{id}/status",
+   "/api/v1/admin/serverless/projects/{param}/{id}/_proxy/{path}",
+   "/api/v1/admin/serverless/regions",
+   "/api/v1/admin/serverless/traffic-filters",
+   "/api/v1/billing/line_item/cancel",
+   "/api/v1/billing/line_item/extend",
+   "/api/v1/billing/organization/{organization_id}",
+   "/api/v1/billing/organization/{organization_id}/activate",
+   "/api/v1/billing/organization/{organization_id}/activity",
+   "/api/v1/billing/organization/{organization_id}/budget",
+   "/api/v1/billing/organization/{organization_id}/budget/{budget_id}",
+   "/api/v1/billing/organization/{organization_id}/budgets",
+   "/api/v1/billing/organization/{organization_id}/budgets/{budget_id}",
+   "/api/v1/billing/organization/{organization_id}/cloud_resources",
+   "/api/v1/billing/organization/{organization_id}/credit",
+   "/api/v1/billing/organization/{organization_id}/credit/poc",
+   "/api/v1/billing/organization/{organization_id}/deactivate",
+   "/api/v1/billing/organization/{organization_id}/entitlements",
+   "/api/v1/billing/organization/{organization_id}/history",
+   "/api/v1/billing/organization/{organization_id}/invoice/{invoice_id}/payment_status",
+   "/api/v1/billing/organization/{organization_id}/line_items",
+   "/api/v1/billing/organization/{organization_id}/payment_details",
+   "/api/v1/billing/organization/{organization_id}/promo_code",
+   "/api/v1/billing/organization/{organization_id}/trial",
+   "/api/v1/billing/organizations/channels",
+   "/api/v1/billing/organizations/{organization_id}/subscription_level",
+   "/api/v1/billing/organizations/{organization_id}/update_account",
+   "/api/v1/billing/util/{organization_id}/deprovision",
+   "/api/v1/billing/util/{organization_id}/recalculate",
+   "/api/v1/cloud-connected/clusters",
+   "/api/v1/cloud-connected/clusters/{id}",
+   "/api/v1/marketplace/aws/agreements",
+   "/api/v1/marketplace/azure/{organization_id}/subscription",
+   "/api/v1/marketplace/gcp/entitlements",
+   "/api/v1/prices",
+   "/api/v1/prices/base_prices",
+   "/api/v1/regions/{param}/clusters/apm/{param}",
+   "/api/v1/serverless/projects/elasticsearch",
+   "/api/v1/serverless/projects/elasticsearch/{id}",
+   "/api/v1/serverless/projects/elasticsearch/{id}/data-recovery/backups",
+   "/api/v1/serverless/projects/elasticsearch/{id}/data-recovery/backups/{backupId}/sources",
+   "/api/v1/serverless/projects/elasticsearch/{id}/data-recovery/recoveries",
+   "/api/v1/serverless/projects/elasticsearch/{id}/data-recovery/recoveries/{recoveryId}",
+   "/api/v1/serverless/projects/elasticsearch/{id}/data-recovery/rpo",
+   "/api/v1/serverless/projects/elasticsearch/{id}/roles",
+   "/api/v1/serverless/projects/elasticsearch/{id}/status",
+   "/api/v1/serverless/projects/observability",
+   "/api/v1/serverless/projects/observability/{id}",
+   "/api/v1/serverless/projects/observability/{id}/data-recovery/backups",
+   "/api/v1/serverless/projects/observability/{id}/data-recovery/backups/{backupId}/sources",
+   "/api/v1/serverless/projects/observability/{id}/data-recovery/recoveries",
+   "/api/v1/serverless/projects/observability/{id}/data-recovery/recoveries/{recoveryId}",
+   "/api/v1/serverless/projects/observability/{id}/data-recovery/rpo",
+   "/api/v1/serverless/projects/observability/{id}/roles",
+   "/api/v1/serverless/projects/observability/{id}/status",
+   "/api/v1/serverless/projects/security",
+   "/api/v1/serverless/projects/security/{id}",
+   "/api/v1/serverless/projects/security/{id}/data-recovery/backups",
+   "/api/v1/serverless/projects/security/{id}/data-recovery/backups/{backupId}/sources",
+   "/api/v1/serverless/projects/security/{id}/data-recovery/recoveries",
+   "/api/v1/serverless/projects/security/{id}/data-recovery/recoveries/{recoveryId}",
+   "/api/v1/serverless/projects/security/{id}/data-recovery/rpo",
+   "/api/v1/serverless/projects/security/{id}/roles",
+   "/api/v1/serverless/projects/security/{id}/status",
+   "/api/v1/serverless/projects/vectordb",
+   "/api/v1/serverless/projects/vectordb/{id}",
+   "/api/v1/serverless/projects/vectordb/{id}/data-recovery/backups",
+   "/api/v1/serverless/projects/vectordb/{id}/data-recovery/backups/{backupId}/sources",
+   "/api/v1/serverless/projects/vectordb/{id}/data-recovery/recoveries",
+   "/api/v1/serverless/projects/vectordb/{id}/data-recovery/recoveries/{recoveryId}",
+   "/api/v1/serverless/projects/vectordb/{id}/data-recovery/rpo",
+   "/api/v1/serverless/projects/vectordb/{id}/roles",
+   "/api/v1/serverless/projects/vectordb/{id}/status",
+   "/api/v1/serverless/projects/{param}/{param}",
+   "/api/v1/serverless/projects/{param}/{param}/data-recovery/recoveries",
+   "/api/v1/serverless/traffic-filters",
+   "/api/v1/serverless/traffic-filters/{id}",
+   "/api/v2/billing/organization/{organization_id}",
+   "/api/v2/billing/organizations",
+   "/api/v2/billing/organizations/{organization_id}/charts",
+   "/api/v2/billing/organizations/{organization_id}/costs/instances",
+   "/api/v2/billing/organizations/{organization_id}/costs/instances/{instance_id}/items",
+   "/api/v2/billing/organizations/{organization_id}/costs/items",
+   "/api/v2/billing/organizations/{organization_id}/instances/{instance_id}/charts",
+   "/api/v3/billing/admin/organization/{organization_id}",
+   "/api/v3/billing/organization/{organization_id}",
+   "/internal/api/v1/cloud-ui/discovery-questions",
+   "/internal/api/v1/cloud-ui/feedback",
+   "/oauth2/default/v1/authorize"
+  ],
+  "graphql_ops": [],
+  "updated": "2027-01-02 07:28:44 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://console.gcp.qa.cld.elstc.co/admin/public/687.HASH.js": {
+  "last_url": "https://console.gcp.qa.cld.elstc.co/admin/public/687.2957a387a2d04b8a69a8.js",
+  "sha256": "d435deceec862823d9b7",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2027-01-02 07:28:42 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://console.gcp.qa.cld.elstc.co/admin/public/vendor-state.HASH.js": {
+  "last_url": "https://console.gcp.qa.cld.elstc.co/admin/public/vendor-state.a2623a19dc148cee6e3f.js",
+  "sha256": "0dc2de4bbbb01f8ddf8b",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2027-01-02 07:28:40 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://console.gcp.qa.cld.elstc.co/admin/public/vendor-elastic-charts.HASH.js": {
+  "last_url": "https://console.gcp.qa.cld.elstc.co/admin/public/vendor-elastic-charts.1cc88706f5280c408d85.js",
+  "sha256": "de314b0edfc64ee521ac",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2027-01-02 07:28:40 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://console.gcp.qa.cld.elstc.co/admin/public/vendor-elastic-ui.HASH.js": {
+  "last_url": "https://console.gcp.qa.cld.elstc.co/admin/public/vendor-elastic-ui.be622c822db36dd423c4.js",
+  "sha256": "7c0571c6d92a864b7e7a",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2027-01-02 07:28:39 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
+ "https://console.gcp.qa.cld.elstc.co/admin/public/vendor-react.HASH.js": {
+  "last_url": "https://console.gcp.qa.cld.elstc.co/admin/public/vendor-react.b672c5cc926def342f62.js",
+  "sha256": "a995ec866970eb9f651c",
+  "routes": [],
+  "graphql_ops": [],
+  "updated": "2027-01-02 07:28:38 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true
+ },
  "https://vault-ci.dev.elastic.dev/ui/sw-registration-HASH.js": {
   "last_url": "https://vault-ci.dev.elastic.dev/ui/sw-registration-f3a9767d1ce8c36b5965a44aa57b3149.js",
   "sha256": "1161afb700c9d4944f22",
@@ -6,7 +215,7 @@
    "/v1/sys/storage/raft/snapshot"
   ],
   "graphql_ops": [],
-  "updated": "2027-01-02 06:17:42 UTC",
+  "updated": "2027-01-02 07:28:52 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v28_swept": true,
@@ -52,7 +261,7 @@
   "graphql_ops": [
    "Okta"
   ],
-  "updated": "2027-01-02 06:17:42 UTC",
+  "updated": "2027-01-02 07:28:52 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true,
@@ -63,7 +272,7 @@
   "sha256": "c6e12d722afc48532c5a",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2027-01-02 06:17:41 UTC",
+  "updated": "2027-01-02 07:28:50 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
@@ -221,7 +430,7 @@
    "/auth/{userpass_mount_path}/users/{username}/policies"
   ],
   "graphql_ops": [],
-  "updated": "2027-01-02 06:17:40 UTC",
+  "updated": "2027-01-02 07:28:50 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v28_swept": true,
@@ -232,7 +441,7 @@
   "sha256": "4df1543f3871a072ef41",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2027-01-02 06:17:39 UTC",
+  "updated": "2027-01-02 07:28:49 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
@@ -245,17 +454,18 @@
    "/v1/{param}/issuer/{param}/{param}"
   ],
   "graphql_ops": [],
-  "updated": "2027-01-02 06:17:38 UTC",
+  "updated": "2027-01-02 07:28:47 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
-  "v50_js_audited": true
+  "v50_js_audited": true,
+  "v28_swept": true
  },
  "https://artifactory-staging.ea-web.elastic.dev/ui/externals/single-spa/lib/umd/single-spa.min.js": {
   "last_url": "https://artifactory-staging.ea-web.elastic.dev/ui/externals/single-spa/lib/umd/single-spa.min.js",
   "sha256": "e39128cedd555b0d6e51",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2027-01-02 06:17:37 UTC",
+  "updated": "2027-01-02 07:28:38 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
@@ -265,7 +475,7 @@
   "sha256": "bec3c5b3905e4b6a04fa",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2027-01-02 06:17:37 UTC",
+  "updated": "2027-01-02 07:28:37 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
@@ -275,7 +485,7 @@
   "sha256": "8285c1e3b0755000ea77",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2027-01-02 06:17:36 UTC",
+  "updated": "2027-01-02 07:28:37 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
@@ -285,7 +495,7 @@
   "sha256": "3c1d4b0c549e8de9d4a9",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2027-01-02 06:17:36 UTC",
+  "updated": "2027-01-02 07:28:36 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
@@ -295,7 +505,7 @@
   "sha256": "caa7c831b9a5458937aa",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2027-01-02 06:17:36 UTC",
+  "updated": "2027-01-02 07:28:36 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
@@ -305,7 +515,7 @@
   "sha256": "ade45d1bf766bd5c99dd",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2027-01-02 06:17:35 UTC",
+  "updated": "2027-01-02 07:28:36 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
@@ -315,7 +525,7 @@
   "sha256": "7f25851d228f7f3b8934",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2027-01-02 06:17:35 UTC",
+  "updated": "2027-01-02 07:28:35 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
@@ -325,7 +535,7 @@
   "sha256": "04d709a0be46f245e4b2",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2027-01-02 06:17:35 UTC",
+  "updated": "2027-01-02 07:28:21 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
@@ -335,7 +545,7 @@
   "sha256": "d2d1802f88676e90b3d9",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2027-01-02 06:17:35 UTC",
+  "updated": "2027-01-02 07:28:20 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
@@ -345,7 +555,7 @@
   "sha256": "ac9fb9b971ed7771c41d",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2027-01-02 06:17:35 UTC",
+  "updated": "2027-01-02 07:28:32 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
@@ -355,7 +565,7 @@
   "sha256": "653f3e53e89b4f8548ff",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2027-01-02 06:17:35 UTC",
+  "updated": "2027-01-02 07:28:32 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
@@ -365,7 +575,7 @@
   "sha256": "8635e7447498d61880c3",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2027-01-02 06:17:35 UTC",
+  "updated": "2027-01-02 07:28:32 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
@@ -375,7 +585,7 @@
   "sha256": "cf1c4ad746fe9f15f6c3",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2027-01-02 06:17:35 UTC",
+  "updated": "2027-01-02 07:28:32 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
@@ -385,7 +595,7 @@
   "sha256": "ae87e57570dfe0561040",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2027-01-02 06:17:34 UTC",
+  "updated": "2027-01-02 07:28:30 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
@@ -395,7 +605,7 @@
   "sha256": "3d359c5f426293702e52",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2027-01-02 06:17:33 UTC",
+  "updated": "2027-01-02 07:28:30 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
@@ -405,7 +615,7 @@
   "sha256": "c5bc3855cc9b611eb9d5",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2027-01-02 06:17:32 UTC",
+  "updated": "2027-01-02 07:28:20 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
@@ -415,7 +625,7 @@
   "sha256": "0f1dc21e2a6fc54b2924",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2027-01-02 06:17:32 UTC",
+  "updated": "2027-01-02 07:28:28 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
@@ -425,7 +635,7 @@
   "sha256": "e4c70933ebb216739c2d",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2027-01-02 06:17:31 UTC",
+  "updated": "2027-01-02 07:28:35 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
@@ -435,7 +645,7 @@
   "sha256": "e265d946b06ae0c89402",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2027-01-02 06:17:30 UTC",
+  "updated": "2027-01-02 07:28:34 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
@@ -445,7 +655,7 @@
   "sha256": "92521f76850ecd52b864",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2027-01-02 06:17:29 UTC",
+  "updated": "2027-01-02 07:28:33 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
@@ -455,7 +665,7 @@
   "sha256": "29a67eb4ef5655e9da50",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2027-01-02 06:17:29 UTC",
+  "updated": "2027-01-02 07:28:16 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
@@ -465,21 +675,21 @@
   "sha256": "c776b9514cc174c352d3",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2027-01-02 06:17:29 UTC",
+  "updated": "2027-01-02 07:28:33 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
  },
  "https://argocd-staging.protections.elastic.dev/main.HASH.js": {
   "last_url": "https://argocd-staging.protections.elastic.dev/main.58f15c3863e9f7dd940a.js",
-  "sha256": "0de2fc20ee4bb9707b3c",
+  "sha256": "f758933e3a3a43d5aa40",
   "routes": [
    "/api/v1",
    "/api/version",
    "/auth/logout"
   ],
   "graphql_ops": [],
-  "updated": "2027-01-02 06:17:28 UTC",
+  "updated": "2027-01-02 07:28:18 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
@@ -489,7 +699,7 @@
   "sha256": "8fab17c6834ea8b41698",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2027-01-02 06:17:27 UTC",
+  "updated": "2027-01-02 07:28:14 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
@@ -501,7 +711,7 @@
    "/api/autosuggest"
   ],
   "graphql_ops": [],
-  "updated": "2027-01-02 06:17:26 UTC",
+  "updated": "2027-01-02 07:28:13 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v28_swept": true,
@@ -532,7 +742,7 @@
   "sha256": "b390dd2bbdf9a4932432",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2027-01-02 01:36:16 UTC",
+  "updated": "2027-01-02 07:28:20 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
@@ -544,7 +754,7 @@
    "/v1/sys/storage/raft/snapshot"
   ],
   "graphql_ops": [],
-  "updated": "2027-01-02 01:36:12 UTC",
+  "updated": "2027-01-02 07:28:28 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v28_swept": true,
@@ -590,7 +800,7 @@
   "graphql_ops": [
    "Okta"
   ],
-  "updated": "2027-01-02 01:36:11 UTC",
+  "updated": "2027-01-02 07:28:28 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true,
@@ -601,7 +811,7 @@
   "sha256": "c6e12d722afc48532c5a",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2027-01-02 01:36:11 UTC",
+  "updated": "2027-01-02 07:28:26 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
@@ -759,7 +969,7 @@
    "/auth/{userpass_mount_path}/users/{username}/policies"
   ],
   "graphql_ops": [],
-  "updated": "2027-01-02 01:36:10 UTC",
+  "updated": "2027-01-02 07:28:26 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v28_swept": true,
@@ -767,10 +977,10 @@
  },
  "https://vault-ci-dev-dr.elastic.dev/ui/assets/chunk.823.HASH.js": {
   "last_url": "https://vault-ci-dev-dr.elastic.dev/ui/assets/chunk.823.21985f558d5baaae8f8b.js",
-  "sha256": "15d760d42b51aa255ab8",
+  "sha256": "4bfdad0d56d546fd7d47",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2027-01-02 01:36:10 UTC",
+  "updated": "2027-01-02 07:28:24 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
@@ -783,7 +993,7 @@
    "/v1/{param}/issuer/{param}/{param}"
   ],
   "graphql_ops": [],
-  "updated": "2027-01-02 01:36:05 UTC",
+  "updated": "2027-01-02 07:28:22 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true,
@@ -791,7 +1001,7 @@
  },
  "https://console.estccdn.com/autoops/public/assets/index-Ca88-nAZ.js": {
   "last_url": "https://console.estccdn.com/autoops/public/assets/index-Ca88-nAZ.js",
-  "sha256": "5ce9e79558531b29248c",
+  "sha256": "a9345ebb7b99b3b83a22",
   "routes": [
    "/api/accounts/deployments",
    "/api/accounts/projects",
@@ -843,18 +1053,17 @@
    "/api/v1/users/auth/_refresh"
   ],
   "graphql_ops": [],
-  "updated": "2027-01-02 01:36:04 UTC",
+  "updated": "2027-01-02 07:28:15 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
-  "v50_js_audited": true,
-  "v28_swept": true
+  "v50_js_audited": true
  },
  "https://watch-staging.app.elastic.dev/assets/index-CfIStTS7.js": {
   "last_url": "https://watch-staging.app.elastic.dev/assets/index-CfIStTS7.js",
   "sha256": "b9d82c41ce654e5b0b7d",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2027-01-02 01:36:02 UTC",
+  "updated": "2027-01-02 07:28:13 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
@@ -864,7 +1073,7 @@
   "sha256": "e39128cedd555b0d6e51",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2027-01-02 01:36:01 UTC",
+  "updated": "2027-01-02 07:27:54 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
@@ -874,7 +1083,7 @@
   "sha256": "bec3c5b3905e4b6a04fa",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2027-01-02 01:36:01 UTC",
+  "updated": "2027-01-02 07:27:54 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
@@ -884,7 +1093,7 @@
   "sha256": "8285c1e3b0755000ea77",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2027-01-02 01:36:01 UTC",
+  "updated": "2027-01-02 07:27:53 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
@@ -894,7 +1103,7 @@
   "sha256": "3c1d4b0c549e8de9d4a9",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2027-01-02 01:36:01 UTC",
+  "updated": "2027-01-02 07:27:53 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
@@ -904,7 +1113,7 @@
   "sha256": "caa7c831b9a5458937aa",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2027-01-02 01:36:01 UTC",
+  "updated": "2027-01-02 07:27:53 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
@@ -914,7 +1123,7 @@
   "sha256": "ade45d1bf766bd5c99dd",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2027-01-02 01:36:00 UTC",
+  "updated": "2027-01-02 07:27:52 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
@@ -924,7 +1133,7 @@
   "sha256": "7f25851d228f7f3b8934",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2027-01-02 01:36:00 UTC",
+  "updated": "2027-01-02 07:27:52 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
@@ -937,7 +1146,7 @@
    "/api/events"
   ],
   "graphql_ops": [],
-  "updated": "2027-01-02 01:36:00 UTC",
+  "updated": "2027-01-02 07:27:52 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true,
@@ -948,7 +1157,7 @@
   "sha256": "5a317ad152811c120d66",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2027-01-02 01:36:00 UTC",
+  "updated": "2027-01-02 07:27:51 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
@@ -958,7 +1167,7 @@
   "sha256": "645950c7fc69a0402dcc",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2027-01-02 01:36:00 UTC",
+  "updated": "2027-01-02 07:27:52 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
@@ -968,7 +1177,7 @@
   "sha256": "92521f76850ecd52b864",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2027-01-02 01:36:00 UTC",
+  "updated": "2027-01-02 07:27:51 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
@@ -978,7 +1187,7 @@
   "sha256": "7643d33baacf0880e31b",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2027-01-02 01:36:00 UTC",
+  "updated": "2027-01-02 07:27:51 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
@@ -988,7 +1197,7 @@
   "sha256": "d475b37348cb12b6fb86",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2027-01-02 01:35:59 UTC",
+  "updated": "2027-01-02 07:28:11 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
@@ -998,7 +1207,7 @@
   "sha256": "3d56afa6494d70f7ebd9",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2027-01-02 01:35:59 UTC",
+  "updated": "2027-01-02 07:28:10 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
@@ -1008,7 +1217,7 @@
   "sha256": "c549064b1d8b9fbf2b3f",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2027-01-02 01:35:59 UTC",
+  "updated": "2027-01-02 07:28:10 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
@@ -1018,7 +1227,7 @@
   "sha256": "2a9e609344d46f3f02ff",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2027-01-02 01:35:59 UTC",
+  "updated": "2027-01-02 07:28:10 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
@@ -1028,7 +1237,7 @@
   "sha256": "fe28ce5b1ee76eb89ffe",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2027-01-02 01:35:59 UTC",
+  "updated": "2027-01-02 07:28:10 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
@@ -1038,7 +1247,7 @@
   "sha256": "51753529eb54f3c529ba",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2027-01-02 01:35:59 UTC",
+  "updated": "2027-01-02 07:28:10 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
@@ -1048,7 +1257,7 @@
   "sha256": "dd1af00ac9e2780b46ac",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2027-01-02 01:35:59 UTC",
+  "updated": "2027-01-02 07:28:09 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
@@ -1058,7 +1267,7 @@
   "sha256": "df5ad9633ecca0f82b76",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2027-01-02 01:35:59 UTC",
+  "updated": "2027-01-02 07:28:09 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
@@ -1068,7 +1277,7 @@
   "sha256": "0e8d8029a54865d20962",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2027-01-02 01:35:59 UTC",
+  "updated": "2027-01-02 07:27:52 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
@@ -1078,7 +1287,7 @@
   "sha256": "9e3ad3c04da564a1acaa",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2027-01-02 01:35:59 UTC",
+  "updated": "2027-01-02 07:27:52 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
@@ -1088,7 +1297,7 @@
   "sha256": "63352d4178f9f016ee59",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2027-01-02 01:35:59 UTC",
+  "updated": "2027-01-02 07:27:52 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
@@ -1098,7 +1307,7 @@
   "sha256": "53591b23df0a3d26b949",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2027-01-02 01:35:58 UTC",
+  "updated": "2027-01-02 07:28:09 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
@@ -1108,7 +1317,7 @@
   "sha256": "1f7b7fed19da74f2b11d",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2027-01-02 01:35:58 UTC",
+  "updated": "2027-01-02 07:28:09 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
@@ -1118,7 +1327,7 @@
   "sha256": "89710680925e195a2dfd",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2027-01-02 01:35:58 UTC",
+  "updated": "2027-01-02 07:28:09 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
@@ -1128,7 +1337,7 @@
   "sha256": "f1abea54dbadf3b0df21",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2027-01-02 01:35:57 UTC",
+  "updated": "2027-01-02 07:28:07 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
@@ -1138,7 +1347,7 @@
   "sha256": "6e95c3ec472fd25822c8",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2027-01-02 01:35:57 UTC",
+  "updated": "2027-01-02 07:28:06 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
@@ -1148,7 +1357,7 @@
   "sha256": "8c186ec7d38ddfecbc03",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2027-01-02 01:35:57 UTC",
+  "updated": "2027-01-02 07:28:06 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
@@ -1158,7 +1367,7 @@
   "sha256": "8c8877eb5be1d1fb1b1f",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2027-01-02 01:35:57 UTC",
+  "updated": "2027-01-02 07:28:05 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
@@ -1168,7 +1377,7 @@
   "sha256": "614142f48490381bdf0e",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2027-01-02 01:35:57 UTC",
+  "updated": "2027-01-02 07:28:05 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
@@ -1178,7 +1387,7 @@
   "sha256": "8577c3c7505710a09c30",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2027-01-02 01:35:57 UTC",
+  "updated": "2027-01-02 07:28:05 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
@@ -1188,7 +1397,7 @@
   "sha256": "f85e715d54a11fa37b77",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2027-01-02 01:35:56 UTC",
+  "updated": "2027-01-02 07:28:05 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
@@ -1202,7 +1411,7 @@
    "/api/user/configure-session"
   ],
   "graphql_ops": [],
-  "updated": "2027-01-02 01:35:56 UTC",
+  "updated": "2027-01-02 07:28:05 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v28_swept": true,
@@ -1213,7 +1422,7 @@
   "sha256": "d475b37348cb12b6fb86",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2027-01-02 01:35:55 UTC",
+  "updated": "2027-01-02 07:28:03 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
@@ -1223,7 +1432,7 @@
   "sha256": "3d56afa6494d70f7ebd9",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2027-01-02 01:35:55 UTC",
+  "updated": "2027-01-02 07:28:02 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
@@ -1233,7 +1442,7 @@
   "sha256": "c549064b1d8b9fbf2b3f",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2027-01-02 01:35:55 UTC",
+  "updated": "2027-01-02 07:28:02 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
@@ -1243,7 +1452,7 @@
   "sha256": "fe28ce5b1ee76eb89ffe",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2027-01-02 01:35:55 UTC",
+  "updated": "2027-01-02 07:28:02 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
@@ -1253,7 +1462,7 @@
   "sha256": "2a9e609344d46f3f02ff",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2027-01-02 01:35:55 UTC",
+  "updated": "2027-01-02 07:28:02 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
@@ -1263,7 +1472,7 @@
   "sha256": "51753529eb54f3c529ba",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2027-01-02 01:35:55 UTC",
+  "updated": "2027-01-02 07:28:01 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
@@ -1273,7 +1482,7 @@
   "sha256": "dd1af00ac9e2780b46ac",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2027-01-02 01:35:55 UTC",
+  "updated": "2027-01-02 07:28:01 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
@@ -1283,7 +1492,7 @@
   "sha256": "df5ad9633ecca0f82b76",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2027-01-02 01:35:54 UTC",
+  "updated": "2027-01-02 07:28:01 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
@@ -1293,7 +1502,7 @@
   "sha256": "53591b23df0a3d26b949",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2027-01-02 01:35:54 UTC",
+  "updated": "2027-01-02 07:28:01 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
@@ -1303,7 +1512,7 @@
   "sha256": "1f7b7fed19da74f2b11d",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2027-01-02 01:35:54 UTC",
+  "updated": "2027-01-02 07:28:01 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
@@ -1313,7 +1522,7 @@
   "sha256": "89710680925e195a2dfd",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2027-01-02 01:35:54 UTC",
+  "updated": "2027-01-02 07:28:00 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
@@ -1323,7 +1532,7 @@
   "sha256": "f1abea54dbadf3b0df21",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2027-01-02 01:35:53 UTC",
+  "updated": "2027-01-02 07:27:59 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
@@ -1333,7 +1542,7 @@
   "sha256": "6e95c3ec472fd25822c8",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2027-01-02 01:35:53 UTC",
+  "updated": "2027-01-02 07:27:58 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
@@ -1343,7 +1552,7 @@
   "sha256": "8c186ec7d38ddfecbc03",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2027-01-02 01:35:53 UTC",
+  "updated": "2027-01-02 07:27:58 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
@@ -1353,7 +1562,7 @@
   "sha256": "8c8877eb5be1d1fb1b1f",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2027-01-02 01:35:53 UTC",
+  "updated": "2027-01-02 07:27:57 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
@@ -1363,7 +1572,7 @@
   "sha256": "614142f48490381bdf0e",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2027-01-02 01:35:52 UTC",
+  "updated": "2027-01-02 07:27:57 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
@@ -1373,7 +1582,7 @@
   "sha256": "8577c3c7505710a09c30",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2027-01-02 01:35:52 UTC",
+  "updated": "2027-01-02 07:27:57 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
@@ -1383,7 +1592,7 @@
   "sha256": "f85e715d54a11fa37b77",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2027-01-02 01:35:52 UTC",
+  "updated": "2027-01-02 07:27:57 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
@@ -1397,7 +1606,7 @@
    "/api/user/configure-session"
   ],
   "graphql_ops": [],
-  "updated": "2027-01-02 01:35:52 UTC",
+  "updated": "2027-01-02 07:27:57 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v28_swept": true,
@@ -1503,7 +1712,7 @@
    "/api/workflows/{param}/enrollments"
   ],
   "graphql_ops": [],
-  "updated": "2027-01-01 23:45:21 UTC",
+  "updated": "2027-01-02 07:28:54 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true,
@@ -1514,7 +1723,7 @@
   "sha256": "b823c99128244e136bcd",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2027-01-01 23:45:21 UTC",
+  "updated": "2027-01-02 07:28:54 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
@@ -1524,7 +1733,7 @@
   "sha256": "b7698ec21083ee12ee6f",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2027-01-01 23:45:21 UTC",
+  "updated": "2027-01-02 07:28:54 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
@@ -1534,7 +1743,7 @@
   "sha256": "1fa02af1365ca000166a",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2027-01-01 23:45:21 UTC",
+  "updated": "2027-01-02 07:28:54 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
@@ -1544,7 +1753,7 @@
   "sha256": "68fbc9dae1e8cb196fbd",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2027-01-01 23:45:21 UTC",
+  "updated": "2027-01-02 07:28:54 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
@@ -1554,7 +1763,7 @@
   "sha256": "2774df0eac3ad330831c",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2027-01-01 23:45:19 UTC",
+  "updated": "2027-01-02 07:28:53 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
@@ -1564,7 +1773,7 @@
   "sha256": "876bac663e11ca8f2950",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2027-01-01 23:45:19 UTC",
+  "updated": "2027-01-02 07:28:52 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
@@ -1578,7 +1787,7 @@
    "/v1/traces"
   ],
   "graphql_ops": [],
-  "updated": "2027-01-01 23:45:19 UTC",
+  "updated": "2027-01-02 07:28:52 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true,
@@ -5016,59 +5225,5 @@
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v28_swept": true
- },
- "https://pulsar.hub-staging.elastic.dev/assets/index-DfeKRSZZ.js": {
-  "last_url": "https://pulsar.hub-staging.elastic.dev/assets/index-DfeKRSZZ.js",
-  "sha256": "4f8a858ac598cd32bb00",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-22 12:03:13 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
- },
- "https://staging.dream-machine.elastic.dev/assets/_getPrototype-BNQuXy7c.js": {
-  "last_url": "https://staging.dream-machine.elastic.dev/assets/_getPrototype-BNQuXy7c.js",
-  "sha256": "594ceba3d0342cad442a",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-21 23:56:17 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
- },
- "https://staging.dream-machine.elastic.dev/assets/context_menu_panel-BJFuc76u.js": {
-  "last_url": "https://staging.dream-machine.elastic.dev/assets/context_menu_panel-BJFuc76u.js",
-  "sha256": "e1ce54629b05a37500cc",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-21 23:56:17 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
- },
- "https://staging.dream-machine.elastic.dev/assets/color_utils-CeRM8NWJ.js": {
-  "last_url": "https://staging.dream-machine.elastic.dev/assets/color_utils-CeRM8NWJ.js",
-  "sha256": "ed06d3c25f5386ccc5ca",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-21 23:56:17 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
- },
- "https://staging.dream-machine.elastic.dev/assets/_list_item_layout-BSL4dw_F.js": {
-  "last_url": "https://staging.dream-machine.elastic.dev/assets/_list_item_layout-BSL4dw_F.js",
-  "sha256": "3197db167c88f4223500",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-21 23:56:17 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
- },
- "https://staging.dream-machine.elastic.dev/assets/screen_reader_live-DYt3HREH.js": {
-  "last_url": "https://staging.dream-machine.elastic.dev/assets/screen_reader_live-DYt3HREH.js",
-  "sha256": "a5ef7df9071b8c59c2ea",
-  "routes": [],
-  "graphql_ops": [],
-  "updated": "2026-12-21 23:56:17 UTC",
-  "v47_js_audited": true,
-  "v48_js_audited": true
  }
 }
