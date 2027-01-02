@@ -24,7 +24,7 @@
  },
  "https://partner.fareharbor.com/assets/index-3K-76go1.js": {
   "last_url": "https://partner.fareharbor.com/assets/index-3K-76go1.js",
-  "sha256": "40ab5699fc081d513452",
+  "sha256": "3227624dec738a9d91c7",
   "routes": [
    "/api/auth/oidc/authenticate",
    "/auth/session/login/",
@@ -52,18 +52,17 @@
    "/v2/items/count/"
   ],
   "graphql_ops": [],
-  "updated": "2027-01-01 17:38:28 UTC",
+  "updated": "2027-01-01 23:32:03 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
-  "v50_js_audited": true,
-  "v28_swept": true
+  "v50_js_audited": true
  },
  "https://partner.fareharbor.com/assets/beacon-BSE7ndpn.js": {
   "last_url": "https://partner.fareharbor.com/assets/beacon-BSE7ndpn.js",
   "sha256": "3dcfeb48c7fe7f9f28e8",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2027-01-01 17:38:32 UTC",
+  "updated": "2027-01-01 23:32:07 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
@@ -73,7 +72,7 @@
   "sha256": "6552fcec1d604bbd2873",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2027-01-01 17:38:35 UTC",
+  "updated": "2027-01-01 23:32:17 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
@@ -83,7 +82,7 @@
   "sha256": "7a4b2f463f572b390526",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2027-01-01 17:38:41 UTC",
+  "updated": "2027-01-01 23:32:17 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
@@ -93,7 +92,7 @@
   "sha256": "a2cfc68ad53610c7dca7",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2027-01-01 17:38:41 UTC",
+  "updated": "2027-01-01 23:32:17 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
@@ -123,7 +122,7 @@
   "sha256": "d426e189c77ca26e8cf1",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2027-01-01 16:59:15 UTC",
+  "updated": "2027-01-01 23:32:08 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
@@ -133,7 +132,7 @@
   "sha256": "276ddd63ed28a7e5e6f1",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2027-01-01 16:59:20 UTC",
+  "updated": "2027-01-01 23:32:16 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
@@ -143,7 +142,7 @@
   "sha256": "41f7d67d3a6837560a02",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2027-01-01 16:59:20 UTC",
+  "updated": "2027-01-01 23:32:16 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
@@ -153,7 +152,7 @@
   "sha256": "17e1b7d4042bb4981696",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2027-01-01 16:59:20 UTC",
+  "updated": "2027-01-01 23:32:16 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
@@ -163,7 +162,7 @@
   "sha256": "582f59ef3627ebdfa035",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2027-01-01 16:59:21 UTC",
+  "updated": "2027-01-01 23:32:17 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
@@ -353,5 +352,31 @@
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
+ },
+ "https://abu-panic.crisis.booking.com/static/js/main.HASH.js": {
+  "last_url": "https://abu-panic.crisis.booking.com/static/js/main.351942d3.js",
+  "sha256": "c07e8ad9d3b4373877b9",
+  "routes": [
+   "/api/v1/authn",
+   "/api/v1/authn/introspect",
+   "/api/v1/authn/recovery/password",
+   "/api/v1/authn/recovery/token",
+   "/api/v1/authn/recovery/unlock",
+   "/api/v1/sessions/me",
+   "/api/v1/sessions/me/lifecycle/refresh",
+   "/auth/services/devicefingerprint",
+   "/v1/authorize",
+   "/v1/interact",
+   "/v1/logout",
+   "/v1/revoke",
+   "/v1/token",
+   "/v1/userinfo"
+  ],
+  "graphql_ops": [],
+  "updated": "2027-01-01 23:31:20 UTC",
+  "v47_js_audited": true,
+  "v48_js_audited": true,
+  "v50_js_audited": true,
+  "v28_swept": true
  }
 }
