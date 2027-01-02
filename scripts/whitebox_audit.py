@@ -52,9 +52,20 @@ SOURCE_EXTENSIONS = {
 }
 
 SKIP_PATH_SEGMENTS = {
+    ".github",
+    ".gitlab",
+    ".circleci",
     "test",
     "tests",
     "__tests__",
+    "__mocks__",
+    "__fixtures__",
+    "testdata",
+    "testing",
+    "e2e",
+    "integration",
+    "playwright",
+    "cypress",
     "spec",
     "specs",
     "fixture",
@@ -70,6 +81,10 @@ SKIP_PATH_SEGMENTS = {
     "docs",
     "doc",
     "storybook",
+    "scripts",
+    "hack",
+    "tools",
+    "tooling",
     "vendor",
     "node_modules",
     "third_party",
@@ -89,15 +104,38 @@ SKIP_FILE_SUFFIXES = (
     ".spec.js",
     ".spec.ts",
     ".spec.tsx",
+    ".mock.js",
+    ".mock.ts",
+    ".mock.tsx",
+    ".stories.js",
+    ".stories.ts",
+    ".stories.tsx",
     "_test.go",
     "_test.py",
     "_spec.rb",
+    "_mock.go",
+    "_mock.py",
     "package-lock.json",
     "yarn.lock",
     "pnpm-lock.yaml",
     "cargo.lock",
     "go.sum",
     "poetry.lock",
+)
+
+SKIP_FILE_PREFIXES = (
+    "test_",
+    "mock_",
+    "fake_",
+    "stub_",
+    "taskfile-",
+    "gulpfile",
+    "gruntfile",
+    "webpack.config",
+    "vite.config",
+    "rollup.config",
+    "jest.config",
+    "vitest.config",
 )
 
 BOT_AUTHOR_MARKERS = (
@@ -241,7 +279,7 @@ def is_reviewable_source_file(filename: str) -> bool:
     if any(seg in SKIP_PATH_SEGMENTS for seg in parts[:-1]):
         return False
     base = parts[-1]
-    if base.startswith("test_") or base.startswith("mock_"):
+    if base.startswith(SKIP_FILE_PREFIXES):
         return False
     ext = Path(base).suffix
     return ext in SOURCE_EXTENSIONS

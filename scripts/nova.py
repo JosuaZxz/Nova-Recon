@@ -1328,6 +1328,8 @@ def _merge_hosts_snapshot(
                 entry["v47_audited"] = True
             if prev.get("v50_audited"):
                 entry["v50_audited"] = True
+            if prev.get("v54_audited"):
+                entry["v54_audited"] = True
         hosts_state[host] = entry
 
 
@@ -3519,10 +3521,12 @@ def cmd_verify(args) -> None:
                 not hosts_snapshot[vh].get("v42_audited")
                 or not hosts_snapshot[vh].get("v47_audited")
                 or not hosts_snapshot[vh].get("v50_audited")
+                or not hosts_snapshot[vh].get("v54_audited")
             ):
                 hosts_snapshot[vh]["v42_audited"] = True
                 hosts_snapshot[vh]["v47_audited"] = True
                 hosts_snapshot[vh]["v50_audited"] = True
+                hosts_snapshot[vh]["v54_audited"] = True
                 hosts_snapshot_dirty = True
     for h_name, h_info in hosts_snapshot.items():
         if h_name.startswith("_") or not isinstance(h_info, dict):
@@ -3737,13 +3741,15 @@ def cmd_diff(args) -> None:
         info = item[1]
         is_actionable = (not info.get("catchall")) and info.get("http_status") in (200, 401, 403)
         if not info.get("v42_audited"):
-            tier = 0 if is_actionable else 3
+            tier = 0 if is_actionable else 4
         elif not info.get("v47_audited"):
-            tier = 1 if is_actionable else 3
+            tier = 1 if is_actionable else 4
         elif not info.get("v50_audited"):
-            tier = 2 if is_actionable else 3
+            tier = 2 if is_actionable else 4
+        elif not info.get("v54_audited"):
+            tier = 3 if is_actionable else 4
         else:
-            tier = 4
+            tier = 5
         return (
             tier,
             0 if info.get("interesting") else 1,
@@ -3830,16 +3836,19 @@ def cmd_diff(args) -> None:
             audited_v42_now = bool(prev.get("v42_audited"))
             audited_v47_now = bool(prev.get("v47_audited"))
             audited_v50_now = bool(prev.get("v50_audited"))
+            audited_v54_now = bool(prev.get("v54_audited"))
             if genuine_transition:
                 audited_v42_now = True
                 audited_v47_now = True
                 audited_v50_now = True
-            elif not audited_v50_now:
+                audited_v54_now = True
+            elif not audited_v54_now:
                 if status in (200, 401, 403) and not is_catchall:
                     if len(retro_jobs) < 35 and time.monotonic() <= diff_deadline - 22.0:
                         audited_v42_now = True
                         audited_v47_now = True
                         audited_v50_now = True
+                        audited_v54_now = True
                         retro_jobs.append((base, host, res.get("title") or "", html_body, interesting))
                         if interesting:
                             retro_alt_hosts.append(host)
@@ -3848,6 +3857,7 @@ def cmd_diff(args) -> None:
                     audited_v42_now = True
                     audited_v47_now = True
                     audited_v50_now = True
+                    audited_v54_now = True
             elif (
                 interesting
                 and status in (200, 301, 302, 307, 308, 401, 403, 404)
@@ -3876,6 +3886,8 @@ def cmd_diff(args) -> None:
                 entry["v47_audited"] = True
             if audited_v50_now:
                 entry["v50_audited"] = True
+            if audited_v54_now:
+                entry["v54_audited"] = True
             hosts_state[host] = entry
             for js_url in res.get("scripts", []):
                 js_targets.append((js_url, interesting))
@@ -3884,6 +3896,7 @@ def cmd_diff(args) -> None:
             hosts_state[host]["v42_audited"] = True
             hosts_state[host]["v47_audited"] = True
             hosts_state[host]["v50_audited"] = True
+            hosts_state[host]["v54_audited"] = True
 
     if retro_jobs and time.monotonic() <= diff_deadline - 18.0:
         retro_dl = diff_deadline - 18.0

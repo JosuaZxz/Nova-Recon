@@ -4746,6 +4746,85 @@ class TestNovaV22(unittest.TestCase):
         self.assertEqual(len(hits_glsa), 1)
         self.assertIn("Grafana Service Account", hits_glsa[0]["evidence"])
 
+    def test_v54_retroactive_diff_sweeps_v50_audited_hosts_and_whitebox_skips_ci_build_files(self):
+        import whitebox_audit
+
+        self.assertFalse(whitebox_audit.is_reviewable_source_file(".github/scripts/pr-bot.js"))
+        self.assertFalse(whitebox_audit.is_reviewable_source_file("packages/next/taskfile-const-enum.js"))
+        self.assertFalse(whitebox_audit.is_reviewable_source_file("src/auth/client.mock.ts"))
+        self.assertTrue(whitebox_audit.is_reviewable_source_file("src/auth/session.ts"))
+
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            tdir, sdir, ddir, fdir = root / "targets", root / "state", root / "data", root / "findings"
+            tdir.mkdir()
+            sdir.mkdir()
+            ddir.mkdir()
+            fdir.mkdir()
+            (tdir / "demo.txt").write_text("*.demo.org\n", encoding="utf-8")
+            initial_hosts = {
+                "done-v54.demo.org": {
+                    "url": "https://done-v54.demo.org/",
+                    "http_status": 200,
+                    "title": "OK",
+                    "redirect": "",
+                    "scripts": [],
+                    "catchall": False,
+                    "interesting": True,
+                    "last_checked": "2027-01-01 00:00:00 UTC",
+                    "v42_audited": True,
+                    "v47_audited": True,
+                    "v50_audited": True,
+                    "v54_audited": True,
+                },
+                "needs-v54.demo.org": {
+                    "url": "https://needs-v54.demo.org/",
+                    "http_status": 200,
+                    "title": "LiteLLM",
+                    "redirect": "",
+                    "scripts": [],
+                    "catchall": False,
+                    "interesting": True,
+                    "last_checked": "2027-01-02 00:00:00 UTC",
+                    "v42_audited": True,
+                    "v47_audited": True,
+                    "v50_audited": True,
+                },
+            }
+            (sdir / "demo.hosts.json").write_text(json.dumps(initial_hosts), encoding="utf-8")
+
+            def fake_probe(host, policy, deadline=None):
+                return {
+                    "host": host,
+                    "url": f"https://{host}/",
+                    "http_status": 200,
+                    "title": "LiteLLM",
+                    "redirect": "",
+                    "scripts": [],
+                    "catchall": False,
+                    "body": "",
+                    "inline_state": "",
+                }
+
+            with (
+                patch.object(nova, "TARGETS_DIR", tdir),
+                patch.object(nova, "STATE_DIR", sdir),
+                patch.object(nova, "DATA_DIR", ddir),
+                patch.object(nova, "FINDINGS_DIR", fdir),
+                patch.object(nova, "probe_host", side_effect=fake_probe),
+                patch.object(nova, "check_exposures", return_value=[]) as m_exp,
+                patch.object(nova, "check_exposed_services", return_value=[]) as m_svc,
+                patch.object(nova, "check_openapi_routes", return_value=[]),
+                patch.object(nova, "check_graphql", return_value=None),
+                patch.object(nova, "probe_alt_ports_batch", return_value={}),
+            ):
+                nova.cmd_diff(argparse.Namespace(program="demo", budget=1))
+
+            self.assertEqual([c.args[0] for c in m_exp.call_args_list], ["https://needs-v54.demo.org"])
+            self.assertEqual(len(m_svc.call_args_list), 1)
+            saved = json.loads((sdir / "demo.hosts.json").read_text(encoding="utf-8"))
+            self.assertTrue(saved["needs-v54.demo.org"].get("v54_audited"))
+
 
 if __name__ == "__main__":
     unittest.main()
