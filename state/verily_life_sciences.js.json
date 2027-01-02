@@ -4,37 +4,36 @@
   "sha256": "60097dfad7858d533fd8",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2027-01-02 01:31:59 UTC",
+  "updated": "2027-01-02 06:03:51 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
  },
  "https://dev-files.verily.com/vendor.HASH.js": {
-  "last_url": "https://dev-files.verily.com/vendor.62fa8ef2fbd75b45.js",
-  "sha256": "02897b95e11d3bbc0d18",
+  "last_url": "https://dev-files.verily.com/vendor.4eb93d7efd99b4c1.js",
+  "sha256": "3210ff29da5b57084c69",
   "routes": [],
   "graphql_ops": [],
-  "updated": "2027-01-02 01:32:00 UTC",
+  "updated": "2027-01-02 06:03:53 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true
  },
  "https://dev-files.verily.com/main.HASH.js": {
-  "last_url": "https://dev-files.verily.com/main.e52f7d4e91bb7cc1.js",
-  "sha256": "d62f511279853ce7f754",
+  "last_url": "https://dev-files.verily.com/main.aacd13d77054b751.js",
+  "sha256": "fc888a0db9d45a62eef8",
   "routes": [
    "/api/ai/chat/v1/"
   ],
   "graphql_ops": [],
-  "updated": "2027-01-02 01:32:01 UTC",
+  "updated": "2027-01-02 06:03:55 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
-  "v50_js_audited": true,
-  "v28_swept": true
+  "v50_js_audited": true
  },
  "https://strapi.verily.com/admin/strapi-DfHMKcnc.js": {
   "last_url": "https://strapi.verily.com/admin/strapi-DfHMKcnc.js",
-  "sha256": "26b730c8c656581642bf",
+  "sha256": "7c75616bfd99de6e3550",
   "routes": [
    "/admin/access-token",
    "/admin/ai-feature-config",
@@ -64,10 +63,13 @@
    "/admin/users/me/sessions",
    "/admin/users/me/sessions/{param}",
    "/api/v2/track",
-   "/auth/login"
+   "/auth/forgot-password",
+   "/auth/forgot-password-success",
+   "/auth/login",
+   "/auth/oops"
   ],
   "graphql_ops": [],
-  "updated": "2027-01-02 01:31:55 UTC",
+  "updated": "2027-01-02 06:03:58 UTC",
   "v47_js_audited": true,
   "v48_js_audited": true,
   "v50_js_audited": true

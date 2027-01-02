@@ -17,7 +17,7 @@
   ],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2027-01-02 01:51:59 UTC",
+  "last_checked": "2027-01-02 06:15:08 UTC",
   "v42_audited": true,
   "v47_audited": true,
   "v50_audited": true
@@ -30,7 +30,7 @@
   "scripts": [],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2027-01-02 01:51:59 UTC",
+  "last_checked": "2027-01-02 06:15:08 UTC",
   "v42_audited": true,
   "v47_audited": true,
   "v50_audited": true
@@ -45,20 +45,22 @@
   ],
   "catchall": false,
   "interesting": true,
-  "last_checked": "2027-01-02 01:51:59 UTC",
+  "last_checked": "2027-01-02 06:15:08 UTC",
   "v42_audited": true,
   "v47_audited": true,
   "v50_audited": true
  },
  "pid-provider.bundesdruckerei.de": {
   "url": "https://pid-provider.bundesdruckerei.de/",
-  "http_status": 503,
-  "title": "Maintenance",
+  "http_status": 200,
+  "title": "PID-Provider",
   "redirect": "",
-  "scripts": [],
+  "scripts": [
+   "https://pid-provider.bundesdruckerei.de/js/mdb.umd.min.js"
+  ],
   "catchall": false,
   "interesting": false,
-  "last_checked": "2027-01-02 01:51:59 UTC",
+  "last_checked": "2027-01-02 06:15:08 UTC",
   "v42_audited": true,
   "v47_audited": true,
   "v50_audited": true
